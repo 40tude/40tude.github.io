@@ -28,6 +28,19 @@ Idées de billets, choses à faire, choses faites.
 * .
 
 ## TODO
+
+### Voir Claude/WIN/Lenteur clic droit Explorer Windows 11
+* L'article : `C:\Users\phili\OneDrive\Documents\40tude.github.io\docs\04_windows\030_onedrive_and_dev_projects`
+  * les images (attention aux fichiers personnels visibles), les pistes Node/.NET/CMake/Jekyll à vérifier, puis published: true.
+* Les migrations au fil de l'eau, avec prompt_python.md ou prompt_rust.md. Les prochains candidats côté Python sont py-flashcards-2, qui a encore un .venv dans OneDrive, et claude_docker.
+* Le **26 décembre** : le rappel dans ton agenda pour supprimer _migration_backups.
+* Tout est consigné dans git_dirs_NEVER_TOUCH\README.md.
+  * It also records two known issues for later:
+    * the `rust-analyzer` logs that reappear inside projects
+    * `launch.json` which still points to `${workspaceFolder}/target`.
+* Plus tard : revenir sur PowerToys
+
+
 * Dans la home page faire apparaître la catégorie (avec un lien) et la date de dernière mise à jour ?
 * Voir les histoires de balise `rel="canonical"`
 * Voir les histoires de plugins
