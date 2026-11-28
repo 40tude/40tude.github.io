@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 18:26:29
+last_modified_date: 2026-11-28 22:52:45
 ---
 
 
@@ -120,7 +120,7 @@ last_modified_date: 2026-11-27 18:26:29
 </figure>
 
 
-**Alice:** Wait. Let me say it with sizes, it's my thing. `state` has `n_units` numbers. Always. Whatever the sentence.
+**Alice:** Wait. Let me say it with sizes, it's my thing. `state` (at the top of the diagram) has `n_units` numbers. Always. Whatever the sentence.
 
 **Bob:** Yes.
 
@@ -180,9 +180,16 @@ last_modified_date: 2026-11-27 18:26:29
 
 **Bob:** ...the whole book. And on this slide, it's not thrown away. Look where the wire goes.
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img19a.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
 **Alice:** All the way up, then into the red part. To `W1`.
-
-
 
 
 <!-- ###################################################################### -->
