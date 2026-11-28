@@ -2,6 +2,9 @@
 
 Idées de billets, choses à faire, choses faites.
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Table des matières
 
 - [Idées de billets](#idées-de-billets)
@@ -10,6 +13,9 @@ Idées de billets, choses à faire, choses faites.
 
 ---
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Idées de billets
 
 * GPG & Pass
@@ -24,23 +30,22 @@ Idées de billets, choses à faire, choses faites.
 
 ---
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## MAINTENANCE & BUGS
 * .
 
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## TODO
-
-### Voir Claude/WIN/Lenteur clic droit Explorer Windows 11
-* L'article : `C:\Users\phili\OneDrive\Documents\40tude.github.io\docs\04_windows\030_onedrive_and_dev_projects`
-  * les images (attention aux fichiers personnels visibles), les pistes Node/.NET/CMake/Jekyll à vérifier, puis published: true.
-* Les migrations au fil de l'eau, avec prompt_python.md ou prompt_rust.md. Les prochains candidats côté Python sont py-flashcards-2, qui a encore un .venv dans OneDrive, et claude_docker.
-* Le **26 décembre** : le rappel dans ton agenda pour supprimer _migration_backups.
-* Tout est consigné dans git_dirs_NEVER_TOUCH\README.md.
-  * It also records two known issues for later:
-    * the `rust-analyzer` logs that reappear inside projects
-    * `launch.json` which still points to `${workspaceFolder}/target`.
-* Plus tard : revenir sur PowerToys
-
-
+* Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local?
+* Sur la page de garde
+  * Créer une section/table "10 derniers articles mis à jour" (on garde 10 ou on passe à 5, voir dessous)
+  * Ajouter une section/table "5 articles au hasard" (dans 5 catégories différentes)
 * Dans la home page faire apparaître la catégorie (avec un lien) et la date de dernière mise à jour ?
 * Voir les histoires de balise `rel="canonical"`
 * Voir les histoires de plugins
@@ -53,14 +58,28 @@ Idées de billets, choses à faire, choses faites.
 * Performance : suite possible, voir « Pistes restantes » dans [exploitation.md](exploitation.md#pistes-restantes)
     * Façade YouTube
     * `defer` sur `lunr.min.js` et `just-the-docs.js`
-* Réparer la couverture (absente de la page d'accueil) de 3 articles
-    * `docs/07_moto/500_stage_de_radigues_rider_school_drrs` : `image:` avec des `\` au lieu de `/`
-    * `docs/06_programmation/rust/020_some` : `image:` en `assets/assets/...`
-    * `docs/03_maths/010_onde_stationaire_onde_progressive` : première image = URL externe
+
+<!-- ###################################################################### -->
+### Voir Claude/WIN/Lenteur clic droit Explorer Windows 11
+* L'article : `C:\Users\phili\OneDrive\Documents\40tude.github.io\docs\04_windows\030_onedrive_and_dev_projects`
+  * les images (attention aux fichiers personnels visibles), les pistes Node/.NET/CMake/Jekyll à vérifier, puis published: true.
+* Les migrations au fil de l'eau, avec prompt_python.md ou prompt_rust.md. Les prochains candidats côté Python sont py-flashcards-2, qui a encore un .venv dans OneDrive, et claude_docker.
+* Le **26 décembre** : le rappel dans ton agenda pour supprimer _migration_backups.
+* Tout est consigné dans git_dirs_NEVER_TOUCH\README.md.
+  * It also records two known issues for later:
+    * the `rust-analyzer` logs that reappear inside projects
+    * `launch.json` which still points to `${workspaceFolder}/target`.
+* Plus tard : revenir sur PowerToys
+
+
 
 ---
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## DONE
+
 * ~~07_moto/500_stage_de_radigues… : le champ image: utilise des \ au lieu de /, donc l'image de l'accueil est cassée.~~
 * ~~03_maths/010_onde_stationaire… : la première image est une URL externe, et l'accueil la transforme en chemin local cassé.~~
 * ~~Optimiser le site pour la vitesse (just-the-docs.js = 1.6s je vois pas quoi faire)~~ Fait en nov. 2026 : recherche différée, vignettes, icônes SVG, lightbox `defer`, CSS maison dans le thème. Banc de mesure, commandes et acronymes dans [exploitation.md](exploitation.md#performance)
