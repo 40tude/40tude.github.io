@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 10:19:49
+last_modified_date: 2026-11-29 13:07:33
 ---
 
 
@@ -509,7 +509,7 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img19b.webp"
-    alt="fc Dense as a jury: the matrix W_o (vocab_size = 100 rows, n_units = 3 columns), one row per judge (judge of start, end, i, love, rust, table, banana), times the memory s1 = (0.91, -0.58, -0.66), plus the bias column b_o, gives one score per English token; the row of the judge of i is highlighted: 3.15 x 0.91 + (-2.40) x (-0.58) + (-2.05) x (-0.66) + 0.20 = 5.81, the highest score; softmax turns the scores into probabilities (0.610 for i) and argmax picks i"
+    alt="fc Dense as a jury: the matrix W_o (vocab_size = 100 rows, n_units = 3 columns), one row per judge (judge of start, end, love, i, code, rust, banana), times the memory s1 = (0.91, -0.58, -0.66), plus the bias column b_o, gives one score per English token; the row of the judge of i is highlighted: 3.15 x 0.91 + (-2.40) x (-0.58) + (-2.05) x (-0.66) + 0.20 = 5.81, the highest score; softmax turns the scores into probabilities (0.612 for i) and argmax picks i"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
@@ -531,7 +531,7 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img19c.webp"
-    alt="The output softmax as a black box: on the left, the scores from fc Dense as bars around zero (start 0.90, end 2.38, i 5.81 highlighted, love 1.42, rust 2.46, table 0.30, zebra -4.47, banana -0.18, and 92 other tokens); on the right, after softmax, the probabilities as bars between 0 and 1 (i 0.610 highlighted, rust 0.021, end 0.020, zebra 0.00002, the 92 other tokens 0.332 together); same order, sum equal to 1"
+    alt="The output softmax as a black box: on the left, the scores from fc Dense as bars around zero (start 0.90, end 2.38, love -0.84, i 5.81 highlighted, code -0.46, rust -2.57, zebra -4.47, banana -0.18, and 92 other tokens); on the right, after softmax, the probabilities as bars between 0 and 1 (i 0.612 highlighted, end 0.020, rust 0.00014, zebra 0.00002, the 92 other tokens 0.360 together); same order, sum equal to 1"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
@@ -540,7 +540,7 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 
 **Alice:** Same order on both sides: `i` has the highest score, so it gets the highest probability. And `zebra`, with its `-4.47`, still gets something. Tiny, but positive.
 
-**Bob:** Nobody gets zero, but the best score takes the biggest share. The 92 tokens we didn't draw share the remaining `0.332`. How softmax does it inside, it's two lines of math, but we'll open the box when we meet the other softmax.
+**Bob:** Nobody gets zero, but the best score takes the biggest share. The 92 tokens we didn't draw share the remaining `0.360`. How softmax does it inside, it's two lines of math, but we'll open the box when we meet the other softmax.
 
 {: .fortytude}
 > For now, softmax stays a black box: scores in, probabilities out. We open it in [Episode 02, Part 01]({%link docs/09_ml_ai/009_how_attention_works/how_attention_works_02_01.md%}#softmax-from-scores-to-weights): why an exponential, why we divide by the sum, and why only the *differences* between scores matter.
@@ -561,11 +561,11 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 
 **Bob:** Close. Does the network know what a word is?
 
-**Alice:** *(thinks)* No. Strings are for us. Inside, everything is numbers. And `argmax()` doesn't give back the winning probability, the `0.610`. It gives back *where* it is: the row of the winner. In the jury drawing, `i` is row 4. So the green wire carries `4`. One integer. Not even a vector of size 1, just a number.
+**Alice:** *(thinks)* No. Strings are for us. Inside, everything is numbers. And `argmax()` doesn't give back the winning probability, the `0.612`. It gives back *where* it is: the row of the winner. In the jury drawing, `i` is row 9, the same `9` as on the slide. So the green wire carries `9`. One integer. Not even a vector of size 1, just a number.
 
 **Bob:** And where does it land?
 
-**Alice:** At the bottom, where the slide says `token index 0`. Oh! That `0` is `<start>`, the index of the very first step. The green wire replaces it with the index of the token we just predicted. And the red embedding takes an index to pick a row, `E_en[4]`. Exactly what it needs. It's the same lookup as Episode 00, on the English side.
+**Alice:** At the bottom, where the slide says `token index 0`. Oh! That `0` is `<start>`, the index of the very first step. The green wire replaces it with the index of the token we just predicted. And the red embedding takes an index to pick a row, `E_en[9]`. Exactly what it needs. It's the same lookup as Episode 00, on the English side.
 
 **Bob:** Perfect. So the green wire brings that index back to the input, for the next step: `i` goes through the red embedding, the GRU updates the memory to $$s_2$$, `fc Dense`, `argmax()`, `like`. And again. And again.
 

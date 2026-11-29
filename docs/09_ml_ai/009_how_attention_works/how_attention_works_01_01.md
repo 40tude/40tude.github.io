@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-28 22:52:45
+last_modified_date: 2026-11-29 13:07:33
 ---
 
 
@@ -168,7 +168,7 @@ last_modified_date: 2026-11-28 22:52:45
 
 **Bob:** Agreed, it's a patch. But it's a clue: the decoder struggles because the useful word is "far away" in the memory. If the trick of reversing the sentence helps, it means the distance is the problem.
 
-**Alice:** Okay, Feynman check, my version. Without attention, the decoder only gets one vector of `n_units` numbers to describe the whole French sentence. Whatever the length. Like translating a book from a post-it. Short sentences are okay, long ones get worse, and people even had to reverse the sentences to help.
+**Alice:** Okay, Feynman check, my version. Without attention, the decoder only gets one vector of `n_units` numbers (3 in our code) to describe the whole French sentence. Whatever the length. Like translating a book from a post-it. Short sentences are okay, long ones get worse, and people even had to reverse the sentences to help.
 
 **Bob:** Approved. And now... *(taps the slide)* Something annoys me.
 
@@ -182,11 +182,11 @@ last_modified_date: 2026-11-28 22:52:45
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img19a.webp"
-    alt="Describe the image here"
+    alt="Zoom on the original slide: the encoder (Embedding, GRU, output, state) on the left; the output wire, seq_len x n_units, leaves the top of the encoder, runs to the right and comes down into the red part, all the way to W1 Dense; the rest of the red part is blurred"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>On the original slide, output is not thrown away: its wire goes all the way into the red part, to W1.</figcaption>
 </figure>
 
 **Alice:** All the way up, then into the red part. To `W1`.
@@ -215,7 +215,7 @@ last_modified_date: 2026-11-28 22:52:45
 
 **Bob:** Now the important question. While you were writing, did you work from memory? From a summary of the sentence in your head?
 
-**Alice:** No. Of course not. I kept going back to the French sentence. At every word, I looked at it again. Not the whole thing: the part that matters for the word I'm about to write.
+**Alice:** No. Of course not. I kept going back to the French sentence (the source of truth). At every word, I looked at it again. Not the whole thing: the part that matters for the word I'm about to write.
 
 **Bob:** That's it. That's the whole idea. A human translator doesn't work from a post-it. They keep the book open on the desk, and at every word they **look back** at the right place in the source.
 
@@ -307,7 +307,7 @@ last_modified_date: 2026-11-28 22:52:45
 
 **Alice:** Four. Without attention, the decoder only gets `state`: the whole sentence on a post-it of `n_units` numbers. It works for short sentences, and it gets worse and worse as sentences get longer.
 
-**Bob:** Objection. Why not just make the post-it bigger? Take `n_units = 10000` and the problem is gone.
+**Bob:** Objection. Why not just make the post-it bigger? Take `n_units = 10_000` and the problem is gone.
 
 **Alice:** *(thinks)* No. Bigger, but still fixed. Whatever size you choose, I can find a longer sentence. And it doesn't fix the other problem: the decoder memory gets overwritten while it writes. Plus every weight matrix of the GRU grows with `n_units`, so the network gets huge and slow.
 
