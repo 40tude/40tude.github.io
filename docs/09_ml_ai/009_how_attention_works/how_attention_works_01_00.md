@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 10:19:49
 ---
 
 
@@ -506,9 +506,44 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 
 **Bob:** Think of it as a jury. One judge per English word, `vocab_size` judges. They all look at the same memory $$s_1$$, the `n_units` numbers. But each judge has their own row of weights, so each one reads the memory in their own way, and gives a score to their word. The judge of `i` gives a high score if the memory looks like "we're at the beginning of a sentence that starts with *je*". Training is what teaches each judge their row.
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img19b.webp"
+    alt="fc Dense as a jury: the matrix W_o (vocab_size = 100 rows, n_units = 3 columns), one row per judge (judge of start, end, i, love, rust, table, banana), times the memory s1 = (0.91, -0.58, -0.66), plus the bias column b_o, gives one score per English token; the row of the judge of i is highlighted: 3.15 x 0.91 + (-2.40) x (-0.58) + (-2.05) x (-0.66) + 0.20 = 5.81, the highest score; softmax turns the scores into probabilities (0.610 for i) and argmax picks i"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>fc Dense as a jury, toy numbers (n_units = 3, vocab_size = 100). Every judge reads the same memory s1 with their own row of W_o, adds their own bias, and gives a score to their word.</figcaption>
+</figure>
+
+**Alice:** And the `b_o` column, next to the matrix?
+
+**Bob:** The bias. One number per judge, so `vocab_size` numbers. It's added to the score whatever the memory says. Think of it as the judge's mood before the trial even starts: the judge of `the` is a bit optimistic, because `the` shows up everywhere in English, while the judge of `banana` is a bit grumpy. Training sets the mood too.
+
+**Alice:** Let me read the blue row. The judge of `i` takes $$s_1$$, multiplies it number by number with their row: `3.15 x 0.91 + (-2.40) x (-0.58) + (-2.05) x (-0.66)`. Adds their bias, `0.20`. Total: `5.81`. Nobody else in the column gets close.
+
+**Bob:** Toy numbers, `n_units = 3` like in my loop. The other judges have random rows, but I trained the judge of `i` by hand, so they win. The right part of the drawing, `softmax` and `argmax`, is coming.
+
 **Alice:** And with `vocab_size` in the thousands and `n_units` in the hundreds, that's millions of weights.
 
 **Bob:** Yes. It's often the biggest layer of the decoder. Its only job: translate the memory, which is in a language only the network speaks, into one score per English word. Then we turn these scores into probabilities with a softmax: all positive, sum equal to 1. That's `pred` on the slide.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img19c.webp"
+    alt="The output softmax as a black box: on the left, the scores from fc Dense as bars around zero (start 0.90, end 2.38, i 5.81 highlighted, love 1.42, rust 2.46, table 0.30, zebra -4.47, banana -0.18, and 92 other tokens); on the right, after softmax, the probabilities as bars between 0 and 1 (i 0.610 highlighted, rust 0.021, end 0.020, zebra 0.00002, the 92 other tokens 0.332 together); same order, sum equal to 1"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The output softmax, same toy numbers as the jury. Scores can be anything; probabilities are all positive, keep the same order, and add up to 1.</figcaption>
+</figure>
+
+**Alice:** Same order on both sides: `i` has the highest score, so it gets the highest probability. And `zebra`, with its `-4.47`, still gets something. Tiny, but positive.
+
+**Bob:** Nobody gets zero, but the best score takes the biggest share. The 92 tokens we didn't draw share the remaining `0.332`. How softmax does it inside, it's two lines of math, but we'll open the box when we meet the other softmax.
+
+{: .fortytude}
+> For now, softmax stays a black box: scores in, probabilities out. We open it in [Episode 02, Part 01]({%link docs/09_ml_ai/009_how_attention_works/how_attention_works_02_01.md%}#softmax-from-scores-to-weights): why an exponential, why we divide by the sum, and why only the *differences* between scores matter.
 
 **Alice:** Wait. There's a `softmax` on the slide, but it's in the middle, in the part we just erased.
 
@@ -516,11 +551,23 @@ Verify in the archived tutorial before publishing, or soften Bob's line.
 
 **Alice:** Not in my drawing. I gave it its own box, right above `fc Dense`: scores in, probabilities out. And that's where the green wire starts.
 
-**Bob:** Good. A box that does something deserves to be drawn.
+**Bob:** Good. A box that does something deserve to be drawn.
 
 **Alice:** Fine. And then?
 
-**Bob:** `argmax()`. We pick the English token with the highest probability. If the network is well trained, it's `i`. And the green wire brings that token back to the input, for the next step: `i` goes through the red embedding, the GRU updates the memory to $$s_2$$, `fc Dense`, `argmax()`, `like`. And again. And again.
+**Bob:** `argmax()`. We pick the English token with the highest probability. If the network is well trained, it's `i`. Now, you're the one who checks the sizes. What travels on the green wire? A matrix? A vector? A word?
+
+**Alice:** Not a matrix, there's no `seq_len` in a decoder step. A vector... no. The vector is `pred`, the `vocab_size` probabilities, and it stays at the top. So the word `i`?
+
+**Bob:** Close. Does the network know what a word is?
+
+**Alice:** *(thinks)* No. Strings are for us. Inside, everything is numbers. And `argmax()` doesn't give back the winning probability, the `0.610`. It gives back *where* it is: the row of the winner. In the jury drawing, `i` is row 4. So the green wire carries `4`. One integer. Not even a vector of size 1, just a number.
+
+**Bob:** And where does it land?
+
+**Alice:** At the bottom, where the slide says `token index 0`. Oh! That `0` is `<start>`, the index of the very first step. The green wire replaces it with the index of the token we just predicted. And the red embedding takes an index to pick a row, `E_en[4]`. Exactly what it needs. It's the same lookup as Episode 00, on the English side.
+
+**Bob:** Perfect. So the green wire brings that index back to the input, for the next step: `i` goes through the red embedding, the GRU updates the memory to $$s_2$$, `fc Dense`, `argmax()`, `like`. And again. And again.
 
 **Alice:** Until?
 
@@ -538,8 +585,8 @@ translation = []
 for _ in range(max_len):
     y = E_en[token]                         # red embedding: emb_dim
     s = gru_step(y, s)                      # new decoder memory: n_units
-    probs = softmax(W_o @ s)                # fc Dense + softmax: vocab_size
-    token = int(np.argmax(probs))           # most likely English token
+    probs = softmax(W_o @ s + b_o)          # fc Dense + softmax: vocab_size
+    token = int(np.argmax(probs))           # green wire: index of the winner, one int
     if token == en_vocab["<end>"]:
         break
     translation.append(token)
