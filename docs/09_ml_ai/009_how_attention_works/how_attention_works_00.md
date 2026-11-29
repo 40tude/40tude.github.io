@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 09:43:48
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -357,11 +357,14 @@ i like write some code clean in rust .
 
 **Bob:** So the output doesn't even have the same length as the input. My `for word in sentence.split()` produces exactly one English word per French word. It can't work, whatever the dictionary.
 
-**Alice:** Okay, let me try a Feynman summary. Rule 1, simple words. *(slowly)* To translate a sentence, you can't go word by word, because:
-1. some words disappear, others appear;
-2. the order changes;
-3. the right translation of a word depends on the other words of the sentence;
-4. so the two sentences don't have the same length.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** Okay, let me try a Feynman check. Rule 1, simple words. *(slowly)* To translate a sentence, you can't go word by word, because:
+> 1. some words disappear, others appear;
+> 2. the order changes;
+> 3. the right translation of a word depends on the other words of the sentence;
+> 4. so the two sentences don't have the same length.
 
 **Bob:** I agree with all four. Now, what does that mean for the machine?
 
@@ -515,7 +518,10 @@ print(ids)
 
 **Bob:** Feynman check. Explain the column to me as if I were your little brother.
 
-**Alice:** We cut the sentence into pieces called tokens. Each token has a number, its position in a big list of known tokens. So the sentence becomes a list of numbers. Done.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** We cut the sentence into pieces called tokens. Each token has a number, its position in a big list of known tokens. So the sentence becomes a list of numbers. Done.
 
 **Bob:** Perfect. Now, something bothers me.
 
@@ -663,7 +669,10 @@ So the lookup *is* a matrix product. A very lazy one. And the sizes match: `voca
 
 **Alice:** Two vocabularies, two matrices. The blue one has French rows, the red one has English rows. `rust` is row `42` in the blue one and row `58` in the red one, and the two rows have nothing to do with each other.
 
-**Bob:** Feynman check, my turn. The embedding turns each token number into a row of numbers, by picking a row in a big table. The table starts random and is learned during training. At the end, tokens that are used the same way have similar rows. In: `seq_len` integers. Out: a `seq_len x emb_dim` matrix.
+{: .highlight-title }
+> Feynman check
+>
+> **Bob:** My turn. The embedding turns each token number into a row of numbers, by picking a row in a big table. The table starts random and is learned during training. At the end, tokens that are used the same way have similar rows. In: `seq_len` integers. Out: a `seq_len x emb_dim` matrix.
 
 **Alice:** Approved. Let me update the table.
 

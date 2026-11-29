@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -368,7 +368,10 @@ $$
 
 **Bob:** *(thinks)* That's... a very good point. I have no answer. Let's do inference, maybe the answer is there.
 
-**Alice:** Feynman check first. Mine. In training mode, we know the English sentence. The loop runs over it. At each step, switch 3 gives the true previous token, whatever the decoder predicted, and switch 2 gives $$s_0$$ at step 1, then the decoder's own memory. The decoder gives a probability to every English token, and the loss is minus the log of the probability of the expected one, added over the steps, `<end>` included. Then gradient descent adjusts every weight of the slide. Nobody teaches it where to look: it learns it because it helps.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** Mine first. In training mode, we know the English sentence. The loop runs over it. At each step, switch 3 gives the true previous token, whatever the decoder predicted, and switch 2 gives $$s_0$$ at step 1, then the decoder's own memory. The decoder gives a probability to every English token, and the loss is minus the log of the probability of the expected one, added over the steps, `<end>` included. Then gradient descent adjusts every weight of the slide. Nobody teaches it where to look: it learns it because it helps.
 
 **Bob:** Approved.
 
@@ -495,7 +498,10 @@ print(produced)
 
 **Alice:** Feynman check. Yours.
 
-**Bob:** In inference, we only have the French sentence. Switch 3 is on the green wire: each predicted token, the `argmax()` of `pred`, becomes the input of the next step. Switch 2 does as in training: $$s_0$$ at step 1, then the decoder's own memory. We stop on `<end>` or at a maximum length, so the length of the translation is free. There's no loss and no learning anymore: the weights are frozen. A mistake is never corrected and can propagate, and that's the price of not having a teacher. Taking the best token at each step is greedy decoding; beam search keeps several candidates.
+{: .highlight-title }
+> Feynman check
+>
+> **Bob:** In inference, we only have the French sentence. Switch 3 is on the green wire: each predicted token, the `argmax()` of `pred`, becomes the input of the next step. Switch 2 does as in training: $$s_0$$ at step 1, then the decoder's own memory. We stop on `<end>` or at a maximum length, so the length of the translation is free. There's no loss and no learning anymore: the weights are frozen. A mistake is never corrected and can propagate, and that's the price of not having a teacher. Taking the best token at each step is greedy decoding; beam search keeps several candidates.
 
 **Alice:** Approved. *(pause)* But I'm frustrated.
 

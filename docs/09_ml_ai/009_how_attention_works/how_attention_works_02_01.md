@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:25:14
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -299,7 +299,7 @@ print(softmax(scores_for(s_b)))
 {: .highlight-title }
 > Feynman check
 >
-> **Alice:** Feynman check, mine. Softmax turns the `seq_len` scores into `seq_len` weights: all positive, sum equal to 1, bigger score, bigger weight. It only looks at the differences between scores: adding the same number to all of them changes nothing. Far apart scores give one big weight, close scores give a flat mix. And that's why we need the `tanh` before: without it, the memory would only add a constant, and softmax would erase it.
+> **Alice:** Mine. Softmax turns the `seq_len` scores into `seq_len` weights: all positive, sum equal to 1, bigger score, bigger weight. It only looks at the differences between scores: adding the same number to all of them changes nothing. Far apart scores give one big weight, close scores give a flat mix. And that's why we need the `tanh` before: without it, the memory would only add a constant, and softmax would erase it.
 
 **Bob:** Approved. And the weights go out of the box, at the top. `Attention weights`, `seq_len`.
 

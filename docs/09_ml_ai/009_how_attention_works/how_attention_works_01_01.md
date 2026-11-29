@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 13:07:33
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -168,7 +168,10 @@ last_modified_date: 2026-11-29 13:07:33
 
 **Bob:** Agreed, it's a patch. But it's a clue: the decoder struggles because the useful word is "far away" in the memory. If the trick of reversing the sentence helps, it means the distance is the problem.
 
-**Alice:** Okay, Feynman check, my version. Without attention, the decoder only gets one vector of `n_units` numbers (3 in our code) to describe the whole French sentence. Whatever the length. Like translating a book from a post-it. Short sentences are okay, long ones get worse, and people even had to reverse the sentences to help.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** Okay, my version. Without attention, the decoder only gets one vector of `n_units` numbers (3 in our code) to describe the whole French sentence. Whatever the length. Like translating a book from a post-it. Short sentences are okay, long ones get worse, and people even had to reverse the sentences to help.
 
 **Bob:** Approved. And now... *(taps the slide)* Something annoys me.
 
@@ -293,35 +296,38 @@ last_modified_date: 2026-11-29 13:07:33
 
 **Bob:** Go.
 
-**Alice:** *(takes a breath)* One. We cut the French sentence into tokens, each token gets an index in a vocabulary, and the embedding replaces each index with a row of `emb_dim` numbers, learned during training.
-
-**Bob:** Fine.
-
-**Alice:** Two. The encoder, a GRU, reads these rows one by one, in order, and keeps a memory of `n_units` numbers. It gives us `output`, all the memories, one per token, and `state`, the last one.
-
-**Bob:** Fine.
-
-**Alice:** Three. The decoder, another GRU, writes the English sentence one token at a time. It starts from `state`, each token it writes is fed back as the next input, and it stops on `<end>`.
-
-**Bob:** Still fine.
-
-**Alice:** Four. Without attention, the decoder only gets `state`: the whole sentence on a post-it of `n_units` numbers. It works for short sentences, and it gets worse and worse as sentences get longer.
-
-**Bob:** Objection. Why not just make the post-it bigger? Take `n_units = 10_000` and the problem is gone.
-
-**Alice:** *(thinks)* No. Bigger, but still fixed. Whatever size you choose, I can find a longer sentence. And it doesn't fix the other problem: the decoder memory gets overwritten while it writes. Plus every weight matrix of the GRU grows with `n_units`, so the network gets huge and slow.
-
-**Bob:** Okay, objection rejected. Five?
-
-**Alice:** Five. With attention, the decoder keeps `output`, the whole book, and at every step it writes itself a new post-it: a mix of the rows of `output`, with big weights on the rows that matter for the next word. That new post-it is the context vector.
-
-**Bob:** Objection. So attention picks *the* French word that corresponds to the English word.
-
-**Alice:** No. It mixes. For `like`, it needs `aime` *and* `écrire`. Big weights, small weights, but always a mix. And for `du`, nothing ever gives it a big weight, and that's fine.
-
-**Bob:** Last objection. The decoder knows where to look because it understands the sentence.
-
-**Alice:** No. It doesn't understand anything. It *learns* where to look, from thousands of sentence pairs. And *how* it decides, that's tomorrow's question.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** *(takes a breath)* One. We cut the French sentence into tokens, each token gets an index in a vocabulary, and the embedding replaces each index with a row of `emb_dim` numbers, learned during training.
+>
+> **Bob:** Fine.
+>
+> **Alice:** Two. The encoder, a GRU, reads these rows one by one, in order, and keeps a memory of `n_units` numbers. It gives us `output`, all the memories, one per token, and `state`, the last one.
+>
+> **Bob:** Fine.
+>
+> **Alice:** Three. The decoder, another GRU, writes the English sentence one token at a time. It starts from `state`, each token it writes is fed back as the next input, and it stops on `<end>`.
+>
+> **Bob:** Still fine.
+>
+> **Alice:** Four. Without attention, the decoder only gets `state`: the whole sentence on a post-it of `n_units` numbers. It works for short sentences, and it gets worse and worse as sentences get longer.
+>
+> **Bob:** Objection. Why not just make the post-it bigger? Take `n_units = 10_000` and the problem is gone.
+>
+> **Alice:** *(thinks)* No. Bigger, but still fixed. Whatever size you choose, I can find a longer sentence. And it doesn't fix the other problem: the decoder memory gets overwritten while it writes. Plus every weight matrix of the GRU grows with `n_units`, so the network gets huge and slow.
+>
+> **Bob:** Okay, objection rejected. Five?
+>
+> **Alice:** Five. With attention, the decoder keeps `output`, the whole book, and at every step it writes itself a new post-it: a mix of the rows of `output`, with big weights on the rows that matter for the next word. That new post-it is the context vector.
+>
+> **Bob:** Objection. So attention picks *the* French word that corresponds to the English word.
+>
+> **Alice:** No. It mixes. For `like`, it needs `aime` *and* `écrire`. Big weights, small weights, but always a mix. And for `du`, nothing ever gives it a big weight, and that's fine.
+>
+> **Bob:** Last objection. The decoder knows where to look because it understands the sentence.
+>
+> **Alice:** No. It doesn't understand anything. It *learns* where to look, from thousands of sentence pairs. And *how* it decides, that's tomorrow's question.
 
 **Bob:** *(raises his hands)* I surrender. Five sentences, three objections, zero bluff.
 

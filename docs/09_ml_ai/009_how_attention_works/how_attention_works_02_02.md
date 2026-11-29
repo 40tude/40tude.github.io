@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -317,7 +317,10 @@ for token, w1, w2 in zip(tokens, weights, weights_2):
 
 **Alice:** Go.
 
-**Bob:** One iteration of the decoder. The previous English token goes through the red embedding: `emb_dim` numbers. It's the word we just wrote, not the one we're about to write. The attention uses $$s_{t-1}$$ and the book to build the context vector, `n_units`. `concat` glues the embedding and the context: `emb_dim + n_units`. The GRU takes that vector and the old memory $$s_{t-1}$$, and gives the new memory $$s_t$$, `n_units`. `fc Dense` turns $$s_t$$ into one score per English token, softmax turns the scores into probabilities, `argmax()` picks one. $$s_t$$ goes back down to switch 2 and becomes the memory of the next step.
+{: .highlight-title }
+> Feynman check
+>
+> **Bob:** One iteration of the decoder. The previous English token goes through the red embedding: `emb_dim` numbers. It's the word we just wrote, not the one we're about to write. The attention uses $$s_{t-1}$$ and the book to build the context vector, `n_units`. `concat` glues the embedding and the context: `emb_dim + n_units`. The GRU takes that vector and the old memory $$s_{t-1}$$, and gives the new memory $$s_t$$, `n_units`. `fc Dense` turns $$s_t$$ into one score per English token, softmax turns the scores into probabilities, `argmax()` picks one. $$s_t$$ goes back down to switch 2 and becomes the memory of the next step.
 
 **Alice:** Objection. You said "the previous English token". At step 2, which one? The one the decoder *predicted*, index 95, garbage? Or the one it *should* have predicted, `i`, index 9?
 

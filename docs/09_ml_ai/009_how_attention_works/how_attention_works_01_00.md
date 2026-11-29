@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 13:07:33
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -362,7 +362,10 @@ True
 
 **Bob:** Feynman check, your turn.
 
-**Alice:** The GRU reads the rows of the embedding one by one, in order. It keeps a memory of size `n_units` and updates it at every token. At the end we get two things: `output`, all the memories, one per token, so `seq_len x n_units`. And `state`, the last memory, so `n_units`, which is also the last row of `output`. A GRU is an RNN with gates, so it remembers better.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** The GRU reads the rows of the embedding one by one, in order. It keeps a memory of size `n_units` and updates it at every token. At the end we get two things: `output`, all the memories, one per token, so `seq_len x n_units`. And `state`, the last memory, so `n_units`, which is also the last row of `output`. A GRU is an RNN with gates, so it remembers better.
 
 **Bob:** Approved. And the table?
 
@@ -612,7 +615,10 @@ for _ in range(max_len):
 
 **Bob:** Feynman check?
 
-**Alice:** Me again? Fine. The encoder reads the French sentence and summarizes it *in one vector*, `state`. The decoder starts from that summary and writes the English sentence one token at a time: each token it writes becomes the input of the next step. It stops when it writes `<end>`. The two sentences can have different lengths and different orders.
+{: .highlight-title }
+> Feynman check
+>
+> **Alice:** Me again? Fine. The encoder reads the French sentence and summarizes it *in one vector*, `state`. The decoder starts from that summary and writes the English sentence one token at a time: each token it writes becomes the input of the next step. It stops when it writes `<end>`. The two sentences can have different lengths and different orders.
 
 **Bob:** Approved. Now... *(taps the arrow in Alice's drawing)* Read your own summary again. "Summarizes it *in one vector*".
 

@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:06:47
+last_modified_date: 2026-11-29 15:33:05
 ---
 
 
@@ -479,7 +479,10 @@ $$
 
 **Alice:** Fair enough. Feynman check, your turn. The scores in five sentences.
 
-**Bob:** One. We want one number per row of the book, saying how much it matters for the next word. Two. `W1` translates the rows of the book, `W2` translates the memory, so that both speak the same language. Three. We add the translated memory to every translated row: broadcasting, the same question asked to every row. Four. `tanh` squashes everything between -1 and +1, for a reason we don't know yet. Five. `V` turns each row into one number: the score.
+{: .highlight-title }
+> Feynman check
+>
+> **Bob:** One. We want one number per row of the book, saying how much it matters for the next word. Two. `W1` translates the rows of the book, `W2` translates the memory, so that both speak the same language. Three. We add the translated memory to every translated row: broadcasting, the same question asked to every row. Four. `tanh` squashes everything between -1 and +1, for a reason we don't know yet. Five. `V` turns each row into one number: the score.
 
 **Alice:** Approved. With one hole, and we both know where it is.
 
