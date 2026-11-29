@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 16:45:31
+last_modified_date: 2026-11-29 23:41:58
 ---
 
 
@@ -183,6 +183,20 @@ last_modified_date: 2026-11-29 16:45:31
 **Alice:** And the paper? Rule 3.
 
 **Bob:** Bahdanau et al. (2014), Figure 3. The same kind of picture, on real English-French sentences, with real vocabularies. And the same thing: mostly a diagonal, because the two languages roughly follow the same order, with little detours where the order changes. Adjectives and nouns, like our `code propre`.
+
+**Alice:** Wait. The heatmap is nine photos glued side by side. I'd like to see the film. One step at a time, with the vectors moving on the wires of the slide.
+
+**Bob:** *(grins)* I knew you'd ask. Same slide, same weights as the heatmap. Press Play, or Next to go at your own pace.
+
+<figure style="max-width: 800px; margin: auto; text-align: center;">
+<iframe
+    src="./assets/attention_anim.html"
+    title="Animation: the slide translating J'aime écrire du code propre en Rust into I like writing clean code in Rust, step by step"
+    loading="lazy"
+    style="width: 100%; aspect-ratio: 4 / 5; border: 1px solid #ddd; border-radius: 6px;"
+></iframe>
+<figcaption>The slide in inference mode: the encoder reads the French sentence, then the decoder produces one English token per step, with the attention weights of the heatmap. <a href="./assets/attention_anim.html" target="_blank">Open full screen</a>.</figcaption>
+</figure>
 
 {: .note-title }
 > Let's be honest
