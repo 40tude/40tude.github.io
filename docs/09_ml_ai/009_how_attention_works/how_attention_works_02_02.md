@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:33:05
+last_modified_date: 2026-11-29 16:37:39
 ---
 
 
@@ -29,7 +29,7 @@ last_modified_date: 2026-11-29 15:33:05
 
 
 
-<h2 align="center"><span style="color:#F87115"><b> 🚧 This post is under construction 🚧</b></span></h2>
+<!-- <h2 align="center"><span style="color:#F87115"><b> 🚧 This post is under construction 🚧</b></span></h2> -->
 
 
 
@@ -135,7 +135,7 @@ last_modified_date: 2026-11-29 15:33:05
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>The whole red box, redrawn by Alice. One iteration of the decoder, from the bottom (previous English token) to the top (pred).</figcaption>
+<figcaption>The whole red box, redrawn by Alice. Click to zoom in. One iteration of the decoder, from the bottom (previous English token) to the top (pred).</figcaption>
 </figure>
 
 **Bob:** Yesterday we did the decoder without attention: `Embedding`, `GRU`, `fc Dense`, `pred`, the green wire. What changes now?
