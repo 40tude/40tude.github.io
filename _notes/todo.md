@@ -48,6 +48,11 @@ Idées de billets, choses à faire, choses faites.
   * Ajouter une section/table "5 articles au hasard" (dans 5 catégories différentes)
 * Dans la home page faire apparaître la catégorie (avec un lien) et la date de dernière mise à jour ?
 * Voir les histoires de balise `rel="canonical"`
+* Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
+    * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
+    * ZX6R sur circuit (« Kawette »)
+    * Course à pied, installation d'un Raspberry en ligne de commande, Win 11 + clé USB en français
+    * Reste un commentaire HTML `(NOT YET TRANSFERED)` dans `first_track_day.md` (premier stage DRRS 2019), sans effet sur le site
 * Voir les histoires de plugins
     * Ça va être chaud
     * Faut installer Ruby même si on a un plugin sous forme de gem

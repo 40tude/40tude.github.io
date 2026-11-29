@@ -10,7 +10,7 @@ last_modified_date: 2020-05-04 13:43:58
 # Installer Configurer Raspberry
 
 ## Installation
-L'installation d'un Raspberry ne pose généralement pas de problème. Il s'agit donc ici d'une check list à suivre étape par étape. Oh, by the way, pour installer un Raspberry en ligne de commande c'est plutôt [par ici](``NOT YET TRANSFERED``).
+L'installation d'un Raspberry ne pose généralement pas de problème. Il s'agit donc ici d'une check list à suivre étape par étape.
 
 J'écris tout ça en mode "télégraphique" pour pas perdre trop de temps
 

@@ -146,7 +146,7 @@ C'est tout simplement pas négociable. Point. Le reste c'est de la poésie...
 
 Apprendre dans les 2 sens ça veut dire que si j'entends "a² - b²", de suite je balance "(a-b) facteur de (a+b)".
 
-Il faut aussi [pratiquer, pratiquer encore, pratiquer toujours](``NOT YET TRANSFERED``). 
+Il faut aussi pratiquer, pratiquer encore, pratiquer toujours. 
 
 Voici un exemple de simplification d'expression
 

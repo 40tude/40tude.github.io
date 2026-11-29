@@ -19,9 +19,9 @@ last_modified_date: 2026-05-05 17:37:49
 
 ## Mises à jour
 
-* Suite stage DRRS des [23 et 24 août 2023] NOT YET TRANSFERED (https://www.40tude.fr/rsv4-sur-circuit-stage-drrs-des-23-24-08-2023-au-vigeant/)
-* Suite stage H2S des [07 et 08 juin 2023] NOT YET TRANSFERED (https://www.40tude.fr/rsv4-sur-circuit-stage-07-08-06-23-h2s-le-vigeant/)
-* Suite roulage des [27 et 28 mai 2023] NOT YET TRANSFERED (https://www.40tude.fr/rsv4-sur-circuit-roulage-des-27-28-05-23-le-vigeant/)
+* Suite stage DRRS des 23 et 24 août 2023
+* Suite stage H2S des 07 et 08 juin 2023
+* Suite roulage des 27 et 28 mai 2023
 * Billet initial 6 juin 2022
 
 
