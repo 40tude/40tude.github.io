@@ -1,11 +1,12 @@
 ---
 layout: default
+published: true
 title: "2018 - Choisir sa moto pour la piste"
 parent: "Motos"
 nav_order: 97
 #math: mathjax
 date: 2018-11-01 17:02:55
-last_modified_date: 2026-04-24 12:01:27
+last_modified_date: 2026-11-29 01:23:41
 ---
 
 # 2018 - Choisir sa moto pour la piste
