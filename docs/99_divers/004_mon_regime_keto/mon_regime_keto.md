@@ -12,7 +12,7 @@ last_modified_date: 2023-04-19 11:03:05
 
 ## Introduction
 
-En ce qui me concerne, depuis [2017](`NOT YET TRANSFERED`) (regime-alimentation-activite-physique/) les choses ont un peu évolué du côté de la nutrition. J'en profite donc pour mettre à plat dans cette page ce que je crois avoir compris du régime cétogène (faible en glucides c'est à dire en sucre et en amidon) et expliquer comment je fais au jour le jour. Je ne suis pas médecin ni nutritionniste. Je partage juste mon expérience.
+En ce qui me concerne, depuis [2017]({%link docs/99_divers/005_2017_alimentation_sport/2017_alimentation_sport.md%}) les choses ont un peu évolué du côté de la nutrition. J'en profite donc pour mettre à plat dans cette page ce que je crois avoir compris du régime cétogène (faible en glucides c'est à dire en sucre et en amidon) et expliquer comment je fais au jour le jour. Je ne suis pas médecin ni nutritionniste. Je partage juste mon expérience.
 
 {: .warning }
 Le plus important à retenir, c'est sans doute les 3 lignes qui suivent:
@@ -134,7 +134,7 @@ De toute façon vous avez maintenant la méthode mais bon 1.7 c'est moins facile
 
 ## Pour le reste
 
-* Je ne renie pas tout ce que je disais dans [ce billet](`NOT YET TRANSFERED`) (regime-alimentation-activite-physique)mais certaines choses ont évolué.
+* Je ne renie pas tout ce que je disais dans [ce billet]({%link docs/99_divers/005_2017_alimentation_sport/2017_alimentation_sport.md%}) mais certaines choses ont évolué.
 * Oui, je me pèse tous les matins
 * Oui, je rentre du mieux que je peux, les informations nutritionnelles de ce que je mange dans MyFitnessPal. Pas toujours facile surtout en déplacement ou le week-end en famille. Là, je ne rentre généralement rien et je regarde la balance quand je rentre ou après le week-end.
 * De plus, quand je compare les valeurs de certains aliments avec les données de l'[ANSES](https://ciqual.anses.fr/) je suis très dubitatif. Du coup, j'ai créé mes propres aliments avec des valeurs vérifiées deux ou trois fois sur différentes sources. C'est un peu lourdingue au début mais je pense que cela vaut vraiment le coup sur le long terme car on mange un peu toujours pareil.

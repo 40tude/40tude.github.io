@@ -114,7 +114,7 @@ conda update conda
 conda update -n base --all
 ```
 
-* [Read this page](`NOT YET TRANSFERED`) to add Anaconda Prompt within Win Terminal
+* [Read this page]({%link docs/04_windows/002_prompt_anaconda_win_term/prompt_anaconda_win_term.md%}) to add Anaconda Prompt within Win Terminal
 
 ### Microsoft365
 
