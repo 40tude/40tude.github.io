@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 author: 40tude
 layout: default
 title: "Choisir sa moto pour la piste"
