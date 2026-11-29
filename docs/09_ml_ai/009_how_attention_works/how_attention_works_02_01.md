@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:33:05
+last_modified_date: 2026-11-29 15:56:15
 ---
 
 
@@ -314,6 +314,15 @@ print(softmax(scores_for(s_b)))
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## The Context Vector: a Weighted Average
+
+<figure style="max-width: 500px; margin: auto; text-align: center;">
+<img src="./assets/img20b.webp"
+    alt="The attention box with what lies above it: the book, seq_len x n_units, comes down a wire on the left and splits at a dot, one branch going down into W1 Dense, the other going right into the multiplication x; the attention weights from softmax also go into x; x goes up into a sum over seq_len, and the sum gives the context vector, n_units, which leaves to the right"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The last two boxes of the attention: the multiplication x and the sum, which gives the context vector. Follow the wire that comes into x from the left.</figcaption>
+</figure>
 
 **Alice:** The `x`. A multiplication. Two wires go in: the weights, from softmax, `seq_len`. And... *(follows the wire with her finger)* ...a big `seq_len x n_units` matrix, coming from the left. That's the book.
 
