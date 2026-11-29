@@ -231,5 +231,5 @@ Pour ceux qui se demandent à quoi peut bien ressembler une telle "horreur" voic
 </div>
 
 
-Pour aller un peu plus loin vous pouvez faire un tour sur cet [article](`NOT YET TRANSFERED` "Equations différentielles du premier ordre") qui traite des équations différentielles du premier ordre et qui met en œuvre les règles du calcul différentiel qu'on vient de survoler. Bonne lecture 😀
+Pour aller un peu plus loin vous pouvez faire un tour sur cet [article]({%link docs/03_maths/003_equations_differentielles_premier_ordre/003_equations_differentielles_premier_ordre.md%} "Equations différentielles du premier ordre") qui traite des équations différentielles du premier ordre et qui met en œuvre les règles du calcul différentiel qu'on vient de survoler. Bonne lecture 😀
 

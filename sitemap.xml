@@ -5,9 +5,21 @@ layout:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for page in site.pages %}
-  {% if page.url contains '.xml' or page.url contains 'assets' %}{% else %}
+  {% comment %}
+    Skip feeds, assets, the 404 error page, and any page with `sitemap: false` in its front matter.
+  {% endcomment %}
+  {% if page.url contains '.xml' or page.url contains 'assets' or page.url == '/404' or page.url == '/404.html' or page.sitemap == false %}{% else %}
       <url>
         <loc>{{ site.url }}{{ page.url }}</loc>
+        {% comment %}
+          lastmod comes from last_modified_date (set by the pre-commit hook).
+          The home page uses a fake 1964 date for sorting, so use the build time instead.
+        {% endcomment %}
+        {% if page.url == '/' %}
+        <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+        {% elsif page.last_modified_date %}
+        <lastmod>{{ page.last_modified_date | date: "%Y-%m-%d" }}</lastmod>
+        {% endif %}
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
        </url>

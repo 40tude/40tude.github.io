@@ -82,7 +82,7 @@ L'invocation de la fonction getchar() de la ligne 30 permet simplement que la co
 
 Heu... C'est bien gentil tout ça. On sent qu'on est des purs, des durs et que notre algo est très certainement super rapide mais bon, comment on mesure tout ça ?
 
-Si on a un compilateur qui respecte le standard [C++ 11](`NOT YET TRANSFERED`) (et au delà) la bonne nouvelle c'est que c'est dans la STL contient dorénavant la lib chrono. Cela dit, je vais supposer ici que l'on est sous Windows et avec un compilateur ANSI C classique ([LabWindows/CVI](`NOT YET TRANSFERED`) par exemple). Dans ce cas on va utiliser 2 fonctions du SDK Windows.
+Si on a un compilateur qui respecte le standard C++ 11 (et au delà) la bonne nouvelle c'est que c'est dans la STL contient dorénavant la lib chrono. Cela dit, je vais supposer ici que l'on est sous Windows et avec un compilateur ANSI C classique (LabWindows/CVI par exemple). Dans ce cas on va utiliser 2 fonctions du SDK Windows.
 
 Voilà le code modifié qui comprend une mesure du temps précise.
 

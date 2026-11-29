@@ -11,7 +11,7 @@ last_modified_date: 2023-05-07 10:57:25
 
 ## Introduction
 
-Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des [roulages moto](``NOT YET TRANSFERED``), en ce moment je [cours](``NOT YET TRANSFERED``) et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
+Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des roulages moto, en ce moment je cours et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
 
 ## La démarche
 
@@ -218,7 +218,7 @@ Je n'ai pas su faire. Oui, je sais, je suis une buse... Mais bon, je l'ai dit au
 
 ## Et depuis ?
 
-J'ai roulé une seule fois avec (40 km) en 10 jours. Entre temps j'ai eu un [roulage moto à LFG](`NOT YET TRANSFERED`) (rsv4-sur-circuit-roulage-du-30-04-23-lfg) et d'autres trucs côté pro qui ont cassé l'agenda des trainings. Enfin bref... Lors de la première sortie ça s'est bien passé du côté de l'assise... Je m'attendais au pire... Cela dit, j'avais un short et un sous-short équipé d'une "couche de bébé". Un truc Decathlon mais bon, ça a fait le taf. Pour le reste j'ai eu un peu mal aux cervicales. C'est classique je crois. Problème de position... Il faut que je revienne sur le sujet. Sinon, depuis je n'ai pas eu le temps de remettre ça. Ah oui, je n'ai pas de casque, pas de maillot type tour de France etc.
+J'ai roulé une seule fois avec (40 km) en 10 jours. Entre temps j'ai eu un roulage moto à LFG et d'autres trucs côté pro qui ont cassé l'agenda des trainings. Enfin bref... Lors de la première sortie ça s'est bien passé du côté de l'assise... Je m'attendais au pire... Cela dit, j'avais un short et un sous-short équipé d'une "couche de bébé". Un truc Decathlon mais bon, ça a fait le taf. Pour le reste j'ai eu un peu mal aux cervicales. C'est classique je crois. Problème de position... Il faut que je revienne sur le sujet. Sinon, depuis je n'ai pas eu le temps de remettre ça. Ah oui, je n'ai pas de casque, pas de maillot type tour de France etc.
 
 J'ai installé des protections de manivelles et de cadre [Zefal](https://amzn.eu/d/gSn1Jri). J'ai passé la commande sur Amazon. Bonne surprise, d'origine, côté chaine, sur le triangle arrière du vélo il y a déjà un film plastique de protection. Faut passer le doigt tout doucement pour le détecter. Il est pratiquement invisible.
 
@@ -255,7 +255,7 @@ Sinon j'ai acheté et installé des pédales "réversibles". D'un côté elles s
 
 Je n'ai pas encore trouvé de chaussures. Il n'y a pas de stock dans les magasins (ou alors en 47...) et je n'ai pas le courage d'acheter des chaussures en ligne. Ça me saoule un peu ces histoires d'ailleurs.
 
-Sinon j'ai commandé et installé un support Quad Lock pour le téléphone. Je n'ai même pas cherché ailleurs. J'utilise des Quad Lock sur mes motos et j'en suis très content. J'ai donc commandé direct (j'ai même pris un brassard Quad Lock pour fixer le portable au bras quand je vais [courir](``NOT YET TRANSFERED``)).
+Sinon j'ai commandé et installé un support Quad Lock pour le téléphone. Je n'ai même pas cherché ailleurs. J'utilise des Quad Lock sur mes motos et j'en suis très content. J'ai donc commandé direct (j'ai même pris un brassard Quad Lock pour fixer le portable au bras quand je vais courir).
 
 <div align="center">
 <img src="./assets/20230504_162237-scaled.webp" alt="" width="600" loading="lazy"/>

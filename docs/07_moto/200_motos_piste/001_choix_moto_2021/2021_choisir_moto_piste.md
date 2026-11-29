@@ -12,7 +12,7 @@ last_modified_date: 2026-04-24 12:01:27
 # 2021 - Choisir sa moto pour la piste
 
 ## Introduction
-Cela fait 3 ans que je tourne avec [Kawette sur circuit] NOT YET TRANSFERED (https://www.40tude.fr/category/zx6r-sur-circuit/). Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/200_motos_piste/002_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
+Cela fait 3 ans que je tourne avec Kawette sur circuit. Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/200_motos_piste/002_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
 
 * Changer de moto car cela va m'obliger à me comporter différemment. Certains ont vraiment progressé en changeant de bécanne.
 * Rouler en 1 000 sur circuit. Je n'ai pas le niveau, je m'en fou, je ne l'ai jamais fait, je veux voir ce que cela va donner... C'est complètement irrationnel, je sais, mais bon je reviendrai sans doute en 600 plus tard. N'empêche, je me pisse un peu dessus quand j'y pense...
@@ -104,7 +104,7 @@ Normalement je vais la chercher demain. Elle est neuve et full stock. Pas une op
   + Grip sur le protège réservoir
   + etc.
 
-Encore une fois... Quand je vois mon niveau et ce qu'arrivent à faire les instructeurs des stages avec des motos complètement d'origine... Je me dis que j'ai tout intérêt à investir dans des stages de [pilotage] NOT YET TRANSFERED (https://www.40tude.fr/category/pilotage-moto/) et des pneus plutôt que dans de l'accastillage "racing".
+Encore une fois... Quand je vois mon niveau et ce qu'arrivent à faire les instructeurs des stages avec des motos complètement d'origine... Je me dis que j'ai tout intérêt à investir dans des stages de [pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}) et des pneus plutôt que dans de l'accastillage "racing".
 
 La vidéo ci-dessous me parait emblématique de ce que j'essaie de faire passer. Même s'il y a déjà eu quelques modifications sur la moto, il faut juste regarder la difference de vitesse de passage par rapport aux autres pilotes (nous). C'est édifiant. Par exemple à **1:43** on voit bien que le gars essaie de rattraper son retard au freinage mais... Il se loupe complètement à la sortie. On l'a tous fait... Moi le premier...Bref  vaut mieux que j'investisse dans la formation du bonhomme que dans les accessoires de la miss.
 
@@ -114,7 +114,7 @@ La vidéo ci-dessous me parait emblématique de ce que j'essaie de faire passer.
 
 Bref, en cette fin 2021, je me dis que tant que les trajectoires ne sont pas au top je vais éviter d'investir dans des trucs qui ne font pas baisser le chrono de manière **significative**.
 
-Un dernier mot. Bien sûr, dorénavant c'est donc dans la section [RSV4 sur circuit]NOT YET TRANSFERED (https://www.40tude.fr/category/rsv4-sur-circuit/) que je viendrai partager mes expériences.
+Un dernier mot. Bien sûr, dorénavant c'est donc dans la section RSV4 sur circuit que je viendrai partager mes expériences.
 
 *Bon, allez, la suite au prochain numéro*. D'ici-là relisez les [notes de pilotage]({% link docs/07_moto/001_notes_pilotage/index.md%}) ou faites des squats pour préparer le ski et/ou les roulages du printemps.
 

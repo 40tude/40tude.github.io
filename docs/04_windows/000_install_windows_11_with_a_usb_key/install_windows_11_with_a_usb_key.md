@@ -157,7 +157,7 @@ For more detailed information, you can watch this [video in French](https://yout
 
 Our personal data from the target PC are saved somewhere or in OneDrive, we have a target PC which is Windows 11 compliant, a bootable USB key on one hand and a product key on the other. One last thing, make sure the target PC is wired connected to the net or that you know the wifi password. Show time!
 
-I will illustrate the case with my Lenovo laptop (read [this page](NOT YET TRANSFERED) to know why Santa Clauss brought it last Christmas. FYI, I'm not a gamer).
+I will illustrate the case with my Lenovo laptop (read [this page]({%link docs/04_windows/007_choix_de_mon_prochain_pc_2023/choix_de_mon_prochain_pc_2023.md%}) to know why Santa Clauss brought it last Christmas. FYI, I'm not a gamer).
 
 * Turn off the target PC.
 * Insert an RJ-45 cable if you can.
@@ -374,7 +374,6 @@ choco uninstall vscode
 
 Believe it or not, this is important to clean up a fresh Windows installation. I will not explain the full process here (one could dedicate a full web site to this topic). However here are two ressources that may help. But again, Google and YouTube are your friends. Search for "windows debloat".
 
-* You can read [this page in french](``NOT YET TRANSFERED``)
 * You can watch [this video in English](<https://youtu.be/tPRv-ATUBe4?t=160>)
     * **Summary** : one PowerShell command and one click). Try it. If needed, you can always now reinstall Windows with your USB key and the same Product key 😊
 

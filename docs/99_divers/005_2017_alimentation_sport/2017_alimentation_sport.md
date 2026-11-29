@@ -44,7 +44,7 @@ L'idée générale c'est :
 
 1. Être très attentif aux sucres ajoutés.
    1. Il faudrait être à 5% de sucre ajouté par jour (recommandation de [l'OMS de 2015](https://www.who.int/fr/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children#:~:text=Selon%20de%20nouvelles%20lignes%20directrices,'adulte%20et%20l'enfant.)). Si on compte un régime à 2000 kCal/jour ça fait 100 kCal en sucre ajouté et donc 25 gr de sucre (4 kCal gr-1). Cela représente 6 carrés de sucre (4 gr) ou encore 5 cuillères à café (5 gr). On y est très vite.
-   1. Plus d'informations sur le sucre sur cette [page] (``NOT YET TRANSFERED``) (a-propos-sucre).
+   1. Plus d'informations sur le sucre sur cette [page]({%link docs/99_divers/006_a_propos_sucre/a_propos_sucre.md%}).
 2. À cause du sucre, aucun pain quel que soit le type (baguette, seigle, complet, céréales, pain de mie...) et aucune viennoiserie.
    * Pour moi, c'est la chose la plus dure à suivre.
    * S'il n'y a pas de pain, aucun problème je vis très bien.
