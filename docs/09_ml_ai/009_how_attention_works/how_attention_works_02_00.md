@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 15:06:47
 ---
 
 
@@ -29,7 +29,7 @@ last_modified_date: 2026-11-27 17:54:44
 
 
 
-<h2 align="center"><span style="color:#F87115"><b> 🚧 This post is under construction 🚧</b></span></h2>
+<!-- <h2 align="center"><span style="color:#F87115"><b> 🚧 This post is under construction 🚧</b></span></h2> -->
 
 
 
@@ -257,6 +257,15 @@ $$
 **Bob:** So the output of the machine is one number per row. "How much does this row matter right now?" A big number for `propre` when we're about to write `clean`, a small one for `du`.
 
 **Alice:** One number per row, so `seq_len` numbers. *(checks the slide)* And at the top, `Attention weights`, with the label `seq_len`. It matches what we guessed yesterday.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img03c.webp"
+    alt="Zoom on the top of the red part of the original slide: an arrow goes up out of the decoder to the words Attention weights, next to a column vector of 4 cells labeled seq_len; below it, a vocab_size label belongs to fc Dense"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Zoom on the top of the original slide: the attention weights leave the decoder, one number per row of the book, seq_len in all.</figcaption>
+</figure>
 
 **Bob:** And the input of the machine is two things: the book $$H$$, and the memory $$s_{t-1}$$. On the slide, the book arrives from the left, on the wire that goes into `W1`. And the memory arrives from below, through switch 2, into `W2`.
 

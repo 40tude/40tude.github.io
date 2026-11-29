@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-27 17:54:44
+last_modified_date: 2026-11-29 15:06:47
 ---
 
 
@@ -126,6 +126,15 @@ last_modified_date: 2026-11-27 17:54:44
 ## Softmax: From Scores to Weights
 
 **Bob:** Next box. `softmax`. The one the teacher was talking about when everybody nodded.
+
+<figure style="max-width: 500px; margin: auto; text-align: center;">
+<img src="./assets/img20a.webp"
+    alt="The Attention (additive) box of the redrawn diagram: from the bottom, W1 Dense receives the book (seq_len x n_units) and W2 Dense the memory (n_units); their outputs meet in a plus, seq_len x n_units, go through tanh, then V Dense (1), which gives the scores, seq_len x 1; softmax sits above V, and its output goes up to the multiplication x with the book"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Where we are: W1, W2, + and tanh done, V gave one score per row (seq_len x 1). Next stop, softmax.</figcaption>
+</figure>
 
 **Alice:** "And then softmax highlights the interesting word". I remember. Let's not nod this time. What does it do?
 
