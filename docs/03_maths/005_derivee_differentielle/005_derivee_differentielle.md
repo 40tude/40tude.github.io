@@ -22,7 +22,7 @@ Bon, allez, c'est parti... On imagine qu'on a une courbe sympa (continue, dériv
 
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-08-à-16.53.51.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-08-à-16.53.51.webp" alt="Parabole y = 1/4 + (x - 1/2) au carré avec le point Mo en xo = 0,75, sa tangente en rouge, et M, P, H, I à l'abscisse xo + h" loading="lazy"/>
 </div>
 
 
@@ -128,7 +128,7 @@ $$y_{M} {\approx} y_{Mo} + \mathrm{d}y$$
 ## Résumé
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-08-à-16.53.51_2014_05.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-08-à-16.53.51_2014_05.webp" alt="Parabole y = 1/4 + (x - 1/2) au carré avec le point Mo en xo = 0,75, sa tangente en rouge, et M, P, H, I à l'abscisse xo + h" loading="lazy"/>
 </div>
 
 
@@ -229,7 +229,7 @@ $$\frac{\mathrm{d}y}{\mathrm{d}x} = f'(x) = \tan(x)^x (\ln(\tan(x)) + \frac{x}{\
 Pour ceux qui se demandent à quoi peut bien ressembler une telle "horreur" voici ce que ça donne sous Grapher.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-08-à-23.28.19.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-08-à-23.28.19.webp" alt="Tracé sous Grapher de la dérivée tan(x)^x (ln(tan(x)) + x/(sin(x)cos(x))) en rouge, faite de branches qui partent à l'infini" loading="lazy"/>
 </div>
 
 
