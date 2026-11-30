@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "A Tour of C++ – Exemple page 017"
+description: "A Tour of C++ de Stroustrup, exemple de la page 17 : un code complet et autonome qui compile en un seul fichier, avec des sorties écran."
 parent: "A tour of C++"
 nav_order: 17
 #math: mathjax
