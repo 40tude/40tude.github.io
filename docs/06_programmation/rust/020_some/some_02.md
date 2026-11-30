@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Option in Rust: 15 Examples from Beginner to Advanced - 02"
-description: "Rust Option<T> with runnable Playground examples, part 2: as_ref, take, filter, flatten, combining options, copied, pitfalls and a cheat sheet."
+description: "Rust Option with runnable Playground examples, part 2: as_ref, take, filter, flatten, combining options, copied, pitfalls and a cheat sheet."
 image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 302

@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Option in Rust: 15 Examples from Beginner to Advanced - 01"
-description: "Rust Option<T> with runnable Playground examples, part 1: the ? operator, unwrap_or defaults, map, and_then chaining and match guards."
+description: "Rust Option with runnable Playground examples, part 1: the ? operator, unwrap_or defaults, map, and_then chaining and match guards."
 image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 301
