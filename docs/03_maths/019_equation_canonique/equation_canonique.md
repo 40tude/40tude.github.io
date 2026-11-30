@@ -14,7 +14,7 @@ last_modified_date: 2026-11-30 22:13:35
 # La forme canonique
 
 <div align="center">
-<img src="./assets/img00.webp" alt=""  loading="lazy"/>
+<img src="./assets/img00.webp" alt="Ancien canon en fonte sur son affût en bois rouge dans un musée, clin d'œil au mot canonique"  loading="lazy"/>
 </div>
 
 
@@ -206,7 +206,7 @@ _ = ax.scatter(3, 4, c='red')
 
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img01.webp" alt="Parabole de f(x) = 2(x-3)² + 4 tracée entre x=1 et x=5, son minimum marqué en rouge au point (3, 4)" width="450" loading="lazy"/>
 </div>
 
 
