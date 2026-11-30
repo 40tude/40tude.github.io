@@ -1,0 +1,116 @@
+{%- comment -%}
+  Computes the data shown on a home page card for one article.
+  Usage: {% include home/article_info.html p=page %}
+  Jekyll includes share the caller's variables, so the results below are
+  available to the caller (and to home/article_card.html) after the include:
+    ai_thumb        thumbnail URL ("/docs/.../img00_thumb.webp" or the site logo)
+    ai_crumbs       category titles, top level first (["Programmation", "Rust"])
+    ai_crumb_urls   matching category URLs
+    ai_group        de-duplication key for "recently updated": the article folder,
+                    or the series title for a 3rd-level category (one entry for
+                    all of "Coding Interview Patterns in Rust", whatever the chapter)
+    ai_date         last_modified_date, or date if missing
+    ai_date_fr      the same as "30 nov. 2026"
+    ai_lang         "EN" or "FR"
+    ai_desc         front matter description, backticks removed ("" if none)
+{%- endcomment -%}
+{%- assign ai_p = include.p -%}
+
+{%- comment -%} Computed once per page render (the variables persist after the include) {%- endcomment -%}
+{%- unless ai_cats -%}
+  {%- assign ai_cats = site.pages | where: "name", "index.md" | where_exp: "c", "c.path contains 'docs/'" -%}
+  {%- assign ai_thumb_paths = site.static_files | where_exp: "f", "f.path contains '_thumb.webp'" | map: "path" -%}
+  {%- assign ai_months = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," -%}
+{%- endunless -%}
+
+{%- comment -%}
+  Breadcrumb: follow `parent` (a category title) up to the top level. Each
+  category is the index.md whose title matches. 4 levels max as a safety net.
+{%- endcomment -%}
+{%- assign ai_crumbs = '' | split: '' -%}
+{%- assign ai_crumb_urls = '' | split: '' -%}
+{%- assign ai_parent = ai_p.parent | strip -%}
+{%- for ai_i in (1..4) -%}
+  {%- if ai_parent == '' -%}{%- break -%}{%- endif -%}
+  {%- assign ai_cat = ai_cats | where: "title", ai_parent | first -%}
+  {%- unless ai_cat -%}{%- break -%}{%- endunless -%}
+  {%- assign ai_crumbs = ai_crumbs | unshift: ai_cat.title -%}
+  {%- assign ai_crumb_urls = ai_crumb_urls | unshift: ai_cat.url -%}
+  {%- assign ai_parent = ai_cat.parent | strip -%}
+{%- endfor -%}
+
+{%- comment -%} Folder of the source file, "/docs/09_ml_ai/009_how_attention_works/" (independent of any permalink) {%- endcomment -%}
+{%- assign ai_dir = ai_p.path | remove_first: ai_p.name | prepend: '/' -%}
+{%- if ai_crumbs.size >= 3 -%}
+  {%- assign ai_group = ai_crumbs | last -%}
+{%- else -%}
+  {%- assign ai_group = ai_dir -%}
+{%- endif -%}
+
+{%- comment -%}
+  Thumbnail, first match wins:
+    1. front matter `image:` (full path from repo root, same image as Open Graph)
+    2. first <img> found in the page content (src relative to the article folder)
+    3. site logo
+  Then prefer the 300 px "<name>_thumb.webp" generated next to it by
+  tools/thumbnails/ (pre-commit hook), if it exists.
+{%- endcomment -%}
+{%- assign ai_img = '' -%}
+{%- if ai_p.image and ai_p.image != '' -%}
+  {%- assign ai_img = ai_p.image | prepend: '/' -%}
+{%- else -%}
+  {%- comment -%}
+    Split on '<img', then look for src=" inside the first tag. Works whatever
+    the tag layout: the article template writes <img on one line and src="..."
+    on the next one.
+  {%- endcomment -%}
+  {%- assign ai_parts = ai_p.content | split: '<img' -%}
+  {%- if ai_parts.size > 1 -%}
+    {%- assign ai_src = ai_parts[1] | split: 'src="' -%}
+    {%- if ai_src.size > 1 -%}
+      {%- assign ai_img = ai_src[1] | split: '"' | first -%}
+      {%- assign ai_c0 = ai_img | slice: 0 -%}
+      {%- unless ai_img contains '://' or ai_c0 == '/' -%}
+        {%- assign ai_img = ai_dir | append: ai_img -%}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- if ai_img == '' or ai_img contains '://' -%}
+  {%- assign ai_thumb = '/assets/images/40tude_150.webp' -%}
+{%- else -%}
+  {%- comment -%}
+    Normalize "/docs/a/b/./assets/x.webp" or "/docs/a/b/../assets/x.webp" so it
+    matches the static file path (compared URL-decoded, e.g. %20), then swap the
+    extension for "_thumb.webp".
+  {%- endcomment -%}
+  {%- assign ai_segs = ai_img | split: '/' -%}
+  {%- assign ai_norm = '' | split: '' -%}
+  {%- for ai_s in ai_segs -%}
+    {%- if ai_s == '..' -%}
+      {%- assign ai_norm = ai_norm | pop -%}
+    {%- elsif ai_s != '.' and ai_s != '' -%}
+      {%- assign ai_norm = ai_norm | push: ai_s -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign ai_thumb = ai_norm | join: '/' | prepend: '/' -%}
+  {%- assign ai_ext = ai_thumb | split: '.' | last -%}
+  {%- assign ai_base_len = ai_thumb.size | minus: ai_ext.size | minus: 1 -%}
+  {%- assign ai_thumb_try = ai_thumb | slice: 0, ai_base_len | append: '_thumb.webp' -%}
+  {%- assign ai_thumb_key = ai_thumb_try | url_decode -%}
+  {%- if ai_thumb_paths contains ai_thumb_key -%}
+    {%- assign ai_thumb = ai_thumb_try -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- assign ai_date = ai_p.last_modified_date | default: ai_p.date -%}
+{%- if ai_date -%}
+  {%- assign ai_m = ai_date | date: "%-m" | minus: 1 -%}
+  {%- capture ai_date_fr -%}{{ ai_date | date: "%-d" }} {{ ai_months[ai_m] }} {{ ai_date | date: "%Y" }}{%- endcapture -%}
+{%- else -%}
+  {%- assign ai_date_fr = '' -%}
+{%- endif -%}
+
+{%- if ai_p.lang contains 'en' -%}{%- assign ai_lang = 'EN' -%}{%- else -%}{%- assign ai_lang = 'FR' -%}{%- endif -%}
+{%- assign ai_desc = ai_p.description | default: '' | remove: '`' | strip -%}

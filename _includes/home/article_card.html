@@ -1,0 +1,27 @@
+{%- comment -%}
+  One home page card. Call home/article_info.html for the same article first:
+    {% include home/article_info.html p=page %}{% include home/article_card.html %}
+  Keep in sync with the card() template in assets/js/home.js (random draw).
+  The title link covers the whole card (CSS ::after); the category links sit above it.
+{%- endcomment -%}
+<li class="home-card">
+  <img src="{{ ai_thumb | relative_url }}" alt="" width="112" height="80" loading="lazy" decoding="async">
+  <div>
+    <h3><a href="{{ ai_p.url | relative_url }}">{{ ai_p.title | escape }}</a></h3>
+    <div class="home-meta">
+      <span class="home-crumbs">
+        {%- for ai_t in ai_crumbs -%}
+          {%- unless forloop.first -%}<span class="home-sep">›</span>{%- endunless -%}
+          <a href="{{ ai_crumb_urls[forloop.index0] | relative_url }}">{{ ai_t | escape }}</a>
+        {%- endfor -%}
+      </span>
+      {%- if ai_date_fr != '' %}
+      <time datetime="{{ ai_date | date: '%Y-%m-%d' }}">{{ ai_date_fr }}</time>
+      {%- endif %}
+      <span class="home-lang">{{ ai_lang }}</span>
+    </div>
+    {%- if ai_desc != '' %}
+    <p class="home-desc">{{ ai_desc | escape }}</p>
+    {%- endif %}
+  </div>
+</li>

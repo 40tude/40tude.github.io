@@ -1,0 +1,25 @@
+---
+layout: null
+permalink: /articles.json
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+{%- comment -%}
+  All articles with the data of a home page card, fetched by assets/js/home.js
+  for the "À découvrir" random draw (one draw per visit). Short keys keep it small:
+    t title, u url, c categories (top level first), cu category urls,
+    m last update (YYYY-MM-DD), l language (EN/FR), i thumbnail, d description.
+  Articles without a resolvable category are skipped (they could not be grouped).
+{%- endcomment -%}
+{%- include home/articles.html -%}
+{%- assign aj_first = true -%}
+[
+{%- for aj_p in home_articles -%}
+  {%- include home/article_info.html p=aj_p -%}
+  {%- if ai_crumbs.size == 0 -%}{%- continue -%}{%- endif -%}
+  {%- unless aj_first -%},{%- endunless -%}
+  {%- assign aj_first = false %}
+{"t":{{ aj_p.title | jsonify }},"u":{{ aj_p.url | relative_url | jsonify }},"c":{{ ai_crumbs | jsonify }},"cu":{{ ai_crumb_urls | jsonify }},"m":{{ ai_date | date: "%Y-%m-%d" | jsonify }},"l":"{{ ai_lang }}","i":{{ ai_thumb | relative_url | jsonify }},"d":{{ ai_desc | jsonify }}}
+{%- endfor %}
+]

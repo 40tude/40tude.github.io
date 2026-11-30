@@ -1,0 +1,13 @@
+{%- comment -%}
+  Sets `home_articles`: every article of the site, i.e. Markdown pages under docs/
+  that have a `parent` and are not category index pages.
+  Used by index.md (home page) and articles.json (random draw), so both agree on
+  what counts as an article. Drafts (`published: false`) are never in site.pages.
+  Note: Jekyll includes share the caller's variables, so `assign` here is visible
+  to the caller after the include.
+{%- endcomment -%}
+{%- assign home_articles = site.pages
+    | where_exp: "p", "p.path contains 'docs/'"
+    | where_exp: "p", "p.name != 'index.md'"
+    | where_exp: "p", "p.name contains '.md'"
+    | where_exp: "p", "p.parent" -%}
