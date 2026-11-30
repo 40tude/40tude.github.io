@@ -118,5 +118,5 @@ Il y aura peut-être quelques Warnings mais ce n'est pas grave. Quand c'est term
 * <https://code.headmelted.com> (nightly build)
 
 <div align="center">
-<img src="./assets/2016-12-29-184520_1040x733_scrot.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2016-12-29-184520_1040x733_scrot.webp" alt="VSCode OSS compilé sur le Raspberry Pi, avec l'extension Python installée et Test1.py qui affiche Hello Python from VSCode" width="900" loading="lazy"/>
 </div>
