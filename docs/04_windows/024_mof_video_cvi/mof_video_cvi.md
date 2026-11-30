@@ -43,11 +43,11 @@ Peu importe que les codecs soient installés avant ou après CamStudio et/ou Vir
 En fait, je fixe une région de mon écran une fois pour toute. Comme je vais être en 720p au niveau du driver XVid j'ai choisi une région de 1280 par 720
 
 <div align="center">
-<img src="./assets/camstudio-region.webp" alt="" loading="lazy"/>
+<img src="./assets/camstudio-region.webp" alt="Fenêtre Fixed Region de CamStudio : région de 1280 par 720 pixels, coin haut gauche fixé en 250, 100" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/camstudio-vdeo1.webp" alt="" loading="lazy"/>
+<img src="./assets/camstudio-vdeo1.webp" alt="Options vidéo de CamStudio : codec Xvid MPEG-4, qualité 100, image clé toutes les 200 images, 10 images par seconde" loading="lazy"/>
 </div>
 
 
@@ -56,7 +56,7 @@ Du point de vue de la vidéo je sélectionne le codec XVid qu'on a installé. Co
 Le truc important ici c'est de choisir Xvid HD 720
 
 <div align="center">
-<img src="./assets/camstudio-vdeo2.webp" alt="" loading="lazy"/>
+<img src="./assets/camstudio-vdeo2.webp" alt="Configuration Xvid avec le profil Xvid HD 720 et l'encodage en une seule passe" loading="lazy"/>
 </div>
 
 
@@ -67,28 +67,28 @@ A propos du micro, pour finir, dans Windows j'ai fait en sorte qu'il soit le pé
 Dernier point de détail. Dans mon cas j'ai un casque avec micro et connexion USB. Après quelques essais je règle finalement le micro à 2 ou 3 doigts de large de ma bouche. Faites des tests en fonction de la distance micro-bouche et du volume d'enregistrement.
 
 <div align="center">
-<img src="./assets/Virtualdub-video1.webp" alt="" loading="lazy"/>
+<img src="./assets/Virtualdub-video1.webp" alt="Menu Video de VirtualDub avec Frame Rate et Direct stream copy coché" loading="lazy"/>
 </div>
 
 
 Lorsque que je clique sur l'option "Frame Rate..." voilà les options que j'ai choisies. Le plus important c'est le 3me bouton radio (Change so video and audio...)
 
 <div align="center">
-<img src="./assets/Virtualdub-video2.webp" alt="" loading="lazy"/>
+<img src="./assets/Virtualdub-video2.webp" alt="Fenêtre Video frame rate control de VirtualDub, option Change so video and audio durations match cochée" loading="lazy"/>
 </div>
 
 
 Voilà le menu Audio. On voit que je suis en mode full processing.
 
 <div align="center">
-<img src="./assets/Virtualdub-audio1.webp" alt="" loading="lazy"/>
+<img src="./assets/Virtualdub-audio1.webp" alt="Menu Audio de VirtualDub en Full processing mode, option Compression" loading="lazy"/>
 </div>
 
 
 Quand je clique sur "Compression..." voilà l'option choisie
 
 <div align="center">
-<img src="./assets/Virtualdub-audio2.webp" alt="" loading="lazy"/>
+<img src="./assets/Virtualdub-audio2.webp" alt="Compression audio de VirtualDub : Lame MP3 en 44100 Hz, 128 kbps CBR, mono" loading="lazy"/>
 </div>
 
 
@@ -97,5 +97,5 @@ J'utilise le codec Lame MP3 et on mettre le son en mono, 44.1 kHz, 128 kbps.
 Un dernier truc. VirtualDub permet de sauver/recharger la configuration. A utiliser une fois que vous êtes contents de vos réglages. Faites de très nombreux test et essayez différents lecteurs multimédias. J'ai perdu beaucoup de temps avec une version de VLC. En mettant à jour le problème a disparu mais j'avais perdu pas mal de temps.
 
 <div align="center">
-<img src="./assets/Virtualdub-config1.webp" alt="" loading="lazy"/>
+<img src="./assets/Virtualdub-config1.webp" alt="Menu File de VirtualDub 1.10.4 avec Load et Save processing settings" loading="lazy"/>
 </div>
