@@ -14,7 +14,8 @@ parent: "TODO: Add category"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-26 17:59:45
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-11-30 22:12:57
 ---
 
 

@@ -51,6 +51,7 @@ _notes/                             author's notes, not published
 ## Front matter
 - Never edit `last_modified_date`: the pre-commit hook `tools/hooks/pre-commit` sets it (`core.hooksPath = tools/hooks`).
   - Exception built into the hook: if the only changed lines of an existing article are `description:` or `lang:` lines, the date is kept. Bulk metadata fixes are safe; any other change, even one character of body text, bumps the date. Keep `description` on one line.
+- Never add `last_modified_at`: `_plugins/last_modified_at.rb` copies `last_modified_date` into it at build time for jekyll-seo-tag's JSON-LD `dateModified`. Details: `_notes/exploitation.md`, section SEO.
 - Never change `date` of an existing article.
 - `image`: full path from repo root (`docs/.../assets/img00.webp`). Also used for Open Graph and as the home page thumbnail (`index.md`). Must point to an existing file: update it when renaming the hero image.
 - `published: false` hides a draft.
