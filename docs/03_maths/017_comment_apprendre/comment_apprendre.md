@@ -72,7 +72,7 @@ Quand le cours est entièrement relu, tout n'est pas parfait mais je sens que je
 
 
 <div align="center">
-<img src="./assets/postit.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/postit.webp" alt="Marque-pages Post-it de cinq couleurs, bleu, vert, jaune, orange et rose, pour repérer les pages du cours à revoir" width="450" loading="lazy"/>
 </div>
 
 
@@ -102,7 +102,7 @@ Bref, à un moment, il faut se jeter à l'eau...
 Ce n'est pas parce j’ai chanté une chanson une fois que je la connais. OK ? Donc, si je veux vraiment la connaître par cœur je **chante, chante encore, chante toujours**... Et quand je la connais je la rechante de temps à autre pour ne pas en oublier les paroles.
 
 <div align="center">
-<img src="./assets/chanter.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/chanter.webp" alt="Elsa de La Reine des neiges qui chante, bras écartés, pour rappeler qu'on apprend une chanson en la répétant" width="450" loading="lazy"/>
 </div>
 
 Si on fait ça pour les chansons il n'y a aucune raison de faire différemment pour son cours et les exercices. OK ? On est d'accord. Il faudra donc **refaire, refaire encore, refaire toujours**... certains exercices jusqu'à ce que ça roule tout seul.
@@ -222,7 +222,7 @@ Sur une feuille A4, faire des agendas spécifiques à telle ou telle période de
 * Un [article sur LinkedIn](https://www.linkedin.com/pulse/savoir-g%C3%A9rer-son-temps-stephan-comelli/?trackingId=zhZ%2BV2dqwIiHnLJNX%2Bv%2B8w%3D%3D) sur la gestion du temps que je trouve vraiment pas mal.
 
 <div align="center">
-<img src="./assets/GestionTemps.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/GestionTemps.webp" alt="Infographie Savoir gérer son temps : les 6 lois de Murphy, Pareto, Parkinson, Laborit, Illich et Carlson, chacune résumée en une phrase" width="450" loading="lazy"/>
 </div>
 
 
