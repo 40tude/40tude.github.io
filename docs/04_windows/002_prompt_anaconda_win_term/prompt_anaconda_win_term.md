@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Prompt Anaconda dans Win Terminal"
-parent: "Winodws"
+parent: "Windows"
 #nav_order: 2
 #math: mathjax
 date: 2023-09-21 10:02:54
-last_modified_date: 2023-09-22 12:14:22
+last_modified_date: 2026-11-30 18:28:21
 ---
 
 
