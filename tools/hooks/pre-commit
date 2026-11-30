@@ -17,12 +17,18 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   # date. Lets us add descriptions, fix lang or set share images in bulk without
   # flooding "recently updated" (home page, RSS feed). New files (not in HEAD)
   # always get the date.
+  # Same for image alt texts: a line whose only change is the value of alt="..."
+  # is accessibility/SEO metadata, not content. To detect it, every alt value is
+  # blanked in the removed and in the added lines; if both lists are then equal,
+  # nothing else changed.
   if git cat-file -e "HEAD:$file" 2>/dev/null; then
     other=$(git diff --cached -U0 -- "$file" \
       | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' \
       | grep -vE '^[-+](description|lang|image)[[:space:]]*:')
-    if [ -z "$other" ]; then
-      echo "pre-commit: $file: only description/lang/image changed, last_modified_date kept" >&2
+    removed=$(printf '%s\n' "$other" | grep '^-' | cut -c2- | sed -E 's/alt="[^"]*"/alt=""/g' | sort)
+    added=$(printf '%s\n' "$other" | grep '^+' | cut -c2- | sed -E 's/alt="[^"]*"/alt=""/g' | sort)
+    if [ -z "$other" ] || [ "$removed" = "$added" ]; then
+      echo "pre-commit: $file: only description/lang/image/alt changed, last_modified_date kept" >&2
       continue
     fi
   fi
