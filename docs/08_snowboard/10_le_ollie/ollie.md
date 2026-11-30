@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le Ollie en snowboard"
+description: "Le Ollie, petit saut à la base de presque toutes les figures : sentir l'élasticité de la planche, s'entraîner à l'arrêt, puis en glissant."
 parent: "Apprendre le Snowboard"
 nav_order: 10
 date: 2015-01-19 23:55:09

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Équipement du snowboarder débutant"
+description: "Gants, pantalon, veste, casque : ce qu'il faut vraiment pour débuter en snowboard, quand on va passer ses premières journées à quatre pattes dans la neige."
 parent: "Apprendre le Snowboard"
 nav_order: 3
 #math: mathjax

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Prendre des cours de Snowboard"
+description: "Bloqué après trois jours ? Cours particulier ou collectif : avantages, limites, et pourquoi quelques leçons perso en milieu de semaine valent leur prix."
 parent: "Apprendre le Snowboard"
 nav_order: 9
 date: 2015-01-19 00:23:20

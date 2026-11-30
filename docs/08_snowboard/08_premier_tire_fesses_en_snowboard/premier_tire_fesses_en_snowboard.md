@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Premier tire-fesses en snowboard"
+description: "Prendre son premier tire-fesses en snowboard : le départ, la montée sans sortir de la trace, l'arrivée, et le dérapage d'urgence quand ça part mal."
 parent: "Apprendre le Snowboard"
 nav_order: 8
 date: 2015-01-19 00:02:43

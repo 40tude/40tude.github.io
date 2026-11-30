@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Premier contact avec le Snowboard"
+description: "Premier après-midi sur la planche en 5 étapes : chausser un pied, patiner, chausser l'autre, se relever, déraper. Et pourquoi skier le matin d'abord."
 parent: "Apprendre le Snowboard"
 nav_order: 4
 date: 2015-01-11 23:14:28

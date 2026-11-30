@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Premières traversées en Snowboard"
+description: "Frontside, backside, et traverser la piste en glissant sur une carre. Orteils en front, talons en back : la règle qui évite la faute de carre."
 parent: "Apprendre le Snowboard"
 nav_order: 5
 date: 2015-01-14 23:56:13

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le Fakie en Snowboard"
+description: "Rouler à l'envers, pied arrière devant : traversées, hameçons et virages en Fakie. Et la question d'apéro : pourquoi ne pas l'apprendre dès le début ?"
 parent: "Apprendre le Snowboard"
 nav_order: 11
 date: 2015-01-20 00:31:04
