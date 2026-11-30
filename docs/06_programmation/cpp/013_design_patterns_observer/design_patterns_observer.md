@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "C++ Design Patterns - Observer"
+description: "Le design pattern Observer en C++, tiré du chapitre 2 de Head First Design Patterns, avec un code source commenté."
 parent: "C++"
 #math: mathjax
 date: 2014-10-04 21:28:48

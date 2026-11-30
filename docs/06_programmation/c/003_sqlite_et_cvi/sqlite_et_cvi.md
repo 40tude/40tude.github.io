@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "SQLite et CVI"
+description: "Un tutoriel rapide pour utiliser SQLite dans un projet LabWindows/CVI : les fichiers à récupérer, leur intégration, et un premier test."
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-18 16:45:04

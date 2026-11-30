@@ -2,6 +2,7 @@
 published: true
 layout: default
 title: "Rust, mon setup pour CodinGame"
+description: "Mon organisation pour développer et déboguer en local mes solutions Rust aux puzzles de CodinGame : répertoires, GitHub, debug, puis test en ligne."
 parent: "Rust"
 #math: mathjax
 nav_order: 50

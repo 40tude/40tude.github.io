@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Compiler llvm, clang, libc++abi et libc++"
+description: "Compiler LLVM, clang, libc++abi et libc++ sur une Debian Wheezy, tester avec les sanitizers, puis compiler clang avec clang. Notes et pièges rencontrés."
 parent: "C++"
 date: 2013-05-15 01:39:04
 last_modified_date: 2020-05-03 23:09:21

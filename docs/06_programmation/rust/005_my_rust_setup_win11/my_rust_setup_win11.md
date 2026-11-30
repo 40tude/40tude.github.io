@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Rust on Windows 11, My Complete Setup Guide"
+description: "My complete Rust setup on Windows 11: rustup, VS Code and rust-analyzer, linting, inlay hints, debugging, release builds, and keeping target out of OneDrive."
 parent: "Rust"
 #math: mathjax
 nav_order: 10

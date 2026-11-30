@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Using Rust in Jupyter Notebooks on Windows"
+description: "Run Rust in Jupyter notebooks on Windows 11 with the evcxr kernel, in WSL: install Rust and the kernel, launch Jupyter Lab, and update everything."
 parent: "Rust"
 #math: mathjax
 nav_order: 30

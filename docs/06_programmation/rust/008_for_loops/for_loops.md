@@ -3,6 +3,7 @@
 lang: en-US
 layout: default
 title: "Who Owns What in Rust Loops? (And Why It Matters)"
+description: "Who owns what in a Rust for loop? Arrays and vectors of simple and complex types, iter, iter_mut and into_iter: when values are borrowed, mutated or consumed."
 parent: "Rust"
 #math: mathjax
 nav_order: 120

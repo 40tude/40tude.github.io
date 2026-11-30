@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "C++ sur myRIO"
+description: "Programmer un NI myRIO en C++ : machine virtuelle, driver, Eclipse pour NI Linux Real-Time, exemples ANSI C, premier projet et connexion à la cible."
 parent: "C++"
 #math: mathjax
 date: 2014-11-30 22:39:00

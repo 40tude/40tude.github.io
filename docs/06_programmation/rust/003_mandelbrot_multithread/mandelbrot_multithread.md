@@ -1,8 +1,9 @@
 ---
 # published: true
 layout: default
-lang: en-US
+lang: fr
 title: "Multithreaded Mandelbrot Sets in Rust"
+description: "Un de mes tout premiers programmes Rust : l'ensemble de Mandelbrot, de la première image à la palette de couleurs, puis benchmark et version multithread."
 parent: "Rust"
 #math: mathjax
 nav_order: 400

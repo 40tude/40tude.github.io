@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "C++ Design Patterns - Decorator"
+description: "Le design pattern Decorator en C++, tiré du chapitre 3 de Head First Design Patterns. Le code, en attendant mes notes."
 parent: "C++"
 #math: mathjax
 date: 2014-10-18 19:34:49

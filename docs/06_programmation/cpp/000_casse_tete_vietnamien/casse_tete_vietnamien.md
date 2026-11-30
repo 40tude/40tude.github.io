@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le casse-tête Vietnamien"
+description: "Le casse-tête vietnamien : remplir un serpentin avec les chiffres de 1 à 9 pour obtenir 66. Après le papier, la résolution en C++."
 parent: "C++"
 # nav_order: 2
 # math: mathjax

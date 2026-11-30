@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Bonnes pratiques C++"
+description: "Les liens que je garde sous la main sur les bonnes pratiques en C++ : conseils, recommandations et ressources pour apprendre la STL."
 parent: "C++"
 #math: mathjax
 date: 2017-03-09 18:17:31

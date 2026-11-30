@@ -3,6 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Dereferencing vs Destructuring — For the Kids 2/2"
+description: "Rust destructuring explained simply: patterns, tuples, structs and enums with let, partial and range destructuring, moves and borrows. Part 2 of 2."
 parent: "Rust"
 #math: mathjax
 nav_order: 141

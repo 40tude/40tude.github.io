@@ -3,6 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "How to Deploy Your Rust API on Heroku (The Easy Way)"
+description: "Deploy a first Rust API on Heroku, step by step: a small BMI calculator, Heroku preparation and push, a Rust client, and a smaller app size."
 parent: "Rust"
 #math: mathjax
 nav_order: 440

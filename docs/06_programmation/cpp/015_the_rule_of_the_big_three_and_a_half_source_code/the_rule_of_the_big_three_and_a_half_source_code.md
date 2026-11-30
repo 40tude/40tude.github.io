@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "The rule of the big three (and a half) - Source code"
+description: "The C++ rule of the big three (and a half), snippet by snippet: the code from the original article, checked and made to run on my PC."
 parent: "C++"
 #math: mathjax
 date: 2014-12-22 00:11:38

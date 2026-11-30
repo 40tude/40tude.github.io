@@ -3,6 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "From Source File to Executable: A Gentle Walk Through the Rust Build System"
+description: "How Cargo turns source files into an executable: crates, external dependencies, features, .rlib static libs, and tips that affect build speed and binary size."
 parent: "Rust"
 #math: mathjax
 nav_order: 220

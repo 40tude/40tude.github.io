@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Parcours récursifs de répertoires en C ANSI"
+description: "Parcourir récursivement des répertoires en C ANSI pour traiter les fichiers .c, quand les fonctions de fichiers de LabWindows/CVI ne supportent pas la récursivité."
 parent: "ANSI C"
 #math: mathjax
 date: 2013-12-26 13:46:18

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "CodinGame, puzzles faciles en C++"
+description: "Mes solutions commentées en C++ aux puzzles faciles de CodinGame : Power of Thor, The Descent, Temperatures, Mars Lander, ASCII Art, Chuck Norris..."
 parent: "C++"
 #math: mathjax
 date: 2015-04-14 15:13:53

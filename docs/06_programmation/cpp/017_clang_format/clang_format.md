@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "clang-format"
+description: "Formater son code C++ avec clang-format sous Windows : lister les options d'un style de base, sauver sa configuration dans .clang-format, et l'appliquer."
 parent: "C++"
 #math: mathjax
 date: 2017-02-23 23:30:08

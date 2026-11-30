@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Compiler Cinder avec MSVC Boost"
+description: "Passé à Visual Studio 2013, plus rien ne compile : recompiler Boost 1.55 puis Cinder 0.85 avec VS 2013, et faire tourner l'exemple BasicApp."
 parent: "C++"
 #math: mathjax
 date: 2013-12-17 19:05:08

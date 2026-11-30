@@ -3,6 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "From Folders to Crates: A Practical Guide to Modern Rust Module Trees (No mod.rs, No Tears)"
+description: "Turn a tree of folders and files into a clean Rust module tree without mod.rs: build the lib, the binary and an example, and write readable use statements."
 parent: "Rust"
 #math: mathjax
 nav_order: 200

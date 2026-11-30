@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Compiler et linker ses projets CVI entièrement avec MSVC"
+description: "Aller plus loin qu'un compilateur externe : compiler et linker tout un projet LabWindows/CVI dans Visual C++ Express, pour la vitesse et la compacité."
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-25 00:45:37

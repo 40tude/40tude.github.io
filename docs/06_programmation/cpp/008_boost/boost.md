@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Boost"
+description: "Installer Boost sous Windows avec Visual Studio Express 2012 : premiers tests, construction des bibliothèques, liaison statique, et notes pour Windows 8."
 parent: "C++"
 #math: mathjax
 date: 2012-10-25 08:29:33

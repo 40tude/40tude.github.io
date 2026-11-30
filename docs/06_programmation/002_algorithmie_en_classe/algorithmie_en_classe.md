@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Algorithmie en première S"
+description: "Quel outil pour enseigner l'algorithmie en première S ? Calculatrices, AlgoBox, C, Java, Ruby, C++... Mon avis de 2013, et mon ticket gagnant en 2025."
 parent: "Programmation"
 date: 2013-09-25 01:21:17
 last_modified_date: 2020-05-04 15:23:18

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "NI-DAQmx, MSVC, Python"
+description: "Utiliser le driver Python officiel NI-DAQmx dans Visual Studio 2017 : installation, puis trois tests d'acquisition plus lisibles que les exemples fournis."
 parent: "Python"
 #math: mathjax
 date: 2017-04-18 23:47:13

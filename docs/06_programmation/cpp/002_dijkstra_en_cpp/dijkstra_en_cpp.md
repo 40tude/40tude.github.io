@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Algorithme de Dijkstra en C++"
+description: "Une implémentation courte et lisible de l'algorithme de Dijkstra en C++ avec la STL et une priority_queue, prête à tester sur CodinGame."
 parent: "C++"
 #math: mathjax
 date: 2015-05-15 19:41:59

@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "My Computer Science Vocabulary Page"
+description: "My personal glossary of computer science terms, from algorithm and Amdahl's law to DRY and dependency injection, written down to make them stick."
 parent: "Programmation"
 # nav_order: 4
 math: mathjax

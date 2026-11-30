@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "clang-tidy"
+description: "Moderniser et vérifier son code C++ avec clang-tidy, qui intègre désormais clang-modernize : premières commandes et liste des vérifications."
 parent: "C++"
 #math: mathjax
 date: 2017-02-23 08:26:15

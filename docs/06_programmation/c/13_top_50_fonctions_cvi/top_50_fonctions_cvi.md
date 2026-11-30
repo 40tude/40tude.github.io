@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Les fonctions les plus utilisées dans les exemples CVI"
+description: "J'ai analysé le code de tous les exemples fournis avec CVI 2013 pour en extraire les 50 fonctions les plus utilisées. La méthode et le classement."
 parent: "ANSI C"
 #math: mathjax
 date: 2013-12-26 00:14:15

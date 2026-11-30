@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "C++ with VS Code, CMake & NMake"
+description: "Build C++ code on Windows with VS Code, CMake and NMake: software setup, debug and release builds, and debugging with the Visual Studio toolchain."
 parent: "C++"
 #math: mathjax
 date: 2018-03-24 13:17:49

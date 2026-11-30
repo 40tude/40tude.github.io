@@ -2,6 +2,7 @@
 published: true
 layout: default
 title: "Bindings en Rust : Bien Plus Que de Simples Variables"
+description: "En Rust, parler de bindings plutôt que de variables : mutabilité du binding et des références, ownership, emprunts et durée de vie, avec des exemples."
 parent: "Rust"
 #math: mathjax
 nav_order: 101

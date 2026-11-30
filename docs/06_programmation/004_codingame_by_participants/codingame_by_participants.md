@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "CodinGame classement par participants"
+description: "CodinGame ne permet pas de trier les puzzles par nombre de participants ? Un script Python qui scrape la page, convertit le JSON en CSV et ouvre le tout dans Excel."
 parent: "Programmation"
 #nav_order: 2
 #math: mathjax
