@@ -12,7 +12,7 @@ last_modified_date: 2023-03-02 09:31:04
 # Anki - PowerShell pour traiter CR et LF
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise" loading="lazy"/>
 </div>
 
 
@@ -36,21 +36,21 @@ C'est je pense le troisième et dernier billet que je fais à propos de Anki et 
 On va partir de la feuille Excel suivante qu'on va appeler Data.xlsx. Elle comporte 2 cartes dont le contenu est sur plusieurs lignes.
 
 <div align="center">
-<img src="./assets/image-19.webp" alt="" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Feuille Excel Data.xlsx de deux cartes sur deux lignes : Darth Obi-wan et Vader Kenobi, Marty Emmett et McFly Brown" loading="lazy"/>
 </div>
 
 
 Depuis Excel je fais une copie du fichier au format .csv (Data.csv)
 
 <div align="center">
-<img src="./assets/image-20.webp" alt="" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Enregistrement de Data au format CSV UTF-8 (délimité par des virgules) depuis Excel" loading="lazy"/>
 </div>
 
 
 Ensuite j'ouvre le fichier .csv avec Notepad. Voilà ce que l'on peut voir :
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Data.csv ouvert dans le Bloc-notes : les cellules multilignes restent entre guillemets sur plusieurs lignes" loading="lazy"/>
 </div>
 
 
@@ -63,7 +63,7 @@ Plusieurs choses à remarquer :
 Tout n'est pas perdu, on peut encore appeler un ami en la personne de [NotePad++](https://notepad-plus-plus.org/downloads/) (télécharger la dernière version, en version portable, si besoin). Là, pour le coup, on peut faire ressortir les caractères cachés CR et LF.
 
 <div align="center">
-<img src="./assets/image-24.webp" alt="" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Data.csv dans Notepad++ avec les caractères cachés : LF seul dans les cellules, CR LF en fin d'enregistrement" loading="lazy"/>
 </div>
 
 
@@ -77,28 +77,28 @@ Il faut noter
 Dans Anki je crée un deck que j'appelle TestCRLF et j'utilise les paramètres d'importation ci-dessous :
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Import de Data.csv dans Anki : séparateur point-virgule, HTML désactivé, type Basic, deck TestCRLF" width="900" loading="lazy"/>
 </div>
 
 
 Ça marche. Ce n'est pas encore tout à fait comme on veut mais, au moins, les questions et les réponses multilignes sont respectées.
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Carte Anki Marty Emmett et McFly Brown, multilignes respectées mais texte centré" loading="lazy"/>
 </div>
 
 
 Pour corriger le tir, dans Anki je crée un Type de Note que je nomme CRLF et je modifie son Styling comme ci-dessous. Si vous ne savez pas comment faire, lisez le premier billet de cette série où tout y est expliqué avec force détail :
 
 <div align="center">
-<img src="./assets/image-25.webp" alt="" loading="lazy"/>
+<img src="./assets/image-25.webp" alt="Styling du type de note : police arial 20px et texte aligné à gauche" loading="lazy"/>
 </div>
 
 
 Pour être sûr de mon coup, je supprime les cartes du deck et je refais une importation. Voilà ce que je vois alors :
 
 <div align="center">
-<img src="./assets/image-28.webp" alt="" loading="lazy"/>
+<img src="./assets/image-28.webp" alt="La même carte Marty Emmett et McFly Brown, désormais alignée à gauche" loading="lazy"/>
 </div>
 
 
@@ -111,7 +111,7 @@ Hep, hep, hep...
 On va prendre un exemple tout simple dans lequel on utilise les balises `<b>` et `</b>` qui servent à mettre en avant du texte (en gras typiquement). On fait un test avec l'ami Darth Vader. Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-27.webp" alt="" loading="lazy"/>
+<img src="./assets/image-27.webp" alt="Feuille Excel où Darth est entouré des balises HTML b et /b pour le mettre en gras" loading="lazy"/>
 </div>
 
 
@@ -122,14 +122,14 @@ Je passe les détails :
 * Importation des cartes en prenant soin, ce coup-ci, de mettre à 1 le switch "Allow HTML in fields"
 
 <div align="center">
-<img src="./assets/image-29.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-29.webp" alt="Import de Data1.csv avec le type CRLF, deck TestCRLF et le switch Allow HTML in fields activé" width="900" loading="lazy"/>
 </div>
 
 
 Du coup, c'est plus vraiment ce que l'on veut :
 
 <div align="center">
-<img src="./assets/image-26.webp" alt="" loading="lazy"/>
+<img src="./assets/image-26.webp" alt="Carte Anki où Darth apparaît bien en gras mais Obi-wan est collé sur la même ligne" loading="lazy"/>
 </div>
 
 
@@ -155,14 +155,14 @@ Bon ben, c'est mort. C'est ça ? Il y a bien sûr moyen de s'en sortir, même av
 Avec file explorer je vous propose donc d'aller dans le répertoire où se trouve le fichier .csv à modifier. Dans la barre où on voit habituellement les chemins d'accès aux fichiers, je tape "pwsh" puis j'appuie sur ENTER. Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-33.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-33.webp" alt="Explorateur de fichiers dans le dossier Article 2, la commande pwsh tapée dans la barre d'adresse" width="900" loading="lazy"/>
 </div>
 
 
 Ça ouvre, dans le répertoire en question, un terminal tel que celui-là :
 
 <div align="center">
-<img src="./assets/image-34.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-34.webp" alt="Terminal PowerShell 7.3.3 ouvert directement dans le dossier Article 2" width="900" loading="lazy"/>
 </div>
 
 
@@ -177,7 +177,7 @@ ls
 Voilà ce que je vois de mon côté quand j'ai appuyé sur ENTER. Je retrouve bien mon fichier Data1.csv
 
 <div align="center">
-<img src="./assets/image-35.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-35.webp" alt="La commande ls liste Data.csv, Data.xlsx, Data1.csv et Data1.xlsx dans le dossier" width="900" loading="lazy"/>
 </div>
 
 
@@ -192,7 +192,7 @@ Il ne faut pas hésiter à copier-coller le contenu du bloc précédent et à l'
 En français dans le texte la commande veut dire : ouvre le fichier ``Data1.csv``. Utilise ";" comme délimiteur pour interpréter son contenu et charge tout ça en mémoire dans un objet qu'on va appeler Data (le $ ne fait partie du nom de la variable). Quand j'appuie sur ENTER je ne vois rien de spécial dans le terminal.
 
 <div align="center">
-<img src="./assets/image-36.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-36.webp" alt="Import-Csv -Path ./Data1.csv -Delimiter ; charge le fichier dans la variable $Data" width="900" loading="lazy"/>
 </div>
 
 
@@ -212,14 +212,14 @@ On voit là l'un des intérêts d'utiliser PowerShell. Il a chargé toutes les l
 Quand je copie et colle les 4 lignes précédentes d'un coup, le terminal me demande de confirmer si c'est bien ce que je veux faire. Oui, oui, t'inquiète paupiette, vas-y, colle les lignes.
 
 <div align="center">
-<img src="./assets/image-37.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-37.webp" alt="Avertissement de Windows Terminal avant de coller plusieurs lignes : la boucle ForEach-Object qui remplace les retours à la ligne" width="900" loading="lazy"/>
 </div>
 
 
 Quand c'est collé, j'appuie sur ENTER. Là aussi, rien de spécial à l'écran.
 
 <div align="center">
-<img src="./assets/image-38.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-38.webp" alt="Boucle ForEach-Object collée qui remplace chaque retour à la ligne par la balise br dans Question et Réponse" width="900" loading="lazy"/>
 </div>
 
 
@@ -234,21 +234,21 @@ Cette commande se charge de sauvegarder au format .csv le contenu de l'objet Dat
 Pareil, pas de retour à l'écran. Pas de nouvelle, bonne nouvelle ?
 
 <div align="center">
-<img src="./assets/image-39.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-39.webp" alt="Export-Csv -Path ./Data1-bis.csv -Encoding UTF8 sauvegarde l'objet $Data modifié" width="900" loading="lazy"/>
 </div>
 
 
 Cependant si je tape la commande `ls` dans le terminal, je vois que j'ai dans mon répertoire un nouveau fichier qui s'appelle Data1-bis.csv et qu'il est un peu plus long que le fichier Data1.csv original. Miam, miam, ça sent bon.
 
 <div align="center">
-<img src="./assets/image-40.webp" alt="" loading="lazy"/>
+<img src="./assets/image-40.webp" alt="ls montre le nouveau fichier Data1-bis.csv de 122 octets, plus long que Data1.csv" loading="lazy"/>
 </div>
 
 
 Je passe les détails mais après import de Data1.csv dans Anki voilà ce que je vois. Ayé, on a résolu notre problème en 3 commandes PowerShell.
 
 <div align="center">
-<img src="./assets/image-41.webp" alt="" loading="lazy"/>
+<img src="./assets/image-41.webp" alt="Carte Anki finale : Darth en gras puis Obi-wan à la ligne, Vader et Kenobi sur deux lignes" loading="lazy"/>
 </div>
 
 
