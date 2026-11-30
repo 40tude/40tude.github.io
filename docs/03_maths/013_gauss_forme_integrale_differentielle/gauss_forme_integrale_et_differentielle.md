@@ -52,7 +52,7 @@ Pour faire simple, un champ électrique est une région de l'espace où s'exerce
 Pour représenter les champ électriques on utilise généralement des lignes, dites, lignes de champ. Plus les lignes sont espacées et plus le champ est faible. Plus elles sont resserrées et plus le champ est fort (la force exercée sur une charge sera importante). On peut penser aux courbes de niveaux des cartes géographiques. Plus les lignes sont espacées et plus le terrain est plat et plus elles sont resserrées et plus l'altitude varie rapidement.
 
 <div align="center">
-<img src="./assets/courbeniveau.webp" alt="" loading="lazy"/>
+<img src="./assets/courbeniveau.webp" alt="Carte de course d'orientation avec courbes de niveau marron : là où elles sont serrées la pente est forte, comme un champ intense" loading="lazy"/>
 </div>
 
 
@@ -79,14 +79,14 @@ Le résultat est un scalaire, une valeur. À cause du (ou grâce à) cosinus, le
 $$ \text{d}s $$ : c'est une surface infinitésimale, une surface élémentaire. Si on pense à un ballon de rugby, il suffit d'imaginer qu'on dessine dessus des carrés de 1mm de côté. Vu le loin on recouvre parfaitement le ballon. À y regarder de plus près chaque facette, chaque carré élémentaire, possède une orientation différente de celle de son voisin. Les différences son faibles entre deux carrés adjacents. Ci-dessous, une illustration de que ce j'ai en tête. Quoiqu'il en soit, on constate que les facettes qui sont au sommet et à la base du ballon sont à 90° des facettes qui se trouvent à l'équateur (aux pôles les facettes sont horizontales alors qu'à l'équateur les facettes sont verticales)
 
 <div align="center">
-<img src="./assets/gauss-ballon.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/gauss-ballon.webp" alt="Surface 3D en forme de dôme découpée en petites facettes colorées, chacune avec sa propre orientation, comme les surfaces élémentaires ds" width="900" loading="lazy"/>
 </div>
 
 
 $$ \vec{E} \cdot \hat{n} \ \text{d}s $$ : c'est le flux élémentaire de $$ \vec{E}$$ à travers $$ \text{d}s $$. Quand on pense à un flux, on pense souvent à l'eau qui coule à travers un trou. Ici rien ne coule. En fait ici le flux mesure la quantité de champ électrique qui passe à travers la surface élémentaire. Dans l'illustration ci-dessous, le champ électrique est constant (les lignes sont parallèles sur toute la largeur de la page) mais on fait varier l'angle de la surface élémentaire $$ \text{d}s$$. À gauche il y a 8 lignes qui passent à travers. Forcément plus il y a de l'angle et moins il y a de lignes de champ qui traversent la surface (l'épaisseur est censée être nulle). À la fin, à droite, plus aucune ligne ne passe et le flux est nul.
 
 <div align="center">
-<img src="./assets/flux.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/flux.webp" alt="Lignes de champ E horizontales traversant un élément de surface ds rouge de plus en plus incliné, avec sa normale n, du flux maximal au flux nul" width="900" loading="lazy"/>
 </div>
 
 
@@ -137,7 +137,7 @@ En ce qui me concerne, je "visualise" la situation de la façon suivante :
 3. Si je met uniquement des charges négatives alors, venues de l'espace, des lignes de champ rentrent dans le ballon et vont terminer leur course sur les charges négatives. Le flux électrique est négatif car les lignes de champ rentrent dans le ballon.
 
 <div align="center">
-<img src="./assets/lignechamp.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/lignechamp.webp" alt="Lignes de champ partant d'une charge + entourée d'une sphère bleue et allant vers une charge -, le flux sort de la sphère" width="900" loading="lazy"/>
 </div>
 
 ### Remarque :
@@ -193,21 +193,21 @@ Non, non, je n'ai pas l'intention d'expliquer les lignes 2 et 3 du tableau. Elle
 Pour essayer de saisir à quoi correspond la divergence (1ere ligne), raisonnons à une dimension. On considère dans l'exemple qui suit que les composantes $$ E_y$$ et $$ E_z$$ sont nulles. Je m'impose en plus que $$ E_x$$ varie en $$ x^2$$. Alors si je calcule la divergence, seule la composante en x va rentrer en jeu. Cette dernière vaut $$ 2x$$. Ci-dessous on a tracé 3 instances du champ électrique aux abscisses 1, 2 et 3. On affiche aussi les valeurs des divergences associées.
 
 <div align="center">
-<img src="./assets/Div.webp" alt="" loading="lazy"/>
+<img src="./assets/Div.webp" alt="Axe x avec trois vecteurs E1, E2, E3 de plus en plus longs aux points 1, 2 et 3, et leurs divergences 1, 4 et 6" loading="lazy"/>
 </div>
 
 
 Une autre façon de "voir" les choses est de se placer en 2 et de calculer la divergence qui dans notre cas correspond à la dérivée (dans l'exemple, il n'y a pas de composante en y ni en z).
 
 <div align="center">
-<img src="./assets/div2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/div2.webp" alt="Courbe de Ex en x² en bleu et sa tangente en x=2 en pointillés orange, de pente 4, égale à la divergence de E en ce point" width="900" loading="lazy"/>
 </div>
 
 
 On retiendra qu'une divergence positive indique que les vecteurs s'écartent du point où on fait le calcul. Le point se comporte comme une source, une fontaine qui coule. Réciproquement une divergence négative indique que les vecteurs concourent vers le point où la divergence est évaluée (le point se comporte donc comme la bonde d'un évier). Ci-dessous un champs vectoriel à deux dimensions dont la divergence est négative au point (0,0).
 
 <div align="center">
-<img src="./assets/div3.webp" alt="" loading="lazy"/>
+<img src="./assets/div3.webp" alt="Champ de vecteurs 2D dont toutes les flèches convergent vers l'origine : divergence négative, le point se comporte comme un puits" loading="lazy"/>
 </div>
 
 
@@ -250,7 +250,7 @@ On commence par se donner un champ électrique $$ E$$ dont les 3 composantes son
 Ensuite, on choisit un point $$ (x_0, y_0, z_0)$$ à partir duquel on va construire un volume infinitésimal dont les dimensions sont respectivement $$ dx$$, $$ dy$$ et $$ dz$$.
 
 <div align="center">
-<img src="./assets/setup.webp" alt="" loading="lazy"/>
+<img src="./assets/setup.webp" alt="Volume élémentaire en forme de pavé bleu de côtés dx, dy, dz construit à partir du point (x0, y0, z0) dans un repère 3D" loading="lazy"/>
 </div>
 
 
