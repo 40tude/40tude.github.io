@@ -10,7 +10,7 @@ last_modified_date: 2022-01-29 21:25:48
 ---
 
 <div align="center">
-<img src="./assets/chemin.webp" alt="" loading="lazy"/>
+<img src="./assets/chemin.webp" alt="Route de campagne sinueuse bordée d'arbres au coucher du soleil, illustrant qu'un chemin n'est pas toujours la ligne droite" loading="lazy"/>
 </div>
 
 # Distance la plus courte entre deux points
