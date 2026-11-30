@@ -28,7 +28,7 @@ Pour le reste c'est un peu le désert... Ah oui j'allais oublier, Grapher vient 
 Bon, on va commencer par un schéma de la situation. Ce n'est pas le plus beau dessin mais on va faire avec... On a donc 2 charges (+q et -q) qui sont séparées d'une distance "a". La charge positive se trouve en x=+a/2 et la charge négative se trouve en x=-a/2. Pour le reste on a une charge M en (x, y). Pour l'instant ne vous occupez pas de l'angle ni des traits rouges, on verra ça plus tard.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-13.28.48.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-13.28.48.webp" alt="Schéma à main levée du dipôle : charges -q en B et +q en A sur l'axe x, distantes de a, point M(x, y) relié aux deux charges et angle θ" loading="lazy"/>
 </div>
 
 
@@ -57,7 +57,7 @@ Bon... Ben... Ayé, on a terminé, y a plus qu'à tracer. Dans la formule ci-des
 $$V = \frac{1}{\sqrt{(r^2_+)}} - \frac{1}{\sqrt{(r^2_-)}}$$
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-10-à-18.23.14.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-10-à-18.23.14.webp" alt="Grapher en 3D : surface du potentiel z = 1/r+ - 1/r- avec d=2, un pic orange vers le haut et un creux bleu vers le bas autour des deux charges" loading="lazy"/>
 </div>
 
 
@@ -69,7 +69,7 @@ Sur le graphe 3D ci-dessus, les abscisses positives ne sont pas visibles. Elles 
 En 2D si on affiche l'équation rapidement voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-11.06.22.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-11.06.22.webp" alt="Grapher en 2D : carte du potentiel du dipôle avec lignes de niveau circulaires, zone bleue autour de x=-1 et zone rouge autour de x=1" loading="lazy"/>
 </div>
 
 
@@ -88,7 +88,7 @@ Ok, ok, ok... Tu parlais des équipotentielles mais c'est quoi au juste leur exp
 Bizarrement c'est un peu moins simple à mettre en musique alors j'affiche de nouveau le schéma et je vais prendre mon temps.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-13.28.48_2014_05.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-13.28.48_2014_05.webp" alt="Schéma à main levée du dipôle : charges -q en B et +q en A sur l'axe x, distantes de a, point M(x, y) relié aux deux charges et angle θ" loading="lazy"/>
 </div>
 
 
@@ -131,7 +131,7 @@ $$V = \frac{q}{4\pi\epsilon_0} (\frac{1}{\sqrt{r^2 - a*r*cos(\theta) + (\frac{a}
 Bon... Ben... Vas-y, fais péter le graphique ! En fait, c'est là que ça se complique et où je ne comprends pas tout... Encore une fois, j'ai mis à 1 la constante de proportionnalité au début de la formule mais voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-14.09.56.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-14.09.56.webp" alt="Grapher : potentiel tracé en coordonnées polaires avec r, surface déformée en bosse rouge et creux bleu qui ne ressemble pas au résultat attendu" width="900" loading="lazy"/>
 </div>
 
 
@@ -143,14 +143,14 @@ Quoiqu'il en soit, je ne comprends pas ce qui se passe... Je pense que c'est dû
 Pour information, quand je superpose les deux courbes précédentes voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-14.20.40.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-14.20.40.webp" alt="Grapher : superposition de la surface cartésienne en damier vert et de la surface polaire colorée, les deux courbes ne coïncident pas" loading="lazy"/>
 </div>
 
 
 J'ai trouvé! En fait dans Grapher quand on travaille en polaires il faut utiliser **r0** en lieu et place de **r**. Quand je fais la modification voilà ce que j'obtiens. Là, ça tient la route et je suis content 😀.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-14.49.29.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-14.49.29.webp" alt="Grapher : potentiel en polaires avec r0 à la place de r, on retrouve enfin le pic et le creux du dipôle sur un disque vert" width="900" loading="lazy"/>
 </div>
 
 ## Approximations
@@ -220,14 +220,14 @@ $$V = \frac{q}{4\pi\epsilon_0} \frac{a*cos(\theta)}{r^2}$$
 À ce stade, on peut se demander quel est l'impact des approximations qui ont été faites et on peut afficher les 2 courbes afin de voir ce que cela donne. Un premier test donne le résultat suivant :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-18.36.44.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-18.36.44.webp" alt="Grapher avec a=2 : potentiel exact en vert foncé et potentiel approximé a cosθ/r0² en vert clair, les deux surfaces diffèrent nettement" width="900" loading="lazy"/>
 </div>
 
 
 En vert clair c'est notre potentiel approximé et en vert foncé c'est la courbe sans approximation. Heu... Y a un truc qui ne va pas... Il y a beaucoup de différences entre les 2 courbes. C'est vrai. Cela dit les approximations supposaient que le point M était éloigné du dipôle. Autrement dit que 'a' était petit devant 'r'. Changeons la valeur de 'a' et mettons-la à 0.1. On obtient l'image suivante :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-11-à-18.38.13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-11-à-18.38.13.webp" alt="Grapher avec a=0.1 : potentiel exact et potentiel approximé presque confondus, loin du dipôle l'approximation tient" width="900" loading="lazy"/>
 </div>
 
 
@@ -272,7 +272,7 @@ $$r = A \sqrt{|cos(\theta)|}$$
 Allez, zou c'est parti, on repart sous Grapher et on trace la courbe en rouge (on verra pour la courbe bleue plus tard...)
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-09-à-21.12.43.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-09-à-21.12.43.webp" alt="Grapher en polaires : équipotentielles r = A racine(abs(cos t)) en rouge pour plusieurs valeurs de A, lignes de champ en pointillés bleus" loading="lazy"/>
 </div>
 
 
@@ -283,7 +283,7 @@ Pour le reste, comme le montre Grapher, j'utilise une courbe paramétrique avec 
 Maintenant on peut se demander ce que cela donne en 3D. Là aussi j'utilise Grapher et voilà ce que cela donne. L'effet "poupée gigogne" est dû au fait que je fais varier le paramètre A de 1 à 9 (1, 3, 6 et 9. On a donc 4 surfaces imbriquées). J'ai pris soin de rendre les surfaces transparentes histoire qu'on puisse toutes les voir. Ici, on a l'axe des x qui part à droite et l'axe des y qui va vers le haut, histoire d'être homogène avec le graphe 2D précédent.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-12-à-22.58.32.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-12-à-22.58.32.webp" alt="Grapher en 3D vue de dessus : quatre surfaces équipotentielles rouges transparentes imbriquées en forme de deux lobes de part et d'autre de l'origine" loading="lazy"/>
 </div>
 
 
@@ -292,28 +292,28 @@ Afin de bien comprendre ce qui se passe lors du passage en 3D je ne modifie pas 
 Bref, je modifie légèrement l'équation à tracer et je force Grapher à travailler sur une seule surface. J'impose A=9 pour garder la plus grande surface. De plus je demande à tracer l'équipotentielle à z=0. Il n'y a pas de surprise, je retrouve bien la courbe que j'avais en 2D. L'axe des x part à droite, l'axe des y monte verticalement et l'axe des z sort de l'écran.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-12-à-23.09.08.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-12-à-23.09.08.webp" alt="Grapher vue de dessus : équipotentielle à z=0 pour A=9, deux lobes blancs symétriques identiques à la courbe obtenue en 2D" loading="lazy"/>
 </div>
 
 
 Ensuite je ne change rien à part l'angle de rotation autour de l'axe x et je travaille maintenant avec un angle de +π/4. Toujours vue de dessus, voilà ce que je vois... Pas très significatif...
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-12-à-23.18.38.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-12-à-23.18.38.webp" alt="Grapher vue de dessus : même équipotentielle après rotation de π/4 autour de l'axe x, les deux lobes apparaissent aplatis" loading="lazy"/>
 </div>
 
 
 Maintenant, je ne change toujours qu'un seul paramètre à la fois et je modifie mon point de vue. Voilà ce que j'observe.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-12-à-23.21.06.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-12-à-23.21.06.webp" alt="Grapher en perspective : l'équipotentielle tournée de π/4 autour de l'axe x, deux lobes blancs inclinés autour des trois axes" loading="lazy"/>
 </div>
 
 
 L'axe y part bien à droite alors que l'axe des x sort de l'écran. Dans le sens trigonométrique on a bien fait faire +π/4 autour de l'axe des x. Si maintenant on revient à la vue 3D des différentes surfaces voilà ce que l'on voit :
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-12-à-23.26.51.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-12-à-23.26.51.webp" alt="Grapher en perspective : surfaces équipotentielles rouges imbriquées obtenues par rotation autour de l'axe x, avec l'équation matricielle en haut" loading="lazy"/>
 </div>
 
 
@@ -335,7 +335,7 @@ $$\vec{E} = - \vec{\nabla(V)}$$
 En cas de doute, imaginez un condensateur plan que vous mettez à l'horizontale. Vous amenez une pile et vous connectez le + à la plaque du haut (le - à la plaque du bas). Les 1.5V de différence de potentiel vont se retrouver entre les plaques. Des équipotentielles horizontales vont prendre place entre les deux plaques (de V=0V en bas à V=1.5V en haut) et un champs électrique perpendiculaire aux équipotentielles, dirigé de haut en bas va se développer. Il ne faut pas oublier que le champ électrique E est un vecteur qui a le sens d'une charge +. Le sens de E est donc opposé à l'évolution de la valeur de V ce qui explique le '-' de la formule ci-dessus.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-14-à-18.52.06.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-14-à-18.52.06.webp" alt="Schéma à main levée d'un condensateur plan relié à une pile de 1.5V, équipotentielles horizontales de 0V à 1.5V et champ E vers le bas" loading="lazy"/>
 </div>
 
 
@@ -354,7 +354,7 @@ Le champ électrique d'un dipôle n'a donc pas de composante en 'φ' et décroî
 Ce sont les lignes qui sont colinéaires au champ électrique qu'on vient de déterminer (elles sont donc perpendiculaires aux surfaces équipotentielles). Pour pouvoir les tracer, on se dit que si 'dl' est un élément infiniment petit de la ligne de champ alors le produit vectoriel de E par dl doit être nul.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-14-à-19.08.52.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-14-à-19.08.52.webp" alt="Schéma à main levée : ligne de champ coupant des équipotentielles V=0 à V=5, point M, élément dl, rayon r, angle dθ et champ E tangent" loading="lazy"/>
 </div>
 
 
@@ -403,14 +403,14 @@ Oui, oui je sais... L'utilisation que je fais de K n'est pas très orthodoxe. On
 Maintenant, si on affiche en 3D l'équipotentielle, le mieux c'est de commencer par faire un affichage "2D". On se place donc au-dessus de la scène (l'axe z sort par l'écran) et je fais en sorte que l'axe des x parte à droite. Pour le reste on trace la ligne de force qui est dans le plan des charges.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-13-à-23.35.29.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-13-à-23.35.29.webp" alt="Grapher vue de dessus : ligne de champ du dipôle dans le plan des charges, deux lobes bleus verticaux au-dessus et en dessous de l'origine" loading="lazy"/>
 </div>
 
 
 Maintenant, toujours dans le plan des charges, on affiche les équipotentielles V(ρ, θ) = Cte
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-13-à-23.36.05.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-13-à-23.36.05.webp" alt="Grapher vue de dessus : lignes de champ en bleu et équipotentielles en rouge du dipôle, les deux familles de lobes se coupent à angle droit" loading="lazy"/>
 </div>
 
 
@@ -419,14 +419,14 @@ On retrouve bien la courbe que nous avions précédemment en 2D (j'avais dit que
 Pour finir on se fait la totale. On a en rouge les équipotentielles (y en a 4 avec des valeurs de A qui vont de 1 à 9). On a en bleu les lignes de forces du champ électrique. Là aussi le paramètre A prend 4 valeurs différentes mais on ne le voit pas bien dans l'image ci-dessous. Au pire remontez au graphe 2D avec les lignes bleues en pointillées et imaginez des "tores pincés" autour de l'axe des x.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-13-à-23.46.21.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-13-à-23.46.21.webp" alt="Grapher en 3D : surfaces équipotentielles rouges et surfaces de lignes de champ bleues du dipôle, avec l'équation matricielle utilisée" loading="lazy"/>
 </div>
 
 
 Si vous êtes perdus dans la formule, la matrice, les coordonnées polaires puis cartésiennes... Relisez ce que j'ai dit un peu plus haut. Pour le reste, ne vous laissez pas abuser. A l'instar des équipotentielles (en rouge, là où V est Cte), les lignes de champ couvrent, elles aussi, tout l'espace. Il se trouve que dans l'image ci-dessus on a juste un ratio entre les équipotentielles et les lignes de champ qui fait qu'on a l'impression d'un "donut" fourré à la fraise Tagada. Si je m'amuse à dessiner des lignes de champ un peu plus éloignées voilà ce que cela donne.
 
 <div align="center">
-<img src="./assets/Capture-d’écran-2014-05-14-à-16.50.20.webp" alt="" loading="lazy"/>
+<img src="./assets/Capture-d’écran-2014-05-14-à-16.50.20.webp" alt="Grapher en 3D : grande surface bleue des lignes de champ enveloppant les petites équipotentielles, montrant qu'elles couvrent tout l'espace" loading="lazy"/>
 </div>
 
 ## Conclusion
