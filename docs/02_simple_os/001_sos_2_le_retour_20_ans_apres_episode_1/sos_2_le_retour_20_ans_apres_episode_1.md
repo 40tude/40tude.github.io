@@ -27,7 +27,7 @@ J'explique ici la galère que c'est, en 2023, de remonter une machine susceptibl
 La lecture de ce billet est facultative pour comprendre comment on passe de SOS à SOS2. Tu peux donc passer au billet suivant si tu ne souhaite pas faire démarrer le SOS "historique" dans une VM.
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Écran bleu de SOS après le boot avec le texte jaune Welcome From GRUB to SOS, RAM is 32MB (upper mem = 0x7c00 kB)" width="900" loading="lazy"/>
 </div>
 
 Commence par lire [cet article]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) avant de revenir ici. 
@@ -41,7 +41,7 @@ Je confirme. C'était une **très mauvaise idée** et je m'en vais te raconter i
 ## La méthode
 
 <div align="center">
-<img src="./assets/image-38.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/image-38.webp" alt="Un Macintosh Classic II beige, le dernier ordinateur de la maison à accepter encore les disquettes" width="225" loading="lazy"/>
 </div>
 
 
@@ -83,14 +83,14 @@ Donc jusque-là c'est simple :
 * Tout laisser par défaut sauf le disque qu'on garde en un seul fichier.
 
 <div align="center">
-<img src="./assets/settings2.webp" alt="" loading="lazy"/>
+<img src="./assets/settings2.webp" alt="Assistant de VMware Workstation 17 Player : disque de 20 Go pour Debian 5, option Store virtual disk as a single file cochée" loading="lazy"/>
 </div>
 
 
 Oui, bien sûr, avant de lancer la VM, il faut faire pointer le CD de la VM vers le fichier ISO qu'on vient de récupérer.
 
 <div align="center">
-<img src="./assets/settings1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/settings1.webp" alt="Réglages de la VM dans VMware Player : le lecteur CD/DVD pointe vers l'image ISO debian-5010-i386-netinst.iso" width="900" loading="lazy"/>
 </div>
 
 
@@ -102,13 +102,13 @@ Lancer la VM
 * Installer SANS miroir (plus rien n'est dispo depuis l'installeur). Faut appuyer sur **ESC** pour sauter cette étape et finir l'installation en installant le minimum minimorum.
 
 <div align="center">
-<img src="./assets/mirroir.webp" alt="" loading="lazy"/>
+<img src="./assets/mirroir.webp" alt="Installeur Debian Lenny dans VMware : message d'erreur Miroir de l'archive Debian corrompu" loading="lazy"/>
 </div>
 
 On est gentil on confirme qu'on sait (plus ou moins) ce que l'on fait
 
 <div align="center">
-<img src="./assets/miroir2.webp" alt="" loading="lazy"/>
+<img src="./assets/miroir2.webp" alt="Installeur Debian Lenny : aucun miroir réseau détecté, l'option Oui est cochée pour continuer sans miroir" loading="lazy"/>
 </div>
 
 
@@ -133,7 +133,7 @@ deb http://archive.debian.org/debian-archive/debian/ lenny main contrib non-free
 * **CTRL + X** pour quitter nano
 
 <div align="center">
-<img src="./assets/nano1.webp" alt="" loading="lazy"/>
+<img src="./assets/nano1.webp" alt="Le fichier /etc/apt/sources.list édité dans nano sur Lenny, avec la ligne deb http://archive.debian.org/debian-archive/debian/ lenny main contrib non-free" loading="lazy"/>
 </div>
 
 
@@ -378,7 +378,7 @@ top
 * C'est équivalent à la commande : `kill -9 2684 # où 2684 est le PID de qemu`
 
 <div align="center">
-<img src="./assets/image-39.webp" alt="" loading="lazy"/>
+<img src="./assets/image-39.webp" alt="Trois comédiens sur scène, perruques et lunettes, l'air dépité, pour illustrer le constat que ça ne passe pas" loading="lazy"/>
 </div>
 
 
@@ -467,7 +467,7 @@ En réalité ça ne s'est pas du tout passé comme ça. C'est parti dans tous le
 * Mais bon, en continuant à chercher je trouve ce billet : [https://wiki.archlinux.org/title/Talk:GRUB_Legacy](https://wiki.archlinux.org/title/Talk%3AGRUB_Legacy)
 
 <div align="center">
-<img src="./assets/image.webp" alt="" loading="lazy"/>
+<img src="./assets/image.webp" alt="Le mot inode en lettres blanches sur un bouton bleu brillant en forme de gélule" loading="lazy"/>
 </div>
 
 
@@ -696,7 +696,7 @@ make
 qemu -m 256M --curses -fda fd.img
 ```
 <div align="center">
-<img src="./assets/article1.webp" alt="" loading="lazy"/>
+<img src="./assets/article1.webp" alt="VM lenny128 dans VMware : menu GRUB avec l'entrée Simple OS et le message Welcome From GRUB to SOS, RAM is 255MB" loading="lazy"/>
 </div>
 
 
@@ -751,7 +751,7 @@ qemu -m 256M --curses -fda fd.img
 Voilà ce que je vois.
 
 <div align="center">
-<img src="./assets/article2.webp" alt="" loading="lazy"/>
+<img src="./assets/article2.webp" alt="SOS de l'article 2 dans qemu en mode curses : marques rouges en haut à gauche et message 40tude : Welcome From GRUB to SOS, RAM is 255MB" loading="lazy"/>
 </div>
 
 
@@ -817,7 +817,7 @@ qemu -fda fd.img
 Tadaaa !
 
 <div align="center">
-<img src="./assets/article2_fonctionne.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/article2_fonctionne.webp" alt="Fenêtre QEMU sous KDE dans la VM lenny128X : SOS de l'article 2 avec les marques rouges à gauche et vertes à droite, RAM is 127MB" width="900" loading="lazy"/>
 </div>
 
 
