@@ -12,7 +12,7 @@ last_modified_date: 2026-11-30 22:44:38
 # Moins par moins égale plus
 
 <div align="center">
-<img src="./assets/negative2.webp" alt="" loading="lazy"/>
+<img src="./assets/negative2.webp" alt="Plongeur sous l'eau dans une fosse, à côté d'une échelle de profondeur graduée -1m et -2m, image des nombres négatifs" loading="lazy"/>
 </div>
 
 Il n'est généralement pas très difficile d'expliquer pourquoi, lorsqu'on multiplie deux nombres positifs le résultat est positif. En revanche, se rappeler comment expliquer "moins par moins égale plus" est généralement plus "touchy". Je vais donc prendre 2 minutes pour faire le point.
