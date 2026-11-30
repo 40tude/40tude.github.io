@@ -235,5 +235,5 @@ $$y = \frac {K}{(1 + (\frac{K}{y_o} -1)e^{-rt})}$$
 Si on s'amuse à poser K=4, r=1.5 et à faire varier yo de 0.5 à 5.5 voilà le réseau de courbes obtenu sous Excel
 
 <div align="center">
-<img src="./assets/reseaux.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/reseaux.webp" alt="Réseau de courbes Excel pour K = 4 et r = 1,5 : partant de y0 entre 0,5 et 5,5, toutes convergent vers 4 avant t = 6" width="900" loading="lazy"/>
 </div>
