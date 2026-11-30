@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulateur DCA</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1f1f1f;
+    --muted: #6b6b6b;
+    --line: #d9d9d9;
+    --bg: #ffffff;
+    --panel: #f7f7f7;
+    --accent: #ff8f00;
+    --blue: #1f77b4;
+    --orange: #ff7f0e;
+    --gray: #8c8c8c;
+    --error: #c62828;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 12px 16px 16px; }
+  h1 { font-size: 20px; margin: 0 0 10px; }
+  form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 16px;
+    padding: 12px; background: var(--panel); border-radius: 6px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+  label span.hint { font-size: 12px; color: var(--muted); }
+  input[type=number] { font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 4px;
+    background: #fff; color: var(--ink); width: 100%; }
+  input[type=number]:invalid, input.bad { border-color: var(--error); }
+  fieldset { border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px 8px; margin: 0; }
+  fieldset legend { font-size: 14px; padding: 0 4px; }
+  fieldset .row { display: flex; align-items: center; gap: 6px; font-size: 14px; margin-top: 4px; }
+  fieldset .row input[type=number] { width: 90px; }
+  .full { grid-column: 1 / -1; }
+  .explain { font-size: 13px; color: var(--muted); line-height: 1.4; margin: 0; }
+  .explain b { color: var(--ink); }
+  .errors { color: var(--error); font-size: 14px; margin: 8px 0 0; min-height: 1em; }
+  .results { margin: 12px 0; padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--panel);
+    border-radius: 4px; font-family: "Cascadia Mono", Consolas, "Courier New", monospace; font-size: 14px;
+    line-height: 1.6; overflow-x: auto; white-space: pre; }
+  .chart-box { position: relative; height: 380px; }
+  .note { font-size: 12px; color: var(--muted); line-height: 1.4; margin-top: 8px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Simulateur DCA</h1>
+
+  <form id="f" novalidate>
+    <label>Âge du premier versement
+      <input type="number" id="ageFirst" min="0" max="100" step="1" value="25">
+    </label>
+    <label>Âge du dernier versement
+      <input type="number" id="ageLast" min="0" max="100" step="1" value="70">
+    </label>
+    <label>Capital initial (€)
+      <input type="number" id="capital0" min="0" step="100" value="1000">
+      <span class="hint">Versé au moment du premier DCA. 0 accepté.</span>
+    </label>
+
+    <fieldset>
+      <legend>Versement mensuel</legend>
+      <div class="row">
+        <input type="radio" name="mode" id="modeFixed" value="fixed">
+        <label for="modeFixed" style="display:inline">Montant fixe</label>
+        <input type="number" id="fixedAmount" min="0" step="10" value="100"> €
+      </div>
+      <div class="row">
+        <input type="radio" name="mode" id="modePct" value="pct" checked>
+        <label for="modePct" style="display:inline">% du salaire net</label>
+        <input type="number" id="pctAmount" min="0" max="100" step="0.5" value="1"> %
+      </div>
+    </fieldset>
+
+    <label>Inflation moyenne (%/an)
+      <input type="number" id="inflation" min="0" max="20" step="0.1" value="2">
+    </label>
+    <label id="salaryBox">Salaire net mensuel au premier versement (€)
+      <input type="number" id="salary0" min="0" step="100" value="2500">
+    </label>
+    <label id="strategyBox">Évolution du salaire vs inflation (%)
+      <input type="number" id="strategy" min="0" max="500" step="10" value="100">
+      <span class="hint" id="strategyHint"></span>
+    </label>
+
+    <label>Rendement annuel brut (%)
+      <input type="number" id="rate" min="0" max="30" step="0.5" value="10">
+    </label>
+    <label>Frais annuels (%)
+      <input type="number" id="fees" min="0" max="5" step="0.05" value="0.2">
+    </label>
+
+    <p class="explain full" id="strategyExplain">
+      <b>Évolution du salaire vs inflation</b> : <b>100 %</b>, le salaire suit l'inflation (pouvoir d'achat constant).
+      <b>50 %</b>, il progresse deux fois moins vite que l'inflation. <b>0 %</b>, il reste fixe jusqu'au dernier versement.
+      <b>150 %</b>, il progresse plus vite que l'inflation.
+    </p>
+  </form>
+
+  <p class="errors" id="errors"></p>
+
+  <div class="results" id="results"></div>
+
+  <div class="chart-box"><canvas id="chart" aria-label="Évolution du capital en euros courants et en euros d'aujourd'hui"></canvas></div>
+
+  <p class="note">
+    Hypothèses : rendement constant chaque année (pas de krach), capitalisation mensuelle, salaire revalorisé une fois par an,
+    versements le même jour chaque mois. Les « euros d'aujourd'hui » sont ramenés au pouvoir d'achat du jour du premier versement.
+    Fiscalité PEA (législation 2026) : après 5 ans, seuls les prélèvements sociaux (18.6 %) s'appliquent à la part de gain ;
+    avant 5 ans, la flat tax (31.4 %). Les versements ne sont jamais taxés.
+  </p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+"use strict";
+
+const SOCIAL_TAX = 0.186; // PEA held more than 5 years, 2026 law
+const FLAT_TAX = 0.314;   // PEA closed before 5 years, 2026 law (12.8 % + 18.6 %)
+
+const $ = (id) => document.getElementById(id);
+const eur = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 });
+// Decimal point, as in the article ("2.5 %").
+const pct = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2, useGrouping: false });
+// fr-FR groups with a narrow no-break space, not fixed-width in monospace fonts: use a regular no-break space.
+const fmt = (x) => eur.format(Math.round(x)).replace(/ /g, " ") + " €";
+
+function num(id) {
+  const v = parseFloat($(id).value);
+  return Number.isFinite(v) ? v : NaN;
+}
+
+function readInputs() {
+  const p = {
+    ageFirst: num("ageFirst"),
+    ageLast: num("ageLast"),
+    capital0: num("capital0"),
+    mode: $("modePct").checked ? "pct" : "fixed",
+    fixedAmount: num("fixedAmount"),
+    pctAmount: num("pctAmount"),
+    inflation: num("inflation") / 100,
+    salary0: num("salary0"),
+    strategy: num("strategy") / 100,
+    rate: num("rate") / 100,
+    fees: num("fees") / 100,
+  };
+  const errors = [];
+  const bad = new Set();
+  const check = (cond, id, msg) => { if (!cond) { errors.push(msg); bad.add(id); } };
+
+  check(Number.isInteger(p.ageFirst) && p.ageFirst >= 0 && p.ageFirst <= 100, "ageFirst", "L'âge du premier versement doit être un entier entre 0 et 100.");
+  check(Number.isInteger(p.ageLast) && p.ageLast >= 0 && p.ageLast <= 100, "ageLast", "L'âge du dernier versement doit être un entier entre 0 et 100.");
+  if (!bad.has("ageFirst") && !bad.has("ageLast")) {
+    check(p.ageLast >= p.ageFirst, "ageLast", "L'âge du dernier versement doit être supérieur ou égal à celui du premier.");
+  }
+  check(p.capital0 >= 0, "capital0", "Le capital initial ne peut pas être négatif.");
+  if (p.mode === "fixed") {
+    check(p.fixedAmount >= 0, "fixedAmount", "Le montant fixe doit être positif.");
+  } else {
+    check(p.pctAmount >= 0 && p.pctAmount <= 100, "pctAmount", "Le pourcentage du salaire doit être entre 0 et 100.");
+    check(p.salary0 >= 0, "salary0", "Le salaire doit être positif.");
+    check(p.strategy >= 0, "strategy", "L'évolution du salaire ne peut pas être négative.");
+  }
+  check(p.inflation >= 0 && p.inflation <= 0.2, "inflation", "L'inflation doit être entre 0 et 20 %.");
+  check(p.rate >= 0 && p.rate <= 0.3, "rate", "Le rendement doit être entre 0 et 30 %.");
+  check(p.fees >= 0 && p.fees <= 0.05, "fees", "Les frais doivent être entre 0 et 5 %.");
+
+  for (const id of ["ageFirst", "ageLast", "capital0", "fixedAmount", "pctAmount", "inflation", "salary0", "strategy", "rate", "fees"]) {
+    $(id).classList.toggle("bad", bad.has(id));
+  }
+  return { p, errors };
+}
+
+function simulate(p) {
+  const netYearly = (1 + p.rate) * (1 - p.fees) - 1;
+  const monthlyGrowth = Math.pow(1 + netYearly, 1 / 12);
+  const salaryGrowth = p.inflation * p.strategy;
+  const months = 12 * (p.ageLast - p.ageFirst);
+
+  let capital = p.capital0;
+  let paid = p.capital0;
+  let firstDca = 0, lastDca = 0;
+  const pts = { nominal: [], real: [], paid: [] };
+
+  for (let m = 0; m <= months; m++) {
+    if (m > 0) capital *= monthlyGrowth;
+    const year = Math.floor(m / 12);
+    const dca = p.mode === "pct"
+      ? p.salary0 * Math.pow(1 + salaryGrowth, year) * p.pctAmount / 100
+      : p.fixedAmount;
+    capital += dca;
+    paid += dca;
+    if (m === 0) firstDca = dca;
+    if (m === months) lastDca = dca;
+
+    const age = p.ageFirst + m / 12;
+    const deflator = Math.pow(1 + p.inflation, m / 12);
+    pts.nominal.push({ x: age, y: capital });
+    pts.real.push({ x: age, y: capital / deflator });
+    pts.paid.push({ x: age, y: paid });
+  }
+
+  const years = p.ageLast - p.ageFirst;
+  const deflator = Math.pow(1 + p.inflation, years);
+  const gains = Math.max(0, capital - paid);
+  const taxRate = years >= 5 ? SOCIAL_TAX : FLAT_TAX;
+  return { netYearly, salaryGrowth, firstDca, lastDca, lastDcaReal: lastDca / deflator,
+    paid, capital, capitalReal: capital / deflator, tax: gains * taxRate, taxRate, pts };
+}
+
+function line(label, value, extra) {
+  return label.padEnd(44, " ") + ": " + value.padEnd(14, " ") + (extra ? "  " + extra : "");
+}
+
+let chart = null;
+
+function render() {
+  const fixed = $("modeFixed").checked;
+  $("salaryBox").classList.toggle("hidden", fixed);
+  $("strategyBox").classList.toggle("hidden", fixed);
+  $("strategyExplain").classList.toggle("hidden", fixed);
+
+  const { p, errors } = readInputs();
+  $("errors").textContent = errors.join(" ");
+  if (errors.length) return;
+
+  const r = simulate(p);
+  $("strategyHint").textContent = "Soit un salaire qui progresse de " + pct.format(100 * r.salaryGrowth) + " % par an.";
+
+  const c0 = fmt(p.capital0);
+  $("results").textContent = [
+    line(`Premier DCA mensuel (à ${p.ageFirst} ans)`, fmt(r.firstDca)),
+    line(`Dernier DCA mensuel (à ${p.ageLast} ans)`, fmt(r.lastDca), `soit ${fmt(r.lastDcaReal)} d'aujourd'hui`),
+    line(`Total versé (${c0} + DCA)`, fmt(r.paid)),
+    line(`Capital à ${p.ageLast} ans`, fmt(r.capital), `soit ${fmt(r.capitalReal)} d'aujourd'hui`),
+    line(`Impôts si retrait total à ${p.ageLast} ans`, fmt(r.tax), `(${pct.format(100 * r.taxRate)} % des gains, législation 2026)`),
+  ].join("\n");
+
+  const title = `Rendement ${pct.format(100 * p.rate)} %, frais ${pct.format(100 * p.fees)} %, inflation ${pct.format(100 * p.inflation)} %`;
+  const datasets = [
+    { label: "Capital (euros courants)", data: r.pts.nominal, borderColor: "#1f77b4", backgroundColor: "#1f77b4", borderWidth: 2 },
+    { label: `Capital (euros d'aujourd'hui, inflation ${pct.format(100 * p.inflation)} %)`, data: r.pts.real,
+      borderColor: "#ff7f0e", backgroundColor: "#ff7f0e", borderWidth: 2, borderDash: [6, 4] },
+    { label: "Total versé (euros courants)", data: r.pts.paid, borderColor: "#8c8c8c", backgroundColor: "#8c8c8c",
+      borderWidth: 1.5, borderDash: [2, 3] },
+  ];
+
+  if (!window.Chart) {
+    $("errors").textContent = "Impossible de charger la bibliothèque graphique (Chart.js).";
+    return;
+  }
+  if (chart) {
+    chart.data.datasets = datasets;
+    chart.options.plugins.title.text = title;
+    chart.options.scales.x.min = p.ageFirst;
+    chart.options.scales.x.max = p.ageLast;
+    chart.update("none");
+    return;
+  }
+  chart = new Chart($("chart"), {
+    type: "line",
+    data: { datasets },
+    options: {
+      maintainAspectRatio: false,
+      animation: false,
+      parsing: false,
+      elements: { point: { radius: 0, hitRadius: 6 } },
+      interaction: { mode: "index", intersect: false },
+      plugins: {
+        title: { display: true, text: title, font: { size: 15, weight: "normal" } },
+        legend: { position: "top", align: "start", labels: { boxHeight: 2 } },
+        tooltip: {
+          callbacks: {
+            title: (items) => "Âge : " + pct.format(items[0].parsed.x) + " ans",
+            label: (item) => item.dataset.label + " : " + fmt(item.parsed.y),
+          },
+        },
+      },
+      scales: {
+        x: { type: "linear", min: p.ageFirst, max: p.ageLast, title: { display: true, text: "Âge" },
+          ticks: { stepSize: 5, callback: (v) => eur.format(v) } },
+        y: { beginAtZero: true, title: { display: true, text: "Capital (€)" },
+          ticks: { callback: (v) => eur.format(v) } },
+      },
+    },
+  });
+}
+
+$("f").addEventListener("input", render);
+$("f").addEventListener("submit", (e) => e.preventDefault());
+render();
+</script>
+</body>
+</html>

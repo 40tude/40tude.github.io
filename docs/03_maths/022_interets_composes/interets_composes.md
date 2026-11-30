@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-11-20 16:53:54
+last_modified_date: 2026-11-30 17:23:11
 ---
 
 
@@ -1674,6 +1674,18 @@ Là, le truc, c'est qu'il faut que tu réalises vraiment que :
 * On fait travailler l'argent très longtemps (52 ans c'est énorme comparé à la majorité des Français)
 * On part avec un montant significatif (5500 € c'est pas 0 € ou 100 €)
 * Du coup on coche toutes les cases de ton étude précédente (rendement $$r$$, temps $$n$$ et montant $$M$$)
+
+Tiens, pour que tu puisses jouer avec tout ça sans toucher au script, voilà un petit simulateur. Ici, pas de retraits, on s'arrête au dernier versement. Amuse-toi à mettre le capital initial à 0 €, à remplacer le 1 % du salaire par un montant fixe de 100 €, ou à bloquer ton salaire (0 %). Et regarde bien ce que devient la courbe orange, celle en euros d'aujourd'hui.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<iframe
+    src="./assets/simulateur_dca.html"
+    title="Simulateur DCA : capital en euros courants et en euros d'aujourd'hui"
+    loading="lazy"
+    style="width: 100%; height: 1080px; border: 1px solid #ddd; border-radius: 6px;"
+></iframe>
+<figcaption>Simulateur DCA : versements mensuels fixes ou en pourcentage du salaire, avec inflation. <a href="./assets/simulateur_dca.html" target="_blank">Ouvrir en plein écran</a>.</figcaption>
+</figure>
 
 
 
