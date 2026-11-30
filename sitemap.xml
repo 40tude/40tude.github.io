@@ -17,11 +17,14 @@ layout:
         <loc>{{ site.url }}{{ page.url }}</loc>
         {% comment %}
           lastmod comes from last_modified_date (set by the pre-commit hook).
-          The home page uses a fake 1964 date for sorting, so use the build time instead.
+          The home page and the category index pages use a fake 1964 date for sorting
+          (keeps them out of "recently updated"). Google flags such a date as "Invalid date":
+          use the build time for the home page, and no lastmod at all for the category pages.
         {% endcomment %}
+        {% assign lastmod_year = page.last_modified_date | date: "%Y" | plus: 0 %}
         {% if page.url == '/' %}
         <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
-        {% elsif page.last_modified_date %}
+        {% elsif page.last_modified_date and lastmod_year >= 2000 %}
         <lastmod>{{ page.last_modified_date | date: "%Y-%m-%d" }}</lastmod>
         {% endif %}
        </url>

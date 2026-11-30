@@ -12,7 +12,12 @@
 # Works because the site is built by GitHub Actions (.github/workflows/pages.yml) and by
 # tools/local/jekyll-local.sh, not by the legacy GitHub Pages builder that ignores _plugins/.
 
+#
+# The home page and the category index pages carry a fake 1964 last_modified_date (keeps them
+# out of "recently updated"). It is not a real date, so it is not copied.
+
 Jekyll::Hooks.register :pages, :post_init do |page|
   date = page.data["last_modified_date"]
-  page.data["last_modified_at"] ||= date if date
+  next unless date.respond_to?(:year) && date.year >= 2000
+  page.data["last_modified_at"] ||= date
 end
