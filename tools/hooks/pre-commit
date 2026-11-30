@@ -12,16 +12,17 @@ now=$(date +"%Y-%m-%d %H:%M:%S")
 git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   | grep '\.md$' | grep -v '^index\.md$' \
   | while IFS= read -r file; do
-  # Metadata-only change: if every changed line (vs HEAD) is a "description:" or
-  # "lang:" line, the article content did not change, so keep its date. Lets us
-  # add descriptions or fix lang in bulk without flooding "recently updated"
-  # (home page, RSS feed). New files (not in HEAD) always get the date.
+  # Metadata-only change: if every changed line (vs HEAD) is a "description:",
+  # "lang:" or "image:" line, the article content did not change, so keep its
+  # date. Lets us add descriptions, fix lang or set share images in bulk without
+  # flooding "recently updated" (home page, RSS feed). New files (not in HEAD)
+  # always get the date.
   if git cat-file -e "HEAD:$file" 2>/dev/null; then
     other=$(git diff --cached -U0 -- "$file" \
       | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' \
-      | grep -vE '^[-+](description|lang)[[:space:]]*:')
+      | grep -vE '^[-+](description|lang|image)[[:space:]]*:')
     if [ -z "$other" ]; then
-      echo "pre-commit: $file: only description/lang changed, last_modified_date kept" >&2
+      echo "pre-commit: $file: only description/lang/image changed, last_modified_date kept" >&2
       continue
     fi
   fi
