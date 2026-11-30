@@ -68,14 +68,14 @@ code .
 * Click the 'Build Latex project' option
 
 <div align="center">
-<img src="./assets/image-85.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-85.webp" alt="VSCode with test.tex open and the LaTeX Workshop TEX panel listing Build LaTeX project and View LaTeX PDF" width="900" loading="lazy"/>
 </div>
 
 
 * Then click the 'View Latex PDF' option
 
 <div align="center">
-<img src="./assets/image-86.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-86.webp" alt="VSCode after building: test.tex on the left, the compiled test.pdf preview on the right, Latexmk log below" width="900" loading="lazy"/>
 </div>
 
 
@@ -138,7 +138,7 @@ code .
 * Press the Install button
 
 <div align="center">
-<img src="./assets/image-82.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-82.webp" alt="VSCode Extensions marketplace searched for latex, LaTeX Workshop by James Yu selected with its Install button" width="900" loading="lazy"/>
 </div>
 
 ### If you want to update Miktex
@@ -146,14 +146,14 @@ code .
 * Click on the icon to launch the MiKTeX Console
 
 <div align="center">
-<img src="./assets/image-83.webp" alt="" loading="lazy"/>
+<img src="./assets/image-83.webp" alt="Windows Start menu recommendations listing Perl, Visual Studio Code, TeXworks and the MiKTeX Console icon" loading="lazy"/>
 </div>
 
 
 A warning dialog bow will pop-up the very first time
 
 <div align="center">
-<img src="./assets/image-87.webp" alt="" loading="lazy"/>
+<img src="./assets/image-87.webp" alt="MiKTeX Console warning that a setup issue was detected and that no administrator has checked for updates" loading="lazy"/>
 </div>
 
 
@@ -164,5 +164,5 @@ A warning dialog bow will pop-up the very first time
 * Press the "Check for updates" button at the bottom of the window
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="MiKTeX Console welcome page with the Switch to MiKTeX administrator mode option and Check for updates button" loading="lazy"/>
 </div>
