@@ -38,7 +38,7 @@ Cela signifie qu'une expérience n'influe pas sur les autres expériences.
 2. Je suis comme toi, j'aime pas trop ces histoires d'urne et de boules alors on va prendre le même exemple dans un contexte différent. Il est idiot mais il est surtout là pour fixer les idées. Je suis dehors, à la porte d'un amphi bondé ou à la porte d'une boîte de nuit (si, s'il en reste encore quelques-unes). Quand une personne veut sortir je lui demande si c'est un garçon ou une fille. Je ne le laisse pas sortir et j'attends le suivant pour lui reposer la question. Je réitère l'opération 5 fois. Oui, je sais l'exemple est "débile" MAIS pas plus que celui à base d'urne et de boules.
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img04.webp" alt="Piste de danse bondée du Studio 54 vue d'en haut, sous les spots colorés, pour l'exemple des personnes à l'entrée d'une boîte de nuit" width="450" loading="lazy"/>
 </div>
 
 3. À la sortie de la ligne de production, à la fin de la journée, on a produit un million de billes rouge et bleu. Je tire successivement 20 billes et je ne les remets pas dans le circuit. On considérera dans ce cas que les tirages sont indépendants car 20 billes par rapport à un million c'est négligeable. On considère que la probabilité de tirer une bille rouge reste la même. Bref, on pourra dire que, dans ce cas, les expériences sont indépendantes et on pourra utiliser la loi binomiale.
@@ -56,7 +56,7 @@ Là, ça ne casse pas trois pattes à un canard... Cela veut tout simplement dir
 En bout de chaîne de production de l'usine où je travaille, dans un lot de 1000 processeurs, j'en prends 5 et je les teste. En fonction de leur performance ils peuvent fonctionner (ou pas) au-delà de 5 GHz. Sachant qu'en général 20 % des processeurs fonctionnent au-delà de 5 GHz quelle est la probabilité d'avoir 3 processeurs qui fonctionnent au-delà de 5 GHz parmi les 5 que je viens de tirer ?
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img07.webp" alt="Processeur Intel Core i7 vu de trois quarts, pour l'exemple des processeurs testés au-delà de 5 GHz en sortie de chaîne" width="450" loading="lazy"/>
 </div>
 
 #### **Remarque :**
@@ -69,7 +69,7 @@ C'est exactement les mêmes chiffres. Rien n'a changé... Alors, qu'est-ce que j
 Je vous laisse réfléchir là dessus, on en reparlera à la fin de la page.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img03.webp" alt="Ferrari Testarossa rouge garée devant des palmiers, l'achat que l'on se promet si le stagiaire a raison" width="900" loading="lazy"/>
 </div>
 
 
@@ -99,7 +99,7 @@ Si on "s'amuse" à lister tous les tirages possibles, on remarque qu'il y a plus
 Quoiqu'il en soit, pour l'un quelconque de ces tirages, sa probabilité d'apparaition s'écrit sous la forme $$ P(\textrm{passe})^2 * P(\textrm{passe pas})^1 $$ et ce, que le processeur qui ne passe pas le test soit le premier, le second ou le dernier.
 
 <div align="center">
-<img src="./assets/arbre.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/arbre.webp" alt="Arbre de probabilité dessiné à la main pour 3 processeurs, branches P et non P, avec les 8 tirages possibles et 3 cas à 2 succès marqués" width="450" loading="lazy"/>
 </div>
 
 
@@ -214,7 +214,7 @@ $$P(X=k) = \frac{n!}{k! * (n-k)!} p^k (1-p)^{n-k}$$
 6. $$P(X=k) = \binom{n}{k} p^k * (1-p)^{n-k} $$
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img05.webp" alt="Tasse de café au lait avec un cœur dessiné dans la mousse, une pause après la formule de la loi binomiale" width="450" loading="lazy"/>
 </div>
 
 ## Testarossa ou café?
@@ -239,7 +239,7 @@ print (nCr(n, k) * (p)**k * (1-p)**(n-k))
 Il y a donc 5% de chance pour que cette configuration se présente. De là à dire que 60% de la production passe la barre des 5 GHz il y a peut-être un excès d'enthousiasme. Bon... On va aller prendre un café et réviser la loi binomiale avec le stagiaire.
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img06.webp" alt="Tasse d'expresso sur sa soucoupe : finalement ce sera un café avec le stagiaire plutôt qu'une Testarossa" width="450" loading="lazy"/>
 </div>
 
 ## Amusons nous deux minutes
@@ -268,7 +268,7 @@ plt.draw()
 ```
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img01.webp" alt="Loi binomiale pour n=5 et p=0.2 : probabilités en fonction de k, maximum vers 0.41 en k=1 et environ 0.05 en k=3" width="450" loading="lazy"/>
 </div>
 
 On retrouve bien que la probabilité pour que 3 processeurs passent le test est aux alentours de 0.05 soit 5 %. De manière "logique" c'est le cas où un seul processeur passe le test qui est le plus probable. En effet, 20 % de 5 c'est bien 1. De manière surprenante, on remarque la probabilité qu'aucun processeur ne passe le test est bien plus importante que la probabilité où 2 processeurs passent le test.
@@ -303,7 +303,7 @@ plt.draw()
 ```
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img02.webp" alt="Loi binomiale pour n=100 et p=0.2 : courbe en cloche de points bleus centrée sur k=20, probabilité maximale proche de 0.10" width="450" loading="lazy"/>
 </div>
 
 Il n'y a pas de surprise. On voit bien que c'est dans le cas où $$k=20$$ qu'on a la probabilité la plus importante. C'est une autre façon d'illustrer le fait que l'espérance de la loi binomiale c'est $np$ ($$E(X) = np$$).
