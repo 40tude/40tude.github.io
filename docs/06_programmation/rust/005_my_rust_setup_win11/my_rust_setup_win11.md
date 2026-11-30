@@ -98,7 +98,7 @@ Do you see the `i32` and `u8` in gray ?
 ## Setup line width
 * When saving file the formatter may reformat long lines
 * I create a ``rustfmt.toml`` file at the root of the project
-* So far my ``rustfmt.toml`` has only only one line
+* So far my ``rustfmt.toml`` has only one line
 
 ```toml
 max_width = 200
@@ -112,6 +112,9 @@ max_width = 200
 
 
 ## OneDrive
+
+{: .note }
+> A more complete and up-to-date version of this section is available in [OneDrive and Dev Projects: Keep .git, .venv and target Out of the Sync]({%link docs/04_windows/030_onedrive_and_dev_projects/onedrive_and_dev_projects.md%}#the-rust-case). It also covers `.git`, Python projects and how to check what OneDrive is actually doing.
 
 * <span style="color:red"><b>IMPORTANT</b></span>
 * In **EVERY** project
@@ -130,10 +133,10 @@ Here is an example:
 <span><code>.cargo/config.toml</code> file</span>
 </div>
 
-* Nothing change for you: `cargo run`, `cargo test`...
+* Nothing changes for you: `cargo run`, `cargo test`...
 * No, you don't have to create the `<%USERPROFILE%>/rust_builds/` directory. It will be created for you.
 * Yes, this can be done afterwards.
-    * I would leave the current projet and close VSCode
+    * I would leave the current project and close VSCode
     * Delete the local `target/` folder
     * Create `.cargo/config.toml` as explained above
     * Reload the project in VSCode
