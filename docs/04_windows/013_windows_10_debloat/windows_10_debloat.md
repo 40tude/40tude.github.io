@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Nettoyage de Windows 10"
+description: "Nettoyer Windows 10 pas à pas : point de restauration, processus au démarrage, base de registre, barre des tâches, fichiers temporaires. Notes de 2023."
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:16:38

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Choix de mon prochain PC (2023)"
+description: "Changer de PC en 2023 : mon cahier des charges, écran et résolution, Intel ou AMD, RAM, clavier, et pourquoi un Legion 5 Pro sans système d'exploitation."
 parent: "Windows"
 math: mathjax
 date: 2022-11-19 01:05:56

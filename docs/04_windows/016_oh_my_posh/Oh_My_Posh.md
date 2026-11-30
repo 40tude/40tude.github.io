@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Oh My Posh"
+description: "Un terminal qui ressemble à quelque chose quand on travaille avec Git : installer Git, posh-git et Oh My Posh, puis régler PowerShell et Windows Terminal."
 parent : "Windows"
 #math: mathjax
 date: 2017-03-05 14:25:28

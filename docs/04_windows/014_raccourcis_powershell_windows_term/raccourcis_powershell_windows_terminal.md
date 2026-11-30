@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Raccourcis PowerShell & Windows Terminal"
+description: "Les raccourcis que j'utilise dans PowerShell et Windows Terminal : mode Quake, historique, cd -, chemins avec espaces. Un tableau à garder sous le coude."
 parent: "Windows"
 #math: mathjax
 date: 2023-01-13 09:05:51

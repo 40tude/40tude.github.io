@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Shared folders in local network"
+description: "Share Public folders between Windows 11, Windows 10 and Linux PCs at home, without NAS, cloud or email: private network, sharing and discovery options."
 parent: "Windows"
 #math: mathjax
 date: 2023-01-09 11:59:50

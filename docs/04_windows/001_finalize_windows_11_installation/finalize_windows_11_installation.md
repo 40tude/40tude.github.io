@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Finalize Windows 11 installation"
+description: "After a fresh Windows 11 install: the software I add from the command line with Chocolatey, Nerd Fonts, Oh My Posh and Windows Terminal settings."
 parent: "Windows"
 nav_order: 3
 #math: mathjax

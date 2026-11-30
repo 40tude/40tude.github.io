@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Mes notes Windows"
+description: "Mes notes Windows 10 et 11 classées par ordre alphabétique : mode admin, mise en veille prolongée, mise à jour par ISO, menu contextuel, OneDrive, etc."
 parent: "Windows"
 #math: mathjax
 date: 2017-01-14 21:08:00

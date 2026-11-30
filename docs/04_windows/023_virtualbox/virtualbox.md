@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "VirtualBox"
+description: "Configurer une Debian console dans VirtualBox (2013) : sudo, mc, Additions invité, PuTTY depuis l'hôte, résolution, copier-coller et répertoire partagé."
 parent: "Windows"
 #math: mathjax
 date: 2013-05-10 21:34:15

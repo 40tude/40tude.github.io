@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Anki - Créer et utiliser son premier deck"
+description: "Créer son premier deck Anki à partir de questions et réponses tenues dans Excel : modèle de carte, import .csv, ordre aléatoire et synchronisation."
 parent: "Windows"
 #math: mathjax
 date: 2023-02-27 19:52:35
