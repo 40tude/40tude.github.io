@@ -17,7 +17,7 @@ last_modified_date: 2022-11-17 18:06:46
 Bon, le dessin ci-dessous est très moche mais on arrive à se faire une idée de ce qui se passe. Pensez à une corde de guitare pas trop tendue. On s’intéresse à un petit bout de corde de longueur dl. Sur l'axe des x on navigue entre x et x+dx. Sur l'axe des y on circule entre y et y+dy. On suppose que les angles theta1 et theta2 sont faibles. T est la tension et elle est identique (en module) aux deux extrémités. Cela dit les vecteurs T n'ont pas la même orientation (ici, bien sûr, c'est très accentué).
 
 <div align="center">
-<img src="./assets/image11.webp" alt="" loading="lazy"/>
+<img src="./assets/image11.webp" alt="Petit bout de corde en bleu entre deux points, avec la tension T tirant à chaque extrémité selon les angles theta1 et theta2" loading="lazy"/>
 </div>
 
 
@@ -138,7 +138,7 @@ Mouai... Et en pratique ça donne quoi ? En fait F(x,t) et G(x,t) sont détermin
 $$f(x,0) = Forme(x)$$
 
 <div align="center">
-<img src="./assets/FormeX.webp" alt="" loading="lazy"/>
+<img src="./assets/FormeX.webp" alt="Croquis à la main de la forme initiale de la corde, une bosse irrégulière notée Forme(x) au dessus de l'axe des x" loading="lazy"/>
 </div>
 
 
@@ -151,7 +151,7 @@ De même, imaginons que à t=0, les vitesses initiales des points de la corde (l
 $$(\frac{\mathrm{d} f(x,t)}{\mathrm{d} t})_{t=0} = {Vitesse'}(x)$$
 
 <div align="center">
-<img src="./assets/VitesseX.webp" alt="" loading="lazy"/>
+<img src="./assets/VitesseX.webp" alt="La même bosse de corde avec une flèche bleue vers le bas notée Vitesse'(x), la vitesse initiale en un point" loading="lazy"/>
 </div>
 
 
@@ -196,7 +196,7 @@ $$f(x,t) = \frac{1}{c} \frac{1}{2} Forme(x+ct) + \frac{1}{c} \frac{1}{2} Forme(x
 On a donc une cloche de demi-hauteur initiale qui part à droite ($$\frac{1}{2} Forme(x-ct)$$) et une autre qui part à gauche ($$\frac{1}{2} Forme(x+ct)$$).
 
 <div align="center">
-<img src="./assets/exemple.webp" alt="" loading="lazy"/>
+<img src="./assets/exemple.webp" alt="En haut, une cloche initiale sur la corde ; en bas, deux cloches de demi hauteur qui partent à gauche et à droite à la vitesse c" loading="lazy"/>
 </div>
 
 
