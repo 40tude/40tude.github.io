@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 author: 40tude
 # lang: fr
 lang: en-US
@@ -14,7 +14,7 @@ parent: "Windows"
 # math: mathjax
 date:               2026-11-28 23:23:55
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 00:18:55
+last_modified_date: 2026-11-30 11:46:21
 ---
 
 <!--
@@ -126,7 +126,7 @@ My code lives in `Documents`, so in OneDrive. That is a choice, not an accident:
 <!-- ###################################################################### -->
 ## The Symptom: a 10-Second Right-Click
 
-The first right-click on a folder in File Explorer showed a busy cursor for almost **10 seconds**. The second one was instant. Everything else on the machine was fine.
+The first right-click on a folder in File Explorer showed a busy cursor for almost **10 seconds**. The second one was almost instant. Everything else on the machine was fine.
 
 <!-- TODO img01: frames from the screen recording (busy cursor, then the menu). -->
 
@@ -230,7 +230,7 @@ And OneDrive had plenty to be busy with. The folder I right-clicked was my web s
 <!-- ###################################################################### -->
 ## The Constraint: Keep the Backup
 
-The easy answer would be "move your code out of OneDrive". No. GitHub only has what was **pushed**. OneDrive has the working tree as it is, right now, including what I have not committed yet. I want both.
+The easy answer would be "move your code out of OneDrive". No. GitHub only has what was **pushed**. OneDrive has the working tree as it is, right now, including what I have not committed yet. I want and I need both.
 
 What I want out of OneDrive is everything that is **generated** or **churning**: `.git`, `.venv`, caches, build output. The source files stay.
 

@@ -2,6 +2,14 @@
 
 Personal blog, Jekyll + Just the Docs theme, hosted on GitHub Pages (www.40tude.fr).
 Push to `master` = publish. Never commit or push unless asked.
+
+## Commits
+- Format: `<type>(<scope>): <summary>`, English, imperative, lowercase, no period, max 50 chars incl. scope.
+- Types: `docs` (article content), `fix` (typos, broken links/images), `style` (site CSS/look), `perf`, `chore` (tooling, deps, config), `notes` (`_notes/`, `scrap_book/`).
+- Scope: short article or series name (`attention-02`, `errors-02`, `nmap`), no category number, no path. Omit for site-wide changes.
+- Name the article and the area: `docs(errors-02): proofread conclusion`, `fix(nmap): typos`, `docs(attention): publish 03_00 and 03_01`. Never `Review`, `Idem`, `Edit`.
+- One commit per article; split unrelated articles into separate commits.
+- Details and examples: `_notes/exploitation.md`, section Git-Commit.
 Author's notes (French), in `_notes/` (not published, Jekyll skips `_` folders):
 - `_notes/edition.md`: editing cheat sheet. Read the relevant section before unusual edits.
 - `_notes/exploitation.md`: site operations (Dependabot, GitHub Actions warnings, SEO).
