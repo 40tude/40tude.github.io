@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Moins par moins égale plus"
-description: "Pourquoi moins par moins égale plus ? Une explication en 2 minutes, simple à retenir et à ressortir le jour où un enfant pose la question."
+title: "Pourquoi moins par moins égale plus ?"
+description: "Pourquoi moins par moins égale plus, et pourquoi ce n'est pas vrai pour moins plus moins ? Une explication en 2 minutes à ressortir devant un enfant."
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2017-09-24 14:56:28
-last_modified_date: 2020-05-01 23:05:42
+last_modified_date: 2026-11-30 22:44:38
 ---
 
 # Moins par moins égale plus
@@ -91,6 +91,22 @@ $$
 (-4) \cdot (-5) & = 20
 \end{align*}
 $$
+
+## Et moins plus moins ?
+
+Attention au piège. La règle "moins par moins égale plus" ne vaut que pour la multiplication (et pour la division, qui n'est qu'une multiplication par l'inverse). Avec l'addition, c'est une autre histoire.
+
+Si je dois 3 euros à un copain et 2 euros à un autre, je ne suis pas riche de 5 euros. Je dois 5 euros en tout. Autrement dit :
+
+(-3) + (-2) = -3 - 2 = -5
+
+Moins plus moins, ça fait donc toujours moins. On ajoute deux dettes, on obtient une dette plus grosse.
+
+Pour ne plus se mélanger les pinceaux :
+* (-3) x (-2) = 6 : on **multiplie**, deux signes moins donnent un plus
+* (-3) + (-2) = -5 : on **additionne**, deux nombres négatifs donnent un nombre négatif
+
+Le cas qui embrouille, c'est "moins moins", comme dans 5 - (-3). Ici le premier moins est une soustraction et le second est le signe du nombre. Retirer une dette, c'est comme gagner de l'argent : 5 - (-3) = 5 + 3 = 8. Et si on préfère le voir comme une multiplication, 5 - (-3) c'est 5 + (-1) x (-3), et on retombe sur nos pieds : moins par moins égale plus.
 
 ## Démonstrations sur YouTube
 
