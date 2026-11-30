@@ -12,7 +12,7 @@ last_modified_date: 2023-03-01 23:44:43
 # Anki - Créer et utiliser son premier deck
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise" loading="lazy"/>
 </div>
 
 ## Les épisodes de la série
@@ -47,7 +47,7 @@ J'ai une feuille Excel avec 5 colonnes dont deux sont des questions et des répo
 Voici un exemple de ce que cela donne dans Excel
 
 <div align="center">
-<img src="./assets/image-49.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-49.webp" alt="Feuille Excel de questions et réponses PowerShell, colonnes N°, Module, Titre, Question et Response avec du code" width="900" loading="lazy"/>
 </div>
 
 
@@ -79,70 +79,70 @@ Je passe les détails. Je suppose que l'application Anki le maudit est installé
 On clique sur ``Browse``
 
 <div align="center">
-<img src="./assets/image-50.webp" alt="" loading="lazy"/>
+<img src="./assets/image-50.webp" alt="Bandeau supérieur d'Anki avec les boutons Decks, Add, Browse, Stats et Sync" loading="lazy"/>
 </div>
 
 
 Dans la fenêtre qui s'ouvre, clic droit sur ``Note Types`` pour choisir ``Manage...``
 
 <div align="center">
-<img src="./assets/image-51.webp" alt="" loading="lazy"/>
+<img src="./assets/image-51.webp" alt="Navigateur Anki, clic droit sur Note Types avec l'option Manage Note Types" loading="lazy"/>
 </div>
 
 
 Basic est sélectionné par défaut. Clic sur ``Add`` pour ajouter notre type de carte.
 
 <div align="center">
-<img src="./assets/image-52.webp" alt="" loading="lazy"/>
+<img src="./assets/image-52.webp" alt="Fenêtre Note Types, Basic sélectionné par défaut, bouton Add en haut à droite" loading="lazy"/>
 </div>
 
 
 Pas clair du tout la fenêtre d'après. Au pif je laisse ``Add:Basic`` et je clique sur ``OK``.
 
 <div align="center">
-<img src="./assets/image-53.webp" alt="" loading="lazy"/>
+<img src="./assets/image-53.webp" alt="Fenêtre Add Note Type avec l'option Add: Basic sélectionnée" loading="lazy"/>
 </div>
 
 
 Je donne un nom à mon modèle
 
 <div align="center">
-<img src="./assets/image-54.webp" alt="" loading="lazy"/>
+<img src="./assets/image-54.webp" alt="Boîte de dialogue Anki où le nouveau modèle est nommé PowerShell" loading="lazy"/>
 </div>
 
 
 De retour dans la liste, je vois mon modèle. Je le sélectionne et je clique sur ``Fields``
 
 <div align="center">
-<img src="./assets/image-56.webp" alt="" loading="lazy"/>
+<img src="./assets/image-56.webp" alt="Fenêtre Note Types où le nouveau modèle PowerShell [0 notes] est sélectionné" loading="lazy"/>
 </div>
 
 
 Je renomme les deux côtés des cartes. Ensuite on sauve et on revient à la liste
 
 <div align="center">
-<img src="./assets/image-57.webp" alt="" loading="lazy"/>
+<img src="./assets/image-57.webp" alt="Fenêtre Fields du modèle, les deux champs renommés Question et Answer" loading="lazy"/>
 </div>
 
 
 Là, il faut cliquer sur ``Cards``
 
 <div align="center">
-<img src="./assets/image-58.webp" alt="" loading="lazy"/>
+<img src="./assets/image-58.webp" alt="Fenêtre Note Types avec le modèle PowerShell sélectionné et le bouton Cards" loading="lazy"/>
 </div>
 
 
 Sur la fenêtre qui arrive on a une espèce de ``Preview``. En revanche, ce qu'il y a de bien c'est quand on clique sur le bouton radio ``Styling``.
 
 <div align="center">
-<img src="./assets/image-59.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-59.webp" alt="Éditeur de type de carte Anki : modèle Front Template à gauche, aperçu (Front) à droite, bouton radio Styling" width="900" loading="lazy"/>
 </div>
 
 
 Là on voit ça et ça c'est bon signe car on va pouvoir jouer sur les paramètres CSS pour afficher le texte des questions et des réponses. Ci-dessous le CSS que j'ai tapé. Rien de très compliqué, on retrouve la police à chasse fixe dont j'ai besoin (Consolas), la taille (je la fait passer de 20 à 11 au pif, on verra) et l'alignement. Même sans être programmeur full-stack ça reste relativement gérable. 😊
 
 <div align="center">
-<img src="./assets/image-60.webp" alt="" loading="lazy"/>
+<img src="./assets/image-60.webp" alt="CSS de la carte dans l'onglet Styling : police consolas 11px, texte aligné à gauche, noir sur blanc" loading="lazy"/>
 </div>
 
 
@@ -163,21 +163,21 @@ On appuie sur ``Save`` puis on appuie sur ``Close`` et enfin on ferme le ``Brows
 De retour sur la fenêtre de départ il n'y a toujours pas de deck. On en crée un en appuyant sur le joli 🥴 bouton ``Create Deck``
 
 <div align="center">
-<img src="./assets/image-62.webp" alt="" loading="lazy"/>
+<img src="./assets/image-62.webp" alt="Boutons Get Shared, Create Deck et Import File en bas de la fenêtre d'accueil d'Anki" loading="lazy"/>
 </div>
 
 
 On lui donne un petit nom
 
 <div align="center">
-<img src="./assets/image-63.webp" alt="" loading="lazy"/>
+<img src="./assets/image-63.webp" alt="Boîte de dialogue New deck name où le deck est nommé PowerShell Q&A" loading="lazy"/>
 </div>
 
 
 Il apparaît alors dans la liste des decks sur la fenêtre d'accueil
 
 <div align="center">
-<img src="./assets/image-64.webp" alt="" loading="lazy"/>
+<img src="./assets/image-64.webp" alt="Liste des decks d'Anki : My English Vocabulary et le nouveau deck PowerShell Q&A, encore vide" loading="lazy"/>
 </div>
 
 
@@ -186,14 +186,14 @@ On clique alors sur le beau bouton ``Add`` du bandeau en haut de la fenêtre.
 Pour les 2 cartes on fait au plus simple. Voilà par exemple ce que j'ai mis pour la première :
 
 <div align="center">
-<img src="./assets/image-65.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-65.webp" alt="Fenêtre Add d'Anki, type PowerShell, deck PowerShell Q&A, avec Q1 en question et A1 en réponse" width="900" loading="lazy"/>
 </div>
 
 
 De retour sur la fenêtre d'accueil on peut cliquer sur le nom du deck puis sur le très sexy ``Study Now``.
 
 <div align="center">
-<img src="./assets/image-66.webp" alt="" loading="lazy"/>
+<img src="./assets/image-66.webp" alt="Bouton bleu Study Now d'Anki" loading="lazy"/>
 </div>
 
 
@@ -212,14 +212,14 @@ Les questions arrivent avant les réponses, c'est aligné et à chasse fixe. Ça
 Il faut cliquer sur ``Browse`` dans le bandeau.
 
 <div align="center">
-<img src="./assets/image-64_2023_02.webp" alt="" loading="lazy"/>
+<img src="./assets/image-64_2023_02.webp" alt="Liste des decks d'Anki avec PowerShell Q&A, le pointeur sur le bouton Browse du bandeau" loading="lazy"/>
 </div>
 
 
 À gauche, dans la section Decks il faut cliquer sur ``PowerShell Q&A``
 
 <div align="center">
-<img src="./assets/image-67.webp" alt="" loading="lazy"/>
+<img src="./assets/image-67.webp" alt="Section Decks du navigateur Anki avec PowerShell Q&A sélectionné" loading="lazy"/>
 </div>
 
 
@@ -241,21 +241,21 @@ On ferme le Browser et on revient à l'accueil.
 Il faut aller dans le menu ``File`` puis choisir l'option ``Import``
 
 <div align="center">
-<img src="./assets/image-68.webp" alt="" loading="lazy"/>
+<img src="./assets/image-68.webp" alt="Menu File d'Anki ouvert avec l'option Import, raccourci Ctrl+Shift+I" loading="lazy"/>
 </div>
 
 
 Après, bien sûr il faut choisir le fichier
 
 <div align="center">
-<img src="./assets/image-69.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-69.webp" alt="Fenêtre Import de l'explorateur avec le fichier Anki PowerShell-20230227.csv sélectionné" width="900" loading="lazy"/>
 </div>
 
 
 Ensuite arrive la boîte de configuration de l'importation
 
 <div align="center">
-<img src="./assets/image-70.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-70.webp" alt="Fenêtre Import File : séparateur virgule, modèle PowerShell, deck PowerShell Q&A, colonnes 4 et 5 vers Question et Answer" width="900" loading="lazy"/>
 </div>
 
 
@@ -271,35 +271,35 @@ Il faut
 Quand tout semble correct il faut cliquer sur le bouton ``Import`` (tout en haut à droite). On a alors un récapitulatif de l'opération. Je clique sur ``Close``.
 
 <div align="center">
-<img src="./assets/image-71.webp" alt="" loading="lazy"/>
+<img src="./assets/image-71.webp" alt="Récapitulatif de l'importation : 635 notes trouvées et 635 notes ajoutées depuis le fichier" loading="lazy"/>
 </div>
 
 
 De retour sur la page d'accueil on peut cliquer sur le deck ``PowerShell`` puis sur le bouton ``Study Now``
 
 <div align="center">
-<img src="./assets/image-72.webp" alt="" loading="lazy"/>
+<img src="./assets/image-72.webp" alt="Compteurs du deck : 20 nouvelles cartes, 0 en apprentissage, 0 à réviser, et le bouton Study Now" loading="lazy"/>
 </div>
 
 
 Je vois tout de suite que la police est trop petite. Ci-dessous un exemple :
 
 <div align="center">
-<img src="./assets/image-74.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-74.webp" alt="Carte PowerShell en révision dans Anki, le code de la réponse affiché en police trop petite" width="900" loading="lazy"/>
 </div>
 
 
 Je retourne dans ``Styling`` et je fais passer la taille de 11 à 14 pixels
 
 <div align="center">
-<img src="./assets/image-75.webp" alt="" loading="lazy"/>
+<img src="./assets/image-75.webp" alt="CSS de la carte modifié : font-size passé à 14px pour les 635 notes du modèle" loading="lazy"/>
 </div>
 
 
 Dorénavant ça ressemble plus à ce que je souhaite.
 
 <div align="center">
-<img src="./assets/image-76.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-76.webp" alt="Carte Anki sur Invoke-Command et Get-Member, désormais lisible, avec les boutons Again, Hard, Good et Easy" width="900" loading="lazy"/>
 </div>
 
 
@@ -315,7 +315,7 @@ Avant de faire quoique ce soit, lisez bien jusqu'au bout de ce paragraphe.
 Là, franchement je ne suis pas sûr du tout de mon coup... Je sais, ça rassure et ça donne envie de lire la suite. Bon allez, à l'accueil, clic droit sur la roue crantée du deck qui m'intéresse et je choisis ``Options``.
 
 <div align="center">
-<img src="./assets/image-77.webp" alt="" loading="lazy"/>
+<img src="./assets/image-77.webp" alt="Clic sur la roue crantée du deck PowerShell Q&A, menu ouvert sur Options" loading="lazy"/>
 </div>
 
 
@@ -324,7 +324,7 @@ Là, je vais dans la section ``New Cards`` et je clique sur ``Random``. Ça a l'
 Bien sûr, quand je clique sur la liste déroulante rien ne déroule. Du brin ce soft je te dis, du brin.
 
 <div align="center">
-<img src="./assets/image-78.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-78.webp" alt="Options du deck, preset Default utilisé par 3 decks, section New Cards avec Insertion order sur Random" width="900" loading="lazy"/>
 </div>
 
 
@@ -335,7 +335,7 @@ Je vais faire avec mais je ne comprends pas ce qui se passe et ça me fait vraim
 Alors... En fait, il faut cliquer sur la liste déroulante tout à droite. Là on peut choisir ``Add Preset``, lui donner un nom (PowerShell dans mon cas) puis ajuster les "Preset" qui seront utilisé par ce deck. On pourrait par ce biais, créer un Preset nommé "Momo" que l'on déciderait d'appliquer à tous ses decks par exemple.
 
 <div align="center">
-<img src="./assets/image-85.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-85.webp" alt="Options du deck avec le preset PowerShell et la liste déroulante de Save ouverte sur Add Preset" width="900" loading="lazy"/>
 </div>
 
 
@@ -350,21 +350,21 @@ Alors... En fait, il faut cliquer sur la liste déroulante tout à droite. Là o
 Depuis l'accueil, il faut cliquer sur le deck puis sur le bouton description
 
 <div align="center">
-<img src="./assets/image-79.webp" alt="" loading="lazy"/>
+<img src="./assets/image-79.webp" alt="Boutons Options, Custom Study et Description sous le deck" loading="lazy"/>
 </div>
 
 
 Là, il ne reste plus qu'à décrire au mieux le deck. Cela peut être utile si un jour on souhaite le partager. J'ai fait des essais et j'ai eu de soucis. Enfin bref, c'est à la hauteur du reste...
 
 <div align="center">
-<img src="./assets/image-80.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-80.webp" alt="Fenêtre Description du deck PowerShell Q&A : débutant et intermédiaire, PowerShell 7+ et VSCode, code commenté" width="900" loading="lazy"/>
 </div>
 
 
 Du coup, la fenêtre du deck ressemble à ça dorénavant
 
 <div align="center">
-<img src="./assets/image-81.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-81.webp" alt="Page du deck PowerShell Q&A affichant sa description au-dessus des compteurs et du bouton Study Now" width="900" loading="lazy"/>
 </div>
 
 
@@ -377,7 +377,7 @@ Du coup, la fenêtre du deck ressemble à ça dorénavant
 Sur la page d'accueil il suffit d'appuyer sur le bouton ``Sync`` (sont malins ces développeurs...) mais il faut un compte sur [AnkiWeb](https://ankiweb.net/account/login). Quand c'est fait c'est pas mal et ça marche plutôt bien. Quand dans Anki le banni y a des choses bien, moi je dis qu'il faut le dire...
 
 <div align="center">
-<img src="./assets/image-83.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-83.webp" alt="Page Decks d'AnkiWeb listant My English Vocabulary et PowerShell Q&A après synchronisation" width="900" loading="lazy"/>
 </div>
 
 
@@ -386,7 +386,7 @@ Une fois que la synchro fonctionne, il ne reste plus qu'à installer AnkiDroid e
 Si un jour il y a un problème de synchronisation une fenêtre de ce type arrivera. En ce qui me concerne je me refuse à éditer les cartes avec l'application Anki l'avili car je n'ai pas trouvé le moyen de les ré-exporter en .csv. Bref, ma source est unique et c'est Excel. Je ne fais qu'alimenter/mettre à jour les decks via des importations. Donc, en ce qui me concerne, je choisi toujours "Upload to AnkiWeb".
 
 <div align="center">
-<img src="./assets/image-82.webp" alt="" loading="lazy"/>
+<img src="./assets/image-82.webp" alt="Avertissement Anki : les decks locaux et AnkiWeb ne peuvent pas être fusionnés, choisir Upload ou Download" loading="lazy"/>
 </div>
 
 
