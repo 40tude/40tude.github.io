@@ -1006,7 +1006,7 @@ Write-Host "`nCleanup completed successfully!" -ForegroundColor Green
 * Cliquer sur le bouton **Fork** (rectangle rouge ci-dessous)
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Page GitHub du dépôt first-contributions, le bouton Fork encadré en rouge avec l'info-bulle Fork your own copy" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
