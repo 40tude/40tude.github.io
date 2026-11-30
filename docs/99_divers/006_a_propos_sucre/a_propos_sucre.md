@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "À propos du sucre"
+description: "Liens, chiffres et vidéos sur le sucre gardés sous le coude : GLP-1 et Ozempic, étude de l'INSERM, consommation de sucres ajoutés en France, chimie."
 parent : "Divers"
 nav_order: 3
 #math: mathjax

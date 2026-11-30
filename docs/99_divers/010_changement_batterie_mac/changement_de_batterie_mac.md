@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Changement de batterie Mac"
+description: "kernel_task à 400 % après un changement de batterie sur un MacBook Pro 2011 sous El Capitan : la manip en mode recovery pour corriger le problème."
 parent: "Divers"
 #math: mathjax
 date: 2016-06-04 00:02:09

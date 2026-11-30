@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Mac (El Capitan) configurer le mode hibernate"
+description: "Activer le mode hibernate sur un Mac sous El Capitan : désactiver le SIP en mode recovery, puis pmset. La méthode en mode télégraphique."
 parent: "Divers"
 #math: mathjax
 date: 2016-06-15 19:30:51

@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Publish Slides On GitHub with revealjs"
+description: "Write slides in Markdown, turn them into a Reveal.js deck with reveal-md, and publish them on GitHub Pages. Step by step, from Node.js to the static export."
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00

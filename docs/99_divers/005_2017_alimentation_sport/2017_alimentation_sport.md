@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "2017 - alimentation et sport"
+description: "Ce que j'essayais de respecter en 2017 côté alimentation et activité physique : pas de sucre ajouté, cuisine maison, et du sport régulier. Résumé en 5 points."
 parent: "Divers"
 #math: mathjax
 date: 2017-08-22 01:25:57

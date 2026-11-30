@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Jeûne de 6 jours - Juin 2023"
+description: "Deuxième jeûne de 6 jours, en juin 2023 : objectifs (autophagie, poids), mesures quotidiennes du ratio glucose/cétones et du tour de taille, et bilan."
 parent: "Divers"
 #math: mathjax
 date: 2023-06-16 10:46:03

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Un point sur les cartes microSD"
+description: "microSD, SDHC, SDXC, classes de vitesse, UHS, V30, A1 et A2 : ce que veulent dire tous les logos d'une carte microSD, et lesquels comptent vraiment."
 parent: "Divers"
 #math: mathjax
 date: 2017-12-17 15:58:10
