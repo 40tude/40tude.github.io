@@ -34,7 +34,7 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## MAINTENANCE & BUGS
-* .
+* Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus commodi repudiandae natus consectetur tempora fugiat sequi animi maiores aut iusto, facilis non consequuntur veniam officia, corrupti perferendis molestiae. Nulla, molestias!
 
 
 
@@ -42,10 +42,7 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local ?
-  * Quel interret?
-  * Installer Ruby dans Docker? On fait rien?
-  * Faire dans tous les cas une checklist et la garder dans exploitation.md
+
 * Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
     * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
     * ZX6R sur circuit (« Kawette »)
@@ -81,7 +78,7 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 * Articles sans image (ni `image:`, ni `<img`, ni `![]()`) : l'accueil affiche le logo (80, liste du 2026-11-30)
-    * Série A tour of C++ : 42 pages (`06_programmation/cpp/a_tour_cpp/`)
+    * ~~Série A tour of C++ : 42 pages (`06_programmation/cpp/a_tour_cpp/`)~~
     * `03_maths`
         * Equation différentielle du 1er ordre : `03_maths/003_equations_differentielles_premier_ordre/003_equations_differentielles_premier_ordre.md`
         * Une définition du nombre e : `03_maths/011_le_nombre_e/le_nombre_e.md`
@@ -130,6 +127,10 @@ Idées de billets, choses à faire, choses faites.
 
 <!-- ###################################################################### -->
 ## DONE
+* ~~Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local ?~~
+  * ~~Quel interret?~~
+  * ~~Installer Ruby dans Docker? On fait rien?~~
+  * ~~Faire dans tous les cas une checklist et la garder dans exploitation.md~~
 * ~~Est ce que toutes les pages ont un frontmatter avec `lang: fr` ou `lang: en-US`?~~
 * ~~Ajouter une `description:` aux 312 articles qui n'en avaient pas~~ (2026-11-30, un commit par catégorie, dates de mise à jour conservées grâce au hook)
 * ~~Voir les histoires de balise `rel="canonical"`~~
