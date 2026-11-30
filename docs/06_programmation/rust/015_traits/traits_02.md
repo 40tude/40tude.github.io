@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 02"
 description: "Rust traits, part 2: trait bounds inheritance, extension traits, dynamic dispatch, associated types, functions and constants."
+image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 352

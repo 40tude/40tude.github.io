@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust, Winit & Pixels: Understanding GPU Selection and Performance"
 description: A beginner-friendly guide to exploring GPU backends in Rust using Pixels, Winit, and wgpu.
+image: docs/06_programmation/rust/017_game_of_life/assets/img00_gpu.webp
 parent: Rust
 #math: mathjax
 nav_order: 421

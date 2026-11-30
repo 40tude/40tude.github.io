@@ -2,11 +2,12 @@
 layout: default
 title: "La forme canonique"
 description: "La forme canonique d'un polynôme du second degré : calculer alpha et bêta, pourquoi c'est plus utile qu'il n'y paraît, et ce qu'il faut en retenir."
+image: docs/03_maths/019_equation_canonique/assets/img00.webp
 parent: Maths
 #nav_order: 100
 math: mathjax
 date:               2023-09-23 09:00:00
-last_modified_date: 2026-05-27 11:07:19
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

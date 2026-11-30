@@ -4,10 +4,11 @@ lang: en-US
 layout: default
 title: "Understanding the Confusion Matrix - 02"
 description: "The confusion matrix, part 2: the decision threshold, how to choose the right metric, and multi-class confusion matrices."
+image: docs/09_ml_ai/003_confusion_matrix/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000
-last_modified_date: 2026-04-13 08:13:33
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

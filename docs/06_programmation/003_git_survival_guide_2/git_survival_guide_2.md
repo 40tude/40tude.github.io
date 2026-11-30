@@ -3,11 +3,12 @@ published: true
 layout: default
 title: "Mon Git Survival Guide"
 description: "Mon aide-mémoire Git pour les moments de panique : revenir en arrière, récupérer un projet, renommer un dépôt, gros fichiers et secrets commités par erreur."
+image: docs/06_programmation/003_git_survival_guide_2/assets/img00_bis.webp
 parent: "Programmation"
 nav_order: 1
 #math: mathjax
 date:               2024-11-29 15:00:00
-last_modified_date: 2026-01-26 11:00:00
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

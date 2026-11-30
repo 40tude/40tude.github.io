@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 04
 description: "Rust error handling, part 4: when and why to use the anyhow and thiserror crates, and how they fit together."
+image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 324

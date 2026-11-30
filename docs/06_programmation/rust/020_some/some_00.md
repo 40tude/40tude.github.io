@@ -4,10 +4,11 @@ lang: en-US
 layout: default
 title: "Option in Rust: 15 Examples from Beginner to Advanced - 00"
 description: "Rust Option<T> with runnable Playground examples, part 0: Option as a return value, if let, match with early return and let...else."
+image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 300
 date:               2025-11-29 01:00:00
-last_modified_date: 2025-12-08 17:00:00
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 # `Option<T>` in Rust: 15 Examples from Beginner to Advanced

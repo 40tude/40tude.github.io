@@ -4,10 +4,11 @@ lang: en-US
 layout: default
 title: "Understanding the Confusion Matrix - 01"
 description: "The confusion matrix, part 1: the class imbalance problem, and how to compute a confusion matrix in code."
+image: docs/09_ml_ai/003_confusion_matrix/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000
-last_modified_date: 2026-06-19 15:09:02
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

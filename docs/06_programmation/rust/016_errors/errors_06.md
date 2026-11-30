@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 06
 description: "Rust error handling, part 6: the path to production, step by step, from experimental code to robust error handling."
+image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 326

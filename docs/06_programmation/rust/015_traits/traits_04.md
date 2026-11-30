@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 04"
 description: "Rust traits, part 4: building a plugin system with once_cell, from first use to different types of sensors and actuators."
+image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 354

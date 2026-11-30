@@ -4,6 +4,7 @@ published: true
 layout: default
 title: "VO2Max, l'essentiel"
 description: "La VO2Max sans jargon : ce qu'elle mesure, ce que vaut l'estimation des montres Garmin, les valeurs typiques par âge et les séances qui la font progresser."
+image: docs/99_divers/013_vo2max/assets/img00.webp
 parent: "Divers"
 math: mathjax
 date               : 2025-09-02 18:30:00

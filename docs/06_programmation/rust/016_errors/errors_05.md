@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 05
 description: "Rust error handling, part 5: error management while experimenting, from generic errors in Hello World to tests and custom error messages."
+image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 325

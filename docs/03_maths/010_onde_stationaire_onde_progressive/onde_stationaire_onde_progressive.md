@@ -2,11 +2,12 @@
 layout: default
 title: "Onde stationnaire et onde progressive"
 description: "Onde stationnaire qui ne se déplace pas, onde progressive qui avance : leurs équations, ce qui les distingue, et une note sur la mécanique quantique."
+image: docs/03_maths/010_onde_stationaire_onde_progressive/assets/img00.webp
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2015-10-10 01:46:34
-last_modified_date: 2026-11-26 00:19:40
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 # Onde stationnaire et onde progressive a une dimension

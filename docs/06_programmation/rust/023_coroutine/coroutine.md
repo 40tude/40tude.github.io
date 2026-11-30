@@ -4,10 +4,11 @@ lang: en-US
 layout: default
 title: "Functions, Methods, Closures, Iterators, and Coroutines in Rust"
 description: "Functions, function pointers, methods, closures, iterators and coroutines in Rust: a short, practical reminder with working examples."
+image: docs/06_programmation/rust/023_coroutine/assets/img00.webp
 parent: "Rust"
 nav_order: 180
 date:               2026-01-22 11:00:00
-last_modified_date: 2026-01-23 10:00:00
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "From Zero to Ready to Contribute: Illustrated with Microsoft Edit"
 description: A beginner-friendly guide from our first fork to our first pull request.
+image: docs/06_programmation/rust/018_msedit/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 460

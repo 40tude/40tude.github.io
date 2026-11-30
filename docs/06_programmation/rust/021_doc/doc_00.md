@@ -4,10 +4,11 @@ lang: en-US
 layout: default
 title: "How to Actually Read Rust's Standard Library Documentation"
 description: "A survival guide for developers who stare at type signatures and feel lost"
+image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2025-12-09 08:00:00
+last_modified_date: 2026-11-30 22:13:35
 ---
 
 

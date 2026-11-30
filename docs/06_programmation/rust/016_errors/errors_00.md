@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 00
 description: "Rust error handling, part 0: why Rust cares so much about errors, and setting up the development environment. A beginner-friendly conversation."
+image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 320

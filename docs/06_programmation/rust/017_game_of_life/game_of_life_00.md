@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: Building Conway’s Game of Life in Rust with Pixels and Winit
 description: A beginner-friendly guide to using the Pixels and Winit crates to create a graphical version of Conway’s Game of Life in Rust.
+image: docs/06_programmation/rust/017_game_of_life/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 420

@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 01"
 description: "Rust traits, part 1: implementing multiple traits on a type, and blanket implementations that apply a trait to many types at once."
+image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 351

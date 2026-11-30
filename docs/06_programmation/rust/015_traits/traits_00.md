@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 00"
 description: "Rust traits, part 0: a gentle start with static dispatch, then dynamic dispatch and default implementations."
+image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 350

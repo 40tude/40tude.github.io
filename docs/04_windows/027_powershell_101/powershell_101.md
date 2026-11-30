@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: PowerShell and Windows PowerShell
 description: Understanding the differences between PowerShell and Windows PowerShell
+image: docs/04_windows/027_powershell_101/assets/img00.webp
 parent: Windows
 #math: mathjax
 date               : 2025-10-29 07:00:00
