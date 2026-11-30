@@ -29,7 +29,7 @@ Quand l'application est à l'écran
 * Double cliquer dessus
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Console Services avec la ligne Windows Search sélectionnée, démarrage automatique, et le lien Arrêter le service" width="900" loading="lazy"/>
 </div>
 
 
@@ -37,7 +37,7 @@ Quand l'application est à l'écran
 * Ensuite dans ``Type de démarrage`` il faut choisir ``Désactivé``
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Propriétés de Windows Search : type de démarrage Désactivé, service encore en cours d'exécution, bouton Arrêter" loading="lazy"/>
 </div>
 
 
@@ -48,14 +48,14 @@ Quand l'application est à l'écran
 C'est exactement la même chose sauf que l'on va rechercher un service nommé SysMain.
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Propriétés du service SysMain : type de démarrage Désactivé, service arrêté" loading="lazy"/>
 </div>
 
 
 Ensuite l'application Services doit ressembler à ça
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Console Services avec la ligne SysMain désormais désactivée" width="900" loading="lazy"/>
 </div>
 
 
@@ -73,7 +73,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Contrôleur AHCI...
 
 <div align="center">
-<img src="./assets/image.webp" alt="" loading="lazy"/>
+<img src="./assets/image.webp" alt="Gestionnaire de périphériques, Contrôleurs IDE ATA/ATAPI déroulé sur Contrôleur AHCI SATA standard" loading="lazy"/>
 </div>
 
 
@@ -82,14 +82,14 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Bouton ``Détails du pilote``
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Propriétés du Contrôleur AHCI SATA standard, onglet Pilote, bouton Détails du pilote" loading="lazy"/>
 </div>
 
 
 * Si tu lis ``storahci.sys`` alors continues sinon c'est terminé
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Détails des fichiers du pilote : C:/WINDOWS/system32/DRIVERS/storahci.sys" loading="lazy"/>
 </div>
 
 
@@ -98,7 +98,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Onglet ``Détails``
 
 <div align="center">
-<img src="./assets/image-3_2020_11.webp" alt="" loading="lazy"/>
+<img src="./assets/image-3_2020_11.webp" alt="Propriétés du contrôleur AHCI, onglet Détails, liste déroulante Propriété sur Description du périphérique" loading="lazy"/>
 </div>
 
 
@@ -106,7 +106,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Noter la référence du style ``3B22&SUBSYS_...``
 
 <div align="center">
-<img src="./assets/image-4_2020_11.webp" alt="" loading="lazy"/>
+<img src="./assets/image-4_2020_11.webp" alt="Onglet Détails, propriété Chemin d'accès à l'instance du périphérique, valeur PCI VEN_8086 DEV_3B22 SUBSYS_474A8086" loading="lazy"/>
 </div>
 
 
@@ -115,7 +115,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Coller ``Ordinateur\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\PCI`` dans le champ en haut
 
 <div align="center">
-<img src="./assets/image-5_2020_11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-5_2020_11.webp" alt="Éditeur du Registre sur HKEY_LOCAL_MACHINE SYSTEM CurrentControlSet Enum PCI, liste des entrées VEN_8086" width="900" loading="lazy"/>
 </div>
 
 
@@ -123,7 +123,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Descendre jusqu'à ``MessageSignaledInterruptProperties``
 
 <div align="center">
-<img src="./assets/image-6_2020_11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6_2020_11.webp" alt="Registre déroulé jusqu'à MessageSignaledInterruptProperties, valeur MSISupported dans le volet de droite" width="900" loading="lazy"/>
 </div>
 
 
@@ -133,7 +133,7 @@ Normalement c'est bon le disque ne devrait plus être à 100% de charge pendant 
 * Cliquer sur ``OK``
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="Fenêtre Modifier la valeur DWORD 32 bits de MSISupported, donnée de la valeur mise à 0" loading="lazy"/>
 </div>
 
 
