@@ -14,7 +14,7 @@ parent: "Windows"
 # math: mathjax
 date:               2026-11-28 23:23:55
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-30 15:32:22
+last_modified_date: 2026-11-30 16:04:21
 ---
 
 <!--
@@ -128,7 +128,7 @@ My code lives in `Documents`, so in OneDrive. That is a choice, not an accident:
 
 The first right-click on a folder in File Explorer showed a busy cursor for almost **10 seconds**. The second one was almost instant. Everything else on the machine was fine.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
     alt="Describe the image here"
     style="max-width: 100%; height: auto;"
@@ -272,7 +272,7 @@ Microsoft.MicrosoftOfficeHub
 * **PowerToys**: I turned off the modules I did not use (File Locksmith, PowerRename, Image Resizer, New+...). First right-click: **~3 s**. PowerToys accounted for about 6 of the 10 seconds.
 * **OneDrive**: with OneDrive stopped, the first right-click was **almost instant**.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
     alt="Describe the image here"
     style="max-width: 100%; height: auto;"
@@ -284,7 +284,7 @@ Microsoft.MicrosoftOfficeHub
 {: .note }
 > Stopping OneDrive does not unload its extension: the DLL stays in Explorer. When the OneDrive process is not there to answer, the extension may even wait for a timeout. Test with OneDrive running, then stopped, and compare.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img03.webp"
     alt="Describe the image here"
     style="max-width: 100%; height: auto;"
@@ -367,6 +367,15 @@ I put everything in one root folder outside OneDrive, with an explicit name:
 
 The name is a warning to my future self. This folder is backed up by **nobody**: OneDrive does not see it, and GitHub only has what was pushed. Everything in it can be rebuilt (`uv sync`, `cargo build`) **except** the `.git` folders.
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img03a.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
 
 
 
@@ -435,7 +444,35 @@ git stash list                                 # stashes: must be empty
 <figcaption>Where we are going: OneDrive keeps the sources, git_dirs_NEVER_TOUCH gets the heavy folders. The yellow items tell each tool where to write.</figcaption>
 </figure>
 
-Everything goes to `git_dirs_NEVER_TOUCH\python\<project folder name>\`.
+<!-- ###################################################################### -->
+### Day to Day: Same Commands as Before
+{: .no_toc }
+
+Before the details, here is what it looks like once everything is in place. I have an idea for a small project, `my_hello`:
+
+1. Go to my Python folder, in OneDrive.
+2. Create the project with [New-PyProject.ps1](./assets/New-PyProject.ps1) (more on it below) instead of `uv init`.
+3. Open it in VS Code.
+4. Work: add packages, run, test, commit, push.
+
+```powershell
+cd "$env:OneDrive\Documents\Programmation\python"
+./New-PyProject.ps1 my_hello -GitInit     # instead of "uv init my_hello"
+cd my_hello
+code .
+
+uv add requests                           # the usual uv commands, unchanged
+uv run my-hello
+uv run pytest
+uv run mypy src tests
+git add .
+git commit -m "feat: say hello"
+git push                                  # often: .git is the only copy
+```
+
+Look at the commands after `code .`: this is the plain uv and git workflow, the one from the docs. Same commands, same habits. VS Code already uses the right interpreter, the terminal activates the right venv, `uv run` finds its environment. The only visible difference is the first command: a script instead of `uv init`. The rest happens behind my back. If I do not go and look in `git_dirs_NEVER_TOUCH`, I do not see it. And that is the whole point: OneDrive only sees the sources, and I do not have to think about it.
+
+Under the hood, each tool is told to write in `git_dirs_NEVER_TOUCH\python\<project folder name>\`. One at a time.
 
 <!-- ###################################################################### -->
 ### `__pycache__`: one environment variable
@@ -544,6 +581,36 @@ On one project, the migration took a **321 MB** `.venv` out of OneDrive.
 </figure>
 
 Rust was already half right: my projects redirected `target` with `target-dir` in `.cargo/config.toml`. A config setting, not a link, so OneDrive never saw the build output. What was left: the `.git` folders, a few stray `target` folders, and one root for everything.
+
+<!-- ###################################################################### -->
+### Day to Day: Same Commands as Before
+{: .no_toc }
+
+Same exercise as for Python. I want to try something in a new project, `my_hello`, among my experiments:
+
+1. Go to the right subfolder of my Rust folder, in OneDrive.
+2. Create the project with [New-RustProject.ps1](./assets/New-RustProject.ps1) (more on it below) instead of `cargo new`.
+3. Open it in VS Code.
+4. Work: add crates, build, run, test, commit, push.
+
+```powershell
+cd "$env:OneDrive\Documents\Programmation\rust\01_xp"
+New-RustProject.ps1 my_hello 025_my_hello -GitInit   # instead of "cargo new 025_my_hello --name my_hello" (script on the PATH)
+cd 025_my_hello
+code .
+
+cargo add anyhow                                     # the usual cargo commands, unchanged
+cargo run
+cargo test
+cargo clippy
+git add .
+git commit -m "feat: say hello"
+git push                                             # often: .git is the only copy
+```
+
+Why `025_my_hello` and not just `my_hello`? I have been numbering my folders for a very, very long time, so the folder name and the crate name differ. A crate name cannot start with a digit, hence the two names, and the `--name` in the equivalent `cargo new` command. With a more classic layout, the first command is simply `New-RustProject.ps1 my_hello`.
+
+Again, after `code .` this is the plain cargo and git workflow. `cargo build` writes to `git_dirs_NEVER_TOUCH\rust\01_xp\025_my_hello\target`, and nothing has to be set on the PC: the project carries its own `.cargo\config.toml`. The only new command is the first one.
 
 <!-- ###################################################################### -->
 ### Layout: Mirror the Relative Path
