@@ -12,7 +12,7 @@ last_modified_date : 2025-10-29 13:00:00
 ---
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Blue illustration of a terminal window with the Windows PowerShell and PowerShell logos and a gear" width="450" loading="lazy"/><br/>
 <span>PowerShell and Windows PowerShell</span>
 </div>
 
@@ -110,7 +110,7 @@ $PSVersionTable
 
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="PowerShell 7.5.4 in Windows Terminal: $PSVersionTable shows PSVersion 7.5.4, Core edition, Windows 10.0.26200" width="450" loading="lazy"/><br/>
 <span>One way to get PowerShell current version with $PSVersionTable</span>
 </div>
 
@@ -166,7 +166,7 @@ choco upgrade powershell-core
 1. Select PowerShell
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="Windows Terminal settings, Startup page, default profile set to PowerShell and framed in yellow" width="450" loading="lazy"/><br/>
 <span>Define PowerShell as your default in Terminal Windows</span>
 </div>
 
@@ -182,7 +182,7 @@ choco upgrade powershell-core
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="VSCode settings: terminal.integrated.defaultProfile.windows set to PowerShell 7" width="450" loading="lazy"/><br/>
 <span>Configuring PowerShell in VSCode</span>
 </div>
 
@@ -205,7 +205,7 @@ C:\Users\phili\OneDrive\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
 ```
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Windows PowerShell printing $PROFILE, the path of Microsoft.PowerShell_profile.ps1 in OneDrive Documents" width="450" loading="lazy"/><br/>
 <span>Checking your profile with $PROFILE</span>
 </div>
 
@@ -416,7 +416,7 @@ You can also:
 ## Bibliography
 - [Learn Powershell in a Month of Lunches](https://amzn.eu/d/gIeAd7w)
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Cover of the book Learn PowerShell in a Month of Lunches, Manning, by Leonhardt, Petty, Plunk, Jones and Hicks" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
