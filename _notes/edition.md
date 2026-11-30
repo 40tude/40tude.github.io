@@ -647,6 +647,7 @@ git config core.hooksPath tools/hooks
 git config core.hooksPath   # vérif : doit afficher tools/hooks
 ```
 
+* Exception (depuis le 2026-11-30) : si, par rapport à `HEAD`, les seules lignes modifiées d'un article sont des lignes `description:` ou `lang:`, le hook garde la date (message `only description/lang changed, last_modified_date kept`). Permet de corriger ces métadonnées en masse sans que tous les articles passent en "mis à jour aujourd'hui" (accueil, flux RSS). La moindre autre modification, même une virgule dans le texte, remet la date à jour. Une `description` sur plusieurs lignes YAML n'est pas reconnue : toujours l'écrire sur une seule ligne.
 * `.gitattributes` force LF sur `tools/hooks/*` (sinon `autocrlf` passe en CRLF et bash plante)
 * Le même hook génère la vignette de la page d'accueil des articles modifiés (voir [Vignettes de la page d'accueil](#vignettes-de-la-page-daccueil))
 * `tools/generate_last_update.ps1` lit ces dates et génère `tools/last_update_YYYYMMDD.md` (articles triés du plus récent au plus ancien)
@@ -656,7 +657,7 @@ git config core.hooksPath   # vérif : doit afficher tools/hooks
 
 ### Vignettes de la page d'accueil
 
-La page d'accueil (`index.md`) liste les 10 articles **modifiés** en dernier (pas les plus récents), chacun avec une image de 150 px. Au lieu de la couverture (100 à 180 Ko), elle affiche une vignette WebP de 300 px (~10 Ko) rangée à côté :
+La page d'accueil (`index.md`, depuis le 2026-11-30) affiche 5 articles tirés au hasard (un par catégorie, `assets/js/home.js` + `articles.json`) et les 5 articles **modifiés** en dernier (pas les plus récents, un seul par dossier ou série), chacun avec une image de 112 px. Au lieu de la couverture (100 à 180 Ko), elle affiche une vignette WebP de 300 px (~10 Ko) rangée à côté :
 
 ```text
 docs/<categorie>/<article>/assets/img00.webp          couverture

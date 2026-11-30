@@ -42,12 +42,10 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local?
-* Sur la page de garde
-  * Créer une section/table "10 derniers articles mis à jour" (on garde 10 ou on passe à 5, voir dessous)
-  * Ajouter une section/table "5 articles au hasard" (dans 5 catégories différentes)
-* Dans la home page faire apparaître la catégorie (avec un lien) et la date de dernière mise à jour ?
-* Voir les histoires de balise `rel="canonical"`
+* Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local ?
+  * Quel interret?
+  * Installer Ruby dans Docker? On fait rien?
+  * Faire dans tous les cas une checklist et la garder dans exploitation.md
 * Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
     * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
     * ZX6R sur circuit (« Kawette »)
@@ -82,9 +80,63 @@ Idées de billets, choses à faire, choses faites.
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+* Articles sans image (ni `image:`, ni `<img`, ni `![]()`) : l'accueil affiche le logo (80, liste du 2026-11-30)
+    * Série A tour of C++ : 42 pages (`06_programmation/cpp/a_tour_cpp/`)
+    * `03_maths`
+        * Equation différentielle du 1er ordre : `03_maths/003_equations_differentielles_premier_ordre/003_equations_differentielles_premier_ordre.md`
+        * Une définition du nombre e : `03_maths/011_le_nombre_e/le_nombre_e.md`
+        * La formule d'Euler : `03_maths/012_formule_deuler/formule_deuler.md`
+    * `04_windows`
+        * Raccourcis PowerShell & Windows Terminal : `04_windows/014_raccourcis_powershell_windows_term/raccourcis_powershell_windows_terminal.md`
+        * VirtualBox : `04_windows/023_virtualbox/virtualbox.md`
+    * `05_linux`
+        * Format and use USB key : `05_linux/001_format_use_usb_key_linux_cli/001_format_use_usb_key_linux_cli.md`
+        * Installer un Raspberry Pi Zero en ligne de commande : `05_linux/008_install_rpi0_from_rpi/install_rpi0_from_rpi.md`
+        * Raspberry lag vidéo YouTube 1080p : `05_linux/009_rpi_lag_video_youtube_1080p/rpi_lag_video_youtube_1080p.md`
+        * Minibian sur Raspberry Pi Zero : `05_linux/010_minibian_raspberry_pi_zero_w/minibian_raspberry_pi_zero_w.md`
+        * Installer une Debian dans VMWare Workstation 12 Player : `05_linux/011_debian_8_vmware_12/debian_8_vmware_12.md`
+        * Linux from Scratch : `05_linux/013_linux_from_scratch/linux_from_scratch.md`
+        * Installer LLVM et Clang sous Debian : `05_linux/015_install_clang/install_clang.md`
+    * `06_programmation`
+        * Algorithmie en première S : `06_programmation/002_algorithmie_en_classe/algorithmie_en_classe.md`
+        * Parcours récursifs de répertoires en C ANSI : `06_programmation/c/001_parcours_repertoire_recursif/parcours_repertoire_recursif.md`
+        * SQLite et CVI : `06_programmation/c/003_sqlite_et_cvi/sqlite_et_cvi.md`
+        * Clang pour générer du code assembleur : `06_programmation/c/12_clang_pour_generer_du_code_assembleur/clang_pour_generer_du_code_assembleur.md`
+        * Les fonctions les plus utilisées dans les exemples CVI : `06_programmation/c/13_top_50_fonctions_cvi/top_50_fonctions_cvi.md`
+        * CodinGame, puzzles en C++ : `06_programmation/cpp/004_codingame/codingame.md`
+        * CodinGame, puzzles moyens en C++ : `06_programmation/cpp/006_codingame_medium/codingame_medium.md`
+        * rvalue references et move semantics : `06_programmation/cpp/009_rvalue_references_move_semantics/rvalue_references_move_semantics.md`
+        * Compiler llvm, clang, libc++abi et libc++ : `06_programmation/cpp/010_compiler_llvm_clang_libcabi_libc/compiler_llvm_clang_libcabi_libc.md`
+        * C++ Design Patterns - Strategy : `06_programmation/cpp/012_design_patterns_strategy/design_patterns_strategy.md`
+        * C++ Design Patterns - Observer : `06_programmation/cpp/013_design_patterns_observer/design_patterns_observer.md`
+        * C++ Design Patterns - Decorator : `06_programmation/cpp/014_design_patterns_decorator/design_patterns_decorator.md`
+        * The rule of the big three (and a half) - Source code : `06_programmation/cpp/015_the_rule_of_the_big_three_and_a_half_source_code/the_rule_of_the_big_three_and_a_half_source_code.md`
+        * clang-format : `06_programmation/cpp/017_clang_format/clang_format.md`
+        * clang-tidy : `06_programmation/cpp/018_clang_tidy/clang_tidy.md`
+        * Bonnes pratiques C++ : `06_programmation/cpp/020_bonnes_pratiques/bonnes_pratiques.md`
+    * `07_moto`
+        * Feuille de sessions : `07_moto/002_feuille_sessions/feuille_sessions.md`
+        * Checklist pour les roulages : `07_moto/003_checklist_roulage/checklist_roulage.md`
+    * `08_snowboard`
+        * Échauffements pour le Snowboard : `08_snowboard/07_echauffements_du_mardi_matin/echauffements.md`
+        * Premier tire-fesses en snowboard : `08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md`
+        * Le Ollie en snowboard : `08_snowboard/10_le_ollie/ollie.md`
+        * Le Fakie en Snowboard : `08_snowboard/11_le_fakie/le_fakie.md`
+    * `99_divers`
+        * 2017 - alimentation et sport : `99_divers/005_2017_alimentation_sport/2017_alimentation_sport.md`
+        * À propos du sucre : `99_divers/006_a_propos_sucre/a_propos_sucre.md`
+        * Mac (El Capitan) configurer le mode hibernate : `99_divers/009_el_capitan_hibernate/el_capitan_hibernate.md`
+        * Changement de batterie Mac : `99_divers/010_changement_batterie_mac/changement_de_batterie_mac.md`
+
 <!-- ###################################################################### -->
 ## DONE
-
+* ~~Est ce que toutes les pages ont un frontmatter avec `lang: fr` ou `lang: en-US`?~~
+* ~~Ajouter une `description:` aux 312 articles qui n'en avaient pas~~ (2026-11-30, un commit par catégorie, dates de mise à jour conservées grâce au hook)
+* ~~Voir les histoires de balise `rel="canonical"`~~
+* ~~Sur la page de garde~~
+  * ~~Créer une section/table "10 derniers articles mis à jour" (on garde 10 ou on passe à 5, voir dessous)~~
+  * ~~Ajouter une section/table "5 articles au hasard" (dans 5 catégories différentes)~~
+* ~~Dans la home page faire apparaître la catégorie (avec un lien) et la date de dernière mise à jour ?~~
 * ~~07_moto/500_stage_de_radigues… : le champ image: utilise des \ au lieu de /, donc l'image de l'accueil est cassée.~~
 * ~~03_maths/010_onde_stationaire… : la première image est une URL externe, et l'accueil la transforme en chemin local cassé.~~
 * ~~Optimiser le site pour la vitesse (just-the-docs.js = 1.6s je vois pas quoi faire)~~ Fait en nov. 2026 : recherche différée, vignettes, icônes SVG, lightbox `defer`, CSS maison dans le thème. Banc de mesure, commandes et acronymes dans [exploitation.md](exploitation.md#performance)
