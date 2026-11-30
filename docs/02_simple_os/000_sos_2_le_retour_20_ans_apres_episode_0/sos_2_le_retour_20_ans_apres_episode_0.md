@@ -22,20 +22,20 @@ last_modified_date: 2025-06-24 00:22:00
 ## Introduction
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Logo de SOS Fantômes 2 : le fantôme barré fait un V avec deux doigts, clin d'oeil au 2 de SOS2" width="225" loading="lazy"/>
 </div>
 
 En 2004, rappelez-vous, c'était l'année des Black Eyed Peas, de la sortie du film le prisonnier d'Azkaban, de l'atterrissage de Opportunity sur Mars... Le noyau Linux était en 2.6 et Chirac était président... Toute une époque... En plus, en juin de cette année-là, avec le numéro 62 de GNU Linux Magazine France, a débuté une série d'articles dont l'objectif était d'expliquer comment on pouvait écrire son propre système d'exploitation (SOS comme [Simple OS](http://sos.enix.org/fr/SOSDownload)). Je ne sais pas pourquoi, mais il y a des articles et des sujets qui vous restent dans la tête...
 
 <div align="center">
-<img src="./assets/image-5_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-5_1.webp" alt="Couverture de GNU Linux Magazine France numéro 62 de juin 2004, avec en titre principal Créez votre OS, principes et implémentation" width="450" loading="lazy"/>
 </div>
 
 
 Par exemple, à la fin du premier épisode de la série (je pense qu'on peut même parler de saga...) on était capable de faire booter SOS et on avait déjà un affichage à l'écran.
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Écran bleu de SOS après le boot avec le texte jaune Welcome From GRUB to SOS, RAM is 32MB (upper mem = 0x7c00 kB)" width="900" loading="lazy"/>
 </div>
 
 
@@ -85,7 +85,7 @@ Si tu veux avoir une idée de ce qu'il faut faire en 2023 pour faire tourner SOS
 Cet après-midi (18 nov. 2023) j'ai réussi à mettre en route le code de l'épisode 1. Voilà par exemple ce que j'étais capable d'afficher lors du boot.
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Fenêtre QEMU où SOS2 affiche les tags multiboot reçus de GRUB 2.06, avec mem_lower 639 KB et mem_upper 523136 KB surlignés" width="900" loading="lazy"/>
 </div>
 
 
@@ -236,7 +236,7 @@ Note les précautions que prend le script avec le type d'encodage du fichier `.g
 Voilà ce que cela peut donner dans un terminal avant qu'on appelle le script
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Terminal PowerShell : ls du répertoire Tmp qui contient le script sos2.ps1 avant son exécution" width="900" loading="lazy"/>
 </div>
 
 
@@ -245,7 +245,7 @@ Lance le script `sos2.ps1`
 À la fin, on se retrouve dans le répertoire `sos2` qui est organisé de la façon suivante
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Terminal PowerShell : ls du répertoire sos2 créé par le script, avec bootstrap, build, buildenv, download, drivers, hwcore, sos, target et .gitignore" width="900" loading="lazy"/>
 </div>
 
 
@@ -293,7 +293,7 @@ build/" > .gitignore
 Etat du répertoire avant d'avoir lancé le script
 
 <div align="center">
-<img src="./assets/image-29.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-29.webp" alt="Terminal Linux : ls du répertoire ~/temp qui ne contient que le script sos2.sh avant son exécution" width="900" loading="lazy"/>
 </div>
 
 
@@ -306,7 +306,7 @@ Lance le script `sos2.sh` (n'oublie pas le point devant le nom du script, je l'o
 À la fin, on se retrouve dans le répertoire `sos2` qui est organisé de la façon suivante
 
 <div align="center">
-<img src="./assets/image-30.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-30.webp" alt="Terminal Linux : ls -al du répertoire sos2 créé par le script, avec .gitignore et les dossiers bootstrap, build, buildenv, download, drivers, hwcore, sos et target" width="900" loading="lazy"/>
 </div>
 
 ### Organisation des répertoires de travail
@@ -326,7 +326,7 @@ Bon, à partir de là, que tu sois sur un host Windows ou Linux la façon de pro
 code .
 ```
 <div align="center">
-<img src="./assets/image-7.webp" alt="" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="Explorateur de VSCode ouvert sur le projet SOS2 avec ses dossiers bootstrap, build, buildenv, download, drivers, hwcore, sos, target" loading="lazy"/>
 </div>
 
 ### Création du buildenv
@@ -362,7 +362,7 @@ docker build buildenv -t sos2-buildenv
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="VSCode avec le Dockerfile basé sur gcc qui installe nasm, xorriso et grub, et dans le terminal la commande docker build buildenv -t sos2-buildenv réussie" width="900" loading="lazy"/>
 </div>
 
 #### Séquence explications :
@@ -411,14 +411,14 @@ La ligne dit :
 Voilà ce que je vois quand je lance la commande. Le prompt a changé. Je suis `root` (le maître du monde, vizir à la place du vizir mais bon, un grand pouvoir implique de grandes responsabilités). La machine s'appelle `f284af14db9e` et je suis dans le répertoire `~/env` (voir si besoin les 2 dernières lignes du fichier Dockerfile).
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Terminal : docker run de l'image sos2-buildenv, le prompt devient root@f284af14db9e:~/env# dans le container" loading="lazy"/>
 </div>
 
 
 Si je tape `ls` puis `gcc --version` dans ce terminal, voilà ce que je vois
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Terminal du container Docker : ls liste les dossiers du projet et gcc --version affiche gcc 13.2.0" width="900" loading="lazy"/>
 </div>
 
 
@@ -433,7 +433,7 @@ Il faut comprendre que tous les fichiers qui seront générés dans le répertoi
 Si on veut un autre terminal "local", dans VScode il suffit d'appuyer sur le "+" au bout à droite. On voit alors qu'il y a un déjà terminal nommé `docker` et un autre qui se nomme `pwsh` (je suis sous Win11). Voilà ce que je vois si je tape la commande `ls` :
 
 <div align="center">
-<img src="./assets/image-12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="Terminal VSCode avec deux onglets, docker et pwsh, le second montrant un ls du répertoire sos2 côté Windows" width="900" loading="lazy"/>
 </div>
 
 Pour quitter le container docker, il suffit de l'activer et de saisir la commande `exit`.
@@ -463,7 +463,7 @@ Dans le répertoire /bootstrap on va :
 Voilà ce que cela donne chez moi
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Explorateur VSCode : le dossier bootstrap contient multiboot_header.asm, multiboot.asm et les anciens fichiers renommés en .bak" loading="lazy"/>
 </div>
 
 
@@ -534,7 +534,7 @@ On a que 2 choses à faire :
 Pour l'étape 1 je me suis déjà fait avoir en téléchargeant de mauvaises versions. Finalement, le plus sûr mais aussi le plus pénible, c'est d'aller sur [la page des spécifications de Grub 2](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html#multiboot2_002eh), de sélectionner puis de copier (**CTRL + C**) le texte de multiboot2.h. C'est un peu la loose mais je n'ai pas trouvé mieux ni plus sûr jusqu'à maintenant.
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Page des spécifications de Grub 2 avec le code source de multiboot2.h sélectionné pour être copié" width="900" loading="lazy"/>
 </div>
 
 
@@ -1026,7 +1026,7 @@ Le plus important bien sûr ce sont les instructions qui concernent la section `
 Voilà pour finir ce à quoi ressemble la partie `target` de l'arborescence de fichiers :
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="Arborescence du dossier target avec iso/boot/grub/grub.cfg et le script de liens sos2.ld" loading="lazy"/>
 </div>
 
 ### Création d'un fichier Makefile
@@ -1044,7 +1044,7 @@ Malheureusement on ne peut pas réutiliser tel quel le Makefile original qui se 
 Oui on pourrait repartir du `Makefile` original et faire toutes les modifications ligne à ligne mais finalement je te propose de copier les lignes ci-dessous et de les coller dans un fichier `Makefile` qui doit se trouver à la racine du projet, à côté du fichier `.gitignore`.
 
 <div align="center">
-<img src="./assets/image-16.webp" alt="" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="Explorateur VSCode du projet SOS2 avec le nouveau fichier Makefile à la racine" loading="lazy"/>
 </div>
 
 
@@ -1143,7 +1143,7 @@ On lance le container avec l'une des 2 lignes ci-dessous selon qu'on est sous WI
 Et on lance la construction du projet : `make sos2`
 
 <div align="center">
-<img src="./assets/image-17.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="Terminal du container : make sos2 compile drivers/bochs.c et affiche un warning misleading-indentation sur la macro BOCHS_PRTHEX" width="900" loading="lazy"/>
 </div>
 
 
@@ -1165,14 +1165,14 @@ Pour le premier warning à la ligne 52 de `bochs.c` je te propose de faire un **
 Quand c'est fait on relance un `make`. Pour le coup il y a moins d'erreurs et c'est `main.c` qui pose problème. Si on lit les messages d'erreur (il faut lire les messages d'erreurs...) à priori le compilateur ne connait pas `multiboot_info_t`.
 
 <div align="center">
-<img src="./assets/image-18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Sortie de make sos2 : erreurs dans sos/main.c, type multiboot_info_t inconnu aux lignes 35 et 36" width="900" loading="lazy"/>
 </div>
 
 
 Allez, **CTRL + click** sur `sos/main.c:35:3`, on va aller voir ce qui se passe. Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-19.webp" alt="" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Code de main.c dans VSCode où multiboot_info_t et MULTIBOOT_BOOTLOADER_MAGIC sont soulignés en rouge comme inconnus" loading="lazy"/>
 </div>
 
 
@@ -1213,14 +1213,14 @@ En fait il y a très peu de modifications. Cela dit, du point de vue de la réda
 On relance un `make` dans le terminal. "Nom de Zeus, Marty ça sent bon... Y a plus d'erreur!"
 
 <div align="center">
-<img src="./assets/image-20.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Sortie de make sos2 sans erreur : édition de liens de sos2.bin puis création de dist/sos2.iso par grub-mkrescue et xorriso" width="900" loading="lazy"/>
 </div>
 
 
 En plus, dans un nouveau répertoire `dist` on retrouve une image `sos2.iso`
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Explorateur VSCode : le nouveau dossier dist contient l'image sos2.iso" loading="lazy"/>
 </div>
 
 
@@ -1233,21 +1233,21 @@ qemu-system-i386 -cdrom ./dist/sos2.iso
 Le menu Grub 2 apparaît à l'écran de la machine virtuelle et sos2 est bien l'option par défaut.
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Fenêtre QEMU affichant le menu GNU GRUB 2.06 avec sos2 comme seule entrée, sélectionnée par défaut" loading="lazy"/>
 </div>
 
 
 Si on ne fait rien pendant 5 secondes, la machine virtuelle boote sur sos2 et on obtient un message à l'écran. À priori `main.c` a reçu la bonne valeur dans le paramètre `magic`. Le graaal!
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Fenêtre QEMU : écran bleu de SOS2 qui affiche Valid magic number : 0x36d76289" loading="lazy"/>
 </div>
 
 
 Avant de faire le ménage dans les fichiers générés, je te propose d'utiliser ton gestionnaire de fichiers favori et d'aller te promener dans `dist/sos2.iso`. Par exemple, voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-27.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-27.webp" alt="Explorateur Windows dans le dossier boot de l'image ISO montée, avec le dossier grub et le fichier sos2.bin de 9 Ko" width="900" loading="lazy"/>
 </div>
 
 
@@ -1335,7 +1335,7 @@ Quand le fichier `main.c` est sauvegardé
 Voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/image-24.webp" alt="" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Fenêtre QEMU : SOS2 affiche le magic number valide, mem_lower 639 KB et mem_upper 129920 KB avec la mémoire par défaut" loading="lazy"/>
 </div>
 
 
@@ -1348,7 +1348,7 @@ qemu-system-i386 -m 512M -cdrom .\dist\sos2.iso
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-25.webp" alt="" loading="lazy"/>
+<img src="./assets/image-25.webp" alt="Fenêtre QEMU : SOS2 affiche le magic number valide, mem_lower 639 KB et mem_upper 523136 KB" loading="lazy"/>
 </div>
 
 
@@ -1387,7 +1387,7 @@ Quand le fichier `main.c` est sauvegardé :
 Voilà alors ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/image-26.webp" alt="" loading="lazy"/>
+<img src="./assets/image-26.webp" alt="Fenêtre QEMU lancée avec 512 Mo : SOS2 affiche le magic number, le chargeur GRUB 2.06-13+deb12u1, mem_lower 639 KB et mem_upper 523136 KB" loading="lazy"/>
 </div>
 
 ## 7 - Optionel, uniquement si tu es joueur
@@ -1397,7 +1397,7 @@ Voilà alors ce que j'obtiens :
 L'objectif est de comprendre un peu mieux à quoi sert le fichier `sos2.ld`. Voilà l'organisation d'un programme en mémoire. Dans les adresses les plus basses on retrouve le code puis directement au dessus les variables initialisées, les variables non initialisées, le tas (qui grandit vers le haut) et tout en haut, la pile qui grandit vers le bas.
 
 <div align="center">
-<img src="./assets/image-35.webp" alt="" loading="lazy"/>
+<img src="./assets/image-35.webp" alt="Schéma d'un programme en mémoire, des adresses basses aux hautes : text, données initialisées, bss, tas, pile, puis arguments et variables d'environnement" loading="lazy"/>
 </div>
 
 
@@ -1426,35 +1426,35 @@ void sos_main(unsigned long magic, unsigned long addr) {
 Ensuite, on ne change rien. On garde `sos2.ld` en l'état avec son point de chargement à 1MB. Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-31.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-31.webp" alt="Fichier sos2.ld dans VSCode avec ENTRY(start) et le point de chargement . = 1M avant les sections .boot et .text" width="900" loading="lazy"/>
 </div>
 
 
 Je passe les détails mais voilà ce que l'on voit à l'exécution. Bonne nouvelle 0x104BF4 c'est bien au delà de 1MB. Le noyau semble avoir été chargé à l'adresse 1MB.
 
 <div align="center">
-<img src="./assets/image-32.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-32.webp" alt="Fenêtre QEMU : SOS2 affiche l'adresse d'une variable initialisée, 0x104bf4, au delà de 1 Mo" width="900" loading="lazy"/>
 </div>
 
 
 Maintenant, on recompile et on relance le noyau mais en ayant modifié `sos2.ld` de la façon suivante (voir le `. = 3M;`) :
 
 <div align="center">
-<img src="./assets/image-33.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-33.webp" alt="Fichier sos2.ld modifié dans VSCode avec le point de chargement . = 3M" width="900" loading="lazy"/>
 </div>
 
 
 Bingo ! L'adresse de la variable `bob` est dorénavant 0x304BF4 ce qui la situe au delà des 3MB. Le noyau semble donc bien avoir été chargé à l'adresse 3MB.
 
 <div align="center">
-<img src="./assets/image-34.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-34.webp" alt="Fenêtre QEMU : l'adresse de la variable initialisée vaut maintenant 0x304bf4, au delà de 3 Mo" width="900" loading="lazy"/>
 </div>
 
 
 Pour information, sur [OS Dev.org](https://wiki.osdev.org/Memory_Map_%28x86%29) on retrouve le mapping de la mémoire d'un PC quand il est encore en mode réel. Vu le monde qu'il y a on comprend l'intérêt qu'il y a à placer rapidement le PC en mode protégé et à placer le noyau de l'OS au-delà de 1MB (0x100000)
 
 <div align="center">
-<img src="./assets/image-36.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-36.webp" alt="Tableau d'OSDev de l'espace d'adressage en mode réel, du vecteur d'interruptions à 0x0 jusqu'au BIOS à 0xFFFFF, avec 640 Kio de mémoire basse" width="900" loading="lazy"/>
 </div>
 
 ### 7.2 Les différentes sections
@@ -1468,21 +1468,21 @@ readelf -a ./target/iso/boot/sos2.bin
 Voilà ce que je vois
 
 <div align="center">
-<img src="./assets/image-1_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-1_2023_12.webp" alt="Sortie de readelf : 11 sections de sos2.bin dont .boot à 0x300000, .rodata, .eh_frame, .text, .data et .bss" loading="lazy"/>
 </div>
 
 
 On retrouve en partie ce dont il est question dans l'annexe A.1 de l'article initial. L'autre truc, c'est que si on remonte un peu dans le texte qui est à l'écran, on peut voir ceci :
 
 <div align="center">
-<img src="./assets/image-2_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-2_2023_12.webp" alt="En-tête ELF de sos2.bin affiché par readelf : classe ELF32, machine Intel 80386, point d'entrée 0x300ee0" loading="lazy"/>
 </div>
 
 
 C'est rassurant, sos2.bin est bien un code au format ELF32. De plus on apprend que le "Entry point" se situe à l'adresse 0x300EE0 (au delà des 3M donc). Enfin si on descend on peut voir que le point d'entree `start` est effectivement à l'adresse 0x300EE0 :
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Table des symboles de readelf où le symbole start est à l'adresse 0x300ee0, à côté de sos_main et des fonctions sos_bochs" loading="lazy"/>
 </div>
 
 
@@ -1521,7 +1521,7 @@ Je fais court :
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-4_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-4_2023_12.webp" alt="Sortie de readelf : la première section s'appelle maintenant .zoubida et commence à 0x200000, suivie de .rodata, .eh_frame et .text" loading="lazy"/>
 </div>
 
 
@@ -1546,7 +1546,7 @@ CFLAGS  = -Wall -nostdlib -nostdinc -ffreestanding -m32 -fno-asynchronous-unwind
 Si on compile et qu'on liste les sections voilà ce que je vois (`.eh_frame` a disparu, il n'y a plus que 10 sections de 0 à 9) :
 
 <div align="center">
-<img src="./assets/image-5_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-5_2023_12.webp" alt="readelf -S sur sos2.bin : plus que 10 sections numérotées de 0 à 9, la section .eh_frame a disparu" loading="lazy"/>
 </div>
 
 
@@ -1603,7 +1603,7 @@ De même, le second "`.`" de "`.data . :`" demande à ce que la section `.data` 
 Je passe les détails mais à la fin voilà ce que l'on peut voir dans le terminal :
 
 <div align="center">
-<img src="./assets/image-6_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-6_2023_12.webp" alt="readelf -S final : 9 sections, .zoubida à 0x200000 puis .text alignée sur 0x201000, suivie de .data, .rodata et .bss" loading="lazy"/>
 </div>
 
 #### À lire
@@ -1686,7 +1686,7 @@ section .note.GNU-stack noalloc noexec nowrite progbits             ; https://wi
 Par exemple, voilà ce à quoi ressemble la fin de `multiboot_header.asm`
 
 <div align="center">
-<img src="./assets/image-37.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-37.webp" alt="Fin du fichier multiboot_header.asm dans VSCode avec la ligne section .note.GNU-stack noalloc noexec nowrite progbits" width="900" loading="lazy"/>
 </div>
 
 #### À lire
