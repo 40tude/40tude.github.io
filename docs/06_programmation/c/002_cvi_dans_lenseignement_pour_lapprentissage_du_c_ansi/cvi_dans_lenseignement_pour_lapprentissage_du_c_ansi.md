@@ -68,7 +68,7 @@ static void send(short* to, short* from, const int count){
 Si nous lançons l’exemple ci-dessus, CVI ouvrira automatiquement une fenêtre texte dans laquelle le message sera envoyé (il suffit de taper sur ENTER pour terminer l'application).
 
 <div align="center">
-<img src="./assets/hello2.webp" alt="" loading="lazy"/>
+<img src="./assets/hello2.webp" alt="Fenêtre d'entrée-sortie standard de CVI, Waiting For Input, qui affiche Hello World" loading="lazy"/>
 </div>
 
 
@@ -116,7 +116,7 @@ int CVICALLBACK QuitCallback (int panel, int control, int event, void *callbackD
 Quand on lance l'application voilà ce que l'on retrouve à l'écran :
 
 <div align="center">
-<img src="./assets/HelloUIR.webp" alt="" loading="lazy"/>
+<img src="./assets/HelloUIR.webp" alt="Fenêtre Hello de l'application CVI avec le texte Hello World et un bouton QUIT" loading="lazy"/>
 </div>
 
 ## L’utilisation des panneaux de fonctions
@@ -128,21 +128,21 @@ Imaginons que vous vouliez utiliser la fonction **strcpy** mais que vous ne sa
 Un autre alternative existe. Dans la fenêtre d'édition du code source, vous pouvez toujours taper "**strc**" puis **CTRL + SHIFT + P**. Notez que vous pouvez aussi faire l'inverse : taper **CTRL + SHIFT + P** puis saisir le mot **"strc"**. Ceci fait, la boîte de dialogue ci-dessous vous aide alors à mettre la main sur la fonction en question.
 
 <div align="center">
-<img src="./assets/searchstrc.webp" alt="" loading="lazy"/>
+<img src="./assets/searchstrc.webp" alt="Boîte Find Function Panel de CVI avec strc saisi dans le champ Find what" loading="lazy"/>
 </div>
 
 
 Quand on clique sur OK on a accès à une liste de choix :
 
 <div align="center">
-<img src="./assets/searchstrc2.webp" alt="" loading="lazy"/>
+<img src="./assets/searchstrc2.webp" alt="Boîte Select a Match listant strcpy, strcat, strcmp, strchr et d'autres fonctions de la bibliothèque ANSI C" loading="lazy"/>
 </div>
 
 
 Une fois la fonction retrouvée, vous obtiendrez à l’écran un panneau de fonction ressemblant à ce qui suit.
 
 <div align="center">
-<img src="./assets/panelstrcpy.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/panelstrcpy.webp" alt="Panneau de fonction strcpy dans CVI, avec les champs Target String, Source String et Returned Target String" width="900" loading="lazy"/>
 </div>
 
 
@@ -153,7 +153,7 @@ Toutes les fonctions utilisables dans CVI sont ainsi décrites dans des panneaux
 Pour obtenir de l’aide sur la fonction ou sur l’un des paramètres de la fonction, cliquez sur le paramètre puis cliquez avec le bouton droit de la souris. Voici par exemple l’aide du paramètre **Target String**.
 
 <div align="center">
-<img src="./assets/Target.webp" alt="" loading="lazy"/>
+<img src="./assets/Target.webp" alt="Aide du paramètre Target String, de type char [] : la chaîne cible où la source est copiée avec son NUL final" loading="lazy"/>
 </div>
 
 
@@ -162,7 +162,7 @@ Il ne reste plus alors qu’à remplir le panneau de fonction. Par exemple, dans
 La déclaration s’effectue via l'option "**Declare Variable**" du menu "**Code**". Voici la boîte de dialogue qui apparaît pour vous aider à déclarer la variable Destination.
 
 <div align="center">
-<img src="./assets/declare.webp" alt="" loading="lazy"/>
+<img src="./assets/declare.webp" alt="Boîte Declare Variable de CVI : variable Destination de type char [] avec 1024 éléments" loading="lazy"/>
 </div>
 
 
@@ -199,21 +199,21 @@ Pensez aux cas où l'étudiant doit communiquer via un port série. Il peut comm
 A l'instar d'autres environnement de développement de code, l'éditeur de code surveille et assiste le développeur à tout instant. Imaginons que l'étudiant soit en train de taper **"strc"** si il tape alors sur **CTRL + ESPACE** une liste déroulante avec les noms des fonctions possibles apparaît.
 
 <div align="center">
-<img src="./assets/completion.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/completion.webp" alt="Éditeur CVI où la saisie de strc ouvre une liste de complétion : strcat, strchr, strcmp, strcoll, strcpy" width="900" loading="lazy"/>
 </div>
 
 
 En utilisant les flèches haut et bas il circule dans la liste et sélectionne la foncion désirée en appuyant sur TAB. A cet instant, dès qu'il saisi la première parenthèse, une aide apparaît à l'écran sous forme de bulle.
 
 <div align="center">
-<img src="./assets/completion2.webp" alt="" loading="lazy"/>
+<img src="./assets/completion2.webp" alt="Info-bulle de CVI après strcpy( montrant le prototype char *strcpy(char TargetString[], const char SourceString[])" loading="lazy"/>
 </div>
 
 
 Si il tape sur F1 il retrouve l'aide de la fonction en question (il peut aussi cliquer sur le point d’interrogation).
 
 <div align="center">
-<img src="./assets/completion3.webp" alt="" loading="lazy"/>
+<img src="./assets/completion3.webp" alt="Aide de strcpy affichée dans l'éditeur CVI après un appui sur F1" loading="lazy"/>
 </div>
 
 
@@ -230,14 +230,14 @@ Prenons un exemple classique : vous créez une chaîne de 10 caractères. Au cou
 Voici par exemple ce qui se passe :
 
 <div align="center">
-<img src="./assets/bug1.webp" alt="" loading="lazy"/>
+<img src="./assets/bug1.webp" alt="Erreur fatale de CVI : dans HelloUIR.c ligne 47, tableau de 10 octets trop petit, il en faut au moins 37" loading="lazy"/>
 </div>
 
 
 Comme vous pouvez le voir, une fenêtre apparaît et nous indique qu’une erreur fatale vient de se produire dans le programme HelloUIR.c. La boîte de dialogue précise qu’un tableau de 10 caractères va recevoir 37 octets. Dès lors, vous pouvez d’un simple click arrêter l’exécution du programme et passer sous le débogueur de CVI. Ceci fait, vous retrouverez la chaîne incriminée, afin d’inspecter sa taille et son contenu pour analyser et corriger le problème.
 
 <div align="center">
-<img src="./assets/bug2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/bug2.webp" alt="Débogueur CVI arrêté ligne 47 sur strcpy(UneChaine, ...) avec la variable UneChaine de 10 caractères surlignée" width="900" loading="lazy"/>
 </div>
 
 
