@@ -26,7 +26,9 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
     fi
   fi
   if [ -f "$file" ] && head -n 1 "$file" | grep -qE '^---[[:space:]]*$'; then
-    sed -i "1,/^---\r\?$/ s/^last_modified_date:[^\r]*/last_modified_date: $now/" "$file"
+    # [[:space:]]* before ":" also matches the aligned form "last_modified_date : ..."
+    # used by older articles; the captured key keeps its original spacing.
+    sed -i "1,/^---\r\?$/ s/^\(last_modified_date[[:space:]]*:\)[^\r]*/\1 $now/" "$file"
     git add "$file"
   fi
 done
