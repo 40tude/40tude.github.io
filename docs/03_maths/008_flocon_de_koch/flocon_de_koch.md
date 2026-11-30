@@ -15,14 +15,14 @@ last_modified_date: 2022-11-24 06:06:19
 Je suis tombé là-dessus par hasard dans le bouquin de maths de ma fille. On demandait de déterminer le surface limite du flocon de Koch. Je me suis pris au jeu et je mets noir sur blanc mon raisonnement.
 
 <div align="center">
-<img src="./assets/koch.webp" alt="" loading="lazy"/>
+<img src="./assets/koch.webp" alt="Quatre premières itérations du flocon de Koch en rouge, de l'étoile à six branches à un contour de plus en plus découpé" loading="lazy"/>
 </div>
 
 
 On part d'un triangle équilatéral de côté 'x'. Pour rappel, la surface du triangle est donnée part :
 
 <div align="center">
-<img src="./assets/koch11.webp" alt="" loading="lazy"/>
+<img src="./assets/koch11.webp" alt="Triangle équilatéral orange de côté x avec sa hauteur h tracée en rouge depuis le sommet" loading="lazy"/>
 </div>
 
 
@@ -32,7 +32,7 @@ où b est la base et h la hauteur.
 Ensuite pour retrouver la hauteur h on peut faire :
 
 <div align="center">
-<img src="./assets/koch2.webp" alt="" loading="lazy"/>
+<img src="./assets/koch2.webp" alt="Demi-triangle rectangle d'hypoténuse x, de base 1/2 x et de hauteur h, pour calculer h avec Pythagore" loading="lazy"/>
 </div>
 
 
@@ -59,7 +59,7 @@ $$A_0 =1^2 * \frac{\sqrt{3}}{4} $$
 Ensuite on passe à la seconde itération et du point de vue de la surface on a qui ressemble à ce qui suit. Pour les 3 petits triangles bleu il faut remarquer qu'ils sont eux aussi équilatéraux et que leur base vaut $$\frac{1}{3}x$$ :
 
 <div align="center">
-<img src="./assets/koch3.webp" alt="" loading="lazy"/>
+<img src="./assets/koch3.webp" alt="Seconde itération : triangle rouge de côté x avec trois petits triangles bleus équilatéraux de base 1/3 x ajoutés sur ses côtés" loading="lazy"/>
 </div>
 
 
@@ -88,7 +88,7 @@ Là, il faut faire attention au 3 devant a1. En effet, ce 3 représente le nombr
 Une autre façon de le comprendre c'est de voir qu'au début de l'itération 1, on a 3 côtés. Sur chaque côté, on "supprime" le 1/3 du segment (qui est au milieu) et il reste 2 segments. Ensuite, en lieu et place du segment qu'on vient d'enlever, on rajoute 2 segments pour faire un "petit" triangle.
 
 <div align="center">
-<img src="./assets/koch4.webp" alt="" loading="lazy"/>
+<img src="./assets/koch4.webp" alt="Un côté coupé en trois, le tiers central retiré puis remplacé par deux segments : on passe de 1 à 4 segments numérotés" loading="lazy"/>
 </div>
 
 
