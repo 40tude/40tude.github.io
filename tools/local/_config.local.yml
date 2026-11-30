@@ -1,0 +1,27 @@
+# Local build only (WSL). Never used by GitHub Actions.
+# Loaded after the main config:
+#   bundle exec jekyll serve --config _config.yml,tools/local/_config.local.yml ...
+# See _notes/exploitation.md, section "Build local (WSL)".
+#
+# Why: in a second config file, `exclude` REPLACES the list of _config.yml
+# (arrays are not merged). Keep the first block in sync with _config.yml.
+# The second block lists folders that exist only on this PC (git-ignored,
+# hence absent from the CI checkout) and must not end up in _site.
+
+exclude:
+  # --- copy of _config.yml ---
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - scrap_book/
+  - tools/
+  # --- local only (git-ignored) ---
+  - temp/
+  - raw_assets/
+  - "**/raw_assets"
+  - "**/Debug"
+  - "**/target"
+  - "**/.venv"
+  - "**/node_modules"
