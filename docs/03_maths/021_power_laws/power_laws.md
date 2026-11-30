@@ -3,8 +3,8 @@ published: true
 author: 40tude
 lang: en-US
 layout: default
-title: "What Is a Power Law? Discovering Scale Invariance with Real Examples"
-description: "What power laws are, how log-log plots reveal them, and why earthquakes, city sizes and metabolic scaling all follow these surprising patterns."
+title: "What Is a Power Law? Formula, Log-Log Plots and Examples"
+description: "The power law formula y = C·x^α explained: log-log plots, scale invariance, and real examples like Kleiber's law and earthquake magnitudes."
 image: docs/03_maths/021_power_laws/assets/img00.webp
 twitter:
   card: summary_large_image
@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-11-30 22:44:36
 ---
 
 
