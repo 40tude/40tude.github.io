@@ -20,7 +20,7 @@ Si vous êtes prof de math fuyez ! Je ne suis pas sûr que ce qui suit soit trè
 ## Schéma
 
 <div align="center">
-<img src="./assets/schema.webp" alt="" loading="lazy"/>
+<img src="./assets/schema.webp" alt="Schéma d'un élément du câble pendu : tension T à gauche, tension T+dT inclinée d'un angle alpha à droite et poids P vers le bas" loading="lazy"/>
 </div>
 
 ## Mise en équation
@@ -192,5 +192,5 @@ $$y= \frac {K}{\mu g} \cosh ( \frac {\mu g}{K} x)$$
 L'équation du fil électrique entre 2 poteaux est donc un cosh() et non une simple parabolique comme on pourrait "intuitivement" s'y attendre. Voilà par ailleurs les 2 courbes. La parabole est rehaussée pour que les 2 extremums coïncident :
 
 <div align="center">
-<img src="./assets/courbe.webp" alt="" loading="lazy"/>
+<img src="./assets/courbe.webp" alt="Courbes cosh et parabole rehaussée entre x = -2 et 2 : toutes deux valent 1 en 0, mais la parabole monte à 5 contre 3,76 pour cosh" loading="lazy"/>
 </div>
