@@ -172,7 +172,7 @@ sudo ufw allow samba
 1. Deselect the option "Only Hello...". 
 
 <div align="center">
-<img src="./assets/options_connexion.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/options_connexion.webp" alt="Windows 11 Sign-in options page, Windows Hello only sign-in option switched off and framed in red" width="900" loading="lazy"/>
 </div>
 
 
@@ -240,7 +240,7 @@ smb: \> ls
 <!-- <img src="assets/Capture d’écran LINUX du 2023-11-12 00-42-44.png" width="700"> -->
 
 <div align="center">
-<img src="./assets/Capture d’écran LINUX du 2023-11-12 00-42-44.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture d’écran LINUX du 2023-11-12 00-42-44.webp" alt="Linux Mint file manager asking for a registered user, WORKGROUP domain and password to open smb://192.168.1.49/Users" width="900" loading="lazy"/>
 </div>
 
 
