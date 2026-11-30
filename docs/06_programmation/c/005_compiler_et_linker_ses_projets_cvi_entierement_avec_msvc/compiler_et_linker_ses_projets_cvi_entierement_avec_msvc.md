@@ -24,7 +24,7 @@ Mais bon, on se calme, on va avancer pas à pas et on reviendra sur le sujet en 
 On commence avec un exemple de code très court qui fonctionne dans l'IDE de CVI. Le seul truc vraiment important c'est que le code gère une interface graphique. Dans la fonction callback OnSwitch() qui est appelée lorsqu'on appuie sur le bouton OK, on allume et on éteint simplement une led. Bref, rien de bien sexy ni de bien compliqué.
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" loading="lazy"/>
+<img src="./assets/img11.webp" alt="Fenêtre Demo CVI et MSVC avec un bouton OK, une LED rouge et un bouton QUIT" loading="lazy"/>
 </div>
 
 
@@ -87,7 +87,7 @@ Notez la fonction WinMain. Elle n'est pas franchement utile ici. Pour demander �
 Quand vous avez fini de jouer avec le code d'exemple, vous revenez dans l'IDE CVI. Cliquez sur le menu ``Build/External Compiler Support...`` et la boîte de dialogue suivante apparaît.
 
 <div align="center">
-<img src="./assets/img2.webp" alt="" loading="lazy"/>
+<img src="./assets/img2.webp" alt="Boîte External Compiler Support de CVI : fichier de callbacks UIR ForUIR.c et bibliothèques cvirt, cvisupp, cviwmain à inclure" loading="lazy"/>
 </div>
 
 
@@ -106,14 +106,14 @@ Dans General Choisissez Empty Project
 Choisissez un nom et un répertoire. Généralement je créé un sous répertoire dans le répertoire du projet CVI pour y ranger le projet MSVC.
 
 <div align="center">
-<img src="./assets/img3.webp" alt="" loading="lazy"/>
+<img src="./assets/img3.webp" alt="Boîte New Project de Visual C++ 2010 Express avec le modèle Empty Project et le nom Test" loading="lazy"/>
 </div>
 
 
 Quand la fenêtre projet arrive à l'écran, lancez le gestionnaire de fichiers de Windows et retrouvez les sources de votre projet CVI. Ici je sélectionne TestCVIMSVC.c et ForUIR.c et je fais un glisser déposer dans le répertoire Source Files du projet MSVC.
 
 <div align="center">
-<img src="./assets/img4.webp" alt="" loading="lazy"/>
+<img src="./assets/img4.webp" alt="Explorateur de solutions MSVC avec ForUIR.c et TestCVIMSVC.c dans Source Files" loading="lazy"/>
 </div>
 
 
@@ -126,7 +126,7 @@ C:\Program Files (x86)\National Instruments\CVI2010\extlib\msvc
 Sélectionnez les trois fichiers suivants : cvirt.lib, cvisupp.lib et cviwmain.lib et glissez-les dans le projet MSVC. On doit inclure cviwmain.lib car notre code source utilise une fonction WinMain au lieu d'une fonction mai classique.
 
 <div align="center">
-<img src="./assets/img5.webp" alt="" loading="lazy"/>
+<img src="./assets/img5.webp" alt="Explorateur de solutions MSVC avec en plus cvirt.lib, cvisupp.lib et cviwmain.lib" loading="lazy"/>
 </div>
 
 
@@ -150,7 +150,7 @@ C:\Program Files (x86)\National Instruments\CVI2010\include
 Dans le gestionnaire de fichiers de Windows, cliquez sur le chemin (tout en haut de la fenêtre), faites **CTRL + C** et revenez dans MSVC. Après avoir cliqué sur Project/Properties assurez-vous que Configuration est bien sur "All Configurations".  Ensuite dans C/C++ puis dans General sélectionnez Additional Include Directories et collez (**CTRL + V**) le chemin complet au répertoire Include que vous venez de mettre dans le presse papier. Cliquez sur OK pour finir.
 
 <div align="center">
-<img src="./assets/img6.webp" alt="" loading="lazy"/>
+<img src="./assets/img6.webp" alt="Pages de propriétés du projet, C/C++ General : Additional Include Directories vers le dossier include de CVI2010" loading="lazy"/>
 </div>
 
 
@@ -169,14 +169,14 @@ Allez on repart pour un tour. Cliquez sur F7. Là ça se passe beaucoup mieux !
 Bon, y a bien un warning mais globalement c'est bon. Allez on clique sur F5 pour déboguer le projet. Misère de misère ça marche pas.
 
 <div align="center">
-<img src="./assets/img7.webp" alt="" loading="lazy"/>
+<img src="./assets/img7.webp" alt="Erreur Test.exe : Error in call to LoadPanel, fichier TestCVIMSVC.uir introuvable, code -94" loading="lazy"/>
 </div>
 
 
 En fait, ce qui se passe c'est que l'exécutable ne trouve pas le fichier .uir et n'arrive donc pas à le charger. Pour remédier à ça il faut juste copier-coller à la main le fichier .uir dans le répertoire ../Debug du projet MSVC.
 
 <div align="center">
-<img src="./assets/img8.webp" alt="" loading="lazy"/>
+<img src="./assets/img8.webp" alt="Dossier Debug du projet MSVC contenant Test.exe et la copie de TestCVIMSVC.uir" loading="lazy"/>
 </div>
 
 
@@ -205,14 +205,14 @@ Allez, la suite au prochain épisode.
 Je viens de faire un test avec Visual Studio Community 2013 for Desktop. Tout marche bien comme expliqué. Ceci dit, quand je demande à générer une version Release de l'application l'éditeur de liens part en erreur. Oui, oui je sais, on voit pas grand chose dans l'image ci-dessous. 
 
 <div align="center">
-<img src="./assets/link.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/link.webp" alt="Liste d'erreurs de Visual Studio : erreurs LNK2026 module unsafe for SAFESEH image sur les bibliothèques CVI" width="900" loading="lazy"/>
 </div>
 
 
 Pour corriger le tir il faut aller dans les options du projets puis dans la catégorie Linker et enfin dans l'option Advanced. Enfin il faut positionner la paramètre Image Has Safe Exception Handlers sur No. Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/Properties.webp" alt="" loading="lazy"/>
+<img src="./assets/Properties.webp" alt="Propriétés Linker Advanced : Image Has Safe Exception Handlers réglé sur No (/SAFESEH:NO)" loading="lazy"/>
 </div>
 
 ### Update 2
@@ -220,14 +220,14 @@ Pour corriger le tir il faut aller dans les options du projets puis dans la cat�
 J'en avais parlé brièvement dans la conclusion précédente (Then What?) mais je n'avais pas été très explicite. Bref, concernant l'organisation des fichiers et des répertoires, voilà comment cela se passe sur mon disque dur. Au niveau le plus haut j'ai un répertoire CVI & MSVC dans lequel j'ai deux sous répertoires CVI et MSVC. Ces derniers ne contiennent que les fichier relatifs à la gestion de projet, de workspace et autres solutions. Il y a ensuite un répertoire src qui contient les codes source du projets et un dernier répertoire assets qui contient le ou les fichiers uir. C'est dans ce répertoire qu'on mettrait des fichiers images, des fichiers son etc.
 
 <div align="center">
-<img src="./assets/rep1.webp" alt="" loading="lazy"/>
+<img src="./assets/rep1.webp" alt="Dossier CVI et MSVC contenant les sous-dossiers assets, CVI, MSVC et src" loading="lazy"/>
 </div>
 
 
 Ensuite, dans le répertoire CVI voilà ce qu'on y trouve
 
 <div align="center">
-<img src="./assets/rep2.webp" alt="" loading="lazy"/>
+<img src="./assets/rep2.webp" alt="Sous-dossier CVI avec cvibuild, Debug, Release, TestCVIMSVC.cws et TestCVIMSVC.prj" loading="lazy"/>
 </div>
 
 
@@ -240,7 +240,7 @@ if ((hPanel = LoadPanel (0, "../../assets/TestCVIMSVC.uir", PANEL)) < 0) return 
 On voit bien qu'on va chercher le fichier UIR dans le répertore assets.
 
 <div align="center">
-<img src="./assets/rep3.webp" alt="" loading="lazy"/>
+<img src="./assets/rep3.webp" alt="Sous-dossier MSVC avec Debug, Release, TestCVIMSVC.sln et les fichiers vcxproj" loading="lazy"/>
 </div>
 
 
