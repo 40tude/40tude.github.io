@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Bloque Roue AceBikes sur Remorque MIL"
+description: "Installer un bloque-roue AceBikes sur une remorque MIL à plateau basculant : commande, pédale à recouper à la disqueuse, et la moto qui tient seule."
 parent: "Motos"
 nav_order: 100
 #math: mathjax

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Feuille de sessions"
+description: "La feuille à imprimer pour chaque journée de roulage : un objectif par session, à remplir avant d'arriver au circuit, et les pressions des pneus."
 parent: "Motos"
 nav_order: 5
 date:                2022-03-26 12:00:00

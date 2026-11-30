@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Checklist pour les roulages"
+description: "Ma checklist pour partir rouler sur circuit : papiers, équipement piste, fringues et outillage, avec les quantités selon le nombre de jours."
 parent: "Motos"
 nav_order: 6
 #math: mathjax
