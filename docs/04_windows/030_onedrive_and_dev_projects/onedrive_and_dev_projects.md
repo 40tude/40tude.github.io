@@ -14,7 +14,7 @@ parent: "Windows"
 # math: mathjax
 date:               2026-11-28 23:23:55
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-30 16:04:21
+last_modified_date: 2026-11-30 16:25:50
 ---
 
 <!--
@@ -231,7 +231,7 @@ Everything under `C:\Windows\System32` is Windows itself. On my machine, only th
 
 * **OneDrive**: `FileSyncShell64.dll`
 * **PowerToys**: File Locksmith and PowerRename
-* **NVIDIA**: only for a right-click on the folder *background*, so not involved
+<!-- * **NVIDIA**: only for a right-click on the folder *background*, so not involved -->
 
 
 <!-- ###################################################################### -->
@@ -369,11 +369,11 @@ The name is a warning to my future self. This folder is backed up by **nobody**:
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img03a.webp"
-    alt="Describe the image here"
+    alt="The content of %USERPROFILE%\git_dirs_NEVER_TOUCH\ in File Explorer"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>The name is a warning to my future self</figcaption>
 </figure>
 
 
@@ -441,7 +441,7 @@ git stash list                                 # stashes: must be empty
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Where we are going: OneDrive keeps the sources, git_dirs_NEVER_TOUCH gets the heavy folders. The yellow items tell each tool where to write.</figcaption>
+<figcaption>Where we are going: OneDrive keeps the sources, git_dirs_NEVER_TOUCH gets the heavy folders. The yellow items tell each tool where to write. Click on the image to zoom in.</figcaption>
 </figure>
 
 <!-- ###################################################################### -->
