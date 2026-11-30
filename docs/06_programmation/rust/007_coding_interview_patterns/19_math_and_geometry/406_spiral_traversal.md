@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p406 - Spiral Traversal"
 description: "Spiral Traversal (Math And Geometry), solved in Rust. Return the elements of a matrix in clockwise spiral order."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_19.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

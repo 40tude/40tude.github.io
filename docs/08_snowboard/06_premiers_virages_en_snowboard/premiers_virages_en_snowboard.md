@@ -2,6 +2,7 @@
 layout: default
 title: "Premiers virages en Snowboard"
 description: "Du virage en J à l'enchaînement front-back : tourner avec les épaules, peser sur la jambe avant et passer d'une carre à l'autre sans paniquer."
+image: docs/08_snowboard/06_premiers_virages_en_snowboard/assets/nezdanslapente.webp
 parent: "Apprendre le Snowboard"
 nav_order: 6
 date: 2015-01-18 01:46:04

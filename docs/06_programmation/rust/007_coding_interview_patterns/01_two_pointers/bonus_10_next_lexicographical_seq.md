@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus010 - Next lexicographical sequence"
 description: "Next lexicographical sequence (Two Pointers), solved in Rust. Given a string of lowercase English letters. Rearrange the characters to form a new string..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

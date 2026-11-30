@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p050 - Linked List Reversal"
 description: "Linked List Reversal (Linked Lists), solved in Rust. Reverse a singly linked list."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

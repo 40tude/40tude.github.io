@@ -2,6 +2,7 @@
 layout: default
 title: "Matériel pour apprendre le snowboard"
 description: "Chez le loueur, la veille du premier jour : pourquoi la planche importe peu, quelles fixations choisir, et comment laisser parler vos pieds pour les chaussures."
+image: docs/08_snowboard/02_materiel/assets/img_00.webp
 parent: "Apprendre le Snowboard"
 nav_order: 2
 date: 2015-01-11 21:03:37

@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p258 - Matrix infection"
 description: "Matrix Infection (Graphs) solved in Rust: each second, infected cells infect their 4 neighbors. How many seconds until the whole matrix is infected?"
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

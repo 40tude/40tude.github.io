@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus020 - Geometric Sequence Triplets"
 description: "Geometric Sequence Triplets (Hash Maps And Hash Sets), solved in Rust. A geometric sequence triplet is a sequence of three numbers where each successive..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_02.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

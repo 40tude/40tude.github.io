@@ -2,6 +2,7 @@
 layout: default
 title: "Implication logique"
 description: "L'implication logique, moins intuitive que le ET ou le OU : sa table de vérité ligne par ligne, sa négation, et comment s'en servir dans un raisonnement."
+image: docs/03_maths/016_implication_logique/assets/PimpliqueQ.webp
 parent: "Maths"
 #nav_order: 2
 math: mathjax

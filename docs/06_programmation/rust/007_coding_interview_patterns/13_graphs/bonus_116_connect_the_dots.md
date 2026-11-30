@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus116 - Connect the Dots"
 description: "Connect the Dots (Graphs), solved in Rust. Given a set of points on a plane, determine the minimum cost to connect all these points. The cost of connecting..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

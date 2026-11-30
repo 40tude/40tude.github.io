@@ -2,6 +2,7 @@
 layout: default
 title: "Anki - PowerShell pour traiter CR et LF"
 description: "Les retours chariot (CR) et à la ligne (LF) des cellules Excel cassent l'import dans Anki. Ce qui se passe, et comment les traiter avec PowerShell."
+image: docs/04_windows/012_anki_powershell_pour_traiter_cr_et_lf/assets/image-84.webp
 parent: Windows
 #math: mathjax
 date: 2023-03-01 22:09:01

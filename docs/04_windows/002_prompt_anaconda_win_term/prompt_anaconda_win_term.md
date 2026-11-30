@@ -2,6 +2,7 @@
 layout: default
 title: "Prompt Anaconda dans Win Terminal"
 description: "Ajouter un prompt Anaconda à la liste des terminaux de Windows Terminal, pour ouvrir directement une console dans son environnement virtuel."
+image: docs/04_windows/002_prompt_anaconda_win_term/assets/image.webp
 parent: "Windows"
 #nav_order: 2
 #math: mathjax

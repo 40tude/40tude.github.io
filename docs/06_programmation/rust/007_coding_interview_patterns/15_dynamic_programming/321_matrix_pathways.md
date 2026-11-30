@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p321 - Matrix Pathways"
 description: "Matrix Pathways (Dynamic Programming) solved in Rust: count the paths from the top-left to the bottom-right corner, moving only down or right."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

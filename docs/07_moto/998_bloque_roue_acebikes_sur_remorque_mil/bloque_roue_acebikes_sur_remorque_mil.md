@@ -2,6 +2,7 @@
 layout: default
 title: "Bloque Roue AceBikes sur Remorque MIL"
 description: "Installer un bloque-roue AceBikes sur une remorque MIL à plateau basculant : commande, pédale à recouper à la disqueuse, et la moto qui tient seule."
+image: docs/07_moto/998_bloque_roue_acebikes_sur_remorque_mil/assets/2020-06-14-12.34.06-scaled.webp
 parent: "Motos"
 nav_order: 100
 #math: mathjax

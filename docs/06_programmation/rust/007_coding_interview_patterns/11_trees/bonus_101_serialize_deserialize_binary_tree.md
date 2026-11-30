@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus101 - Serialize and Deserialize a Binary Tree"
 description: "Serialize and Deserialize a Binary Tree (Trees), solved in Rust. Write a function to serialize a binary tree into a string. Write another function to..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

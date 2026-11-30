@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p063 - LRU Cache"
 description: "LRU Cache (Linked Lists), solved in Rust. Design and implement a data structure for Least Recently Used (LRU) cache. It should support the following operations:"
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

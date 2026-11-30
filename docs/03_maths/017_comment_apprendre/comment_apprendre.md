@@ -2,6 +2,7 @@
 layout: default
 title: "Comment apprendre ?"
 description: "Une fiche pratique pour apprendre efficacement : se reposer, séances Pomodoro, comprendre plutôt que réciter, réviser les contrôles et planifier sa semaine."
+image: docs/03_maths/017_comment_apprendre/assets/postit.webp
 parent: Maths
 #nav_order: 100
 #math: mathjax

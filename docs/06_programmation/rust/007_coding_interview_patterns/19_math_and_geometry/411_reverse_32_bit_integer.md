@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p411 - Reverse 32-Bit integer"
 description: "Reverse 32-Bit Integer (Math and Geometry) solved in Rust: reverse the digits of an i32, return 0 on overflow, without 64-bit integers."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_19.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

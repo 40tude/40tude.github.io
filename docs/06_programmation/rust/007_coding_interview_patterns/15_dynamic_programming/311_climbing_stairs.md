@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p311 - Climbing Stairs"
 description: "Climbing Stairs (Dynamic Programming) solved in Rust: count the distinct ways to climb n steps, taking 1 or 2 steps at a time."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

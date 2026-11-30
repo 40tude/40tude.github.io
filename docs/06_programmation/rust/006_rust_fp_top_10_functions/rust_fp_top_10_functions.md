@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "Rust and Functional Programming: A Beginner’s Top 10 Functions"
 description: "The 10 iterator functions to know to write functional-style Rust: map, filter, fold, reduce, zip, flatten, filter_map and more, with runnable examples."
+image: docs/06_programmation/rust/006_rust_fp_top_10_functions/assets/img_00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 160

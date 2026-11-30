@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Install Virtual Box"
 description: "Install VirtualBox and its Extension Pack on Windows, then run Linux Mint from an ISO in a virtual machine. A short checklist."
+image: docs/04_windows/021_virtual_box/assets/image-4.webp
 parent: "Windows"
 #math: mathjax
 date: 2022-12-07 11:45:02

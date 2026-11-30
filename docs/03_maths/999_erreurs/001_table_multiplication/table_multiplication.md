@@ -2,6 +2,7 @@
 layout: default
 title: "La table de multiplication"
 description: "La table de multiplication à l'heure du machine learning ? Oui, beaucoup d'erreurs de calcul viennent de là. Comment l'apprendre, astuces et auto-évaluation."
+image: docs/03_maths/999_erreurs/001_table_multiplication/assets/TableDeMult.webp
 parent: "Erreurs de calcul"
 nav_order: 2
 #math: mathjax

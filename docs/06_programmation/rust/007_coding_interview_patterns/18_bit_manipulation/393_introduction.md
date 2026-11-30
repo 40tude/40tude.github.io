@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p393 - Introduction"
 description: "Introduction to the Bit Manipulation pattern for coding interviews, in Rust: the key idea, when to use it, and the problems of the chapter."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_18.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

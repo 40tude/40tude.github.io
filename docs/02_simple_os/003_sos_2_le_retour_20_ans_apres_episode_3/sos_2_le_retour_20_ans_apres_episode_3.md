@@ -2,6 +2,7 @@
 layout: default
 title: "SOS2 Episode 3"
 description: "SOS2, épisode 3 : la gestion de la mémoire physique. Un script PowerShell récupère le code de l'article d'origine et l'intègre au projet sos2."
+image: docs/02_simple_os/003_sos_2_le_retour_20_ans_apres_episode_3/assets/image-27_1.webp
 parent: "Simple OS"
 nav_order: 5
 #math: mathjax

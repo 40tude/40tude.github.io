@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p060 - Linked List Intersection"
 description: "Linked List Intersection (Linked Lists) solved in Rust: return the node where two singly linked lists intersect, or none."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

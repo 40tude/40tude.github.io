@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p095 - Longest Uniform Substring After Replacements"
 description: "Longest Uniform Substring After Replacements (Sliding Windows) solved in Rust: longest run of one character after replacing up to k characters."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_05.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

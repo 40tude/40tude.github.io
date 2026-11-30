@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p110 - First and Last Occurence of a Number"
 description: "First and Last Occurrence of a Number (Binary Search) solved in Rust: in a sorted array, return the first and last indexes of a target number."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

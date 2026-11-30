@@ -2,6 +2,7 @@
 layout: default
 title: "Priorité des opérateurs"
 description: "Les 4 règles de priorité des opérateurs, parenthèses, multiplications puis additions, et des exercices pour ne plus se tromper. Personne ne regarde."
+image: docs/03_maths/999_erreurs/002_priorite_des_operateurs/assets/priorité1.webp
 parent: "Erreurs de calcul"
 nav_order: 3
 #math: mathjax

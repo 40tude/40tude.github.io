@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Install Windows 11 with a USB key"
 description: "Install Windows 11 Pro from a USB key, step by step: check the PC, get the ISO and Rufus, product key, updates, BIOS and drivers, then debloat."
+image: docs/04_windows/000_install_windows_11_with_a_usb_key/assets/image-47.webp
 parent: "Windows"
 nav_order: 2
 #math: mathjax

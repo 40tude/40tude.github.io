@@ -2,6 +2,7 @@
 layout: default
 title: "Dérivée et différentielle"
 description: "Dérivée et différentielle avec les mains : l'équation de la tangente, les règles de calcul et quelques exemples pour enfin sentir la différence."
+image: docs/03_maths/005_derivee_differentielle/assets/Capture-d’écran-2014-05-08-à-16.53.51.webp
 parent: "Maths"
 #nav_order: 2
 math: mathjax

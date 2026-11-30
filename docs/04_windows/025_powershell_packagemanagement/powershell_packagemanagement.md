@@ -2,6 +2,7 @@
 layout: default
 title: "PowerShell PackageManagement"
 description: "Installer Notepad++ avec PackageManagement de PowerShell 5, comme un apt-get sous Debian : lire l'aide, explorer les commandes, puis installer."
+image: docs/04_windows/025_powershell_packagemanagement/assets/img1.webp
 parent: "Windows"
 #math: mathjax
 date: 2015-08-29 19:18:04

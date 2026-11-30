@@ -2,6 +2,7 @@
 layout: default
 title: "Mon régime Keto"
 description: "Mon régime cétogène au quotidien : glucides comme limite, protéines comme objectif, lipides comme variable d'ajustement. Calculs en grammes et en kcal."
+image: docs/99_divers/004_mon_regime_keto/assets/image-1.webp
 parent: "Divers"
 nav_order: 4
 #math: mathjax

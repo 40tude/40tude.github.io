@@ -2,6 +2,7 @@
 layout: default
 title: "Trajectoires moto à La Ferté Gaucher (Partie 2) : Guide complet du tracé nord"
 description: "Analyse virage par virage pour améliorer vos trajectoires et vos chronos sur le circuit technique"
+image: docs/07_moto/100_trajectoires/002_trajectoires_lfg_2/assets/Trajectoires-LFG-scaled.webp
 parent: "Trajectoires de quelques circuits"
 nav_order: 2
 #math: mathjax

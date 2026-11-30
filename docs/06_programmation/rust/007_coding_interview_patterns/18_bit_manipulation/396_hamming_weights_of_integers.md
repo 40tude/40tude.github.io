@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p396 - Hamming Weights of Integer"
 description: "Hamming Weights of Integers (Bit Manipulation) solved in Rust: count the bits set to 1 in every integer from 0 to n."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_18.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -2,6 +2,7 @@
 layout: default
 title: "CodinGame classement par participants"
 description: "Trier les puzzles CodinGame par nombre de participants : un script Python qui scrape la page, convertit le JSON en CSV et ouvre le tout dans Excel."
+image: docs/06_programmation/004_codingame_by_participants/assets/img01.webp
 parent: "Programmation"
 #nav_order: 2
 #math: mathjax

@@ -2,6 +2,7 @@
 layout: default
 title: "MSVC sans projet ni solution"
 description: "Créer un .exe avec Visual Studio sans projet ni solution : un dossier, un main.cpp, un CMakeLists.txt, et Ouvrir un dossier."
+image: docs/06_programmation/cpp/021_msvc_no_project/assets/noproject2.webp
 parent: "C++"
 #math: mathjax
 date: 2018-03-17 18:02:35

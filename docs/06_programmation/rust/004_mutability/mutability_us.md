@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "Bindings in Rust: Much More Than Just Variables"
 description: "In Rust, talk about bindings rather than variables: mutability of bindings and references, ownership, borrowing and lifetimes, with examples."
+image: docs/06_programmation/rust/004_mutability/assets/stack_heap.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 100

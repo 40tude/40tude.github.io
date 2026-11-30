@@ -2,6 +2,7 @@
 layout: default
 title: "Architecture d'application temps réel avec CVI"
 description: "Une architecture pour applications temps réel avec LabWindows/CVI : interface graphique et code de l'hôte Windows, code de la cible RT, puis mise en œuvre."
+image: docs/06_programmation/c/10_architecture_application_rt_cvi/assets/hoteuir.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2013-10-19 16:39:59

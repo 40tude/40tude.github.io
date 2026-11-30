@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p305 - N Queens"
 description: "N Queens (Backtracking) solved in Rust: count the ways to place n queens on an n x n chessboard so that no two queens attack each other."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_14.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

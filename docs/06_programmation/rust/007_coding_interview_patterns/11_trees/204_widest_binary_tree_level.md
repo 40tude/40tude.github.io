@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p204 - Widest Binary Tree Level"
 description: "Widest Binary Tree Level (Trees) solved in Rust: return the width of the widest level, from the leftmost to the rightmost non-null node."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

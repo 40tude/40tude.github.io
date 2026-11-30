@@ -2,6 +2,7 @@
 layout: default
 title: "Accents et encodage des caractères dans les consoles"
 description: "Afficher correctement les accents dans une console Windows en C et C++11 : pages de code, encodages, et une fonction non documentée du SDK."
+image: docs/06_programmation/c/009_accents_et_encodage/assets/accents1.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-03 21:52:36

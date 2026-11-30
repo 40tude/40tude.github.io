@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p020 - Is Palindrome Valid"
 description: "Is Palindrome Valid (Two Pointers), solved in Rust. Given a string determine if it's a palindrome after removing all non-alphanumeric characters."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

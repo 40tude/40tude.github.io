@@ -5,6 +5,7 @@ lang: en-US
 layout: default
 title: "First track day: the session-by-session schedule to print and keep in your pocket"
 description: "Six sessions, one goal per session, one sheet of paper. Everything you need to get the most out of your first track day without drowning in theory."
+image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 parent: "Motos"
 nav_order: 1
 math: mathjax

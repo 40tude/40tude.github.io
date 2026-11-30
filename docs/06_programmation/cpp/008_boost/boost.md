@@ -2,6 +2,7 @@
 layout: default
 title: "Boost"
 description: "Installer Boost sous Windows avec Visual Studio Express 2012 : premiers tests, construction des bibliothèques, liaison statique, et notes pour Windows 8."
+image: docs/06_programmation/cpp/008_boost/assets/boost2.webp
 parent: "C++"
 #math: mathjax
 date: 2012-10-25 08:29:33

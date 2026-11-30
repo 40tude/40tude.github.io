@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p056 - Remove the kth Last Node From a Linked List"
 description: "Remove the kth Last Node From a Linked List (Linked Lists), solved in Rust. Comments on Rust implementation."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

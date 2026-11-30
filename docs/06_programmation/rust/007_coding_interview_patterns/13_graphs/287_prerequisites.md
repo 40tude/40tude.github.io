@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p287 - Prerequisites"
 description: "Prerequisites (Graphs) solved in Rust: given n courses and pairs of prerequisites, determine whether it is possible to enroll in all of them."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

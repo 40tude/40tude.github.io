@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus016 - Longest Chain of Consecutive Numbers"
 description: "Longest Chain of Consecutive Numbers (Hash Maps And Hash Sets), solved in Rust. Find the longest chain of consecutive numbers in an array. Two numbers are..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_02.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

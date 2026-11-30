@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus005 - Shift zeros to the end"
 description: "Shift zeros to the end (Two Pointers), solved in Rust. Given an array of integers, modify the array in place to move all zeros to the end while maintaining..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

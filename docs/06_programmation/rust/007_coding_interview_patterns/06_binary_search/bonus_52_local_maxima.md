@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus052 - Local Maxima"
 description: "Local Maxima (Binary Search), solved in Rust. A local maxima is a value greater than both its immediate neighbors. Return any local maxima in an array. You..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

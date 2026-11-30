@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus058 - Weighted Random Selection"
 description: "Weighted Random Selection (Binary Search), solved in Rust. Given an array of items, each with a corresponding weight. Implement a function that randomly..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

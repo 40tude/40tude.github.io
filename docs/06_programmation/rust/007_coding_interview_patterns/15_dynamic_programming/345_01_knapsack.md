@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p345 - 0/1 Knapsack"
 description: "0/1 Knapsack (Dynamic Programming) solved in Rust: pick items, each with a weight and a value, to maximize the total value within a capacity."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

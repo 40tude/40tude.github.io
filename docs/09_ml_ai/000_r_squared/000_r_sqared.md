@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Yet Another Intro to Linear Regression and R²"
 description: "Linear regression and R² for beginners: how good is a model, how to compare two quantities, and why the obvious first answer is completely wrong."
+image: docs/09_ml_ai/000_r_squared/assets/img01.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-01-16 10:00:00 +0000

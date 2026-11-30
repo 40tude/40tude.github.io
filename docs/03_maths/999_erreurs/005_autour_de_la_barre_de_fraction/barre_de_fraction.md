@@ -2,6 +2,7 @@
 layout: default
 title: "Erreurs de calcul autour de la barre de fraction"
 description: "Pour simplifier une fraction, il n'y a qu'une seule règle. Une analogie pour s'en souvenir, et les erreurs classiques autour de la barre de fraction."
+image: docs/03_maths/999_erreurs/005_autour_de_la_barre_de_fraction/assets/Division0.webp
 parent: "Erreurs de calcul"
 nav_order: 6
 

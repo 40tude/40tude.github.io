@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus108 - Shortest Path"
 description: "Shortest Path (Graphs), solved in Rust. n represents nodes (0 to n - 1). undirected graph. array of non-negative weighted edges. return an array where each..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

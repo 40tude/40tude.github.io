@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Remote access to Linux with XRDP"
 description: "Open a graphical session on a Linux box from Windows Remote Desktop with XRDP: install, SSL key group, firewall port 3389, and connection."
+image: docs/04_windows/005_windows_remote_access_to_linux_xrdp/assets/image-5.webp
 parent: "Windows"
 #math: mathjax
 date: 2022-12-07 23:52:50

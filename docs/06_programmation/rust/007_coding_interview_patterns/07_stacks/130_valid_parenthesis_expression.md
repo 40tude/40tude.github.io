@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p130 - Valid Parenthesis Expression"
 description: "Valid Parenthesis Expression (Stacks) solved in Rust: determine whether a string made of (, ), [, ], { and } is well formed."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_07.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

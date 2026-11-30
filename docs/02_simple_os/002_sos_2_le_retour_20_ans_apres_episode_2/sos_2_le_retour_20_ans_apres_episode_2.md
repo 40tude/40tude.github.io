@@ -2,6 +2,7 @@
 layout: default
 title: "SOS2 Episode 2"
 description: "SOS2, épisode 2 : faire tourner le code du 2e article de Linux Mag dans Docker et QEMU, d'abord avec l'assembleur GAS d'origine, puis traduit en NASM."
+image: docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/assets/image-21.webp
 parent: "Simple OS"
 nav_order: 4
 #math: mathjax

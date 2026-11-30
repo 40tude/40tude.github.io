@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Python virtual env"
 description: "Python virtual environments with venv on Windows, as I understood them: create, activate and use one in a terminal and in VS Code."
+image: docs/06_programmation/python/000_python_virtual_env/assets/image-9.webp
 parent: "Python"
 #math: mathjax
 date: 2022-12-08 11:30:39

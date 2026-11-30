@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p197 - Balanced Binary Tree Validation"
 description: "Balanced Binary Tree Validation (Trees), solved in Rust. Determine if a binary tree is height-balanced."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

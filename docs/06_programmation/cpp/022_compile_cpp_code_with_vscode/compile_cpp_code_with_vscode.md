@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "C++ with VS Code"
 description: "Compile, debug and build release versions of C++ code in VS Code with the Visual Studio compiler and linker. A step-by-step checklist up to multi-file projects."
+image: docs/06_programmation/cpp/022_compile_cpp_code_with_vscode/assets/CppVSCode1.webp
 parent: "C++"
 #math: mathjax
 date: 2018-03-19 00:07:11

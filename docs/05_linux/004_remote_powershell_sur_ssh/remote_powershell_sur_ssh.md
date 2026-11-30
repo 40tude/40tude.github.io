@@ -2,6 +2,7 @@
 layout: default
 title: "Remote PowerShell sur SSH"
 description: "PowerShell remoting over SSH vers un serveur Linux depuis Windows 11 : ce qu'il faut configurer côté Linux, puis côté poste local. Version courte."
+image: docs/05_linux/004_remote_powershell_sur_ssh/assets/image.webp
 parent: "Linux"
 #math: mathjax
 date: 2023-02-01 10:49:10

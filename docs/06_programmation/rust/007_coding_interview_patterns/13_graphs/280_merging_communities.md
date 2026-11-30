@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p280 - Merging Communities"
 description: "Merging Communities (Graphs) solved in Rust: people start in separate communities that merge when two members connect. A union-find exercise."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

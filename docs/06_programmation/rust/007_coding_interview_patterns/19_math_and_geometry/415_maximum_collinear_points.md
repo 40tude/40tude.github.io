@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p415 - Maximum Collinear Points"
 description: "Maximum Collinear Points (Math And Geometry), solved in Rust. Given a set of 2D points, determine the max number of aligned points. No duplicate points."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_19.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

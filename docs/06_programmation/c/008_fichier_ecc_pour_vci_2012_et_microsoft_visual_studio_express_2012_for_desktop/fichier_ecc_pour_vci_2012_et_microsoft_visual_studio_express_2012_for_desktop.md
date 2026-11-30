@@ -2,6 +2,7 @@
 layout: default
 title: "Fichier .ecc pour CVI et Visual Studio Express 2012"
 description: "CVI 2012 n'a pas de fichier .ecc pour Visual Studio Express 2012 : celui que j'utilise pour compiler mes codes CVI en release avec MSVC 2012."
+image: docs/06_programmation/c/008_fichier_ecc_pour_vci_2012_et_microsoft_visual_studio_express_2012_for_desktop/assets/eccmsvc2012.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-23 18:27:13

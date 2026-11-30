@@ -2,6 +2,7 @@
 layout: default
 title: "Gravel RC 520"
 description: "Un vélo gravel pour rester en forme entre deux roulages moto, quand on n'y connaît rien : le choix, la réception, le montage, les réglages, la première sortie."
+image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00

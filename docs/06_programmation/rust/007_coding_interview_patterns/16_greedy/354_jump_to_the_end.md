@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p354 - Jump to the End"
 description: "Jump to the End (Greedy) solved in Rust: each number is the maximum jump from its index. Can we reach the end of the array from index 0?"
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_16.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

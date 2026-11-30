@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus149 - Triangle Numbers"
 description: "Triangle Numbers (Math And Geometry), solved in Rust. Consider a triangle composed of numbers where the top of the triangle is 1. Each subsequent number in..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_19.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

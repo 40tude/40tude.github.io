@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus123 - Combinations of a Sum"
 description: "Combinations of a Sum (Backtracking), solved in Rust. Given an integer array and a target value. Find all unique combinations in the array where the numbers..."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_14.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

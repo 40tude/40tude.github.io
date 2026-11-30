@@ -2,6 +2,7 @@
 layout: default
 title: "CodinGame, puzzles en Python"
 description: "Mon template Python pour résoudre en local les puzzles de CodinGame : organisation des répertoires, fichiers d'entrée et mise en œuvre."
+image: docs/06_programmation/python/004_codingame/assets/img_01.webp
 parent: "Python"
 #math: mathjax
 date:               2025-02-13 11:00:00

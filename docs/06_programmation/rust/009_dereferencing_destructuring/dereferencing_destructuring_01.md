@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "Rust Dereferencing vs Destructuring — For the Kids 1/2"
 description: "Rust dereferencing explained simply: references, mutability, function arguments, Box on the heap, Rc and RefCell, and the gotchas to avoid. Part 1 of 2."
+image: docs/06_programmation/rust/009_dereferencing_destructuring/assets/cover.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 140

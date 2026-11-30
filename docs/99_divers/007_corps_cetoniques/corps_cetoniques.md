@@ -2,6 +2,7 @@
 layout: default
 title: "Corps cétoniques"
 description: "Les corps cétoniques, produits par le foie quand le corps brûle ses graisses : les trois molécules, le métabolisme des acides gras et le délai avant la cétose."
+image: docs/99_divers/007_corps_cetoniques/assets/corps_cetoniques.webp
 parent : "Divers"
 #math: mathjax
 date:               2024-11-15 18:00:00

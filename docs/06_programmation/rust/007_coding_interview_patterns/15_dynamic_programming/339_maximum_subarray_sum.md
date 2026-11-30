@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p339 - Maximum Subarray Sum"
 description: "Maximum Subarray Sum (Dynamic Programming) solved in Rust: the largest sum of a contiguous subarray of an array of i32."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

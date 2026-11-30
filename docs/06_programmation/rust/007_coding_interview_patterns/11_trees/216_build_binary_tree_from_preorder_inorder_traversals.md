@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p216 - Build Binary Tree from Preorder and Inorder Traversals"
 description: "Build Binary Tree from Preorder and Inorder Traversals (Trees) solved in Rust: rebuild a binary tree from the values of both traversals."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

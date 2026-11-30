@@ -2,6 +2,7 @@
 layout: default
 title: "Trajectoires moto au Vigeant (3/3) — Du Trop Tard à la ligne d'arrivée"
 description: "Dernier épisode du tour de piste : l'épingle du Trop Tard, le gauche de la Ferme, la seconde épingle et les doubles droits des stands pour boucler le tour."
+image: docs/07_moto/100_trajectoires/005_le_vigeant_3/assets/Trajectoires-Vigeant-4-scaled.webp
 
 parent: "Trajectoires de quelques circuits"
 nav_order: 5

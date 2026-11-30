@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p170 - Largest Overlap of Interval"
 description: "Largest Overlap of Intervals (Intervals) solved in Rust: given an array of half-open intervals, find the maximum number that overlap at once."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_09.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

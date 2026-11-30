@@ -2,6 +2,7 @@
 layout: default
 title: "Transformer une application CVI en Serveur ActiveX"
 description: "Transformer une application LabWindows/CVI en serveur ActiveX pour que d'autres applications appellent ses fonctions. Pas à pas, depuis un projet de base."
+image: docs/06_programmation/c/006_transformer_votre_application_en_serveur_activex/assets/client.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-23 00:07:15

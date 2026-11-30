@@ -2,6 +2,7 @@
 layout: default
 title: "SOS2 Episode 0"
 description: "Simple OS, l'OS 32 bits de Linux Mag (2004), redémarré 20 ans après avec Docker, QEMU, Grub 2 et NASM, sans tout réécrire. Installation et premier boot."
+image: docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/assets/image-2.webp
 parent: "Simple OS"
 nav_order: 2
 #math: mathjax

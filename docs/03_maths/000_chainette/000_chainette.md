@@ -2,6 +2,7 @@
 layout: default
 title: "Equation de la chaînette"
 description: "Quelle courbe décrit un câble électrique entre deux pylônes, et qu'est-ce qu'elle minimise ? La mise en équation de la chaînette, pas à pas."
+image: docs/03_maths/000_chainette/assets/schema.webp
 parent: "Maths"
 math: mathjax
 date: 2012-06-16 15:48:30

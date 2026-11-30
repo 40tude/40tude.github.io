@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p177 - Sum Between Range"
 description: "Sum Between Range (Prefix Sums), solved in Rust. Given an array of i32 return the sum of vals between 2 indexes. You can assume."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_10.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

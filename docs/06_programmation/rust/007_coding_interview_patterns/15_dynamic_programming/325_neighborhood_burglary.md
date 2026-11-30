@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p325 - Neighborhood Burglary"
 description: "Neighborhood Burglary (Dynamic Programming) solved in Rust: the most money we can rob from a street without robbing two adjacent houses."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

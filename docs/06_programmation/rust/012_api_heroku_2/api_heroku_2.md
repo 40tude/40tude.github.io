@@ -4,6 +4,7 @@ lang: en-US
 layout: default
 title: "CI/CD for Rust: Automating Tests and Heroku Deployment of Your API"
 description: "Automate tests and Heroku deployment of a Rust API with GitHub Actions: split the code into lib and binary, write integration tests, then set up CI/CD."
+image: docs/06_programmation/rust/012_api_heroku_2/assets/img_00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 441

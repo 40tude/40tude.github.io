@@ -2,6 +2,7 @@
 layout: default
 title: "100% de charge disque dur"
 description: "Disque à 100 % pendant 20 minutes au démarrage de Windows 10 : désactiver Windows Search, SysMain (SuperFetch) et le mode MSI. Ce qui a marché chez moi."
+image: docs/04_windows/026_windows10_100_pourcent_ charge_disque_dur/assets/image-3.webp
 parent: "Windows"
 #math: mathjax
 date: 2019-04-13 14:26:52

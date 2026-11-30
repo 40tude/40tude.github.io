@@ -2,6 +2,7 @@
 layout: default
 title: "Accès au Synology"
 description: "Un PC Windows 10 qui n'accède plus au NAS Synology alors que tout le reste y arrive : un problème de configuration Samba (SMB), et la checklist pour le régler."
+image: docs/04_windows/018_acces_synology/assets/syno1.webp
 parent: "Windows"
 #math: mathjax
 date: 2019-08-04 12:43:24

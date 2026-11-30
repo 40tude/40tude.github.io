@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p272 - Shortest Transformation Sequence"
 description: "Shortest Transformation Sequence (Graphs) solved in Rust: shortest chain of dictionary words from start to end, changing one letter at a time."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

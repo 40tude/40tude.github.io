@@ -2,6 +2,7 @@
 layout: default
 title: "Exécuter une commande PowerShell au démarrage"
 description: "Lancer une commande PowerShell à chaque ouverture de session avec le Planificateur de tâches. Ici, afficher au hasard une page about_ de l'aide."
+image: docs/04_windows/009_cde_powershell_au_demarrage/assets/image-10.webp
 parent: "Windows"
 #math: mathjax
 date: 2023-02-08 09:17:37

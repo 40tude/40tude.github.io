@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p212 - Lowest Common Ancestor"
 description: "Lowest Common Ancestor (Trees), solved in Rust. Return the lowest common ancestor (LCA) of 2 nodes. A node can be considered as ancestor of itself."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

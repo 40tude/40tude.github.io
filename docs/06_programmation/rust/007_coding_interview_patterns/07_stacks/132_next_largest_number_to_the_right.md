@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p132 - Next Largest Number to the Right"
 description: "Next Largest Number to the Right (Stacks) solved in Rust: for each number in an array, find the first larger number to its right."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_07.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

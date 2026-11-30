@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p386 - Kth Largest Integer"
 description: "Kth Largest Integer (Sort And Search), solved in Rust. Return the Kth largest integer in an array. no duplicates. at least one element in the array. 1<=k<=n."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_17.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

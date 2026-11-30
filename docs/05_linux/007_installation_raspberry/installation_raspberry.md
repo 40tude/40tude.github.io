@@ -2,6 +2,7 @@
 layout: default
 title: "Installer Configurer Raspberry"
 description: "Checklist télégraphique pour installer et configurer un Raspberry Pi tout neuf : Raspbian sur la carte micro SD avec Etcher, maintenance, SSH et VNC."
+image: docs/05_linux/007_installation_raspberry/assets/vnc1.webp
 parent: "Linux"
 #math: mathjax
 date: 2015-02-22 15:59:24

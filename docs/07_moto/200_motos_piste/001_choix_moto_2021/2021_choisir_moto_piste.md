@@ -3,6 +3,7 @@ layout: default
 published: true
 title: "2021 - Choisir sa moto pour la piste"
 description: "Après 3 ans en 600, passer en 1000 sur circuit : R1 ou RSV4, budget, suspensions analogiques ou numériques, et pourquoi rouler d'abord full stock."
+image: docs/07_moto/200_motos_piste/001_choix_moto_2021/assets/2021-12-23-17.16.26-scaled.webp
 parent: "Motos"
 nav_order: 98
 #math: mathjax

@@ -2,6 +2,7 @@
 layout: default
 title: "CVI et les compilateurs optimisés"
 description: "Le compilateur de CVI n'optimise pas le code release. Comment le compiler avec clang ou MSVC Express depuis l'environnement CVI, en 5 minutes."
+image: docs/06_programmation/c/004_cvi_et_compilateurs_optimises/assets/life1.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-19 00:51:42

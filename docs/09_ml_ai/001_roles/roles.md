@@ -2,6 +2,7 @@
 layout: default
 title: "Les rôles en Machine Learning et en IA"
 description: "Data Analyst, Data Scientist, ML Engineer, Data Engineer... Un billet court pour démêler les métiers et les intitulés de poste du Machine Learning et de l'IA."
+image: docs/09_ml_ai/001_roles/assets/img_01.webp
 parent: "ML & AI"
 # math: mathjax
 date:               2025-03-20 08:00:00 +0000

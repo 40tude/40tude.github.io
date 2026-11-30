@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "C++ with VSCode, vcpkg & CMake"
 description: "Use vcpkg to add libraries to a C++ project in VS Code with CMake: install vcpkg, then build and debug debug and release versions on Windows."
+image: docs/06_programmation/cpp/025_vcpkg_vscode_cmake/assets/image-14.webp
 parent: "C++"
 #math: mathjax
 date: 2021-04-17 22:41:22

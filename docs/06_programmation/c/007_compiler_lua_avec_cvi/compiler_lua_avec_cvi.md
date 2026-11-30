@@ -2,6 +2,7 @@
 layout: default
 title: "Compiler LUA avec CVI"
 description: "Compiler Lua, langage de script léger écrit en C et facile à embarquer, avec Visual Studio Express 2012 puis avec LabWindows/CVI 2012."
+image: docs/06_programmation/c/007_compiler_lua_avec_cvi/assets/testmsvc.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-24 22:27:35

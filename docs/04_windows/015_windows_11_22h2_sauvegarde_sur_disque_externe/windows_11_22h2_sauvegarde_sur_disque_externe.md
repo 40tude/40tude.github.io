@@ -2,6 +2,7 @@
 layout: default
 title: "Sauvegarde sur disque externe & OneDrive"
 description: "Sauvegarder Windows 11 sur un disque USB branché à la box, avec l'historique des fichiers : SMB 1.0, planification, versions, et la cohabitation avec OneDrive."
+image: docs/04_windows/015_windows_11_22h2_sauvegarde_sur_disque_externe/assets/image-38.webp
 parent: "Windows"
 #math: mathjax
 date: 2023-01-06 14:33:23

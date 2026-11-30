@@ -2,6 +2,7 @@
 layout: default
 title: "CVI dans l'enseignement pour l'apprentissage du C ANSI"
 description: "Pourquoi LabWindows/CVI est un bon choix pour enseigner le C ANSI : panneaux de fonctions, complétion, environnement protégé et acquisition de données."
+image: docs/06_programmation/c/002_cvi_dans_lenseignement_pour_lapprentissage_du_c_ansi/assets/hello2.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-03-18 16:59:57

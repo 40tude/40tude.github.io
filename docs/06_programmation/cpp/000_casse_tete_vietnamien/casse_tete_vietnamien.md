@@ -2,6 +2,7 @@
 layout: default
 title: "Le casse-tête Vietnamien"
 description: "Le casse-tête vietnamien : remplir un serpentin avec les chiffres de 1 à 9 pour obtenir 66. Après le papier, la résolution en C++."
+image: docs/06_programmation/cpp/000_casse_tete_vietnamien/assets/serpent.webp
 parent: "C++"
 # nav_order: 2
 # math: mathjax

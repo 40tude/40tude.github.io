@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Using C++ in Jupyter Notebooks on Windows"
 description: "Run C++ in Jupyter notebooks on Windows 11 with the xeus-cling kernel, through WSL and Miniconda: install, run JupyterLab, and keep it up to date."
+image: docs/06_programmation/cpp/026_cpp_jupyter/assets/img_00.webp
 parent: "C++"
 #math: mathjax
 date: 2025-03-27 11:00:00

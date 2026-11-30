@@ -2,6 +2,7 @@
 layout: default
 title: "MOF vidéo CVI"
 description: "Le making of de ma première vidéo YouTube sur LabWindows/CVI : les outils, et les réglages de CamStudio notés pour la prochaine fois."
+image: docs/04_windows/024_mof_video_cvi/assets/camstudio-region.webp
 parent: "Windows"
 #math: mathjax
 date: 2013-12-01 16:24:09

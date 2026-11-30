@@ -2,6 +2,7 @@
 layout: default
 title: "C++/WinRT"
 description: "C++/WinRT pour écrire des applications Windows universelles en vrai C++ standard, sans C++/CX : un premier exemple, puis un source encore plus simple."
+image: docs/06_programmation/cpp/019_cwinrt/assets/ConfigMSVC.webp
 parent: "C++"
 #math: mathjax
 date: 2017-01-08 01:02:44

@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus067 - Implement a Queue Using Stacks"
 description: "Implement a Queue Using Stacks (Stacks), solved in Rust. Implement a queue using the stack data structure. Include the following functions:"
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_07.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

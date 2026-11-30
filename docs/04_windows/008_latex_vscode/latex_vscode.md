@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "Latex and VSCode"
 description: "Write LaTeX in VSCode on Windows: install MiKTeX, Perl and VSCode with Chocolatey, add the LaTeX Workshop extension, and compile a sample document."
+image: docs/04_windows/008_latex_vscode/assets/image-85.webp
 parent: "Windows"
 math: mathjax
 date: 2023-01-23 15:57:34

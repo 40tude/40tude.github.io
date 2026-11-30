@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p014 - Triplet Sum"
 description: "Triplet Sum (Two Pointers), solved in Rust. Given an array of int, return all triplets such that a+b+c =0. 1 2 3 and 2 3 1 are considered duplicates."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

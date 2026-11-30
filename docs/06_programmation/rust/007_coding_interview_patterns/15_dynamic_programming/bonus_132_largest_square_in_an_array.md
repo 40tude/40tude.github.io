@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "bonus132 - Largest Square in a Matrix"
 description: "Largest Square in a Matrix (Dynamic Programming), solved in Rust. Determine the area of the largest square of 1's in a binary matrix."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

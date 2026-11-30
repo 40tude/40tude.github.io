@@ -2,6 +2,7 @@
 layout: default
 title: "Erreurs de calcul autour de l'égalité"
 description: "Résoudre une équation avec deux règles : ajouter ou multiplier la même chose des deux côtés. Et les erreurs de calcul qui guettent autour du signe égal."
+image: docs/03_maths/999_erreurs/006_autour_de_legalite/assets/egalite2.webp
 parent: "Erreurs de calcul"
 nav_order: 7
 #math: mathjax

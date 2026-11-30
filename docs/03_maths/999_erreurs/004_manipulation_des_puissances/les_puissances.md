@@ -2,6 +2,7 @@
 layout: default
 title: "Manipulation des puissances"
 description: "Les règles de calcul sur les puissances, à comprendre plutôt qu'à réciter, et quelques exercices pour vérifier qu'on les manipule sans erreur."
+image: docs/03_maths/999_erreurs/004_manipulation_des_puissances/assets/q0.webp
 parent: "Erreurs de calcul"
 nav_order: 5
 math: mathjax

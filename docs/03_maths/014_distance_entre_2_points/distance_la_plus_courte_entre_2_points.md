@@ -2,6 +2,7 @@
 layout: default
 title: "Distance la plus courte entre deux points"
 description: "Le plus court chemin entre deux points est la ligne droite. Mais qui sait le prouver ? Une porte d'entrée vers le principe de moindre action."
+image: docs/03_maths/014_distance_entre_2_points/assets/chemin.webp
 parent: "Maths"
 #math: mathjax
 date: 2017-05-16 08:07:12

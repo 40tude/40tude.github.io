@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "C++ with VS Code & Clang"
 description: "Compile and debug C++ code with Clang in VS Code on Windows: setup, debug and release builds, and linking with Windows libraries."
+image: docs/06_programmation/cpp/023_cpp_vscode_clang/assets/CppVSCode1.webp
 parent: "C++"
 #math: mathjax
 date: 2018-04-02 11:54:38

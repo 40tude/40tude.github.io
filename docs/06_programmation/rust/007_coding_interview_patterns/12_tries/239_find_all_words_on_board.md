@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p239 - Find All Words on a Board"
 description: "Find All Words on a Board (Tries) solved in Rust: find which words of a list can be spelled with adjacent cells of a 2D board of characters."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_12.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

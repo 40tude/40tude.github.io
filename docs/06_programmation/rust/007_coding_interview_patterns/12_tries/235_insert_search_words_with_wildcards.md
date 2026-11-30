@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p235 - Insert and Search Words with Wildcards"
 description: "Insert and Search Words with Wildcards (Tries), solved in Rust. Design and implement a trie data structure."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_12.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

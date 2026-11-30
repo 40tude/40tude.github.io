@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p358 - Gas Stations"
 description: "Gas Stations (Greedy) solved in Rust: on a circular route, find the gas station to start from to complete the circuit without running out of gas."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_16.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

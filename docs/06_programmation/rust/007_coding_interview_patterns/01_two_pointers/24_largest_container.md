@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p024 - Largest Container"
 description: "Largest Container (Two Pointers) solved in Rust: given the heights of vertical lines, return the most water two of them can hold."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -2,6 +2,7 @@
 layout: default
 title: "Flocon de Koch"
 description: "Un exercice du manuel de maths de ma fille : calculer la surface limite du flocon de Koch, dont le périmètre, lui, est infini. Le raisonnement pas à pas."
+image: docs/03_maths/008_flocon_de_koch/assets/koch11.webp
 parent: "Maths"
 #nav_order: 2
 math: mathjax

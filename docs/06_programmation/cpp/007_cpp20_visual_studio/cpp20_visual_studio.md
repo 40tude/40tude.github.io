@@ -3,6 +3,7 @@ layout: default
 lang: en-US
 title: "C++20 with Visual Studio"
 description: "Try C++20 modules with Visual Studio 2019: the components to install, an empty project, and a main.cpp that compiles without a single include."
+image: docs/06_programmation/cpp/007_cpp20_visual_studio/assets/image-1.webp
 parent: "C++"
 #math: mathjax
 date: 2021-05-18 11:02:18

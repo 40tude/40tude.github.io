@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p010 - Pair Sum - Sorted"
 description: "Pair Sum - Sorted (Two Pointers) solved in Rust: in a sorted array, return the indexes of any pair of numbers that add up to a target sum."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

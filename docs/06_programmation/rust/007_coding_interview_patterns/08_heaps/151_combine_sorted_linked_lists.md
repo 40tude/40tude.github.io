@@ -4,6 +4,7 @@ layout: default
 lang: en-US
 title: "p151 - Combine Sorted Linked Lists"
 description: "Combine Sorted Linked Lists (Heaps), solved in Rust. Given k linked lists, each sorted ascending, combine them in one sorted linked list."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_08.webp
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
