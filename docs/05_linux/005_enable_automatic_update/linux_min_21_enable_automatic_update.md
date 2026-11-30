@@ -12,7 +12,7 @@ last_modified_date: 2023-01-10 08:59:30
 # Linux Min 21 - Enable automatic Update
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Linux Mint logo, a white lm monogram on a green disc" loading="lazy"/>
 </div>
 
 ## By hand
