@@ -120,28 +120,28 @@ I open a new terminal. Now I can use the name of the Linux box to open a ssh ses
 ssh philippe@MINT-PHILIPPE
 ```
 <div align="center">
-<img src="./assets/image-18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Windows Terminal: ssh philippe@MINT-PHILIPPE logs into the Linux box" width="900" loading="lazy"/>
 </div>
 
 
 **WIN + R**. I can use the name of the linux box
 
 <div align="center">
-<img src="./assets/image-19.webp" alt="" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Windows Run dialog with the UNC path to the Linux box, MINT-PHILIPPE.local" loading="lazy"/>
 </div>
 
 
 Or even the ``.local`` version of the UNC path
 
 <div align="center">
-<img src="./assets/image-20.webp" alt="" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Windows Run dialog with the .local UNC path of the Linux box selected" loading="lazy"/>
 </div>
 
 
 When you hit ENTER, File Explorer pops up and we can access the shared folder.
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="File Explorer on MINT-PHILIPPE.local showing the shared Docs folder and a Canon printer" width="900" loading="lazy"/>
 </div>
 
 
@@ -165,14 +165,14 @@ When you hit ENTER, File Explorer pops up and we can access the shared folder.
    disable spoolss = yes
 ```
 <div align="center">
-<img src="./assets/image-23.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="File Explorer on MINT-PHILIPPE.local, the shared Docs folder only, the Linux box listed under Network" width="900" loading="lazy"/>
 </div>
 
 
 * The linux box icon doesn't show up if I first open File Explorer 
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="File Explorer Network view listing other PCs, the Livebox and devices, but not the Linux box" width="900" loading="lazy"/>
 </div>
 
 
