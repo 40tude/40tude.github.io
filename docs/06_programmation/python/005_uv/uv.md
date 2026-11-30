@@ -43,12 +43,8 @@ uv add numpy
 # write code...
 uv run main.py
 
-# Out of VScode - Option I
+# Out of VScode
 uv run main.py
-
-# Out of VScode - Option II
-Set-Env . # or .venv\Scripts\activate
-python main.py
 ```
 
 
@@ -61,6 +57,7 @@ deactivate # Deactivate
 
 * I use Windows 11 and VSCode
 * [Read the doc](https://docs.astral.sh/uv/)
+* Your project lives in `Documents` or on the Desktop? Then it is probably in OneDrive. Read [Python Projects in OneDrive: Think Twice](#python-projects-in-onedrive-think-twice) before going further.
 
 
 
@@ -142,53 +139,6 @@ uv self update
 
 
 
-## PowerShell function for quick activation
-
-Add this function to your `Documents/PowerShell/Microsoft.PowerShell_profile.ps1` profile:
-
-```powershell
-# Function to activate a venv
-function Set-Env {
-    param([string]$EnvName = $null)
-
-    # If argument is "." or no argument provided
-    if (($EnvName -eq ".") -or (-not $EnvName)) {
-        # Case 1: uv project with .venv
-        if (Test-Path ".\.venv\Scripts\Activate.ps1") {
-            & ".\.venv\Scripts\Activate.ps1"
-            return
-        }
-        # Case 2: Inside a folder that IS the environment (uv venv myproj then cd myproj)
-        if (Test-Path ".\Scripts\Activate.ps1") {
-            & ".\Scripts\Activate.ps1"
-            return
-        }
-        # Case 3: Environment in parent folder (uv venv myproj from parent)
-        $parentName = Split-Path -Leaf (Get-Location)
-        if (Test-Path "..\$parentName\Scripts\Activate.ps1") {
-            & "..\$parentName\Scripts\Activate.ps1"
-            return
-        }
-        # Otherwise search for "venv" by default
-        $EnvName = "venv"
-    }
-
-    # Search for named environment in current directory
-    if (Test-Path ".\$EnvName\Scripts\Activate.ps1") {
-        & ".\$EnvName\Scripts\Activate.ps1"
-    }
-    # Search for named environment in parent directory
-    elseif (Test-Path "..\$EnvName\Scripts\Activate.ps1") {
-        & "..\$EnvName\Scripts\Activate.ps1"
-    }
-    else {
-        Write-Host "Environment '$EnvName' not found" -ForegroundColor Red
-    }
-}
-```
-
-
-
 ## Episode IV: A New Hope
 
 
@@ -197,8 +147,7 @@ uv init prj_51
 cd prj_51
 code .
 ```
-
-CTRL + ù
+Once in VSCode, press `CTRL + ù` to open a new terminal.
 
 
 ```powershell
@@ -299,7 +248,7 @@ uv run main.py
 <!-- <span>Optional comment</span> -->
 </div>
 
-Now, if you don't want to use `uv run main.py` but you prefer to call `python main.py` the `.env` must be activated manually.
+Now, if you don't want to use `uv run main.py` but you prefer to call `python main.py` the `.venv` must be activated manually.
 
 ```powershell
 .venv\Scripts\activate
@@ -312,24 +261,13 @@ python main.py
 <!-- <span>Optional comment</span> -->
 </div>
 
-Let's deactivate the environment (just for the next test)
+When we are done:
 
 ```powershell
 deactivate
 ```
 
-Let's reactivate `.env` manually with our `Set-Env` function
-
-```powershell
-Set-Env .
-python main.py
-```
-
-
-<div align="center">
-<img src="./assets/img13.webp" alt="" width="450" loading="lazy"/><br/>
-<!-- <span>Optional comment</span> -->
-</div>
+In practice, we rarely need to activate anything by hand. `uv run` finds the environment by itself, and the VSCode terminal activates the interpreter of the project as soon as it opens.
 
 
 
@@ -363,6 +301,68 @@ Before `uv`, we had:
 #### The difference
 
 Unlike Rust, where Cargo is the official tool, `uv` is a third-party tool that aims to modernize the Python ecosystem.
+
+
+
+
+
+
+## Python Projects in OneDrive: Think Twice
+
+Before going further, one question: **where** did you run `uv init`? If the answer is somewhere under `Documents`, `Desktop` or `Pictures`, there is a good chance the project lives in OneDrive. On many Windows 11 machines, the backup of these folders is turned on during the setup, and we do not always notice. Let's check, from the project folder:
+
+```powershell
+$env:OneDrive                                                   # empty: OneDrive is not configured
+$env:OneDrive -and (Get-Location).Path -like "$env:OneDrive*"   # True: we are in OneDrive
+```
+
+If the answer is `True`, please take the next few minutes seriously. This is not a detail, and nothing will warn you.
+
+
+### A `.venv` Is Not "Just a Folder"
+{: .no_toc }
+
+`uv` is so fast that we forget what it does on disk. I measured it on a fresh project, Python 3.12, adding packages one step at a time:
+
+| Packages added                | Files in `.venv` | Size   |
+|-------------------------------|-----------------:|-------:|
+| `numpy`                       |              976 |  41 MB |
+| `+ pandas matplotlib`         |            4,465 | 131 MB |
+| `+ scikit-learn`              |            7,417 | 263 MB |
+
+More than **7,000 files** for a modest data science project. And that is only `.venv`. Add `__pycache__` (one per package folder, rewritten each time the code changes), `.mypy_cache`, `.pytest_cache` and `.git`.
+
+OneDrive watches every one of these files. Every `uv add`, every `uv sync`, every change of Python version rewrites hundreds or thousands of them in a second or two. For a sync client, this is a storm. And since `uv` does it so quickly, we never see it coming.
+
+
+### What It Costs
+{: .no_toc }
+
+* **A slower machine, and not where we would expect it.** On my PC, the symptom was the first right-click in File Explorer taking **10 seconds**. I would never have linked it to Python.
+* **Storage.** Each `.venv` counts against the OneDrive quota (5 GB on the free plan). Multiply 263 MB by the number of projects.
+* **A backup of nothing useful.** A `.venv` cannot be restored on another machine: `pyvenv.cfg` holds the absolute path of the interpreter (`home = C:\Users\<me>\AppData\Roaming\uv\python\...`). What really matters is `pyproject.toml` and `uv.lock`, a few KB. With them, `uv sync` rebuilds the exact same environment in seconds. We upload hundreds of MB to protect files that are worth nothing.
+
+
+### The Fixes That Do Not Work
+{: .no_toc }
+
+* **A symlink or a junction** from `.venv` to a folder outside OneDrive. It looks right in File Explorer. It is not: OneDrive follows the link and uploads what is behind it. I tested it, and found on onedrive.live.com a `.venv` created a week earlier.
+* **A setting in `pyproject.toml`.** There is none. `uv` only reads the environment variable `UV_PROJECT_ENVIRONMENT`, and one global value would make every project share (and overwrite) the same venv.
+* **Excluding the folder in OneDrive.** With a personal account, inside a backed-up folder like `Documents`, this option does not exist.
+
+
+### What To Do
+{: .no_toc }
+
+Two ways out:
+
+1. **Keep the code outside OneDrive** (`C:\Users\<me>\dev`, for example). Simple and effective. The price: only what was pushed to GitHub is safe. Uncommitted work is backed up by nobody.
+1. **Keep the sources in OneDrive and tell each tool to write elsewhere.** This is what I do: a small `uv` function in the PowerShell profile sets `UV_PROJECT_ENVIRONMENT` per project, `pyproject.toml` moves the mypy and pytest caches, one environment variable moves `__pycache__`, and `git init --separate-git-dir` moves `.git`. The day-to-day commands (`uv add`, `uv run`, `git push`) stay exactly the same.
+
+Everything is explained, tested and scripted (new projects **and** migration of existing ones) in [OneDrive and Dev Projects: Keep .git, .venv and target Out of the Sync]({%link docs/04_windows/030_onedrive_and_dev_projects/onedrive_and_dev_projects.md%}#the-python-case).
+
+{: .important }
+> If your Python projects are already in OneDrive, read that post before the next `uv sync`. It explains how to move `.venv`, the caches and `.git` out of the sync without losing anything.
 
 
 
