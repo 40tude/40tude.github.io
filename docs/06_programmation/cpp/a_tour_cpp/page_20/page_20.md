@@ -2,6 +2,7 @@
 layout: default
 title: "A Tour of C++ – Exemple page 020"
 description: "A Tour of C++ de Stroustrup, exemple de la page 20 : un code complet et autonome qui compile en un seul fichier, avec des sorties écran."
+image: docs/06_programmation/cpp/a_tour_cpp/page_20/assets/img00.webp
 parent: "A tour of C++"
 nav_order: 20
 #math: mathjax
@@ -10,6 +11,16 @@ last_modified_date: 2020-05-02 23:25:10
 ---
 
 # A Tour of C++ – Exemple page 20
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Couverture du livre A Tour of C++ de Bjarne Stroustrup"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>A Tour of C++, Bjarne Stroustrup</figcaption>
+</figure>
 
 ## Introduction
 Il s'agit d'un des codes d'exemple du livre **A Tour of C++** écrit par Bjarne Stroustrup et qui est disponible [ici](http://www.amazon.fr/Tour-C-Bjarne-Stroustrup/dp/0321958314/ref%3Dsr_1_1?ie=UTF8&qid=1416699327&sr=8-1&keywords=a+tour+of+c%2B%2B). 
