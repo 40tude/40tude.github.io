@@ -44,7 +44,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300" loading="lazy"/><br/>
 <span>Click the images to zoom in.</span>
 </div>
 
@@ -460,7 +460,7 @@ print(f"Accuracy-score on test set : {classifier.score(X_test, y_test):.3f}")
 ```
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="PowerShell running titanic.py: dataset head, cleaned columns, X_train before and after transformation, first predictions, accuracy 0.803 on the train set and 0.788 on the test set" width="900" loading="lazy"/><br/>
 <span><b>Running the code in the terminal</b></span>
 </div>
 
@@ -470,7 +470,7 @@ print(f"Accuracy-score on test set : {classifier.score(X_test, y_test):.3f}")
 There is also a Jupyter notebook. The code is the same at 99% and we get the same results.
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="VS Code with the titanic.ipynb notebook: the code that plots the confusion matrix of the train set, with 376 TN, 63 FP, 77 FN and 196 TP" width="900" loading="lazy"/><br/>
 <span><b>Running the code in VSCode in a Jupyter notebook</b></span>
 </div>
 
@@ -484,7 +484,7 @@ But wait... Should we really be celebrating an 80% accuracy? Well, it depends. R
 Let's dig deeper and look at the full confusion matrix of the test set (the unseen data).
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="Confusion matrix on the test set: 96 true negatives, 14 false positives, 24 false negatives and 45 true positives" width="600" loading="lazy"/><br/>
 <span><b>Confusion matrix of the test set</b></span>
 </div>
 
@@ -874,7 +874,7 @@ fn main() {
 
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="Terminal output of a logistic regression: confusion matrix on the train set (TN 371, FP 63, FN 85, TP 194, accuracy 0.792) and on the test set (TN 103, FP 12, FN 16, TP 47, accuracy 0.843)" width="600" loading="lazy"/><br/>
 <span><b>Confusion matrix of the test set</b></span>
 </div>
 

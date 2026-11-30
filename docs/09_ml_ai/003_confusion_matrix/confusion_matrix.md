@@ -62,7 +62,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300" loading="lazy"/><br/>
 <span>Click the images to zoom in.</span>
 </div>
 
@@ -87,7 +87,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 One day, a great Machine Learning philosopher once whispered to me: "Listen, kid. A Machine Learning project is just like a dish in a fine restaurant. Every step matters, especially the first ones. You can plate it beautifully, serve it with elegance, even impress the critics… but if the recipe is bad, the dish will never be good. And trust me, no amount of fancy deployment can save a rotten model. Capiche?"
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Remy, the rat from Ratatouille, smiling and holding a spice jar" width="600" loading="lazy"/><br/>
 <span>Rémy, the ML philosopher</span>
 </div>
 
@@ -191,7 +191,7 @@ Let's continue, and now I say "loud and clear":
 
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="A cheering Minion in blue overalls, both arms raised" width="300" loading="lazy"/><br/>
 <span><b>Tadaa!</b></span>
 </div>
 
@@ -423,7 +423,7 @@ Out of the 80 dates announced at the beginning, some, not all, leaked into the `
 That said, since there are more elements in `FP` than in `FN`, we can reasonably assume that the space under the red door is larger than the one under the yellow door… but hey, that’s still just an assumption.
 
 <div align="center">
-<img src="./assets/img15.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="The confusion matrix drawn in 3D as a floor with posts and doors: TN 18, FP 70 false alarms, FN 06 misses, TP 10" width="600" loading="lazy"/><br/>
 <span><b>Confusion Matrix in 3D</b></span>
 </div>
 
@@ -455,14 +455,14 @@ If you remember your physics classes, the harmonic mean shows up in two classic 
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Two resistors of 40 and 60 ohms in parallel, the same circuit with two 48 ohm resistors (their harmonic mean), and the 24 ohm equivalent resistor" width="600" loading="lazy"/><br/>
 <!-- <span><b>Tadaa!</b></span> -->
 </div>
 
 2. **A car traveling the same distance at two different speeds**
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="A car covering two halves of a distance D at 40 km/h then 60 km/h, and the same trip at a constant 48 km/h" width="600" loading="lazy"/><br/>
 <!-- <span><b>Tadaa!</b></span> -->
 </div>
 
@@ -486,14 +486,14 @@ $$\text{Accuracy} = \frac{\text{TP} + \text{TN}}{\text{Total}}$$
 At this point, it is important to make the distinction between [`Accuracy` and `Precision`](https://en.wikipedia.org/wiki/Accuracy_and_precision)
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="A probability density curve: accuracy is the distance between the reference value and the peak, precision is the width of the curve" width="600" loading="lazy"/><br/>
 <span><b>Accuracy & Precision</b></span>
 </div>
 
 Indeed, you can have low accuracy even with a high Precision. See the top-left example below:
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Four shooting targets: low accuracy and low precision, low accuracy and high precision, high accuracy and low precision, high accuracy and high precision" width="600" loading="lazy"/><br/>
 <!-- <span><b>Tadaa!</b></span> -->
 </div>
 
@@ -505,7 +505,7 @@ Indeed, you can have low accuracy even with a high Precision. See the top-left e
 Finally (*CeCe Peniston, '91*) you may want to keep in mind the figure below:
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="The confusion matrix: reality (negative, positive) in rows, predictions in columns, cells TN, FP, FN and TP, a Precision arrow along the positive prediction column and a Recall arrow along the positive reality row" width="600" loading="lazy"/><br/>
 <span><b>Tadaa!</b></span>
 </div>
 
@@ -532,7 +532,7 @@ Do you remember when you were young and innocent (MJ, '92, Remember the Time). Y
 You know what? We can find the Confusion Matrix labels in the tree you used to draw. See below:
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="A probability tree: prevalence splits the population into affected and healthy, sensitivity leads to TP and FN, specificity to TN and FP, next to the reality and predictions labels" width="600" loading="lazy"/><br/>
 <span><b>Confusion Matrix metrics in a Tree</b></span>
 </div>
 

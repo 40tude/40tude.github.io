@@ -44,7 +44,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300" loading="lazy"/><br/>
 <span>Click the images to zoom in.</span>
 </div>
 
@@ -147,7 +147,7 @@ plt.show()
 ```
 
 <div align="center">
-<img src="./assets/img13.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img13.webp" alt="Precision and recall plotted against the decision threshold: recall drops step by step from 1 to 0 while precision climbs from 0.4 to 1" width="600" loading="lazy"/><br/>
 <span><b>Precision and Recall vs Treshold</b></span>
 </div>
 
@@ -635,7 +635,7 @@ plt.show()
 
 
 <div align="center">
-<img src="./assets/img14.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="A 3-class confusion matrix: class 0 always predicted right, classes 1 and 2 each mistaken for the other once" width="600" loading="lazy"/><br/>
 <span><b>Multi-class Confusion Matrix</b></span>
 </div>
 
