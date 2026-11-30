@@ -28,7 +28,7 @@ Bon ben voilà, y plus qu'à... On va commencer par le code de l'hôte, ensuite 
 C'est typiquement ce que l'on voit ci-dessous :
 
 <div align="center">
-<img src="./assets/hoteuir.webp" alt="" loading="lazy"/>
+<img src="./assets/hoteuir.webp" alt="Interface Host de l'hôte Windows : adresse de la cible RT, voie Dev1/ai0 à 10000, boutons Start et Stop, messages de la cible" loading="lazy"/>
 </div>
 
 
@@ -820,14 +820,14 @@ Bon ben voilà, on a terminé. Y a plus qu'à voir si tout fonctionne
 Dans le Workspace il y deux projets. Un pour l'hôte Windows et un autre pour la cible temps réel. Faites-en sorte que le projet Target soit le projet actif.
 
 <div align="center">
-<img src="./assets/target.webp" alt="" loading="lazy"/>
+<img src="./assets/target.webp" alt="Workspace CVI template.cws avec les projets Host et Target, target.c ouvert" loading="lazy"/>
 </div>
 
 
 Vérifiez ensuite ses paramètres. Mettez-le en mode Debug (Build/Configuration/Debug), assurez-vous que l'on va construire un exécutable (Build/Target Type/Executable) et enfin que l'application sera de type console.
 
 <div align="center">
-<img src="./assets/console.webp" alt="" loading="lazy"/>
+<img src="./assets/console.webp" alt="Target Settings du projet Target en Debug : exécutable target_dbg.exe, Create console application coché" loading="lazy"/>
 </div>
 
 
@@ -836,7 +836,7 @@ Maintenant, cliquez sur **CTRL + M** pour construire le projet Target.
 Ensuite rendez le projet Host actif
 
 <div align="center">
-<img src="./assets/host.webp" alt="" loading="lazy"/>
+<img src="./assets/host.webp" alt="Workspace CVI avec le projet Host rendu actif, en surbrillance" loading="lazy"/>
 </div>
 
 
@@ -851,7 +851,7 @@ Enfin bref, amusez-vous... Lisez le contenu de la liste déroulante qui contient
 Voilà un exemple de ce que vous devriez avoir à l'écran.
 
 <div align="center">
-<img src="./assets/runwindows.webp" alt="" loading="lazy"/>
+<img src="./assets/runwindows.webp" alt="Exécution sous Windows : fenêtre Host connectée à 127.0.0.1 et console de la cible qui affiche les itérations puis la commande stop" loading="lazy"/>
 </div>
 
 ## Mise en œuvre avec une cible RT
@@ -861,7 +861,7 @@ Je considère ici que la cible est correctement connectée au PC via un câble r
 Côté Workspace, il va falloir s'assurer que tout est paré afin de déployer le code RT sur la cible. Rendez le projet Target actif. Dans le menu Build/Target Type choisissez l'option Dynamic Link Library. Ensuite, toujours dans le menu Build configurez les Target Settings comme suit :
 
 <div align="center">
-<img src="./assets/targetRT.webp" alt="" loading="lazy"/>
+<img src="./assets/targetRT.webp" alt="Target Settings du projet Target pour la cible temps réel : target_dbg.dll, support Real-time only" loading="lazy"/>
 </div>
 
 
@@ -872,7 +872,7 @@ Bon allez, clic droit sur le projet Host et sélectionnez l'option Execute pour 
 La suite vous la connaissez. Par exemple, voilà ce que je vois dans la fenêtre de l'application hôte ainsi que dans la fenêtre Debug Output de CVI quand je me connecte avec l'application cliente.
 
 <div align="center">
-<img src="./assets/runontarget.webp" alt="" loading="lazy"/>
+<img src="./assets/runontarget.webp" alt="Fenêtre Host connectée à la cible 192.168.0.20 et Debug Output de CVI : Target received a connect command" loading="lazy"/>
 </div>
 
 
