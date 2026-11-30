@@ -42,7 +42,7 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-
+* Textes alternatifs vides : 2041 images ont alt="" et 23 n'ont pas d'attribut alt. Seules 368 ont un vrai texte. Cela pénalise Google Images et l'accessibilité. C'est un gros chantier, à commencer par les articles les plus lus.
 * Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
     * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
     * ZX6R sur circuit (« Kawette »)
@@ -52,9 +52,6 @@ Idées de billets, choses à faire, choses faites.
     * Ça va être chaud
     * Faut installer Ruby même si on a un plugin sous forme de gem
     * Faut l'installer avec Bundle etc.
-* SEO
-    * Pas sûr de comprendre grand-chose au sujet
-    * En plus je suis pas intéressé par le sujet
 * Performance : suite possible, voir « Pistes restantes » dans [exploitation.md](exploitation.md#pistes-restantes)
     * Façade YouTube
     * `defer` sur `lunr.min.js` et `just-the-docs.js`
@@ -127,6 +124,9 @@ Idées de billets, choses à faire, choses faites.
 
 <!-- ###################################################################### -->
 ## DONE
+* ~~SEO~~
+    * ~~Pas sûr de comprendre grand-chose au sujet~~
+    * ~~En plus je suis pas intéressé par le sujet~~
 * ~~Est ce que ça vaut le coup d'installer Ruby pour faire tourner en local ?~~
   * ~~Quel interret?~~
   * ~~Installer Ruby dans Docker? On fait rien?~~
