@@ -24,7 +24,7 @@ last_modified_date: 2023-12-06 22:15:35
 Je ne reviens pas sur les motivations etc. Si tu arrives ici par hasard, note que l'idée c'est de faire tourner, dans un contexte remis au goût du jour, un OS 32 bits dont le code date d'une vingtaine d'années. Ce qui est vraiment génial c'est que Simple OS (c'est le nom de l'OS en question) est excessivement bien documenté car, à l'époque, toute une série d'articles étaient parus à son sujet dans Linux Mag. Je te laisse lire [les articles de l'époque](http://sos.enix.org/fr/SOSDownload) ainsi que l'épisode 1 puis l'épisode 0 de cette série (oui, je sais, c'est bizarre mais c'est mieux comme ça).
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Couverture de GNU Linux Magazine France numéro 63 de juillet août 2004, qui annonce l'article Construisez votre propre OS, segmentation et interruptions" width="450" loading="lazy"/>
 </div>
 
 
@@ -33,7 +33,7 @@ Bon, alors, c'est quoi le sujet du jour et qu'est-ce qui tourne ? Dans l'épisod
 En ce qui concerne le code de démo il tourne de nouveau (voir ci-dessous). Ne t'occupe pas de ce qui est à l'écran, on en reparlera peut-être plus loin (c'étaient des infos de debug). Cela dit, note juste qu'en haut à droite en vert c'est la preuve que les IRQ du [82C54](https://pdos.csail.mit.edu/6.828/2018/readings/hardware/82C54.pdf) sont bien prises en compte et qu'à gauche, en rouge, c'est la preuve qu'on réagit aux exceptions générées par des divisions par 0.
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="Fenêtre QEMU : SOS2 avec marques rouges en haut à gauche, vertes à droite, et les adresses du wrapper de division par 0 dans l'IDT" loading="lazy"/>
 </div>
 
 
@@ -51,7 +51,7 @@ Non, je ne sais pas encore si je vais créer 2 billets différents ou laisser le
 Je suppose que tu as le setup dont on a discuté dans [l'épisode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) (docker, QEMU etc.) ainsi qu'un répertoire `sos2` qui contient le code du même épisode. Si ce n'est pas le cas ce n'est pas grave, on s'adapte. Relis l'épisode 0 et récupère le code sur [GitHub](https://github.com/40tude/sos2). Par exemple récupère un zip et extraie-le. Pour la suite, il faut juste que le répertoire s'appelle `sos2`. Attention, si tu dézippe vérifies que les fichiers du projet sont bien sous `./sos2` et qu'il n'y a pas une arborescence du style `./sos2/sos2-main` avec les fichiers en dessous. Si c'est le cas, remonte les fichiers et les répertoires du projet d'un cran pour qu'ils soient bien sous `./sos2`.
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Assistant Windows Extraire les dossiers compressés avec C:\Users\phili\OneDrive\Documents\Tmp\sos2 comme destination" loading="lazy"/>
 </div>
 
 
@@ -110,14 +110,14 @@ Copy-Item ../Create_sos2-2.ps1 ./tools/Create_sos2-2.ps1
 Arborescence au début de l'épisode 2 doit ressembler à ça :
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Explorateur Windows dans Tmp : le dossier sos2, les scripts Create_sos_legacy.ps1 et Create_sos2-2.ps1 et l'archive sos2-main.zip" loading="lazy"/>
 </div>
 
 
 Ensuite tu ouvres une console PowerShell et tu lance le script (si problème relis le paragraphe 2 de Episode 1, c'est sans doute un souci de ExecutionPolicy)
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Terminal PowerShell dans le dossier Tmp prêt à lancer le script .\Create_sos2-2.ps1" loading="lazy"/>
 </div>
 
 ### Séquence explications
@@ -238,7 +238,7 @@ make
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Terminal Docker : make échoue sur sos/main.c ligne 21, fatal error bootstrap/multiboot.h: No such file" loading="lazy"/>
 </div>
 
 
@@ -286,7 +286,7 @@ Je ne vais plus pouvoir faire référence aux numéros de lignes car mon VSCode 
 Ça doit passer à la compile et à l'édition de liens. Il y a un ou deux petits warnings mais rien de très grave. Voilà ce que je vois dans le terminal `docker` de VSCode :
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="Fin de la sortie de make dans le terminal Docker : xorriso écrit dist/sos2.iso avec succès, 4648 secteurs" width="900" loading="lazy"/>
 </div>
 
 
@@ -299,21 +299,21 @@ qemu-system-i386 -cdrom ./dist/sos2.iso
 Nom de Zeus, ça marche !
 
 <div align="center">
-<img src="./assets/image-16.webp" alt="" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="Fenêtre QEMU : écran bleu de SOS2 avec seulement les marques vertes des IRQ du timer en haut à droite" loading="lazy"/>
 </div>
 
 
 Heu... En fait, ça marche mais ça marche à moitié... En effet, si on illustre bien les IRQ (ça clignote en haut à droite en vert) on a aucun signe des exceptions (ça devrait clignoter en haut à gauche en rouge). Par exemple, voilà une capture du code de démo de l'époque :
 
 <div align="center">
-<img src="./assets/image-17.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="Démo SOS de l'époque : marques rouges des exceptions en haut à gauche, vertes des IRQ à droite et le message Welcome From GRUB to SOS" width="900" loading="lazy"/>
 </div>
 
 
 Bref... Il en manque un bout. Et ne viens pas me faire suer avec le texte qui ne s'affiche pas. Ce sont des informations Grub1 qu'on a commenté au début du "transportage" du code. "Mais sois un peu à ce que tu fais, bon sang !" 😁
 
 <div align="center">
-<img src="./assets/image-19_1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-19_1.webp" alt="Scène d'un film français des années 60 : trois hommes en costume dans un bureau, l'un d'eux se pince le nez, exaspéré" width="900" loading="lazy"/>
 </div>
 
 
@@ -432,7 +432,7 @@ Sauve tous les fichiers, `Make clean`, `Make` et relance `qemu-system-i386`.
 Ça doit passer "crème". GCC va chouiner un peu car, la variable `i` n'est pas utilisée. On s'en fiche. Tadaaa ! À priori on a trouvé ce qui clochait (compilateur trop malin...).
 
 <div align="center">
-<img src="./assets/image-19.webp" alt="" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Fenêtre QEMU : SOS2 affiche enfin les marques rouges des exceptions à gauche et les vertes des IRQ à droite" loading="lazy"/>
 </div>
 
 
@@ -441,7 +441,7 @@ Sauve tous les fichiers, `Make clean`, `Make` et relance `qemu-system-i386`.
 On n'est pas trop mal. Je te propose de lire, relire et re-relire l'article de l'épisode 2. C'est dense et c'est sûr il y a des trucs que tu as raté. Ci-dessous un exemple de ce que cela donne chez moi. Cela dit, je ne suis pas le plus malin et j'ai passé beaucoup de temps à chercher une raison pour laquelle les exceptions de type division par zéro ne seraient pas levées ni traitées correctement.
 
 <div align="center">
-<img src="./assets/image-20.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Pages imprimées de l'article de l'épisode 2 sur l'IDT et les IRQ, couvertes de surlignages et de notes manuscrites" width="900" loading="lazy"/>
 </div>
 
 
@@ -791,7 +791,7 @@ section .note.GNU-stack noalloc noexec nowrite progbits     ; https://wiki.gento
 Typiquement voilà ce à quoi ressemble le répertoire ./hwcore
 
 <div align="center">
-<img src="./assets/image-21_1.webp" alt="" loading="lazy"/>
+<img src="./assets/image-21_1.webp" alt="Explorateur VSCode du dossier hwcore : exception_wrappers.asm et irq_wrappers.asm à côté des anciens fichiers .S.bak" loading="lazy"/>
 </div>
 
 
@@ -813,7 +813,7 @@ HWCORE_OBJ  := ${HWCORE_OBJ1} ${HWCORE_OBJ2}
 Allez, sauve tous les fichiers, `Make clean`, `Make` dans le terminal docker puis relance `qemu-system-i386` dans le terminal pwsh. Ce n'est pas très sexy car normalement ça doit compiler sans warning et fonctionner comme un charme. Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Fenêtre QEMU : SOS2 compilé avec les wrappers en nasm affiche les marques rouges à gauche et vertes à droite" loading="lazy"/>
 </div>
 
 ## Conclusion
