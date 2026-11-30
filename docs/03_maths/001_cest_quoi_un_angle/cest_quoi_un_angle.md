@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Angle, tangente et dérivée"
-parent: "Maths" 
+parent: "Maths"
 nav_order: 3
 math: mathjax
 date:               2024-12-18 22:00:00 +0000
-last_modified_date: 2025-01-20 19:00:00 +0000
+last_modified_date: 2026-11-30 18:28:20
 ---
 
 # Angle, tangente et dérivée
