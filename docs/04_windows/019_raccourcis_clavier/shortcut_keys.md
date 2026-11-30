@@ -27,7 +27,7 @@ last_modified_date: 2026-11-19 11:23:00
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt=""
+    alt="Doigt appuyant sur la touche Windows d'un clavier rétroéclairé, à côté de la touche fn"
     style="width: 100%; height: auto;"
     loading="lazy"
 />
