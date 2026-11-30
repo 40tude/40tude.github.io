@@ -615,7 +615,7 @@ On retrouve bien les mêmes valeurs. Ce n'est pas une preuve mais ça sent bon. 
 Oui, oui justement, on y revient. Compte tenu de ce que tu viens de retrouver, peux-tu me démontrer que le total de la production pendant une période de doublement est toujours supérieur à ce qui a été produit depuis la nuit des temps jusqu'au début de la période en question ?
 
 <div align="center">
-<img src="./assets/image-64.webp" alt="Deux comédiens sur scène, l'un en veste à paillettes tenant une fiche, l'autre en perruque et chemise jaune, l'air perplexe" loading="lazy"/>
+<img src="./assets/image-64.webp" alt="Les inconnus, sketche Télémagouilles, vous pouvez repeter la question" loading="lazy"/>
 </div>
 
 

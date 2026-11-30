@@ -7,14 +7,14 @@ parent: "Simple OS"
 nav_order: 3
 #math: mathjax
 date: 2023-11-30 16:19:20
-last_modified_date: 2023-12-05 21:58:13
+last_modified_date: 2026-11-30 23:46:18
 ---
 
 # Simple OS
 
 ## Les épisodes de la série
 
-* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) 
+* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %})
 * [Episode 1]({% link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md %})
 * [Episode 2]({% link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md %})
 * [Episode 3]({% link docs/02_simple_os/003_sos_2_le_retour_20_ans_apres_episode_3/sos_2_le_retour_20_ans_apres_episode_3.md %})
@@ -30,7 +30,7 @@ La lecture de ce billet est facultative pour comprendre comment on passe de SOS 
 <img src="./assets/image-1.webp" alt="Écran bleu de SOS après le boot avec le texte jaune Welcome From GRUB to SOS, RAM is 32MB (upper mem = 0x7c00 kB)" width="900" loading="lazy"/>
 </div>
 
-Commence par lire [cet article]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) avant de revenir ici. 
+Commence par lire [cet article]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) avant de revenir ici.
 
 Ayé, t'as lu? Donc maintenant tu sais que j'ai décidé de faire du bouche-à-bouche à un code qui a une vingtaine d'année et de le faire tourner dans un setup modernisé à base de Grub2, Docker, NASM etc.
 
@@ -378,7 +378,7 @@ top
 * C'est équivalent à la commande : `kill -9 2684 # où 2684 est le PID de qemu`
 
 <div align="center">
-<img src="./assets/image-39.webp" alt="Trois comédiens sur scène, perruques et lunettes, l'air dépité, pour illustrer le constat que ça ne passe pas" loading="lazy"/>
+<img src="./assets/image-39.webp" alt="Les inconnus, le sketche de la caissière, Ca passe pas" loading="lazy"/>
 </div>
 
 
@@ -599,7 +599,7 @@ cd grub-0.97
 ```
 
 Allez, on compile et on installe. Pas de panique ça va bien se passer. En fait on a déjà téléchargé tout ce dont a besoin (rappelle toi le `sudo apt-get install build-essential` par exemple).
-  
+
 Ensuite le make install ne va rien installer sur l'installation déjà en place. En fait tous les fichiers générés vont se retrouver dans `/usr/local`. Donc, encore une fois, pas de panique.
 
 ```bash
