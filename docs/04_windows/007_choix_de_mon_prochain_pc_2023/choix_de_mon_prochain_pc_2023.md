@@ -19,20 +19,20 @@ Mon précédent PC est un Surface Book i7 qui date de 2016. En fait, j'ai eu du 
 
 ### Première option
 <div align="center">
-<img src="./assets/image-3.webp" width="600" alt="" loading="lazy"/>
+<img src="./assets/image-3.webp" width="600" alt="PowerShell sur le Surface : wmic os get installdate renvoie une date d'installation au 16/08/2020" loading="lazy"/>
 </div>
 
 
 ### Seconde option
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="systeminfo | findstr installation affiche la date d'installation originale du 16/08/2020 à 11:06:53" width="600" loading="lazy"/>
 </div>
 
 
 Après avoir appuyé sur la touche Windows, si je tape "msinfo", dans le Résumé Système la date du BIOS n'est pas disponible non plus.
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Ligne Version du BIOS/Date de msinfo : Microsoft Corporation 92.3748.768, date non disponible" width="600" loading="lazy"/>
 </div>
 
 ### Ce que je retiens de mon utilisation du Surface
@@ -50,19 +50,19 @@ Après avoir appuyé sur la touche Windows, si je tape "msinfo", dans le Résum�
 Info Windows
 
 <div align="center">
-<img src="./assets/image-6.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-6.webp" width="450" alt="Paramètres d'affichage du Surface : mise à l'échelle 200 pour cent et résolution 3000 x 2000 recommandées" loading="lazy"/>
 </div>
 
 Calcul du nombre de Pixels per inch 
 
 <div align="center">
-<img src="./assets/image-17.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-17.webp" width="450" alt="PPI Calculator pour un écran de 3000 x 2000 pixels et 13.5 pouces de diagonale : 267.08 pixels par pouce" loading="lazy"/>
 </div>
 
 Ce que l'oeil peut discerner
 
 <div align="center">
-<img src="./assets/image-11-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-11-1.webp" alt="Steve Jobs en keynote devant la diapositive 326 pixels per inch, 300 is limit of human retina" width="450" loading="lazy"/>
 </div>
 
 
@@ -107,7 +107,7 @@ $$\text{PPI} = \frac {3 605}{13.5} = 267$$
 * Plus de 2 cores (4 processeurs logiques). C'est ce que j'ai actuellement et franchement c'est un peu court.
 
 <div align="center">
-<img src="./assets/image-19.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Gestionnaire des tâches du Surface : i7-6600U à 85 pour cent, mémoire 5,4 sur 7,9 Go, 119 processus, 2 coeurs" width="600" loading="lazy"/>
 </div>
 *Ci-dessus, je viens de démarrer, j'ai Chrome d'ouvert... Je suis déjà à 70% de RAM et franchement je ne sais pas ce que fait le processeur (85%). 120 Process en mémoire quand même...*
 
@@ -138,7 +138,7 @@ Je souhaitais racheter un Dell. J'en ai déjà eu pas mal par le passé, je n'ai
 * Prix : 2 500€, NOK (faut pas déconner)
 
 <div align="center">
-<img src="./assets/image-9-2-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9-2-scaled.webp" alt="Configuration Dell XPS 15 : i7-12700H, RTX 3050 Ti, 32 Go DDR5, SSD 1 To, écran FHD+ 60 Hz, 2 493,16 euros" width="900" loading="lazy"/>
 </div>
 
 
@@ -148,7 +148,7 @@ Je souhaitais racheter un Dell. J'en ai déjà eu pas mal par le passé, je n'ai
 Bon allez, je passe mon chemin et je continue à chercher. Je me suis retrouvé avec une configuration à base de G15 sur lequel je ne pouvais pas faire évoluer la quantité de mémoire ni le type de Windows installé (version Home obligatoire). Le tout pour la "modique" somme de 1 400 €.
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Liste des composants d'une configuration Dell G15 : i7-12700H, écran QHD 240 Hz, 16 Go DDR5, SSD 512 Go, RTX 3060" width="900" loading="lazy"/>
 </div>
 
 
@@ -159,7 +159,7 @@ Une revue du G15 (il ne faut pas se laisser avoir par le titre alarmiste). Ce n'
 Une vue de l'intérieur du G15. C'est classique et upgradable (mémoire, carte Wifi, disque SSD à interface NVMe [Non-Volatile Memory Express])
 
 <div align="center">
-<img src="./assets/image-9-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9-1.webp" alt="Intérieur d'un Dell G15 ouvert : deux ventilateurs, barrettes de mémoire et emplacements accessibles sur la carte mère" width="900" loading="lazy"/>
 </div>
 
 
@@ -172,13 +172,13 @@ Bon... Je passe les détails, le nombre de vidéos regardées, le nombre de site
 Finalement j'ai arrêté mon choix sur un **Lenovo Legion 5i Pro** livré sans OS. Le "i" c'est parce qu'il est équipé d'un processeur Intel pour laquelle il y avait une "promo" à 1699 € (ça pique quand même...)
 
 <div align="center">
-<img src="./assets/image-14-5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-14-5.webp" alt="Lenovo Legion 5i Pro vu de face, écran allumé sur le menu Démarrer de Windows 11 et clavier rétroéclairé" width="450" loading="lazy"/>
 </div>
 
 Un résumé des specs. Note au passage qu'il a autant de RAM dans la carte vidéo que dans mon Surface...
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Fiche technique du Legion 5i Pro choisi : i7-12700H, sans système, 32 Go DDR5 4800, SSD 1 To, RTX 3070 Ti 8 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -189,7 +189,7 @@ Un résumé des specs. Note au passage qu'il a autant de RAM dans la carte vidé
 Voilà ce qui a été mesuré sur le disque
 
 <div align="center">
-<img src="./assets/image-14-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-14-1.webp" alt="CrystalDiskMark sur le SSD du Legion : 6636 Mo/s en lecture séquentielle et 5003 Mo/s en écriture" width="450" loading="lazy"/>
 </div>
 
 
@@ -206,7 +206,7 @@ Finalement, [une vidéo](https://youtu.be/HvfIeTieXOI) assez ancienne mais qui e
 Pour info, un comparatif des principales specs des cartes graphiques que l'on peut trouver dans ce type de portable.
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Tableau comparatif des RTX 3060 Ti, 3070 et 3070 Ti : coeurs Cuda, fréquences, mémoire, bande passante et TDP" width="450" loading="lazy"/>
 </div>
 
 
@@ -226,21 +226,21 @@ Enfin, j'ai pris le temps de vérifier que lorsque je tape au clavier, mes yeux 
 Ci-dessous, il faut s'attarder sur la colonne où il y a le 16' et les lignes où il y a QHD+. On est bien au-delà de 57 DPP (Pixel Per Degree) ça devrait bien se passer.
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Tableur des pixels par degré : à 52 cm, un écran 16 pouces QHD+ donne 67 PPD, au-delà de la cible de 57" width="900" loading="lazy"/>
 </div>
 
 
 Bizarrement sur ce [site](http://phrogz.net/tmp/ScreenDensityCalculator.html#find:density,pxW:2560,pxH:1600,size:16,sizeUnit:in,axis:diag,distance:52,distUnit:cm) (ou sur [celui-là](https://qasimk.io/screen-ppd/)) on trouve une autre valeur (70 au lieu de 67). Je pense que je suis bon pour refaire les calculs...
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="Calculateur de densité NVIDIA : 2560 x 1600 sur 16 pouces vus à 52 cm donnent 69.8 pixels par degré" width="900" loading="lazy"/>
 </div>
 
 
 Du coup, j'ai refait les calculs. Voilà ce que j'obtiens sous Excel :
 
 <div align="center">
-<img src="./assets/image-18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Calcul refait sous Excel pour 2560 x 1600, 16 pouces et 52 cm : 69,82 PPD horizontal et 68,37 PPD vertical" width="900" loading="lazy"/>
 </div>
 
 
@@ -253,14 +253,14 @@ Toujours sur le sujet du nombre de Pixels Per Degree mais plutôt dans un contex
 Du point de vue de la densité des pixels on sera loin des 267 PPI du Surface, mais bon, avec 190 PPI ça devrait bien se passer.
 
 <div align="center">
-<img src="./assets/image-12.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-12.webp" width="450" alt="PPI Calculator pour 2560 x 1600 pixels sur 16 pouces : 188.68 pixels par pouce" loading="lazy"/>
 </div>
 
 
 On peut utiliser cet excellent graphique pour s'y retrouver dans les résolutions, les ratios et les dénominations.
 
 <div align="center">
-<img src="./assets/image-13-1.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-13-1.webp" width="450" alt="Graphique des résolutions d'écran courantes, de CGA 320 x 200 à QSXGA 2560 x 2048, avec leurs ratios" loading="lazy"/>
 </div>
 
 
@@ -269,25 +269,25 @@ Pour compléter, 2 articles d'introduction aux gamuts [ici](https://www.viewsoni
 Le Legion 5 i Pro a été mesuré à 97%, 70% et 72% des gamuts sRGB, AdobeRGB et DCI-P3 respectivement.
 
 <div align="center">
-<img src="./assets/image-14-8.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-14-8.webp" alt="Schéma de deux triangles de couleurs comparant l'espace sRGB à celui d'un moniteur, ratio et couverture sRGB" width="450" loading="lazy"/>
 </div>
 
 
 Un autre jeu de mesures des gamuts
 
 <div align="center">
-<img src="./assets/image-19-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-19-1.webp" alt="Diagramme de gamut mesuré de l'écran : 99 pour cent de sRGB, 76 de AdobeRGB et 77 de P3" width="450" loading="lazy"/>
 </div>
 
 
 Un dernier couple de jeu de mesures que j'ai trouvé
 
 <div align="center">
-<img src="./assets/image-139.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-139.webp" alt="Écran du Legion affichant un pilote de motocross, avec les mesures 97 pour cent sRGB, 71 Adobe RGB et 72 DCI-P3" width="450" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-139_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-139_1.webp" alt="Specs de l'écran du Legion : 16 pouces, 2560 x 1600, 4.3 ms, 165 Hz, 480 nits, sRGB 99 et ARGB 78 pour cent" width="450" loading="lazy"/>
 </div>
 
 
@@ -303,7 +303,7 @@ Optimus de NVIDIA permet d'utiliser le bon GPU en fonction du contexte (je trava
 Pour bénéficier des meilleures performances il faut aller dans le BIOS pour configurer "manuellement" le multiplexeur pour qu'il connecte le dGPU tout le temps à l'écran. Certes, c'est top pour les performances mais c'est moins bien pour la batterie car tout passe tout le temps via le dGPU qui consomme beaucoup plus que le iGPU. En plus cela oblige à sauvegarder ce sur quoi on bosse puis rebooter une fois pour configurer le multiplexeur puis une seconde fois quand c'est fait. Bref, pas cool.
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Schéma du multiplexeur MUX qui relie l'écran LCD et les ports de sortie à la puce graphique intégrée ou au GPU dédié" width="600" loading="lazy"/>
 </div>
 
 
@@ -322,7 +322,7 @@ Une vidéo spécifique sur [Advanced Optimus](https://youtu.be/h73dFLZgfh4).
 * L'inconvénient de la config Intel c'est qu'elle vide plus rapidement la batterie
 
 <div align="center">
-<img src="./assets/image-14-2.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-14-2.webp" alt="Benchmark de compilation LLVM : l'i7-12700H termine en 506 s contre 687 s pour le Ryzen 7 6800H à 80 W" width="600" loading="lazy"/>
 </div>
 
 ## Pourquoi un Legion 5 Pro et pas un simplement un Legion 5?
@@ -347,11 +347,11 @@ Le problème n'existe plus depuis que les PC sont livrés avec de la RAM de type
 Je ne suis vraiment pas un expert en RAM mais apparemment Lenovo et d'autres constructeurs livraient leur DDR4 sur des modules Single Sided (composants d'un seul côté) mais surtout en rank 16 (1R16).
 
 <div align="center">
-<img src="./assets/image-14-6.webp" alt=""  loading="lazy"/>
+<img src="./assets/image-14-6.webp" alt="Deux barrettes de RAM DDR4 SO-DIMM Samsung installées dans leurs emplacements sur la carte mère"  loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-14-7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-14-7.webp" alt="Deux barrettes SO-DIMM de 8 Go 1Rx8, une Samsung et une Micron, posées côte à côte" width="900" loading="lazy"/>
 </div>
 
 ### Ce que j'ai retenu
@@ -379,7 +379,7 @@ Attention, à part pour la premiere video, il ne faut peut-être pas trop perdre
 Bien évidement je n'ai pas encore eu la possibilité de mettre les doigts dessus. Cependant, il semble qu'il y ait un consensus pour dire qu'avec une course de 1.5mm le clavier du Legion 5 Pro fait partie des meilleurs du marché (à vérifier quand même à son arrivée). Du côté temps de réponse il est annoncé inférieur à la milliseconde. Pour le reste, le clavier n'est malheureusement pas mécanique comme celui du [AERO](https://youtu.be/3id8tArV5ww?t=671) [15G](https://www.youtube.com/watch?v=3id8tArV5ww). Cela dit, il y a un "track record" côté claviers chez Lenovo (Thinkpad etc.)
 
 <div align="center">
-<img src="./assets/image-19-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-19-scaled.webp" alt="Gros plan sur les touches rétroéclairées du clavier d'un Legion" width="900" loading="lazy"/>
 </div>
 
 * En cherchant j'ai trouvé une vidéo sur [la technologie TrueStrike](https://youtu.be/VdN1AzDxJAE) des claviers Legion.
@@ -428,5 +428,5 @@ Petites remarques avant de se quitter :
 Si d'ici la livraison je pense à d'autres choses, je viendrai mettre à jour cette page.
 
 <div align="center">
-<img src="./assets/image-14-3.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-14-3.webp" width="450" alt="Lenovo Legion 5 Pro ouvert vu de trois quarts, écran affichant une bibliothèque de jeux" loading="lazy"/>
 </div>
