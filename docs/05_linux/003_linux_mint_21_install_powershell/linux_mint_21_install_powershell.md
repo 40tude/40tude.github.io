@@ -14,7 +14,7 @@ last_modified_date: 2023-01-12 00:20:34
 
 ## Expected Result
 <div align="center">
-<img src="./assets/image-24.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Linux Mint terminal: pwsh starts PowerShell 7.3.1, then get-Process lists the Linux processes" width="900" loading="lazy"/>
 </div>
 
 ## How to
