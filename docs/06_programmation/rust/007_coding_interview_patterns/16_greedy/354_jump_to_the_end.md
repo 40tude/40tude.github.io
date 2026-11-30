@@ -1,6 +1,7 @@
 ---
 # published: false
 layout: default
+lang: en-US
 title: "p354 - Jump to the End"
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax

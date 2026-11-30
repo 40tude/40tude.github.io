@@ -1,5 +1,6 @@
 ---
 layout: default
+lang: en-US
 title: "Yet Another Intro to Linear Regression and R²"
 parent: "ML & AI"
 math: mathjax

@@ -1,5 +1,6 @@
 ---
 layout: default
+lang: en-US
 title: "Publish Slides On GitHub with revealjs"
 parent: "Divers"
 #math: mathjax
