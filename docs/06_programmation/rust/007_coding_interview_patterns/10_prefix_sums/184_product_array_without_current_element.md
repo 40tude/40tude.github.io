@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p184 - Product Array Without Current Element"
-description: "Product Array Without Current Element (Prefix Sums), solved in Rust. Given an array of i32 return an array so that result[i] is equal to the product of all the elements..."
+description: "Product Array Without Current Element (Prefix Sums) solved in Rust: result[i] is the product of all the elements except nums[i]."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

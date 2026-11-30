@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 00
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 0: why Rust cares so much about errors, and setting up the development environment. A beginner-friendly conversation."
 parent: Rust
 #math: mathjax
 nav_order: 320

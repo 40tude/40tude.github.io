@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p207 - Binary Search Tree Validation"
-description: "Binary Search Tree Validation (Trees), solved in Rust. Verify if a binary tree is a valid BST (binary search tree). nodes in left subtree are lower than node. nodes in..."
+description: "Binary Search Tree Validation (Trees) solved in Rust: verify that a binary tree is a valid BST, with lower values on the left and higher on the right."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

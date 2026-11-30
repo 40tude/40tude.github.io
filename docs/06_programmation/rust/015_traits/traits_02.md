@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 02"
-description: "From basic syntax to building plugins with once_cell and organizing Rust projects."
+description: "Rust traits, part 2: trait bounds inheritance, extension traits, dynamic dispatch, associated types, functions and constants."
 parent: "Rust"
 #math: mathjax
 nav_order: 352

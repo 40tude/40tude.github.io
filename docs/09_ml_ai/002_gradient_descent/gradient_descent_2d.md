@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Understanding Gradient Descent in 2D
-description: We continue the introduction with a 2D model
+description: "Gradient descent in 2D: a second version of the laser pointer game, the cost function, and a simpler cost function that still works."
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-23 12:00:00 +0000

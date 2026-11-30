@@ -2,7 +2,7 @@
 layout: default
 lang: en-US
 title: "Happy Numbers: Python, C++, and Rust Performance Comparison"
-description: "Compare Happy Numbers implementations across Python, C++, and Rust with real benchmarks. Learn optimization techniques and see how Rust achieves 80x faster performance than Python."
+description: "Happy Numbers in Python, C++ and Rust with real benchmarks: the optimization techniques, and how Rust ends up 80x faster than Python."
 keywords: "happy numbers, python optimization, rust performance, c++ benchmarks, algorithm comparison"
 canonical_url: "https://www.40tude.fr/docs/06_programmation/python/happy_numbers/"
 parent: "Python"

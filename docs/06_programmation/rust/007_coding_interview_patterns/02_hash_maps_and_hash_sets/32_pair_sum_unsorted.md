@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p032 - Pair Sum - Unsorted"
-description: "Pair Sum - Unsorted (Hash Maps And Hash Sets), solved in Rust. use std::collections::HashMap; my_hashmap.insert(key, value);. for (i, &num) in nums.iter().enumerate()...."
+description: "Pair Sum - Unsorted (Hash Maps and Hash Sets) solved in Rust: in an unsorted array, find a pair of numbers that add up to a target, using a HashMap."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

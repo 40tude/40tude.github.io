@@ -3,7 +3,7 @@ published: true
 author: 40tude
 layout: default
 title: "Vidange d'un MT 07"
-description: "Guide pratique pour réaliser la vidange d’une Yamaha MT-07 étape par étape : outillage nécessaire, pièces à prévoir, procédure détaillée (vidange, remplacement du filtre et du joint, remplissage), couples de serrage et conseils pour travailler proprement et en toute sécurité."
+description: "Vidange d'une Yamaha MT-07 étape par étape : outillage, pièces, vidange, filtre et joint, remplissage, couples de serrage et conseils pour un travail propre."
 image: docs/07_moto/999_vidange_mt07/assets/2020-05-24-16.09.46.webp
 twitter:
   card: summary_large_image

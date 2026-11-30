@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "Learning Modular Monolith Architecture with Rust - 05"
-description: "Learn Rust modular monolith: 7-step tutorial from Hello World to I/O-agnostic application with hexagonal architecture, traits and crates. For beginners, tinkerers, hobbyists, amateurs, and early-career developers..."
+description: "Rust modular monolith, step 5: bring in the anyhow and thiserror crates to handle errors across the crates of the workspace."
 image: /docs/06_programmation/rust/025_modular_monolith/assets/img12.webp
 twitter:
   card: summary_large_image

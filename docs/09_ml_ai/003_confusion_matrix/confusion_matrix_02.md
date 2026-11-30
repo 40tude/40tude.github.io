@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Understanding the Confusion Matrix - 02"
-description: "A gentle, story-driven introduction so you’ll never be confused again."
+description: "The confusion matrix, part 2: the decision threshold, how to choose the right metric, and multi-class confusion matrices."
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000

@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 06
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 6: the path to production, step by step, from experimental code to robust error handling."
 parent: Rust
 #math: mathjax
 nav_order: 326

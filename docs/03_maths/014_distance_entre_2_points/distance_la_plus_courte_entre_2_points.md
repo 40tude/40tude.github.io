@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Distance la plus courte entre deux points"
-description: "Tout le monde sait que le plus court chemin entre deux points est la ligne droite. Mais qui sait le prouver ? Une porte d'entrée vers le principe de moindre action."
+description: "Le plus court chemin entre deux points est la ligne droite. Mais qui sait le prouver ? Une porte d'entrée vers le principe de moindre action."
 parent: "Maths"
 #math: mathjax
 date: 2017-05-16 08:07:12

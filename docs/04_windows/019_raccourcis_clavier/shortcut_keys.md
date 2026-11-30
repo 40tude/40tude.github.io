@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "Raccourcis clavier"
-description: "La liste des raccourcis Windows que j'utilise au quotidien"
+description: "La liste des raccourcis clavier Windows que j'utilise au quotidien, avec mon top du top pour gagner du temps sans lâcher le clavier."
 image: docs/04_windows/019_raccourcis_clavier/assets/img00.webp
 twitter:
   card: summary_large_image

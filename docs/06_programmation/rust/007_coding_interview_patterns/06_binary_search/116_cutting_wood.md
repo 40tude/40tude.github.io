@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p116 - Cutting Wood"
-description: "Cutting Wood (Binary Search), solved in Rust. Given an array representing the heights of trees and k an integer representing the lenght of wood to be cut. H the height..."
+description: "Cutting Wood (Binary Search) solved in Rust: find the highest cutting height that still yields at least k units of wood from a row of trees."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

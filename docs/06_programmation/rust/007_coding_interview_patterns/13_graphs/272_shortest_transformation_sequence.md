@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p272 - Shortest Transformation Sequence"
-description: "Shortest Transformation Sequence (Graphs), solved in Rust. Given 2 words and a dictionary. return the shortest transformation sequence fro start to end. Each word differ..."
+description: "Shortest Transformation Sequence (Graphs) solved in Rust: shortest chain of dictionary words from start to end, changing one letter at a time."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

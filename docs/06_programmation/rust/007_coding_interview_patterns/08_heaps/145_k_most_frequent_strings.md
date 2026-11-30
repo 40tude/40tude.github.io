@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p145 - K Most Frequent Strings"
-description: "K Most Frequent Strings (Heaps), solved in Rust. Find the k most frequent string in an array. Return them sorted by desc freq. If 2 strings have same freq sort them in..."
+description: "K Most Frequent Strings (Heaps) solved in Rust: return the k most frequent strings of an array, by descending frequency, ties in alphabetical order."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

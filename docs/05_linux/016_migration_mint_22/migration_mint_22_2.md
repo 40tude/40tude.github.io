@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "Mise à jour Linux Mint 21 vers 22 (Partie 2) : la migration"
-description: "Passer de Mint 21.3 à Mint 22 avec mintupgrade quand on a des dépôts tiers (Docker, Edge, VS Code, GitHub CLI, PowerShell). Une nuit, quatre murs et toutes les commandes."
+description: "Passer de Mint 21.3 à Mint 22 avec mintupgrade et des dépôts tiers (Docker, Edge, VS Code, GitHub CLI, PowerShell). Une nuit, quatre murs, les commandes."
 image: docs/05_linux/016_migration_mint_22/assets/img00_2.webp
 twitter:
   card: summary_large_image

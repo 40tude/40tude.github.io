@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 01"
-description: "From basic syntax to building plugins with once_cell and organizing Rust projects."
+description: "Rust traits, part 1: implementing multiple traits on a type, and blanket implementations that apply a trait to many types at once."
 parent: "Rust"
 #math: mathjax
 nav_order: 351

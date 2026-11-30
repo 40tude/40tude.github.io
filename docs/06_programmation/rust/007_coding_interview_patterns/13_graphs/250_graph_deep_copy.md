@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p250 - Graph Deep Copy"
-description: "Graph Deep Copy (Graphs), solved in Rust. Given a reference to a node in an undirected graph. Create a deep copy of the graph. The copy must be independant from the..."
+description: "Graph Deep Copy (Graphs) solved in Rust: from a reference to one node of an undirected graph, build an independent deep copy of the whole graph."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

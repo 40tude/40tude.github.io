@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Equations de Bernoulli"
-description: "Les équations de Bernoulli, des équations différentielles du 1er ordre un peu particulières : le changement de variable qui les ramène au cas connu, et un exemple concret."
+description: "Les équations de Bernoulli, des équations différentielles du 1er ordre particulières : le changement de variable qui les ramène au cas connu, et un exemple."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

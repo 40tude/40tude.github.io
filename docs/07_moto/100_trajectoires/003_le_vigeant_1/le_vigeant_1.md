@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Trajectoires moto au Vigeant (1/3) — De la ligne d'arrivée au Trop Vite"
-description: "Points de freinage, points de corde et repères visuels pour aborder la première zone du Val de Vienne : double droit d'entrée, gauche rapide et enchaînement du Trop Vite."
+description: "Freinages, points de corde et repères visuels pour la première zone du Val de Vienne : double droit d'entrée, gauche rapide et enchaînement du Trop Vite."
 parent: "Trajectoires de quelques circuits"
 nav_order: 3
 #math: mathjax

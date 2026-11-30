@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 05
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 5: error management while experimenting, from generic errors in Hello World to tests and custom error messages."
 parent: Rust
 #math: mathjax
 nav_order: 325

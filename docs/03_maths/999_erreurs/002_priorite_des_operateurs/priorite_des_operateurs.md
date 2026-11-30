@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Priorité des opérateurs"
-description: "Les 4 règles de priorité des opérateurs, parenthèses, multiplications puis additions, et des exercices pour ne plus se tromper. Aucune honte, personne ne regarde."
+description: "Les 4 règles de priorité des opérateurs, parenthèses, multiplications puis additions, et des exercices pour ne plus se tromper. Personne ne regarde."
 parent: "Erreurs de calcul"
 nav_order: 3
 #math: mathjax

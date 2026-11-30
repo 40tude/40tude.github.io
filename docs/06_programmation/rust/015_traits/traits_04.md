@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 04"
-description: "From basic syntax to building plugins with once_cell and organizing Rust projects."
+description: "Rust traits, part 4: building a plugin system with once_cell, from first use to different types of sensors and actuators."
 parent: "Rust"
 #math: mathjax
 nav_order: 354

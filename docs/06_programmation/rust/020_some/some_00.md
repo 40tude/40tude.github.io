@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Option in Rust: 15 Examples from Beginner to Advanced - 00"
-description: "Learn Rust's `Option<T>` through runnable Playground examples - progressive guide from `if let` to advanced combinators"
+description: "Rust Option<T> with runnable Playground examples, part 0: Option as a return value, if let, match with early return and let...else."
 parent: "Rust"
 nav_order: 300
 date:               2025-11-29 01:00:00

@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "Running Local LLMs on Windows 11: From Ollama Setup to Gemma 4 and Context Tuning"
-description: "A hands-on guide to running local LLMs on Windows 11 using Ollama, comparing Gemma 4 and Qwen models, and solving real-world limitations like context size for development workflows."
+description: "Running local LLMs on Windows 11 with Ollama: Gemma 4 vs Qwen, and how to work around real-world limits like context size in a dev workflow."
 image: docs/09_ml_ai/005_ollama/assets/img00.webp
 twitter:
   card: summary_large_image

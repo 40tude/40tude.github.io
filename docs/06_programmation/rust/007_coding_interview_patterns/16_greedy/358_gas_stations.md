@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p358 - Gas Stations"
-description: "Gas Stations (Greedy), solved in Rust. Circular route with gas stations. Find the index of the gas station to start at. In order to complete the circuit without running..."
+description: "Gas Stations (Greedy) solved in Rust: on a circular route, find the gas station to start from to complete the circuit without running out of gas."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

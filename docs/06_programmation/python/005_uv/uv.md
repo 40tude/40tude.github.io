@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "UV Python Package Manager: The Essentials"
-description: Fast Python package and project manager.
+description: "uv, the fast Python package and project manager: install, create and activate a virtual environment, add packages, and the essential commands."
 image: docs/06_programmation/python/005_uv/assets/img00.webp
 twitter:
   card: summary_large_image

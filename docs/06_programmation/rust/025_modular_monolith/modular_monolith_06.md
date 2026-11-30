@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "Learning Modular Monolith Architecture with Rust - 06"
-description: "Learn Rust modular monolith: 7-step tutorial from Hello World to I/O-agnostic application with hexagonal architecture, traits and crates. For beginners, tinkerers, hobbyists, amateurs, and early-career developers..."
+description: "Rust modular monolith, step 6: add a file adapter crate and check that a sound architecture barely touches the existing code."
 image: /docs/06_programmation/rust/025_modular_monolith/assets/img12.webp
 twitter:
   card: summary_large_image

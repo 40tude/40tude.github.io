@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Understanding the Confusion Matrix - 01"
-description: "A gentle, story-driven introduction so you’ll never be confused again."
+description: "The confusion matrix, part 1: the class imbalance problem, and how to compute a confusion matrix in code."
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000

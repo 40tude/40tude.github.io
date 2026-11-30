@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p204 - Widest Binary Tree Level"
-description: "Widest Binary Tree Level (Trees), solved in Rust. Return the width of the widest level in a binary tree. Level width = distance between leftmost and rightmost non-null..."
+description: "Widest Binary Tree Level (Trees) solved in Rust: return the width of the widest level, from the leftmost to the rightmost non-null node."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

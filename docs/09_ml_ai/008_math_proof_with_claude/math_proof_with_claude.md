@@ -5,7 +5,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "How to Prove a Theorem with Claude and Lean 4 (1/2)"
-description: "Part 1/2. From Riemann to even numbers. A tribute to the Alpöge + Claude Riemann Hypothesis announcement. Claude proves a theorem and translates it into Lean 4, and we set up Lean and Mathlib inside a Windows 11 Sandbox."
+description: "Part 1/2. From Riemann to even numbers: Claude proves a theorem and translates it into Lean 4, and we set up Lean and Mathlib in a Windows 11 Sandbox."
 image: docs/09_ml_ai/008_math_proof_with_claude/assets/img00.webp
 twitter:
   card: summary_large_image

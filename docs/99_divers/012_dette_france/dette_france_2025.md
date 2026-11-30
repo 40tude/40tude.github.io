@@ -3,7 +3,7 @@ published: true
 # lang: en-US
 layout: default
 title: "Dette française : 80/20 pour identifier les vrais responsables"
-description: "La dette française avec la loi de Pareto : trois causes expliquent 90 % du déficit cumulé depuis 2017 (retraites, crises, baisses d'impôts). Chiffres et sources."
+description: "La dette française avec la loi de Pareto : trois causes expliquent 90 % du déficit cumulé depuis 2017 (retraites, crises, baisses d'impôts). Chiffres, sources."
 parent: "Divers"
 #math: mathjax
 date               : 2025-08-31 07:00:00

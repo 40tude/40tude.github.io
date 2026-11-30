@@ -5,7 +5,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "How Attention Works - 02.00"
-description: "Day 2, 6 pm: at every step, the decoder asks which rows of the encoded sentence matter now. W1, W2, broadcasting, tanh and V turn that question into one score per row."
+description: "Day 2, 6 pm: at each step the decoder asks which rows of the encoded sentence matter. W1, W2, broadcasting, tanh and V turn that into one score per row."
 image: docs/09_ml_ai/009_how_attention_works/assets/img00_02.webp
 twitter:
   card: summary_large_image

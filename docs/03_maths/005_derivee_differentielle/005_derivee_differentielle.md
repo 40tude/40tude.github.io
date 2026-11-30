@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Dérivée et différentielle"
-description: "Dérivée et différentielle sans rigueur excessive mais avec les mains : l'équation de la tangente, les règles de calcul et quelques exemples pour enfin sentir la différence."
+description: "Dérivée et différentielle avec les mains : l'équation de la tangente, les règles de calcul et quelques exemples pour enfin sentir la différence."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

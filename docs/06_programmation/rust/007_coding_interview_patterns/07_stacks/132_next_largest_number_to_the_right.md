@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p132 - Next Largest Number to the Right"
-description: "Next Largest Number to the Right (Stacks), solved in Rust. Given an array of int nums. Return an output array res where res[i] is the first number larger than nums[i]..."
+description: "Next Largest Number to the Right (Stacks) solved in Rust: for each number in an array, find the first larger number to its right."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

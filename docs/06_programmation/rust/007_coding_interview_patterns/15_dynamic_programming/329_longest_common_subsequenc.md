@@ -3,7 +3,7 @@
 layout: default
 lang: en-US
 title: "p329 - Longest Common Subsequence"
-description: "Longest Common Subsequence (Dynamic Programming), solved in Rust. Given 2 strings. Find the length of the longest common subsequence (LCS). A subsequence is derived by..."
+description: "Longest Common Subsequence (Dynamic Programming) solved in Rust: find the length of the longest common subsequence (LCS) of two strings."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

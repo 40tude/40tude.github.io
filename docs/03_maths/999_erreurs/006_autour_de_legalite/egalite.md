@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Erreurs de calcul autour de l'égalité"
-description: "Résoudre une équation avec seulement deux règles : ajouter ou multiplier la même chose des deux côtés. Et les erreurs de calcul qui guettent autour du signe égal."
+description: "Résoudre une équation avec deux règles : ajouter ou multiplier la même chose des deux côtés. Et les erreurs de calcul qui guettent autour du signe égal."
 parent: "Erreurs de calcul"
 nav_order: 7
 #math: mathjax

@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 02
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 2: Option<T> vs Result<T, E>, how to choose the right type, and when to panic!() or not."
 parent: Rust
 #math: mathjax
 nav_order: 322

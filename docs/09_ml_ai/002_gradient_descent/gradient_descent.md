@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Understanding Gradient Descent
-description: An introduction with a 1D model
+description: "Understanding gradient descent with a 1D model: a laser pointer game, learning from the slope, and stepping toward the target."
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-20 15:00:00 +0000

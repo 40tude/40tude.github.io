@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Functions, Methods, Closures, Iterators, and Coroutines in Rust"
-description: "A short, practical reminder with working examples."
+description: "Functions, function pointers, methods, closures, iterators and coroutines in Rust: a short, practical reminder with working examples."
 parent: "Rust"
 nav_order: 180
 date:               2026-01-22 11:00:00

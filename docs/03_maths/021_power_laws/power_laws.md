@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "What Is a Power Law? Discovering Scale Invariance with Real Examples"
-description: "Learn what power laws are, how log-log plots reveal them, and why phenomena like earthquakes, city sizes, and metabolic scaling follow these surprising patterns."
+description: "What power laws are, how log-log plots reveal them, and why earthquakes, city sizes and metabolic scaling all follow these surprising patterns."
 image: docs/03_maths/021_power_laws/assets/img00.webp
 twitter:
   card: summary_large_image

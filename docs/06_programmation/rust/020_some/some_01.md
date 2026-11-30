@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Option in Rust: 15 Examples from Beginner to Advanced - 01"
-description: "Learn Rust's `Option<T>` through runnable Playground examples - progressive guide from `if let` to advanced combinators"
+description: "Rust Option<T> with runnable Playground examples, part 1: the ? operator, unwrap_or defaults, map, and_then chaining and match guards."
 parent: "Rust"
 nav_order: 301
 date:               2025-12-05 10:00:00

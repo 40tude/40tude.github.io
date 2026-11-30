@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "Nmap sous Windows : auditer son réseau domestique, dedans et dehors"
-description: "Ma box me protège-t-elle vraiment ? Installer Nmap sous Windows 11, inventorier son réseau local, puis le scanner depuis Internet pour voir ce qu'un attaquant voit vraiment."
+description: "Ma box me protège-t-elle vraiment ? Installer Nmap sous Windows 11, inventorier son réseau local, puis le scanner depuis Internet comme un attaquant."
 image: docs/04_windows/028_nmap_windows/assets/img00.webp
 twitter:
   card: summary_large_image

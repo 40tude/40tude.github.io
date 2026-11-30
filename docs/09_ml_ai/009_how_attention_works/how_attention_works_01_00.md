@@ -5,7 +5,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "How Attention Works - 01.00"
-description: "Same evening, same table: a GRU reads the sentence in order, the encoder hands its last memory to a decoder, and the decoder writes the translation one token at a time."
+description: "Same evening, same table: a GRU reads the sentence in order, hands its last memory to a decoder, which writes the translation one token at a time."
 image: docs/09_ml_ai/009_how_attention_works/assets/img00_01.webp
 twitter:
   card: summary_large_image

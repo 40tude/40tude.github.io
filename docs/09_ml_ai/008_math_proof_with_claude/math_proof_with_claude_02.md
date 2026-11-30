@@ -5,7 +5,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "How to Prove a Theorem with Claude and Lean 4 (2/2)"
-description: "Part 2/2. From Riemann to even numbers. We build the Lean 4 proof written by Claude, send the errors back until Lean accepts it, check that we can trust the result, then let Claude Code run the loop on its own."
+description: "Part 2/2. We build Claude's Lean 4 proof, feed the errors back until Lean accepts it, check we can trust it, then let Claude Code run the loop alone."
 image: docs/09_ml_ai/008_math_proof_with_claude/assets/img00e.webp
 twitter:
   card: summary_large_image

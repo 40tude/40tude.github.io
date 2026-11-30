@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Understanding Gradient Descent in N Dimensions
-description: Generalizing to real-world machine learning problems
+description: "Gradient descent in N dimensions: what a gradient really is, N independent dials, the scale problem, feature normalization and vector notation."
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-24 16:00:00 +0000

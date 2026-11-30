@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Crible d’Eratosthène"
-description: "Le crible d'Ératosthène en C comme prétexte pour optimiser du code : mesurer le temps précisément, moins de traitements, organisation des données, bits et boucles."
+description: "Le crible d'Ératosthène en C comme prétexte pour optimiser du code : mesurer le temps, moins de traitements, organisation des données, bits et boucles."
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:43:01

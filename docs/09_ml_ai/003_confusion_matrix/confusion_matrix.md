@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Understanding the Confusion Matrix - 00"
-description: "A gentle, story-driven introduction so you’ll never be confused again."
+description: "The confusion matrix, part 0: a story-driven introduction to drawing the matrix, understanding it intuitively, and its main metrics."
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000

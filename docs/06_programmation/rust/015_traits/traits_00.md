@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 00"
-description: "From basic syntax to building plugins with once_cell and organizing Rust projects."
+description: "Rust traits, part 0: a gentle start with static dispatch, then dynamic dispatch and default implementations."
 parent: "Rust"
 #math: mathjax
 nav_order: 350

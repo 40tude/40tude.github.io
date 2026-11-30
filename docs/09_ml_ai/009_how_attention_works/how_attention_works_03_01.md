@@ -5,7 +5,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "How Attention Works - 03.01"
-description: "A tiny trained model finally translates our sentence. Where does clean look? What the slide simplifies, and how query, keys and values open the door to Transformers."
+description: "A tiny trained model finally translates our sentence. Where does clean look? What the slide simplifies, and how query, keys and values lead to Transformers."
 image: docs/09_ml_ai/009_how_attention_works/assets/img00_03.webp
 twitter:
   card: summary_large_image

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Minibian sur Raspberry Pi Zero"
-description: "Installer Minibian, une Raspbian allégée, sur un Raspberry Pi Zero peu véloce : copie de l'image, personnalisation avec chroot et redimensionnement de la partition."
+description: "Installer Minibian, une Raspbian allégée, sur un Raspberry Pi Zero : copie de l'image, personnalisation avec chroot et redimensionnement de la partition."
 parent: "Linux"
 #math: mathjax
 date: 2017-03-12 15:20:32

@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 03
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 3: custom error types, and how to handle errors in larger programs."
 parent: Rust
 #math: mathjax
 nav_order: 323

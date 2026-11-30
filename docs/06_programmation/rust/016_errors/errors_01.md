@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 01
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 1: the Result<T, E> type for recoverable errors, and propagating errors with the ? operator."
 parent: Rust
 #math: mathjax
 nav_order: 321

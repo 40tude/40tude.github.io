@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 04
-description: A beginner-friendly conversation on Errors, Results, Options, and beyond.
+description: "Rust error handling, part 4: when and why to use the anyhow and thiserror crates, and how they fit together."
 parent: Rust
 #math: mathjax
 nav_order: 324

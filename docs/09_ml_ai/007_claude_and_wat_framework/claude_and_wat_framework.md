@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "Claude and the WAT Task Pipeline"
-description: "..."
+description: "Spec-driven development or a WAT (Workflows, Agents, Tools) pipeline? Using Claude and a WAT pipeline to build a daily tech digest generator."
 image: docs/09_ml_ai/007_claude_and_wat_framework/assets/img00.webp
 twitter:
   card: summary_large_image
