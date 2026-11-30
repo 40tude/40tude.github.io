@@ -2,14 +2,14 @@
 published: true
 lang: en-US
 layout: default
-title: "From Source File to Executable: A Gentle Walk Through the Rust Build System"
-description: "How Cargo turns source files into an executable: crates, external dependencies, features, .rlib static libs, and tips that affect build speed and binary size."
+title: "Rust Build System: From Source File to Executable"
+description: "How Cargo turns Rust source files into an .exe: crates, dependencies, features, .rlib static libraries, and tips for faster builds and smaller binaries."
 image: docs/06_programmation/rust/014_build_system/assets/img_00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 220
 date               : 2025-08-25 14:45:00
-last_modified_date : 2025-08-26 09:00:00
+last_modified_date : 2026-11-30 22:44:37
 ---
 
 # From Source File to Executable: A Gentle Walk Through the Rust Build System
