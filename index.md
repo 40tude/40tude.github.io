@@ -3,6 +3,9 @@ title: 40tude.fr
 layout: home
 # nav_order: 1
 nav_exclude: true
+# jekyll-seo-tag: the home page is a site, not an article (og:type, JSON-LD @type)
+seo:
+  type: WebSite
 date:               2024-12-25 12:00:00 +0000
 last_modified_date: 1964-02-25 11:14:06
 ---

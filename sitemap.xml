@@ -1,8 +1,12 @@
 ---
-layout: 
+layout:
 ---
-
 <?xml version="1.0" encoding="UTF-8"?>
+{% comment %}
+  The XML declaration above must be the very first line of the output: no blank line
+  between the front matter and it.
+  No <changefreq> nor <priority>: Google ignores both, only <loc> and <lastmod> matter.
+{% endcomment %}
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for page in site.pages %}
   {% comment %}
@@ -20,23 +24,17 @@ layout:
         {% elsif page.last_modified_date %}
         <lastmod>{{ page.last_modified_date | date: "%Y-%m-%d" }}</lastmod>
         {% endif %}
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
        </url>
   {% endif %}
   {% endfor %}
   {% for page in site.posts %}
       <url>
         <loc>{{ site.url }}{{ page.url | replace: 'index.html', '' }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
        </url>
   {% endfor %}
   {% for page in site.without-plugin %}
       <url>
         <loc>{{ site.url }}{{ page.url | replace: 'index.html', '' }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
        </url>
   {% endfor %}
 </urlset>
