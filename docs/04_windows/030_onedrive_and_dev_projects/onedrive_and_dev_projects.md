@@ -14,7 +14,7 @@ parent: "Windows"
 # math: mathjax
 date:               2026-11-28 23:23:55
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-30 12:14:19
+last_modified_date: 2026-11-30 15:32:22
 ---
 
 <!--
@@ -426,6 +426,15 @@ git stash list                                 # stashes: must be empty
 <!-- ###################################################################### -->
 ## The Python Case
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img04.webp"
+    alt="A Python project split in two places: sources in OneDrive, .git, .venv and caches in git_dirs_NEVER_TOUCH, with the settings that point from one to the other"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Where we are going: OneDrive keeps the sources, git_dirs_NEVER_TOUCH gets the heavy folders. The yellow items tell each tool where to write.</figcaption>
+</figure>
+
 Everything goes to `git_dirs_NEVER_TOUCH\python\<project folder name>\`.
 
 <!-- ###################################################################### -->
@@ -525,6 +534,15 @@ On one project, the migration took a **321 MB** `.venv` out of OneDrive.
 <!-- ###################################################################### -->
 ## The Rust Case
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img05.webp"
+    alt="A Rust project split in two places: sources in OneDrive, .git and target in git_dirs_NEVER_TOUCH under the same relative path, pointed to by the .git file and .cargo/config.toml"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Same idea for Rust: two pointers in the project (.git and .cargo/config.toml), the same relative path on both sides, and nothing to set on the PC.</figcaption>
+</figure>
+
 Rust was already half right: my projects redirected `target` with `target-dir` in `.cargo/config.toml`. A config setting, not a link, so OneDrive never saw the build output. What was left: the `.git` folders, a few stray `target` folders, and one root for everything.
 
 <!-- ###################################################################### -->
@@ -618,6 +636,15 @@ A few leads to check against the docs of your version:
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## The Web Site: One Repository, Done by Hand
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img06.webp"
+    alt="The web site repository split in two places: the site sources in OneDrive, its .git folder in git_dirs_NEVER_TOUCH"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The web site: a single pointer (.git), nothing to set on the PC, no local build.</figcaption>
+</figure>
 
 The site you are reading is a single repository: Markdown, Jekyll, published by GitHub Actions. No local build, so no `_site` or `.jekyll-cache`. The only big thing was `.git`: **233 MB, 608 files**.
 
