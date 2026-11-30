@@ -14,7 +14,7 @@ parent: "Windows"
 # math: mathjax
 date:               2026-11-28 23:23:55
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-30 11:46:21
+last_modified_date: 2026-11-30 12:14:19
 ---
 
 <!--
@@ -128,7 +128,14 @@ My code lives in `Documents`, so in OneDrive. That is a choice, not an accident:
 
 The first right-click on a folder in File Explorer showed a busy cursor for almost **10 seconds**. The second one was almost instant. Everything else on the machine was fine.
 
-<!-- TODO img01: frames from the screen recording (busy cursor, then the menu). -->
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
 
 "Slow the first time, fast afterwards" is the signature of something being **loaded once**. In File Explorer, the usual suspect is a **context-menu extension** (a "shell extension"): third-party code that Explorer loads to build the menu. Each extension is asked what it wants to add. If one of them is slow (it talks to the network, to a sync service, wakes up a disk...), the whole menu waits.
 
@@ -174,6 +181,52 @@ $result = foreach ($k in $keys) {
 $result | Sort-Object Dll | Format-Table -AutoSize
 ```
 
+```text
+Key                  Name                                   Dll
+---                  ----                                   ---
+AllFilesystemObjects {a2a9545d-a0c2-42b4-9708-a0b2badd77c8}
+Folder               {a2a9545d-a0c2-42b4-9708-a0b2badd77c8}
+*                    {a2a9545d-a0c2-42b4-9708-a0b2badd77c8}
+*                    {90AA3A4E-1CBA-4233-B8BB-535773D48449}
+Directory\Background  FileSyncEx                            C:\Program Files\Microsoft OneDrive\26.212.1029.0006\FileSyncShell64.dll
+Directory             FileSyncEx                            C:\Program Files\Microsoft OneDrive\26.212.1029.0006\FileSyncShell64.dll
+*                     FileSyncEx                            C:\Program Files\Microsoft OneDrive\26.212.1029.0006\FileSyncShell64.dll
+Drive                FileLocksmithExt                       C:\Program Files\PowerToys\WinUI3Apps\PowerToys.FileLocksmithExt.dll
+AllFilesystemObjects FileLocksmithExt                       C:\Program Files\PowerToys\WinUI3Apps\PowerToys.FileLocksmithExt.dll
+Directory\Background PowerRenameExt                         C:\Program Files\PowerToys\WinUI3Apps\PowerToys.PowerRenameExt.dll
+AllFilesystemObjects PowerRenameExt                         C:\Program Files\PowerToys\WinUI3Apps\PowerToys.PowerRenameExt.dll
+Directory            EPP                                    C:\Program Files\Windows Defender\shellext.dll
+*                    EPP                                    C:\Program Files\Windows Defender\shellext.dll
+Drive                EPP                                    C:\Program Files\Windows Defender\shellext.dll
+Folder               PintoStartScreen                       C:\Windows\System32\appresolver.dll
+Folder               Offline Files                          C:\WINDOWS\System32\cscui.dll
+Directory            Offline Files                          C:\WINDOWS\System32\cscui.dll
+AllFilesystemObjects {474C98EE-CF3D-41f5-80E3-4AAB0AB04301} C:\WINDOWS\System32\cscui.dll
+Directory\Background NvCplDesktopContext                    C:\WINDOWS\System32\DriverStore\FileRepository\nvlti.inf_amd64_88646ff9142f80fc\nv…
+Drive                EnhancedStorageShell                   C:\Windows\System32\EhStorShell.dll
+AllFilesystemObjects ModernSharing                          C:\WINDOWS\system32\ntshrui.dll
+*                    Sharing                                C:\WINDOWS\system32\ntshrui.dll
+Drive                Sharing                                C:\WINDOWS\system32\ntshrui.dll
+Directory\Background Sharing                                C:\WINDOWS\system32\ntshrui.dll
+Directory            Sharing                                C:\WINDOWS\system32\ntshrui.dll
+Directory\Background New                                    C:\WINDOWS\system32\shell32.dll
+AllFilesystemObjects CopyAsPathMenu                         C:\WINDOWS\system32\shell32.dll
+AllFilesystemObjects SendTo                                 C:\WINDOWS\system32\shell32.dll
+Folder               Library Location                       C:\WINDOWS\system32\shell32.dll
+Directory            EncryptionMenu                         C:\WINDOWS\system32\shell32.dll
+*                    Open With EncryptionMenu               C:\WINDOWS\system32\shell32.dll
+*                    Open With                              C:\WINDOWS\system32\shell32.dll
+Drive                {fbeb8a05-beee-4442-804e-409d6c4515e9} C:\WINDOWS\system32\shell32.dll
+Directory            {596AB062-B4D2-4215-9F74-E9109B0A8153} C:\WINDOWS\system32\twext.dll
+Drive                {596AB062-B4D2-4215-9F74-E9109B0A8153} C:\WINDOWS\system32\twext.dll
+AllFilesystemObjects {596AB062-B4D2-4215-9F74-E9109B0A8153} C:\WINDOWS\system32\twext.dll
+Directory            WorkFolders                            C:\Windows\System32\WorkfoldersShell.dll
+Directory\Background WorkFolders                            C:\Windows\System32\WorkfoldersShell.dll
+*                    WorkFolders                            C:\Windows\System32\WorkfoldersShell.dll
+Drive                {D6791A63-E7E2-4fee-BF52-5DED8E86E9B8} C:\WINDOWS\system32\wpdshext.dll
+
+```
+
 Everything under `C:\Windows\System32` is Windows itself. On my machine, only three third-party entries were left:
 
 * **OneDrive**: `FileSyncShell64.dll`
@@ -198,6 +251,18 @@ Get-AppxPackage | Where-Object { $_.InstallLocation } | ForEach-Object {
 
 Result: Photos, Notepad, Paint, Terminal, Office, **three PowerToys packages** and **OneDrive** (again).
 
+```text
+Microsoft.Windows.Photos
+Microsoft.PowerToys.FileLocksmithContextMenu
+Microsoft.PowerToys.ImageResizerContextMenu
+Microsoft.PowerToys.PowerRenameContextMenu
+Microsoft.WindowsNotepad
+Microsoft.WindowsTerminal
+Microsoft.Paint
+Microsoft.OneDriveSync
+Microsoft.MicrosoftOfficeHub
+```
+
 
 <!-- ###################################################################### -->
 ### Eliminate, One Suspect at a Time
@@ -207,8 +272,27 @@ Result: Photos, Notepad, Paint, Terminal, Office, **three PowerToys packages** a
 * **PowerToys**: I turned off the modules I did not use (File Locksmith, PowerRename, Image Resizer, New+...). First right-click: **~3 s**. PowerToys accounted for about 6 of the 10 seconds.
 * **OneDrive**: with OneDrive stopped, the first right-click was **almost instant**.
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img02.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
 {: .note }
 > Stopping OneDrive does not unload its extension: the DLL stays in Explorer. When the OneDrive process is not there to answer, the extension may even wait for a timeout. Test with OneDrive running, then stopped, and compare.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img03.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
 
 {: .important }
 > **File Locksmith** (PowerToys) shows which process holds a file you cannot delete. Useful once a year. Its extension is loaded on every first right-click. If you need it, turn it on for five minutes in PowerToys, or use `resmon` (CPU tab, "Associated Handles").
