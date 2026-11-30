@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p155 - Median of an Integer Stream"
+description: "Median of an Integer Stream (Heaps), solved in Rust. Design a structure where we can add i32 from a data stream and get the median."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

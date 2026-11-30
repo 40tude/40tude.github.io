@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p239 - Find All Words on a Board"
+description: "Find All Words on a Board (Tries), solved in Rust. Given a 2D board of chars and an array of words. Find all the words. Adjacent cells = hor or vert. A cell not more..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

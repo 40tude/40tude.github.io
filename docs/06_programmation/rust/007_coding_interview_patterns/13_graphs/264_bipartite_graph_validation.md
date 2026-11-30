@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p264 - Bipartite Graph Validation"
+description: "Bipartite Graph Validation (Graphs), solved in Rust. Given an undirected graph. Determine if it is bipartite."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

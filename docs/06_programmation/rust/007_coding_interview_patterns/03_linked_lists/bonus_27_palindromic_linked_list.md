@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus027 - Palindromic Linked List"
+description: "Palindromic Linked List (Linked Lists), solved in Rust. Given the head of a singly linked list, determine if it is a palindrome."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

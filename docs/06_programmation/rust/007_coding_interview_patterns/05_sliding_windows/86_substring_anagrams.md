@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p086 - Substring Anagrams"
+description: "Substring Anagrams (Sliding Windows), solved in Rust. Given 2 strings of lowercase English letters s and t, return the number of substrings in s that are anagrams of t."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

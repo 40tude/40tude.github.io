@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p396 - Hamming Weights of Integer"
+description: "Hamming Weights of Integer (Bit Manipulation), solved in Rust. The Hamming weight of an integer is the number of bits set to 1. Given a positive integer n return an..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

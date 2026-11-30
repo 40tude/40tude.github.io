@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p302 - Find All Subsets"
+description: "Find All Subsets (Backtracking), solved in Rust. Return all possible subset of a given set of i32. Each subset can be ordered. Subset can be returns in any order."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

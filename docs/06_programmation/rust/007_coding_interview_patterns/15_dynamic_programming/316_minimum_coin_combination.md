@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p316 - Minimum Coin Combination"
+description: "Minimum Coin Combination (Dynamic Programming), solved in Rust. You are given an array of coin values and a target amount. Return the minimum number of coins needed. If..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p411 - Reverse 32-Bit integer"
+description: "Reverse 32-Bit integer (Math And Geometry), solved in Rust. Reverse the digits of a i32. If overflow (out of [-2^31, 2^31-1]) return 0. You can only store int in the 32..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p180 - K-Sum Subarray"
+description: "K-Sum Subarray (Prefix Sums), solved in Rust. Find the number of subarrays in an array of i32 that sum to k."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

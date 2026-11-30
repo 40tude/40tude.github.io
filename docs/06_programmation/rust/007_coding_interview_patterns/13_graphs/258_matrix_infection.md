@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p258 - Matrix infection"
+description: "Matrix infection (Graphs), solved in Rust. Given a matrix of. Each sec, every infected cell infects adjacent neighbors cells (4 directions). Return the number of sec to..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

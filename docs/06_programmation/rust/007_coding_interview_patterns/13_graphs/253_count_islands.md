@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p253 - Count Islands"
+description: "Count Islands (Graphs), solved in Rust. Given a binary matrix (1=land, 0=water). Return the number of islands (connected land in the 4 directions)."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p175 - Introduction"
+description: "Introduction to the Prefix Sums pattern for coding interviews, in Rust: the key idea, when to use it, and the problems of the chapter."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p345 - 0/1 Knapsack"
+description: "0/1 Knapsack (Dynamic Programming), solved in Rust. Robe a store. Carry a knapsack with capacity of cap units. Item i has a weight[i] and value[i]. Return the maximum..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

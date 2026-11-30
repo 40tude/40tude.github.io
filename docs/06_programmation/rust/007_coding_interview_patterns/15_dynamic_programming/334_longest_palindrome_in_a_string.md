@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p334 - Longest Palindrome in a String"
+description: "Longest Palindrome in a String (Dynamic Programming), solved in Rust. Return the longest palindromic substring within a given string."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

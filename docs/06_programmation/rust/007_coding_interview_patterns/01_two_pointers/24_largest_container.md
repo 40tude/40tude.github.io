@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p024 - Largest Container"
+description: "Largest Container (Two Pointers), solved in Rust. You are given an array of numbers. Each representing the height of a vertical line. Return the amount of water which..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

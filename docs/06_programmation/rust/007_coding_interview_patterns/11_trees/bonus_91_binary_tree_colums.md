@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus091 - Binary Tree Columns"
+description: "Binary Tree Columns (Trees), solved in Rust. Given the root of a binary tree. Return a list of arrays. Where each array represents a vertical column of the..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p122 - Find the Target in a Rotated Sorted Array"
+description: "Find the Target in a Rotated Sorted Array (Binary Search), solved in Rust. Given a rotated sorted array of unique numbers, return the index of a target value (-1..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

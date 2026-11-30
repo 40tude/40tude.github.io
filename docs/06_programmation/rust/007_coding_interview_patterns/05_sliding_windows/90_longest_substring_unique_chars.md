@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p090 - Longest Substring With Unique Characters"
+description: "Longest Substring With Unique Characters (Sliding Windows), solved in Rust. Given a string determine the lenght of its longest substring of unique char."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

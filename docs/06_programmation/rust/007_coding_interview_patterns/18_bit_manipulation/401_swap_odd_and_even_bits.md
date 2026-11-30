@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p401 - Swap Odd and Even Bits"
+description: "Swap Odd and Even Bits (Bit Manipulation), solved in Rust. Given an u32 return an integer where all the bits in even position are swapped with their adjacent odd bits."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

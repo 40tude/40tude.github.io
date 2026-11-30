@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p105 - Find insertion index"
+description: "Find insertion index (Binary Search), solved in Rust. Given a sorted array with unique values."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

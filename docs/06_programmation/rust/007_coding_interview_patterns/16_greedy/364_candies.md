@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p364 - Candies"
+description: "Candies (Greedy), solved in Rust. Children sitting in a row. Distribute candies while abiding the rules. Determine the minimum number of candies needed."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus128 - Phone Keypad Combinations"
+description: "Phone Keypad Combinations (Backtracking), solved in Rust. You are given a string containing digits from 2 to 9 inclusive. Each digit maps to a set of letters."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

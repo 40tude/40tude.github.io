@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p354 - Jump to the End"
+description: "Jump to the End (Greedy), solved in Rust. Given an array of u32. Originally at index0. Numbers represent the maximum jump distance from the current index. Determine if..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

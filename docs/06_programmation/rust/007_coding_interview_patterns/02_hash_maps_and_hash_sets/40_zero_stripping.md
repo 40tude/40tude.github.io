@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p040 - Zero stripping"
+description: "Zero stripping (Hash Maps And Hash Sets), solved in Rust. For each 0 in an m x n matrix, set its entire row and col to 0 in place."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

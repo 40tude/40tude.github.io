@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p200 - Rightmost Nodes of a Binary Tree"
+description: "Rightmost Nodes of a Binary Tree (Trees), solved in Rust. Return an array containing the values of the rightmost nodes at each level of a binary tree."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

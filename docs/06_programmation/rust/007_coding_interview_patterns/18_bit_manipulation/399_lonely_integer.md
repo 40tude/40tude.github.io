@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p399 - Lonely Integer"
+description: "Lonely Integer (Bit Manipulation), solved in Rust. Given an integer array where each number occurs twice except for one, find the unique (*to rule them all?*)."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

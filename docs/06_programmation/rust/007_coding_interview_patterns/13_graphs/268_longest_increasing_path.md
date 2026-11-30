@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p268 - Longest Increasing Path"
+description: "Longest Increasing Path (Graphs), solved in Rust. Find the longest strickly increasing path in a matrix of u32. A path is a sequence of cells adjacent in the 4..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

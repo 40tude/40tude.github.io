@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus073 - Maximums of Sliding Window"
+description: "Maximums of Sliding Window (Stacks), solved in Rust. A sliding window of size k slides through an integer array from left to right. Create a new array that..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

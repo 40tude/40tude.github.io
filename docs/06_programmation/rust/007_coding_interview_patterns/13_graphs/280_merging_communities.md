@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p280 - Merging Communities"
+description: "Merging Communities (Graphs), solved in Rust. n people from 0 to n-1. Initially each person belong to a separated community. When two people connect their communities..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p298 - Find All Permutations"
+description: "Find All Permutations (Backtracking), solved in Rust. Return all permutations of a given array of unique i32. They can be returned in any order."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus031 - Flatten a Multi-Level Linked List"
+description: "Flatten a Multi-Level Linked List (Linked Lists), solved in Rust. Flatten the multi-level linked list into a single-level linked list by linking the end of..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

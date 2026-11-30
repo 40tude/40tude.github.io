@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p161 - Merge Overlapping Intervals"
+description: "Merge Overlapping Intervals (Intervals), solved in Rust. Merge an array of intervals so there are no overlapping intervals."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus096 - Kth Smallest Number in a Binary Search Tree"
+description: "Kth Smallest Number in a Binary Search Tree (Trees), solved in Rust. Given the root of a binary search tree (BST) and an integer k, find the kth smallest node..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

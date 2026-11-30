@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p321 - Matrix Pathways"
+description: "Matrix Pathways (Dynamic Programming), solved in Rust. You are positioned at top-left corner of m x n matrix (row, col). Only move downward or to the right. Determine..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

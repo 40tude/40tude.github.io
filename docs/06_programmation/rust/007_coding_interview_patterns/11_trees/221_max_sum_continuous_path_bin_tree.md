@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p221 - Maximum Sum of a Continuous Path in a Binary Tree"
+description: "Maximum Sum of a Continuous Path in a Binary Tree (Trees), solved in Rust. Return the maximum sum of a continuous path in a binary tree (with at least one node). A path..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

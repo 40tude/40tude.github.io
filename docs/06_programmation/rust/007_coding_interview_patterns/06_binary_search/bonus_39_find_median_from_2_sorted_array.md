@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus039 - Find the Median From Two Sorted Arrays"
+description: "Find the Median From Two Sorted Arrays (Binary Search), solved in Rust. Given two sorted integer arrays, find their median value as if they were merged into a..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

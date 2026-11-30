@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p325 - Neighborhood Burglary"
+description: "Neighborhood Burglary (Dynamic Programming), solved in Rust. You are plan to rob houses in a street. Each house store a certain amount of money. When 2 adjacent houses..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

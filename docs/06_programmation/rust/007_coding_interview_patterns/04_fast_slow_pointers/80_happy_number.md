@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p080 - Happy Number"
+description: "Happy Number (Fast Slow Pointers), solved in Rust. Given an integer determine if it is a happy number. Examples: 23 is happy, 116 is unhappy."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

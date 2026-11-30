@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p035 - Verify Sudoku Board"
+description: "Verify Sudoku Board (Hash Maps And Hash Sets), solved in Rust. Given a partially completed 9x9 Sudoku board, validate it."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

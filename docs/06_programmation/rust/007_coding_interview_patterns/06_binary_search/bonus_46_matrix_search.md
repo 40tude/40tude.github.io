@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus046 - Matrix Search"
+description: "Matrix Search (Binary Search), solved in Rust. Determine if a target value exists in a matrix. Each row of the matrix is sorted in non-decreasing order. The..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

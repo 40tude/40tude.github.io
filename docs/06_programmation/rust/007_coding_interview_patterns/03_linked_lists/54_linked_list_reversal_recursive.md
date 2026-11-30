@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p054 - Linked List Reversal Recursive"
+description: "Linked List Reversal Recursive (Linked Lists), solved in Rust. Reverse a singly linked list."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

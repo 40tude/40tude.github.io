@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p137 - Evaluate Expression"
+description: "Evaluate Expression (Stacks), solved in Rust. Given a string representing expression. Evaluate & return the value. May contain int, parentheses, addition and..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

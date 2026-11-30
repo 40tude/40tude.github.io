@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus064 - Repeated Removal of Adjacent Duplicates"
+description: "Repeated Removal of Adjacent Duplicates (Stacks), solved in Rust. Given a string, continually perform the following operation: Remove pairs of adjacent..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

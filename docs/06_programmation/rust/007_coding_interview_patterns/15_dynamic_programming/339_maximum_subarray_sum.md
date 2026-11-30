@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "p339 - Maximum Subarray Sum"
+description: "Maximum Subarray Sum (Dynamic Programming), solved in Rust. Given an array of i32 return the sum of the subarray (contiguous cells) with the largest sum. Assume array..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00

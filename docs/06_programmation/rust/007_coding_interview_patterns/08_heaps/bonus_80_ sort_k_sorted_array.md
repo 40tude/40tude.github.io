@@ -3,6 +3,7 @@
 layout: default
 lang: en-US
 title: "bonus080 - Sort K-Sorted Array"
+description: "Sort K-Sorted Array (Heaps), solved in Rust. Given an i32 array where each element is at most k positions away from its sorted position, sort the array in a..."
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
