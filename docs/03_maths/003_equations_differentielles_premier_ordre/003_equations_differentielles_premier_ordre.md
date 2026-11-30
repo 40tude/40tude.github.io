@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Equation différentielle du 1er ordre"
+description: "Résoudre une équation différentielle du premier ordre y' + p(x)y = q(x) avec une méthode simple en 4 points, appliquée sur 4 exemples."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

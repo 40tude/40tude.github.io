@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Onde stationnaire et onde progressive"
+description: "Onde stationnaire qui ne se déplace pas, onde progressive qui avance : leurs équations, ce qui les distingue, et une note sur la mécanique quantique."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

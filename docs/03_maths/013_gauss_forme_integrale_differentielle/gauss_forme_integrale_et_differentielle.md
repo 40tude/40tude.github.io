@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Forme intégrale et différentielle de la loi de Gauss"
+description: "La loi de Gauss, première équation de Maxwell, enfin comprise : décortiquer la forme intégrale, la forme différentielle, et passer de l'une à l'autre."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

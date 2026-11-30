@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Manipulation des puissances"
+description: "Les règles de calcul sur les puissances, à comprendre plutôt qu'à réciter, et quelques exercices pour vérifier qu'on les manipule sans erreur."
 parent: "Erreurs de calcul"
 nav_order: 5
 math: mathjax

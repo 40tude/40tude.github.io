@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "La forme canonique"
+description: "La forme canonique d'un polynôme du second degré : calculer alpha et bêta, pourquoi c'est plus utile qu'il n'y paraît, et ce qu'il faut en retenir."
 parent: Maths
 #nav_order: 100
 math: mathjax

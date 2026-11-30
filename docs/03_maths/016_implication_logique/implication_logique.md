@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Implication logique"
+description: "L'implication logique, moins intuitive que le ET ou le OU : sa table de vérité ligne par ligne, sa négation, et comment s'en servir dans un raisonnement."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

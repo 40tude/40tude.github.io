@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Dipôle électrique"
+description: "Le dipôle électrique tracé avec Grapher sous macOS : potentiel, approximations, équipotentielles, champ électrique et lignes de champ."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

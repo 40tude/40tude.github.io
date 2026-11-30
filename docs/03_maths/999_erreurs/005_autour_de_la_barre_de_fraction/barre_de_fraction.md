@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Erreurs de calcul autour de la barre de fraction"
+description: "Pour simplifier une fraction, il n'y a qu'une seule règle. Une analogie pour s'en souvenir, et les erreurs classiques autour de la barre de fraction."
 parent: "Erreurs de calcul"
 nav_order: 6
 

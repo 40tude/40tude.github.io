@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Moins par moins égale plus"
+description: "Pourquoi moins par moins égale plus ? Une explication en 2 minutes, simple à retenir et à ressortir le jour où un enfant pose la question."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

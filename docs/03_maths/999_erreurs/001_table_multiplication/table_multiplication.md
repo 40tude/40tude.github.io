@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "La table de multiplication"
+description: "La table de multiplication à l'heure du machine learning ? Oui, car beaucoup d'erreurs de calcul viennent de là. Comment l'apprendre, astuces et auto-évaluation."
 parent: "Erreurs de calcul"
 nav_order: 2
 #math: mathjax

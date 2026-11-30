@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Factorisations et développements"
+description: "Développer et factoriser sans erreur : 7 outils, des parenthèses à faire sauter jusqu'aux 3 identités remarquables à connaître par cœur."
 parent: "Erreurs de calcul"
 nav_order: 4
 #math: mathjax

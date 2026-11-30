@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "La formule d'Euler"
+description: "Comprendre la formule d'Euler, e^(iπ) = -1, avec un niveau de terminale : on part tout doucement pour finir par saisir ce qu'elle veut dire. Article en PDF."
 parent: "Maths"
 #nav_order: 2
 math: mathjax

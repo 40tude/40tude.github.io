@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Une définition du nombre e"
+description: "Une définition du nombre e à partir d'intérêts versés par une banque, rédigée avec LaTeX et Asymptote. L'article complet est en PDF."
 parent: "Maths"
 math: mathjax
 date: 2015-11-22 12:36:50

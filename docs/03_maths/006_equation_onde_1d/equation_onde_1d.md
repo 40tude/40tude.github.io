@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Equation d'onde 1D"
+description: "Établir l'équation d'onde 1D à partir d'un petit bout de corde de guitare : tension, petits angles, et un exemple pratique."
 parent: "Maths"
 #nav_order: 2
 math: mathjax
