@@ -22,7 +22,7 @@ Le repo du projet est ici : <https://github.com/40tude/codingame_py>
 Quand tu vas sur <https://www.codingame.com/training/easy> tu vois ça : 
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img01.webp" alt="Page CodinGame des puzzles classiques faciles : tuiles Retaining Water, Island Escape, Six Degrees of Kevin Bacon, Sand Fall" width="900" loading="lazy"/>
 </div>
 
 
@@ -33,7 +33,7 @@ Ci-dessous, en mode quick'n dirty, idée de Dimanche matin à l'arrache, je mont
 Si on inspecte la page précédente après avoir appuyé sur la touche ``F12`` on voit un truc qui ressemble à ça :
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img02.webp" alt="Inspecteur du navigateur sur la tuile Island Escape : le span contient le texte Terminé par 656 CodinGamers" width="900" loading="lazy"/>
 </div>
 
 Si besoin, clique sur l'image et zoome. Je passe les détails mais par exemple on peut retrouver dans la page, l'élément qui contient la phrase "Terminé par 656 CodingGamers". De la même façon, on peut retrouver l'élément qui contient le titre du puzzle. Je copie-colle dans un coin les ``xpaths`` qui me permettent de les retrouver.
@@ -161,7 +161,7 @@ scrapy crawl codingame_selenium -o expert.json
 Ci-dessous c'est juste pour montrer comment ça se passe dans la console et du point de vue de l'organisation des fichiers et du passage de la commande.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img03.webp" alt="Terminal VSCode dans codingame_scraper, la commande scrapy crawl codingame_selenium -o expert.json" width="900" loading="lazy"/>
 </div>
 
 Bien voir qu'on passe le nom du spider (``codingame_selenium``) et **PAS** le nom du fichier (``codingame_spider.py``). Normalement une nouvelle instance du browser par défaut s'affiche. On attend un peu. On parse les éléments et on sauve dans le fichier ``.json`` dont on a passé le nom dans la ligne de commande (ici ``expert.json``).
@@ -169,13 +169,13 @@ Bien voir qu'on passe le nom du spider (``codingame_selenium``) et **PAS** le no
 Voilà ce que je vois quand j'ouvre le fichier ``.json`` dans VSCode. Si c'est pas aussi propre ni aussi bien "rangé", faut pas hésiter à sauver le fichier (CTRL + S) tout de suite après l'avoir ouvert.
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img04.webp" alt="Fichier expert.json dans VSCode : titres des puzzles et texte participants, par exemple Terminé par 4 115 CodinGamers" width="900" loading="lazy"/>
 </div>
 
 Faut noter qu'il y a un espace un peu "chelou" en lieu et place du séparateur de milliers dans la phrase "...4 115 CodinGamers". Ci-dessous j'affiche le fichier ``expert.json`` avec l'excellent ``hexedit``. J'ai surligné l'espace insécable UTF-8 qui pose problème et dont il faudra s'occuper plus tard.
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img05.webp" alt="Éditeur hexadécimal sur expert.json : le séparateur de milliers est l'octet C2 A0, une espace insécable" width="900" loading="lazy"/>
 </div>
 
 
@@ -240,7 +240,7 @@ print(f"Done : {csv_filename}")
 Du point de vue de l'organisation des fichiers voilà ce que cela donne chez moi :
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/img06.webp" alt="Arborescence du projet codingame_scraper : spiders, items.py, settings.py, converter.py et les fichiers .json, .csv, .xlsx" width="225" loading="lazy"/>
 </div>
 
 
@@ -255,20 +255,20 @@ Du point de vue de l'utilisation du script, il faut, dans VSCode, l'éditer et m
 Tout le monde le sait mais je vais le redire. Pour ouvrir correctement un fichier ``.csv`` dans Excel, une fois que tu as une feuille vide sous les yeux, faut aller dans le menu ``Données`` puis cliquer sur `À partir d'un fichier texte/CSV` et là bizarrement ça se passe toujours bien. 
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img07.webp" alt="Ruban Données d'Excel avec l'option À partir d'un fichier texte/CSV" width="450" loading="lazy"/>
 </div>
 
 Dans l’assistant il y a des options pour l'encodage etc. mais généralement il arrive à bien détecter le type de caractères utilisés. 
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img08.webp" alt="Assistant d'import Excel de expert_20250202.csv en UTF-8, délimiteur virgule, colonnes titre et nombre de participants" width="900" loading="lazy"/>
 </div>
 
 Bon après tu vis ta vie. Par exemple dans la catégorie ``easy``, voilà ce à quoi ressemble ma feuille. J'ai rajouté une colonne avec les puzzles déjà résolus. Du coup je peux dorénavant choisir parmi ceux qui j'ai pas encore fait, ceux qui ont le plus (ou le moins) de participants.
 
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img09.webp" alt="Feuille easy_20250202.xlsx triée par nombre de participants, d'Onboarding à 2 534 764 jusqu'à Create the longest sequence, colonne DONE" width="900" loading="lazy"/>
 </div>
 
 
