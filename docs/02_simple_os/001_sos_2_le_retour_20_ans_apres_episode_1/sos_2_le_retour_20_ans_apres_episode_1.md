@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "SOS2 Episode 1"
+description: "Remonter en 2023 une Debian Lenny dans une VM pour compiler le SOS de 2004 tel quel. Ce qu'il ne faut PAS faire, et pourquoi la suite passe par Docker."
 parent: "Simple OS"
 nav_order: 3
 #math: mathjax
