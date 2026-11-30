@@ -26,21 +26,21 @@ Si tu arrives ici par hasard, note que l'idée c'est de faire tourner, dans un c
 Dans l'épisode 3, l'article original parle de la gestion de la mémoire physique.
 
 <div align="center">
-<img src="./assets/image-27_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-27_1.webp" alt="Couverture de GNU Linux Magazine France numéro 64 de septembre 2004, qui annonce l'article Conception d'OS, gestion de la mémoire physique" width="450" loading="lazy"/>
 </div>
 
 
 Voilà ce qui tourne ce soir sur mon PC
 
 <div align="center">
-<img src="./assets/image-26.webp" alt="" loading="lazy"/>
+<img src="./assets/image-26.webp" alt="Fenêtre QEMU : SOS2 de l'épisode 3 affiche en vert Could allocate 133124096 bytes, could free 133124096 bytes" loading="lazy"/>
 </div>
 
 
 Dans le reste de ce billet j'explique comment y arriver. Je suppose que tu as lu les épisodes précédents de cette série ainsi que les articles originaux. Je ne reviens pas dessus mais je suppose aussi que Docker et QEMU sont installés. Si ce n'est pas le cas, ce n'est pas très grave. Lis les articles 1 et 2. En ce qui concerne sos2-2 (résultat de l'épisode 2) tu peux récupérer l'ensemble de l'arborescence sur [GitHub](https://github.com/40tude/sos2-2/tree/main). Quand c'est fait, extraie le zip dans un répertoire quelconque. Attention, quand tu dézippe vérifies que les fichiers du projet sont bien sous `./sos2-2` et qu'il n'y a pas une arborescence du style `./sos2-2/sos2-main` avec les fichiers en dessous. Si c'est le cas, remonte les fichiers et les répertoires du projet d'un cran pour qu'ils soient bien tous directement sous `./sos2-2`. Bref, il faut que tu arrives à un truc du style :
 
 <div align="center">
-<img src="./assets/image-31.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-31.webp" alt="Explorateur Windows du dossier Tmp\sos2-2 avec .vscode, bootstrap, buildenv, download, drivers, hwcore, sos, target, tools et le Makefile" width="900" loading="lazy"/>
 </div>
 
 
@@ -126,7 +126,7 @@ make
 Voilà ce que je vois
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Terminal Docker dans VSCode : make s'arrête sur sos/main.c ligne 21, fatal error bootstrap/multiboot.h: No such file or directory" width="900" loading="lazy"/>
 </div>
 
 
@@ -148,7 +148,7 @@ Make
 Du coup il y a plus de messages mais ce n'est pas trop gênant... Ce sont encore des histoires de structures de données liées à Grub 1
 
 <div align="center">
-<img src="./assets/image-24.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Sortie de make : nombreuses erreurs dans sos/main.c sur multiboot_info_t, MULTIBOOT_BOOTLOADER_MAGIC et mem_upper, toutes liées à Grub 1" width="900" loading="lazy"/>
 </div>
 
 
@@ -187,7 +187,7 @@ Make
 Il reste des erreurs
 
 <div align="center">
-<img src="./assets/image-27.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-27.webp" alt="Sortie de make : il reste l'erreur MULTIBOOT_BOOTLOADER_MAGIC non déclaré, mbi non déclaré ligne 173 et deux warnings" width="900" loading="lazy"/>
 </div>
 
 
@@ -220,7 +220,7 @@ Make
 Quand y en a plus, y en a encore... Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-28.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-28.webp" alt="Sortie de make : plus qu'une erreur, mbi non déclaré dans l'appel à sos_physmem_setup ligne 173, et un warning sur sos_exceptions_setup" width="900" loading="lazy"/>
 </div>
 
 
@@ -259,7 +259,7 @@ void sos_main(unsigned long magic, unsigned long addr) {
 Youpi ! Il n'y a plus d'erreur ni de warning à la compil' mais l'édition de liens ne passe pas...
 
 <div align="center">
-<img src="./assets/image-25.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-25.webp" alt="Échec de l'édition de liens : ld signale des références indéfinies à __b_kernel et __e_kernel dans physmem.c" width="900" loading="lazy"/>
 </div>
 
 
@@ -299,7 +299,7 @@ Make
 Il n'y a plus d'erreur ni de warning.
 
 <div align="center">
-<img src="./assets/image-29.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-29.webp" alt="Sortie de make sans erreur : ld produit sos2.bin puis xorriso écrit dist/sos2.iso avec succès, 4650 secteurs" width="900" loading="lazy"/>
 </div>
 
 
@@ -309,7 +309,7 @@ Allez, depuis VSCode, on lance l'émulateur dans un second terminal PowerShell:
 qemu-system-i386 -cdrom ./dist/sos2.iso
 ```
 <div align="center">
-<img src="./assets/image-26_2023_12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-26_2023_12.webp" alt="Fenêtre QEMU : SOS2 de l'épisode 3 affiche en vert Could allocate 133124096 bytes, could free 133124096 bytes" loading="lazy"/>
 </div>
 
 
@@ -322,7 +322,7 @@ qemu-system-i386 -m 32M -cdrom ./dist/sos2.iso
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/image-30.webp" alt="" loading="lazy"/>
+<img src="./assets/image-30.webp" alt="Fenêtre QEMU lancée avec 32 Mo : SOS2 affiche Could allocate 32854016 bytes, could free 32854016 bytes" loading="lazy"/>
 </div>
 
 ## Conclusion
