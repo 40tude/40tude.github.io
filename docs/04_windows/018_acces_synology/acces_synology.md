@@ -25,7 +25,7 @@ Sur le Synology, dans le Panneau de Configuration, dans la section Services de F
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno1.webp" alt="Panneau de configuration du Synology, onglet SMB/AFP/NFS : service SMB activé, groupe de travail WORKGROUP, adresse DS212J" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -34,7 +34,7 @@ Ensuite faut cliquer sur le bouton ``Paramètres avancés``. Voilà les paramèt
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno2.webp" alt="Paramètres avancés SMB du Synology : protocole maximum SMB3, minimum SMB2" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -42,7 +42,7 @@ De retour dans la fenêtre Services de Fichiers, faut aller dans l'onglet ``Avan
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno3.webp" alt="Onglet Avancé des services de fichiers du Synology, option WS-Discovery activée en bas" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -56,7 +56,7 @@ Voilà ce que j'ai aujourd'hui comme config et comme révision (1809)
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno6.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/syno6.webp" alt="Fenêtre À propos de Windows : Windows 10 Professionnel version 1809, build 17763.615" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -66,7 +66,7 @@ Pour lancer Powershell, en ce qui me concerne, je presse la touche Windows et la
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno7.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/syno7.webp" alt="Menu WIN + X avec l'option Windows PowerShell (admin)" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -74,7 +74,7 @@ Si l'option n'est pas possible chez vous, il faut taper sur la touche Windows pu
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno8.webp" alt="Recherche power dans le menu Démarrer, Windows PowerShell avec l'option Exécuter en tant qu'administrateur" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -88,7 +88,7 @@ Il n'y a aucun risque puisque à ce stade on demande juste si SMB1 est dispo ou 
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno4.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno4.webp" alt="Get-WindowsOptionalFeature pour SMB1Protocol : la fonctionnalité SMB 1.0/CIFS est à l'état Disabled" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -114,7 +114,7 @@ Faudra peut être redémarrer. Pour finir, on peut vérifier que SMB2 est bien i
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno5.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno5.webp" alt="Get-SmbServerConfiguration | Select EnableSMB2Protocol renvoie True" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -122,7 +122,7 @@ Suite au redémarrage du PC j'accède de nouveau à certains répertoires (pas t
 
 <div align="center">
 &nbsp;
-<img src="./assets/syno9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/syno9.webp" alt="Explorateur sur DS212J après redémarrage : seuls les dossiers partagés Music, Photo et Video sont visibles" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
