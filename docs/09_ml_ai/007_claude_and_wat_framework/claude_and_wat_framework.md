@@ -12,7 +12,7 @@ parent: "ML & AI"
 # nav_order: 36
 math: mathjax
 date:               2026-04-02 15:00:00
-last_modified_date: 2026-11-19 14:42:41
+last_modified_date: 2026-11-30 22:28:41
 ---
 
 
@@ -20,7 +20,7 @@ last_modified_date: 2026-11-19 14:42:41
 # Claude and the WAT Task Pipeline
 {: .no_toc }
 
-...
+Spec-driven development or a WAT (Workflows, Agents, Tools) pipeline? Using Claude and a WAT pipeline to build a daily tech digest generator.
 {: .lead }
 
 
