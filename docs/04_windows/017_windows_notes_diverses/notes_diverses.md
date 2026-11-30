@@ -68,7 +68,7 @@ Le répertoire "lxss" n’apparaît pas du tout dans l'explorateur de fichier (m
 
 <div align="center">
 &nbsp;
-<img src="./assets/lxss.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/lxss.webp" alt="Explorateur dans AppData Local lxss, le dossier caché de WSL avec cache, home, rootfs et bash.ico" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -148,7 +148,7 @@ En ce qui me concerne voilà ce que je peux voir :
 
 <div align="center">
 &nbsp;
-<img src="./assets/sleep.webp" alt="" loading="lazy"/>
+<img src="./assets/sleep.webp" alt="Sortie de powercfg /requests : seul SYSTEM signale srvnet, un client distant a envoyé des demandes" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -181,7 +181,7 @@ Si la raison est différente, faire une recherche sur le service/application qui
 
 <div align="center">
 &nbsp;
-<img src="./assets/boutons.webp" alt="" loading="lazy"/>
+<img src="./assets/boutons.webp" alt="Actions des boutons d'alimentation : veille prolongée sur les boutons, veille à la fermeture du capot" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -216,7 +216,7 @@ Par exemple mon Surface Book ne supporte que le mode S0
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="powercfg /a sous PowerShell 7.3.0 : seuls la veille S0, la veille prolongée et le démarrage rapide sont disponibles" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -225,7 +225,7 @@ Finalement, sous Win10 22H2, voilà mes paramètres actuels. Je garde en tête q
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Paramètres système d'alimentation sous Windows 10 22H2 : veille prolongée sur les boutons, veille sur le capot" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -234,7 +234,7 @@ Pour info on voit que par rapport à ce que je pouvais avoir avec d'autres porta
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-3.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Options d'alimentation avancées : veille après 10 minutes, veille prolongée après 10 ou 15 minutes" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -258,7 +258,7 @@ Pour qu'en mon absence, le portable ce mette tout seul en veille prolongée au b
 1. Clic sur "Modifier les paramètres du mode avancés"
 
 <div align="center">
-<img src="./assets/OptionsDalim.webp" alt="" loading="lazy"/>
+<img src="./assets/OptionsDalim.webp" alt="Options d'alimentation avancées : veille jamais, veille hybride désactivée, veille prolongée après 10 minutes" loading="lazy"/>
 </div>
 
 ### Explications rapides
@@ -375,7 +375,7 @@ Stop-Process -Name explorer -Force
 
 <div align="center">
 &nbsp;
-<img src="./assets/ConfigRestauration.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/ConfigRestauration.webp" alt="Protection système pour C: activée, utilisation maximale réglée à 25 pour cent soit 59,06 Go" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -414,7 +414,7 @@ Pour voir où sont les fichiers de restauration sur le disques dur
 
 <div align="center">
 &nbsp;
-<img src="./assets/Nettoyage.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/Nettoyage.webp" alt="Nettoyage de disque pour C: : 3,22 Go à gagner, dont 3,09 Go de précédentes installations de Windows" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -425,7 +425,7 @@ Pour voir où sont les fichiers de restauration sur le disques dur
 
 <div align="center">
 &nbsp;
-<img src="./assets/Restauration-2.webp" alt="" loading="lazy"/>
+<img src="./assets/Restauration-2.webp" alt="Confirmation pour supprimer tous les points de restauration sauf le plus récent" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -622,7 +622,7 @@ Pour supprimer defaultuser0 par exemple.
 
 <div align="center">
 &nbsp;
-<img src="./assets/Var-Envi.webp" alt="" loading="lazy"/>
+<img src="./assets/Var-Envi.webp" alt="Fenêtre Modifier la variable d'environnement avec les chemins Python35, VS Code et CMake" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -663,7 +663,7 @@ La résolution du Surface Pro est très grande et les machines virtuelles Debian
 
 <div align="center">
 &nbsp;
-<img src="./assets/PourVMWare.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/PourVMWare.webp" alt="Propriétés de VMware Workstation 12 Player, onglet Compatibilité, mise à l'échelle PPP par Système (amélioré)" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -682,7 +682,7 @@ La résolution du Surface Pro est très grande et les machines virtuelles Debian
 
 <div align="center">
 &nbsp;
-<img src="./assets/Nettoyage_2017_01.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/Nettoyage_2017_01.webp" alt="Nettoyage de disque pour C: : 3,22 Go à gagner, précédentes installations de Windows cochées" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
