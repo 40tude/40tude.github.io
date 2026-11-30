@@ -34,6 +34,9 @@ target/
 # **/raw_assets/" ignore all directories no matters where they are
 **/raw_assets/
 
+# Scratch files (scripts, exports, mockups), never published
+temp/
+
 
 
 # -----------------------------------------------------------------------------
