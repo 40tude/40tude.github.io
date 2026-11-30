@@ -64,7 +64,7 @@ Histoire d'être serein, vérifier que la règle SSH du firewall est bien à Ena
 Get-NetFirewallRule -Name *ssh*
 ```
 <div align="center">
-<img src="./assets/image-88.webp" alt="" loading="lazy"/>
+<img src="./assets/image-88.webp" alt="Get-NetFirewallRule -Name *ssh* montre la règle OpenSSH-Server-In-TCP du serveur sshd, Enabled True, profil Any" loading="lazy"/>
 </div>
 
 
@@ -80,7 +80,7 @@ Dans le fichier sshd_config il faut faire 3 choses :
    Faire une recherche sur 'PasswordAuthentication' peut aider
 
 <div align="center">
-<img src="./assets/image-89.webp" alt="" loading="lazy"/>
+<img src="./assets/image-89.webp" alt="Extrait de sshd_config avec la ligne PasswordAuthentication yes décommentée" loading="lazy"/>
 </div>
 
 
@@ -88,7 +88,7 @@ Dans le fichier sshd_config il faut faire 3 choses :
    Là aussi, faire une recherche sur le mot 'PubkeyAuthentication' peut aider
 
 <div align="center">
-<img src="./assets/image-90.webp" alt="" loading="lazy"/>
+<img src="./assets/image-90.webp" alt="Extrait de sshd_config avec la ligne PubkeyAuthentication yes décommentée, au-dessus de AuthorizedKeysFile" loading="lazy"/>
 </div>
 
 
@@ -97,7 +97,7 @@ Dans le fichier sshd_config il faut faire 3 choses :
    Dans tous les cas, bien repérer le 'Progra~1' qui traîne dans le chemin.
 
 <div align="center">
-<img src="./assets/image-91.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-91.webp" alt="Ligne Subsystem powershell de sshd_config pointant vers pwsh.exe dans Progra~1 WindowsApps, avec les options -sshs -NoLogo -NoProfile" width="900" loading="lazy"/>
 </div>
 
 
@@ -118,7 +118,7 @@ Get-Process pwsh | Format-List *
 On voit alors la liste ci-dessous et on s'en sort avec un copier-coller partiel du paramètre Path. Bien sûr, LA solution, c'était d'installer PowerShell avec choco dès le départ.
 
 <div align="center">
-<img src="./assets/image-92.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-92.webp" alt="get-process pwsh | Format-List * affiche le Path de pwsh.exe 7.3.2 installé depuis le Microsoft Store dans WindowsApps" width="900" loading="lazy"/>
 </div>
 
 
@@ -169,7 +169,7 @@ Get-Help Enter-PSSession -ShowWindow    # je ne peux pas le faire à ta place :-
 En tout cas, ça marche en local. Voir ci-dessous 😁 :
 
 <div align="center">
-<img src="./assets/image-94.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-94.webp" alt="Test en local : Enter-PSSession -host localhost accepte l'empreinte ED25519, demande le mot de passe puis liste les Documents" width="900" loading="lazy"/>
 </div>
 
 
@@ -186,7 +186,7 @@ Invoke-Command -ScriptBlock {Get-ChildItem} -HostName 192.168.1.53 -UserName phi
 # philippe est un administrateur local de la machine distante
 ```
 <div align="center">
-<img src="./assets/image-95.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-95.webp" alt="Invoke-Command -HostName 192.168.1.53 -UserName philippe exécute Get-ChildItem et liste deux fichiers csv distants" width="900" loading="lazy"/>
 </div>
 
 
@@ -199,7 +199,7 @@ Je peux aussi me connecter en utilisant le nom de la machine distante qui s'appe
 Dans la commande ci-dessus, Philippe est le nom d'un utilisateur local qui est aussi un Administrateur de la machine distante. Ci-dessous, lors de la toute première connexion il faut une empreinte etc. On dit 'oui' et après avoir rentré le bon mot de passe, ça roule. On voit que la connexion est effective car le début du prompt change (ici, [Philippe@w11-0])
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Première connexion Enter-PSSession -Host w11-0 -UserName Philippe : empreinte acceptée, mot de passe, puis prompt distant" width="900" loading="lazy"/>
 </div>
 
 
@@ -209,7 +209,7 @@ On peut aussi se connecter avec philippe@win11-0 ce qui est plus pratique.
 Enter-PSSession -Host philippe@w11-0
 ```
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Enter-PSSession -Host philippe@w11-0, ls dans les Documents distants puis Exit-PSSession" width="900" loading="lazy"/>
 </div>
 
 
