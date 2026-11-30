@@ -73,7 +73,7 @@ sudo systemctl status ssh
 * In the name field, you may enter your login and save the parameters of the session
 
 <div align="center">
-<img src="./assets/image-5.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-5.webp" width="450" alt="Windows Remote Desktop Connection dialog with the Linux box IP 192.168.1.44 and the user name philippe filled in" loading="lazy"/>
 </div>
 
 
@@ -82,21 +82,21 @@ On the screen of the remote Linux Workstation
 * Type in your password
 
 <div align="center">
-<img src="./assets/image-7.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-7.webp" width="450" alt="XRDP login window for Mint21-Testing, session Xorg, username philippe, waiting for the password" loading="lazy"/>
 </div>
 
 
 You should then access your Linux login screen. If not, double check, you don't have an open session with the same username on the Linux PC.
 
 <div align="center">
-<img src="./assets/image-6.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-6.webp" width="450" alt="Linux Mint login screen for the user Philippe, displayed inside the remote desktop window" loading="lazy"/>
 </div>
 
 
 You may need to adjust the zoom. If so, right click in the tittle bar
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Right-click menu of the remote desktop title bar, Zoom submenu open with 150 percent highlighted" width="450" loading="lazy"/>
 </div>
 
 Voilà!
