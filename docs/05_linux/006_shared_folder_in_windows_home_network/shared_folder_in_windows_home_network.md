@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Linux shared Folder in Windows Home Network"
+description: "Share a public folder from a Linux Mint box with Windows 11 PCs on a home network: wsdd, Samba configuration, firewall ports, and access from Windows."
 parent: "Linux"
 #math: mathjax
 date: 2022-12-29 15:31:39

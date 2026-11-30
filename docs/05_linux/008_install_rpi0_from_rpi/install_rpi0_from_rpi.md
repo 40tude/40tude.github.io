@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Installer un Raspberry Pi Zero en ligne de commande"
+description: "Préparer la carte micro SD d'un Raspberry Pi Zero W en ligne de commande depuis un autre Raspberry, puis configurer le Wi-Fi sans clavier ni écran, et le Bluetooth."
 parent: "Linux"
 #math: mathjax
 date: 2017-03-11 02:02:13

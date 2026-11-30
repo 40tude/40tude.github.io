@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Linux from Scratch"
+description: "Quelques remarques en vrac après avoir terminé un Linux from Scratch 7.3 à la main : partitions, travail depuis un autre PC avec PuTTY, et pièges rencontrés."
 parent: "Linux"
 #math: mathjax
 date: 2013-06-09 23:41:51

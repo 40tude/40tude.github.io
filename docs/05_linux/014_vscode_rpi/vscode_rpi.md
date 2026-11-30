@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Compiler VSCode sur Raspberry Pi"
+description: "Compiler VSCode sur un Raspberry Pi sous Raspbian Jessie en 2017 : remplacer Node et npm trop vieux, dépendances du build, installation et remarques."
 parent: "Linux"
 #math: mathjax
 date: 2016-12-29 18:23:05

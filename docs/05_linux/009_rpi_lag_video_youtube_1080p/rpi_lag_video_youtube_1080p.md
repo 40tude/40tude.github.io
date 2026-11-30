@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Raspberry lag vidéo YouTube 1080p"
+description: "Vidéos YouTube 1080p qui saccadent sur un Raspberry Pi 3 : mémoire du GPU et options de Chromium à activer. La fiche en mode télégraphe."
 parent: "Linux"
 #math: mathjax
 date: 2018-01-15 08:02:28

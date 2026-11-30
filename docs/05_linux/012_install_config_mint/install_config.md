@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Linux Mint Installation and Configuration"
+description: "Install and configure Linux Mint step by step: updates, hibernation, TimeShift, a folder shared with Windows 11, SSH, Git, Meslo fonts and Oh My Posh."
 parent: "Linux"
 nav_order: 2
 #math: mathjax

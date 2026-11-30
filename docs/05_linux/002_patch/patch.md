@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Patch"
+description: "Cheat sheet pour diff et patch sous Linux, parce que je ne me rappelle jamais comment faire : sur un fichier, sur un répertoire, et comparer 2 dossiers."
 parent: "Linux"
 #math: mathjax
 date: 2023-11-30 15:22:18

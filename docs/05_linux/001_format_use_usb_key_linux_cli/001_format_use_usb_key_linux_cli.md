@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Format and use USB key"
+description: "Format a USB key from the Linux command line with fdisk: partition table, one or two partitions, filesystem, bootable key, then mount and unmount it."
 parent: "Linux"
 #math: mathjax
 date: 2023-11-30 16:16:05

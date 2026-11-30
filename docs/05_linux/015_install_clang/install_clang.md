@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Installer LLVM et Clang sous Debian"
+description: "Installer la dernière version de LLVM et Clang sur une Debian 8 à partir des binaires de llvm.org, la désinstaller, et créer les liens symboliques utiles."
 parent: "Linux"
 #math: mathjax
 date: 2017-02-22 17:05:07

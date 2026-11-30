@@ -2,6 +2,7 @@
 layout: default
 lang: en-US
 title: "Linux Min 21 - Enable automatic Update"
+description: "Enable automatic updates on Linux Mint 21, by hand or automatically: one dialog box and you are done."
 parent: "Linux"
 #math: mathjax
 date: 2023-01-06 16:15:28
