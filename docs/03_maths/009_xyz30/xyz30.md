@@ -13,7 +13,7 @@ last_modified_date: 2020-12-06 19:40:30
 # x+y+z=30
 
 <div align="center">
-<img src="./assets/xyz.webp" width=400 alt="" loading="lazy"/>
+<img src="./assets/xyz.webp" width=400 alt="Les lettres X, Y et Z dessinées aux crayons de couleur en bleu, rouge et violet, illustration du problème x+y+z=30" loading="lazy"/>
 </div>
 
 ## Introduction
