@@ -30,7 +30,7 @@ Un voyage depuis les intérêts composés jusqu'aux ressources finies de la plan
 
 
 <div align="center">
-<img src="./assets/image-45.webp" alt="" loading="lazy"/>
+<img src="./assets/image-45.webp" alt="Cubes en bois marqués du symbole pourcent empilés en escalier, avec une flèche blanche qui monte en courbe exponentielle" loading="lazy"/>
 </div>
 
 
@@ -49,7 +49,7 @@ Je ne suis pas sûr de vraiment bien comprendre ce qu'est un pourcentage. Dans c
 C'est vrai, elle est sympa Mamie. Elle est très vieille, mais elle est sympa. C'est mon anniversaire, je viens d'avoir 16 ans et elle me demande de venir la voir.
 
 <div align="center">
-<img src="./assets/image-62.webp" alt="" loading="lazy"/>
+<img src="./assets/image-62.webp" alt="Marty McFly et Doc Brown dans Retour vers le futur 2, l'air inquiet, Doc avec ses lunettes relevées sur le front" loading="lazy"/>
 </div>
 
 
@@ -60,7 +60,7 @@ Bon, je n'ai pas trop le choix. Je sens que c'est plus avantageux de récupérer
 Sur le papier je commence par faire un schéma qui ressemble à ça :
 
 <div align="center">
-<img src="./assets/image-42.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-42.webp" alt="Schéma des intérêts composés : une case de départ à 1000, puis une suite de cases reliées par des flèches +5% jusqu'au montant final" width="900" loading="lazy"/>
 </div>
 
 
@@ -189,7 +189,7 @@ T'inquiète Marty ma paupiette. Ce n'est pas tous les jours qu'on a 16 ans. J'av
 Pour le reste, cet argent je ne l'ai pas mis à la banque il y a 35 ans. Nan, en fait, à l'occasion d'un petit héritage en 2004, j'ai acheté de l'or avec cette somme sur laquelle je ne comptais pas. Crois-le si tu veux, depuis les cours de l'or ont été multipliés par 6 (voir ci-dessous). Ensuite, je me suis arrangée pour te raconter une histoire d'intérêts composés afin de te motiver un peu... 💰
 
 <div align="center">
-<img src="./assets/image-43.webp" alt="" loading="lazy"/>
+<img src="./assets/image-43.webp" alt="Graphique BullionVault du cours de l'or de 2004 à 2023 : environ 400 USD l'once au départ, 1968,70 USD à la fin, soit près de 6 fois plus" loading="lazy"/>
 </div>
 
 
@@ -268,7 +268,7 @@ Du coup
 $$n = \frac{\ln(1875)}{\ln(1 + 1\%)} = 757 $$
 
 <div align="center">
-<img src="./assets/image-62_1.webp" alt="" loading="lazy"/>
+<img src="./assets/image-62_1.webp" alt="Une foule très dense de personnes dans la rue, épaule contre épaule, pour imaginer un humain par mètre carré" loading="lazy"/>
 </div>
 
 
@@ -391,7 +391,7 @@ Ensuite, c'est toujours pareil et je peux donc dresser le tableau suivant :
 ## Le cinquième challenge de Mamie - Des bactéries dans un bocal
 
 <div align="center">
-<img src="./assets/image-63_1.webp" width="225" alt="" loading="lazy"/>
+<img src="./assets/image-63_1.webp" width="225" alt="Un bocal en verre vide avec couvercle à fermeture mécanique, celui dans lequel les bactéries vont se multiplier" loading="lazy"/>
 </div>
 
 
@@ -457,7 +457,7 @@ Bref, pas simple de se faire entendre quand les gens n'ont toujours pas compris 
 ## Le sixième challenge de Mamie - L'échiquier de Sissa
 
 <div align="center">
-<img src="./assets/image-63-1.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/image-63-1.webp" width="450" alt="Échiquier en bois avec 1 grain de riz sur la première case puis 2, 4, 8 et 16 sur les cases suivantes" loading="lazy"/>
 </div>
 
 
@@ -506,7 +506,7 @@ Le drame des croissances exponentielles c'est qu'on commence avec 1 ou 2 grains 
 Marty, on n'en a pas terminé avec l'échiquier mais, comme je n'ai pas envie que tu me dises que "tout ça c'est très théorique" on va parler production. Choisis ce que tu veux : pétrole, cuivre, farine, motos... Peu importe. De plus, je te propose de prendre 5% de croissance annuelle et comme valeur de départ, on va prendre 100 si cela ne te fais rien. Tiens, j'ai préparé ce tableau prévisionnel pour toi.
 
 <div align="center">
-<img src="./assets/image-57.webp" alt="" loading="lazy"/>
+<img src="./assets/image-57.webp" alt="Tableau Excel d'une production qui croît de 5% par an : 100 l'année 0, 105 l'année 1, 162,89 l'année 10 et 411,61 l'année 29" loading="lazy"/>
 </div>
 
 
@@ -515,7 +515,7 @@ Tu remarques que je suis allée jusqu'à l'année 29 car elle correspond à la d
 Question : quelle est la somme des valeurs entre l'indice 0 et l'indice n ? Cela n'a rien à voir avec les pourcentages, mais on en a besoin pour la suite. Aie confiance, crois en moi...
 
 <div align="center">
-<img src="./assets/image-63.webp" alt="" loading="lazy"/>
+<img src="./assets/image-63.webp" alt="Kaa, le serpent du Livre de la jungle de Disney, enroulé autour de Mowgli, pour illustrer Aie confiance" loading="lazy"/>
 </div>
 
 Heu là... Ça me rappelle un truc mais je sais plus quoi. On avait vu ça avec les suites, les suites géométriques je crois. Ah oui, ayé, ça me revient.
@@ -575,7 +575,7 @@ $$S_{18} = 100* \frac{(1.05^{19} - 1)}{1.05 -1}=3053.90$$
 Dans Excel ça va beaucoup plus vite, je sélectionne les cellules de $$n=0$$ à $$n=18$$ et je lis directement le résultat en bas dans le bandeau noir :
 
 <div align="center">
-<img src="./assets/image-58.webp" alt="" loading="lazy"/>
+<img src="./assets/image-58.webp" alt="Tableau Excel avec les valeurs des années 0 à 18 sélectionnées : la barre d'état affiche Somme : 3053,90" loading="lazy"/>
 </div>
 
 
@@ -606,7 +606,7 @@ $$S_{10-3} = 100* \frac{(1.05^{11} - 1.05^{3})}{1.05 -1} = 1105.43$$
 Avec Excel voilà ce que je vois
 
 <div align="center">
-<img src="./assets/image-59.webp" alt="" loading="lazy"/>
+<img src="./assets/image-59.webp" alt="Tableau Excel avec les valeurs des années 3 à 10 sélectionnées : la barre d'état affiche Somme : 1105,43" loading="lazy"/>
 </div>
 
 
@@ -615,7 +615,7 @@ On retrouve bien les mêmes valeurs. Ce n'est pas une preuve mais ça sent bon. 
 Oui, oui justement, on y revient. Compte tenu de ce que tu viens de retrouver, peux-tu me démontrer que le total de la production pendant une période de doublement est toujours supérieur à ce qui a été produit depuis la nuit des temps jusqu'au début de la période en question ?
 
 <div align="center">
-<img src="./assets/image-64.webp" alt="" loading="lazy"/>
+<img src="./assets/image-64.webp" alt="Deux comédiens sur scène, l'un en veste à paillettes tenant une fiche, l'autre en perruque et chemise jaune, l'air perplexe" loading="lazy"/>
 </div>
 
 
@@ -624,7 +624,7 @@ Heu... Pouvez répéter la question ?
 Tiens Marty, j'ai remanié mon tableau de valeurs :
 
 <div align="center">
-<img src="./assets/image-60.webp" alt="" loading="lazy"/>
+<img src="./assets/image-60.webp" alt="Tableau Excel de production à 5% : années 0 à 14 en jaune, somme 2157,86, puis années 15 à 28 en vert, somme 4074,41, presque le double" loading="lazy"/>
 </div>
 
 
@@ -637,7 +637,7 @@ Exactement !
 Hmmm... Qu'est -ce que je sais ? Mais oui, mais c'est bien sûr, je vais utiliser ce que je viens de faire et on va comparer les sommes de $$n=0$$ à $$n_1$$ avec la somme de $$n_1+1$$ à $$n_2$$. Il faudra garder en tête qu'à l'indice $$n_2$$ la valeur produite est le double de la valeur produite à l'indice $$n_1$$. Voilà ce que j'ai en tête :
 
 <div align="center">
-<img src="./assets/image-61.webp" alt="" loading="lazy"/>
+<img src="./assets/image-61.webp" alt="Bande de cases : de 0 à n_1 en jaune, puis de n_1+1 à n_2 en vert, pour comparer les deux sommes" loading="lazy"/>
 </div>
 
 
@@ -698,7 +698,7 @@ Cela permet aux politiques et aux journalistes de faire des gros titres alarmist
 *Bon, là, pour certains va peut-être falloir s'accrocher un peu. Si vous ne pigez pas tout, ce n'est pas grave. Continuez à lire, vous en retiendrez toujours quelque chose et, en tout cas, je vais faire tout mon possible pour expliquer ce qui se passe.*
 
 <div align="center">
-<img src="./assets/image-66.webp" alt="" loading="lazy"/>
+<img src="./assets/image-66.webp" alt="Trois barils noirs marqués du symbole radioactif jaune, entourés de flaques de liquide noir" loading="lazy"/>
 </div>
 
 
@@ -717,7 +717,7 @@ Pour commencer, peux-tu me faire un schéma qui résume tout ça ?
 Après quelques essais j'arrive finalement à ce graphique :
 
 <div align="center">
-<img src="./assets/image-47.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-47.webp" alt="Graphique de la consommation en barils par an en fonction du temps : niveau constant c jusqu'à T, surface verte du rectangle" width="900" loading="lazy"/>
 </div>
 
 
@@ -729,7 +729,7 @@ L'axe des ordonnées (l'axe vertical) c'est la consommation annuelle. Là, par c
 Comme le niveau de consommation mondiale est stable (c'est toi qui l'as dit), je tire un trait horizontal à partir d'une ordonnée quelconque et je le prolonge jusqu'à $$T$$. Ensuite, il n'y a plus de consommation (elle retombe à zéro) car, comme tu l'as dit aussi, à cette date, il n'y a plus de pétrole, tout a été consommé et c'est Mad Max sur la planète.
 
 <div align="center">
-<img src="./assets/image-67.webp" alt="" loading="lazy"/>
+<img src="./assets/image-67.webp" alt="Mad Max en cuir noir sur une route du désert, une arme à la main et son chien à ses pieds" loading="lazy"/>
 </div>
 
 Ok Marty. C'est d'ailleurs bien que tu ais rempli la zone sous le niveau de consommation. Peux-tu me dire ce que représente vraiment la surface de ce rectangle ?
@@ -745,7 +745,7 @@ Oui, oui, c'est bien ça. Maintenant, la population mondiale ne fait qu'augmente
 C'est simple, je modifie le niveau de consommation qui dorénavant croît, comme la population, de manière exponentielle. Bien sûr, la courbe rouge est supérieure à la courbe verte mais idéalement (ce n'est sans doute pas le cas sur mon dessin) la surface rouge doit être égale à la surface verte. En effet, le nombre de barils (les surfaces sous les courbes) reste le même. En revanche, comme on consomme de plus en plus au fil du temps, on va consommer moins longtemps et donc $$T_2$$ se trouve quelque part avant $$T$$
 
 <div align="center">
-<img src="./assets/image-48.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-48.webp" alt="Le rectangle vert de consommation constante jusqu'à T et, en rouge, une consommation exponentielle qui épuise la même surface dès T2" width="900" loading="lazy"/>
 </div>
 
 
@@ -774,7 +774,7 @@ Dans l'expression précédente $$c$$ c'est la consommation que tu as déjà util
 Après quelques essais j'arrive à ça. J'ai tracé 2 courbes une bleue avec $$k=0.1$$ et une autre, orange, où $$k=0.15$$. On voit que les deux courbes démarrent bien de $$c=5$$ et pas de zéro. Ensuite ça grimpe d'autant plus fort que $$k$$ est élevé.
 
 <div align="center">
-<img src="./assets/image-50.webp" alt="" loading="lazy"/>
+<img src="./assets/image-50.webp" alt="Courbes Excel de consommation pour c = 5 : avec k = 0,1 en bleu elle atteint 37 en 20 ans, avec k = 0,15 en orange elle dépasse 100" loading="lazy"/>
 </div>
 
 
@@ -825,7 +825,7 @@ Ok, c'est juste mais ce n'est pas très parlant. Vu que tu maitrises Excel, peux
 Après quelques réflexions, j'arrive à ça :
 
 <div align="center">
-<img src="./assets/image-51.webp" alt="" loading="lazy"/>
+<img src="./assets/image-51.webp" alt="Tableau pour T = 100 ans : T2 vaut 69,31 ans avec 1% de croissance, 35,84 ans avec 5% et 29,71 ans avec 7%" loading="lazy"/>
 </div>
 
 
@@ -855,11 +855,11 @@ $$ T_2 = \frac{\ln(k\%*T + 1)}{k\%}$$
 Autrement dit, la situation dépend aussi de $$T$$ (la période de temps à consommation stable). À titre indicatif, voilà ce que cela donne avec 1 000 ans et 250 ans. Il faut vraiment prendre le temps de comparer les 3 tableaux :
 
 <div align="center">
-<img src="./assets/image-52.webp" alt="" loading="lazy"/>
+<img src="./assets/image-52.webp" alt="Tableau pour T = 1000 ans : T2 vaut 239,79 ans avec 1% de croissance, soit 24% de T, et 60,90 ans avec 7%" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-53.webp" alt="" loading="lazy"/>
+<img src="./assets/image-53.webp" alt="Tableau pour T = 250 ans : T2 vaut 125,28 ans avec 1% de croissance, soit 50% de T, et 41,68 ans avec 7%" loading="lazy"/>
 </div>
 
 
@@ -884,14 +884,14 @@ Allez, Marty, mettons ça en pratique.
 3. Sur le même site on t'indique que depuis 1900 la consommation progresse de 3.4% par an
 
 <div align="center">
-<img src="./assets/image-54.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-54.webp" alt="Résultat Google : en 2017, la consommation mondiale de cuivre était de 24 millions de tonnes, en hausse de 3,4% par an depuis 1900" width="900" loading="lazy"/>
 </div>
 
 
 Ensuite, vite fait, rentre tout dans Excel. On va prendre l'hypothèse basse qu'on va garder les 3.4% de croissance par an. Cela dit, je suis dubitative quand je vois que dans une voiture thermique il y a 20 kg de cuivre et 80kg dans une voiture électrique. En plus il faut 100 kg de cuivre par prise dans une borne de recharge... Et je ne compte pas tout le cuivre des câbles pour alimenter ces dernières. Enfin bref, rentres tout ça et donne-moi ton commentaire :
 
 <div align="center">
-<img src="./assets/image-55.webp" alt="" loading="lazy"/>
+<img src="./assets/image-55.webp" alt="Tableau Excel du cuivre : réserves 815 millions de tonnes, consommation 24 par an, T = 34 ans, croissance 3,40%, T2 = 22,6 ans" loading="lazy"/>
 </div>
 
 
@@ -908,7 +908,7 @@ Là, je trouve 22.6 années. Moins d'une génération...
 Quand, pour me rassurer, je vérifie la quantité de cuivre recyclé annuellement au niveau mondial, je trouve 4M de tonnes. C'est à dire le 6eme de la production annuelle. Cela me parait très loin d'être suffisant pour compenser quoique ce soit.
 
 <div align="center">
-<img src="./assets/image-56.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-56.webp" alt="Résultat Google : la production mondiale de cuivre recyclé serait de l'ordre de 4 millions de tonnes par an" width="900" loading="lazy"/>
 </div>
 
 
