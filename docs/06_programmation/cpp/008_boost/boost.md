@@ -77,7 +77,7 @@ En sortie, on obtient  :
 La console devrait ressembler à ce qui suit :
 
 <div align="center">
-<img src="./assets/boost1.1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/boost1.1.webp" alt="Invite de commandes VS2012 : cl compile lambdasample.cpp avec Boost, puis echo 1 2 3 | lambdasample affiche 3 6 9" width="900" loading="lazy"/>
 </div>
 
 
@@ -94,7 +94,7 @@ Lancez Visual Studio Express 2012. Cliquez sur "New Project" puis choisir "C++" 
 Cliquez sur OK
 
 <div align="center">
-<img src="./assets/boost2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/boost2.webp" alt="Boîte New Project de Visual Studio 2012 : Win32 Console Application nommée lambdasample2" width="900" loading="lazy"/>
 </div>
 
 
@@ -107,7 +107,7 @@ Quand le projet est à l'écran :
 3. Modifier C++/General comme suit (regardez bien le champs "Additional Includes Directories")
 
 <div align="center">
-<img src="./assets/boost3.webp" alt="" loading="lazy"/>
+<img src="./assets/boost3.webp" alt="Pages de propriétés de lambdasample2, C/C++ General : Additional Include Directories sur C:/boost_1_51_0" loading="lazy"/>
 </div>
 
 
@@ -162,7 +162,7 @@ Quand les code sources sont corrects il faut lancer la compilation et l'édition
 Pour tester le programme il faut appuyer sur F5. Quand la console est à l'écran on rentre plusieurs chiffres séparés par un espace et on tape sur ENTER. Pour arrêter le programme il faut faire **CTRL + Z**.
 
 <div align="center">
-<img src="./assets/boost41.webp" alt="" loading="lazy"/>
+<img src="./assets/boost41.webp" alt="Console lambdasample2.exe : 7 8 9 donne 21 24 27 et 5 6 2 donne 15 18 6" loading="lazy"/>
 </div>
 
 
@@ -203,7 +203,7 @@ Attention il faut bien comprendre qu'on a généré toutes les bibliothèques po
 Voilà à quoi doit ressembler la console à la fin de la compilation :
 
 <div align="center">
-<img src="./assets/boost5.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/boost5.webp" alt="Fin de la compilation de Boost dans la console : bibliothèques construites, chemins include et stage/lib à ajouter" width="900" loading="lazy"/>
 </div>
 
 
@@ -235,7 +235,7 @@ Comme précédemment il faut prendre en compte le répertoire des fichier header
 Il faut de plus prendre en compte le répertoire des bibliothèques Boost. On peut s'inspirer de ce qui suit. Faire attention au champs "Additional Library Directories" :
 
 <div align="center">
-<img src="./assets/boost7.webp" alt="" loading="lazy"/>
+<img src="./assets/boost7.webp" alt="Pages de propriétés de regexsample2, Linker General : Additional Library Directories sur C:/boost_1_51_0/stage/lib" loading="lazy"/>
 </div>
 
 
@@ -286,14 +286,14 @@ regexsample2.exe < mail.txt
 ```
 
 <div align="center">
-<img src="./assets/boost8.webp" alt="" loading="lazy"/>
+<img src="./assets/boost8.webp" alt="Console dans le dossier Debug : regexsample2.exe lit mail.txt et affiche Will Success Spoil Rock Hunter?" loading="lazy"/>
 </div>
 
 
 Ceci dit, on peut faire mieux et éviter de quitter MSVC. Pour cela il faut éditer les options du projet (ALT+F7) et modifier "Command Arguments" et "Working Directory" comme suit. Pour le Working Directory le mieux est d'utiliser les macros qui sont à notre disposition :
 
 <div align="center">
-<img src="./assets/boost91.webp" alt="" loading="lazy"/>
+<img src="./assets/boost91.webp" alt="Propriétés de débogage de regexsample2 : Command Arguments qui redirige mail.txt en entrée et Working Directory sur TargetDir" loading="lazy"/>
 </div>
 
 
@@ -344,7 +344,7 @@ Je passe les détails. MSVC, new project. Ajouter un code source qui utilise Reg
 * ALT + F7 - C/C++ - Preprocessor - All Configurations -  Ajouter "**BOOST_ALL_DYN_LINK** " dans Preprocessor Definitions
 
 <div align="center">
-<img src="./assets/Sans-titre.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Sans-titre.webp" alt="Propriétés C/C++ Preprocessor : BOOST_ALL_DYN_LINK ajouté dans Preprocessor Definitions" width="900" loading="lazy"/>
 </div>
 
 
@@ -353,7 +353,7 @@ Pensez à vérifier que les flags /MD et /MDd sont bien utilisés en mode releas
 Ceci dit à l'exécution l'environnement peut indiquer que le programme ne peut pas s'exécuter car il ne trouve pas telle ou telle DLL de Boost. Il faut que ces dernières soient à côté de l'exécutable et/ou mieux dans un chemin connu de l'OS. Un moyen simple est de changer le PATH système (Démarrer, Ordinateur, click droit, Propriétés, Modifier les paramètres, Paramètres systèmes avancés, Variables d'environnement, éditer "Path" dans la liste déroulante "Variables Système" en ajoutant ";C:\boost\lib").
 
 <div align="center">
-<img src="./assets/Sans-titre1.webp" alt="" loading="lazy"/>
+<img src="./assets/Sans-titre1.webp" alt="Fenêtre Modifier la variable système Path, dont la valeur se termine par C:/boost/lib" loading="lazy"/>
 </div>
 
 
