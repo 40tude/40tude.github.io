@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Remove the kth Last Node From a Linked List
 
 <div align="center">
-<img src="../assets/chap_03.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_03.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 03 label, the chapter on linked lists" width="300" loading="lazy"/>
 </div>
 
 **Complexity Analysis :**
