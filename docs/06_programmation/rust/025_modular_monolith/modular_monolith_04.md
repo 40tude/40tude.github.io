@@ -74,7 +74,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Cover of the comic Monolith, volume 1 La voix dans le mur, a giant stone golem standing behind two women over a city" width="450" loading="lazy"/><br/>
 <span></span>
 </div>
 
