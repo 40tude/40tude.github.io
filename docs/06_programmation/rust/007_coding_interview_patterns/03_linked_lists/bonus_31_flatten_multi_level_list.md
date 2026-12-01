@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-01 09:18:21
 ---
 
 # Flatten a Multi-Level Linked List
@@ -28,25 +28,22 @@ last_modified_date : 2025-06-22 09:00:00
 
 
 
-<div align="center">
-<img src="./assets/img_01.png" alt="" width="900" loading="lazy"/>
-</div>
 
 
 
 <span style="color:orange"><b>The point:</b></span>
-* use 2 pointers 
+* use 2 pointers
 * tail points to the end of the level 0 list
 * current traverse the list. Each time a child is found, the child list is appended to the end of the level 0 (including the child's children)
-* **tail pointer** : we would need a reference to level 1’s tail node so we can easily add nodes to the end of the linked list. 
-* **curr pointer** : traverse the linked list. Whenever it encounters a node with a child node that isn’t null, the child linked list is added to the end of the linked list. 
+* **tail pointer** : we would need a reference to level 1’s tail node so we can easily add nodes to the end of the linked list.
+* **curr pointer** : traverse the linked list. Whenever it encounters a node with a child node that isn’t null, the child linked list is added to the end of the linked list.
 tail pointer must be updated
 
 
 **Complexity :**
 | Time | Space |
 |------|-------|
-| O(n) | O(1)  | 
+| O(n) | O(1)  |
 
 
 
@@ -57,7 +54,7 @@ tail pointer must be updated
 * We have pointers pointing to the same structure => Rc
 * We need to be able to modify what's is pointed => RefCell
     * RefCell supports interior mutability. This is a way of bypassing Rust's borrowing rules at runtime rather than at compile-time.
-    * Without RefCell, an Rc<Node> cannot be modified. In fact, Rust forbids us to modify a structure contained in an Rc, as Rc only gives (immutable) read access to the underlying data. 
+    * Without RefCell, an Rc<Node> cannot be modified. In fact, Rust forbids us to modify a structure contained in an Rc, as Rc only gives (immutable) read access to the underlying data.
 * Pay attention to :
 ```rust
 let linked_lists: Vec<Link> = descriptor
@@ -70,7 +67,7 @@ let linked_lists: Vec<Link> = descriptor
 
 
 
-<span style="color:red"><b>TODO : </b></span> 
+<span style="color:red"><b>TODO : </b></span>
 * More comments in the source code
 
 
@@ -82,7 +79,7 @@ let linked_lists: Vec<Link> = descriptor
 use std::cell::RefCell;
 use std::rc::Rc;
 
-type Link = Option<Rc<RefCell<MultiLevelListNode>>>;    // type alias. Use Option and Rc<RefCell<...>>) to allow optional pointers to the next and child nodes 
+type Link = Option<Rc<RefCell<MultiLevelListNode>>>;    // type alias. Use Option and Rc<RefCell<...>>) to allow optional pointers to the next and child nodes
                                                         // Rc<RefCell<...>>) to handle shared and mutable references
 
 #[derive(Debug)]
@@ -107,7 +104,7 @@ fn print_linked_list(mut head: Link) {
     println!("EOL"); // Enf Of List
 }
 
-// Build a linked list from a vector 
+// Build a linked list from a vector
 fn build_the_list(values: Vec<i32>) -> Link {
     let mut head: Link = None;
     for &val in values.iter().rev() {
@@ -168,7 +165,7 @@ fn flatten_multi_level_list(head: Link) -> Link {
     head
 }
 
-fn main(){     // no main() if this code runs in a Jupyter cell 
+fn main(){     // no main() if this code runs in a Jupyter cell
 // {                 // local scope to avoid issue with the lifetime of head during borrow
     let descriptor = [
         (None, vec![1, 2, 3, 4, 5]),
@@ -190,7 +187,7 @@ fn main(){     // no main() if this code runs in a Jupyter cell
 
     let flat = flatten_multi_level_list(linked_lists[0].clone());
     print_linked_list(flat); // 1->2->3->4->5->6->7->8->9->10->11->EOL
-} // end of local scope OR end of main()    
+} // end of local scope OR end of main()
 ```
 
     1->2->3->4->5->6->7->8->9->10->11->EOL
