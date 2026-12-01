@@ -75,7 +75,7 @@ Allez, c'est bon, on a terminé, je quitte VSCode et je vais faire un tour sur G
 1. Avant d'aller plus loin il est temps de faire un commit et de pousser tout ça dans le repo distant.
 
 <div align="center">
-<img src="./assets/zoubida.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/zoubida.webp" alt="Explorateur de fichiers dans le dossier easy, la commande cargo new zoubida tapée dans la barre d'adresse" width="900" loading="lazy"/>
 </div>
 
 
@@ -170,7 +170,7 @@ Pour être tout à fait complet, j'ai essayé de monter un setup à base de Work
 * Pour retrouver les tasks disponibles, ALT+T puis sélectionne `Run Task...`, tu vois alors les 2 tâches créées.
 
 <div align="center">
-<img src="./assets/tasks.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/tasks.webp" alt="Liste des tâches de VSCode avec cargo-build-debug et cargo-build-release" width="900" loading="lazy"/>
 <p></p>
 </div>
 
