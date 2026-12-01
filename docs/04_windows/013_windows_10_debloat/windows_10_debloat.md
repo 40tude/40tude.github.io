@@ -6,14 +6,14 @@ image: docs/04_windows/013_windows_10_debloat/assets/image-75_1.webp
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:16:38
-last_modified_date: 2023-01-12 00:08:33
+last_modified_date: 2026-12-01 08:02:30
 ---
 
 # Nettoyage de Windows 10
 {: .no_toc }
 
 {: .warning }
-Janvier 2025. Je viens de transférer ce billet. Pas d'embrouille, le billet parle de **Windows 10**. Si certains points sont sans doute applicables à Windows 11, la dernière mise à jour du billet date de Janvier 2023. Beaucoup de choses ont évolué depuis. Bonne lecture mais prudence quand même...  
+Janvier 2025. Je viens de transférer ce billet. Pas d'embrouille, le billet parle de **Windows 10**. Si certains points sont sans doute applicables à Windows 11, la dernière mise à jour du billet date de Janvier 2023. Beaucoup de choses ont évolué depuis. Bonne lecture mais prudence quand même...
 
 1. TOC
 {:toc}
@@ -30,7 +30,7 @@ En plus, je pense que j'aurai l'occasion de revenir sur la page (c'est une "neve
 
 
 
-### Méthode 
+### Méthode
 {: .no_toc }
 * De la parcourir une fois sans **rien faire** à part noter les sections intéressantes
 * De refaire une passe en mettant en oeuvre telle ou telle section
@@ -147,7 +147,7 @@ Get-ComputerInfo -Property WindowsUBR
 
 ## Point de restauration
 
-Là, on ne rigole pas.   
+Là, on ne rigole pas.
 
 **Avant** de se lancer dans ce genre de nettoyage de printemps il faut obligatoirement faire un point de restauration. C'est **non négociable**. En effet, on n'est pas à l'abri d'une grosse bêtise. En plus, cela ne prend pas beaucoup de temps. Ce serait vraiment dommage de ne pas le faire puis, de n'avoir plus que ses yeux pour pleurer une fois le désastre arrivé.
 
@@ -165,7 +165,7 @@ Je vais prendre un peu de temps pour expliquer, promouvoir et illustrer. L'idée
 Là, j'active la protection et je réserve un certain pourcentage du disque pour y stocker le ou les points de restauration. Typiquement 5% du disque dur suffisent. Voilà ce que l'on voit quand on clique sur le bouton Configurer...
 
 <div align="center">
-<img src="./assets/image-77_1.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-77_1.webp" alt="La protection système pour Windows montre que 25% du disque pourra y être consacrée." width=450 loading="lazy"/>
 </div>
 
 
@@ -1148,7 +1148,7 @@ Sors les Magnums (les [glaces](https://www.magnumicecream.com/fr/produits.html) 
 
 ## Utilisation de l'outil Autoruns de SysInternals
 
-[SysInternals](https://learn.microsoft.com/en-us/sysinternals/) est dorénavant développé et maintenu par Microsoft. Il s'agit d'une collection d'outils (je compte 69 outils en 64 bit) très puissants qui peuvent nous aider à très rapidement mettre le brin sur notre machine. 
+[SysInternals](https://learn.microsoft.com/en-us/sysinternals/) est dorénavant développé et maintenu par Microsoft. Il s'agit d'une collection d'outils (je compte 69 outils en 64 bit) très puissants qui peuvent nous aider à très rapidement mettre le brin sur notre machine.
 
 Remember : "Un grand pouvoir implique de grandes responsabilités" : <https://youtu.be/s0F3Tvc-3eI>
 
@@ -1382,7 +1382,7 @@ Fin 2022 voilà ce que je pouvais mettre noir sur blanc. Il y sans doute encore 
 
 De mon côté, maintenant que la page est en place, je n'hésiterai pas à revenir pour faire des mises à jour, ajouter ou supprimer des sections.
 
-J'espère pouvoir un jour supprimer complètement cette page si à un moment ou un autre un projet "libre" permettra de faire tout ça à partir d'un unique script. Je pensais que c'était la voie qu'allait prendre CTT mais à priori ils ajoutent de plus en plus de choses autour de l'installation des logiciels etc. Ce n'est pas franchement ce que je souhaite. Pour ça il y a [Chocolatey](https://chocolatey.org/), [WinGet](https://learn.microsoft.com/fr-fr/windows/package-manager/winget/) et [Ninite](https://ninite.com/) par exemple. 
+J'espère pouvoir un jour supprimer complètement cette page si à un moment ou un autre un projet "libre" permettra de faire tout ça à partir d'un unique script. Je pensais que c'était la voie qu'allait prendre CTT mais à priori ils ajoutent de plus en plus de choses autour de l'installation des logiciels etc. Ce n'est pas franchement ce que je souhaite. Pour ça il y a [Chocolatey](https://chocolatey.org/), [WinGet](https://learn.microsoft.com/fr-fr/windows/package-manager/winget/) et [Ninite](https://ninite.com/) par exemple.
 
 Non, moi ce dont j'ai besoin c'est d'un outil qui fasse une seule chose (le nettoyage de Windows) et qui le fasse bien.
 
