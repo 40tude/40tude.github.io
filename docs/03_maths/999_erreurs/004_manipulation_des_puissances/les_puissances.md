@@ -35,7 +35,7 @@ Essayons de faire le tri...
 On peut se convaincre que $$ q^0 = 1 $$ de cette façon :
 
 <div align="center">
-<img src="./assets/q0.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/q0.webp" alt="Démonstration manuscrite : q puissance n, q puissance -n = 1/qⁿ, donc q⁰ = q¹ x q⁻¹ = q/q = 1" width="900" loading="lazy"/>
 </div>
 
 
@@ -57,7 +57,7 @@ C'est bien gentil tout ça mais on peut regarder les rappels précédents autan
 Voici des exemples de mise en oeuvre :
 
 <div align="center">
-<img src="./assets/puissance0-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/puissance0-1.webp" alt="Trois exemples manuscrits de calcul de puissances : 2⁴/2⁵ = 1/2, 1/2⁻¹ = 2 et x³/(x⁻⁴x²) = x⁵" width="900" loading="lazy"/>
 </div>
 
 

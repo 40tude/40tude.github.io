@@ -15,7 +15,7 @@ last_modified_date: 1964-01-01 08:00:00 +0000   # Ne tient pas compte de cette p
 ## Une introduction
 
 <div align="center">
-<img src="./assets/ErreurDeCalcul.webp" alt="" loading="lazy"/>
+<img src="./assets/ErreurDeCalcul.webp" alt="Tableau noir couvert de formules mathématiques écrites à la craie, de E=mc² aux intégrales et aux triangles" loading="lazy"/>
 </div>
 
 
@@ -33,7 +33,7 @@ Une analogie pour commencer et pour bien fixer les idées. Au départ, la copie 
 C'est comme au tennis. À chaque fois qu'on met la balle dans le filet on donne un point à l'adversaire. Ici c'est pareil. Une erreur de calcul et c'est un point que prend le correcteur. Autant se donner les moyens de limiter la casse et évitons les erreurs de calcul (les erreurs de raisonnement c'est une autre histoire dont on ne va pas parler ici).
 
 <div align="center">
-<img src="./assets/BalleFilet.webp" alt="" loading="lazy"/>
+<img src="./assets/BalleFilet.webp" alt="Balle de tennis jaune qui finit dans le filet : comme une erreur de calcul, c'est un point donné à l'adversaire" loading="lazy"/>
 </div>
 
 
@@ -56,6 +56,6 @@ Bizarre non ? De toute façon, il ne faut pas rêver. Malgré tous les efforts p
 Bref, il faut se donner les moyens d'éradiquer au mieux les erreurs de calculs et je vous propose de nous attaquer, **dans cet ordre**, aux sources d'erreurs suivantes. Heu... Oui oui je pense que l'ordre est important.
 
 <div align="center">
-<img src="./assets/sources-erreurs.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/sources-erreurs.webp" alt="Cycle de six sources d'erreurs à traiter dans l'ordre : table de multiplication, priorité des opérateurs, factorisation, puissances, fractions, égalités" width="900" loading="lazy"/>
 </div>
 

@@ -62,7 +62,7 @@ Tous ceux qui ont plus de 21 ans ont bien plus de 18 ans
 
 
 <div align="center">
-<img src="./assets/PimpliqueQ.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/PimpliqueQ.webp" alt="Diagramme dessiné à la main : ensemble P des plus de 21 ans en bleu inclus dans l'ensemble Q des plus de 18 ans en rouge" width="450" loading="lazy"/>
 </div>
 
 
@@ -269,7 +269,7 @@ On nous présente 4 cartes (voir ci-dessous).
 Quelles sont les cartes qu'il faut retourner pour vérifier l'hypothèse ?
 
 <div align="center">
-<img src="./assets/TestLogique.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/TestLogique.webp" alt="Test de Wason : quatre cartes numérotées, une Dame de cœur, un 10 de pique, un dos bleu, un dos rouge, et l'hypothèse si Dame alors dos Bleu" width="450" loading="lazy"/>
 </div>
 
 

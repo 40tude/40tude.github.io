@@ -153,7 +153,7 @@ Il faut aussi pratiquer, pratiquer encore, pratiquer toujours.
 Voici un exemple de simplification d'expression
 
 <div align="center">
-<img src="./assets/simplifier.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/simplifier.webp" alt="Simplification manuscrite de 6(x²-9)+(2x-1)(x+3) : on factorise x²-9, on met (x+3) en facteur et on obtient (x+3)(8x-19)" width="900" loading="lazy"/>
 </div>
 
 {: .important }

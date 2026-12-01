@@ -26,7 +26,7 @@ Prenons une analogie "débile" afin de bien marquer les esprits.
 Dans un cas très simple (oui, oui je connais mes tables de multiplication et je sais que 18 divisé par 9 ça fait 2) voilà, en toute rigueur, ce que nous devrions écrire :
 
 <div align="center">
-<img src="./assets/Division0.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Division0.webp" alt="18/9 écrit en toute rigueur comme 9x2/9 en divisant haut et bas par 9, puis la version rapide où l'on raye les 9 en rouge, résultat 2" width="900" loading="lazy"/>
 </div>
 
 
@@ -46,7 +46,7 @@ Il reste le 2.
 Voici un autre exemple ou on utilise la méthode TGV. Ceci dit, il ne faut jamais oublier que lorsqu'on raye, en fait, on divise par un même nombre le dénominateur et le numérateur.
 
 <div align="center">
-<img src="./assets/puissance1.webp" alt="" loading="lazy"/>
+<img src="./assets/puissance1.webp" alt="Simplification manuscrite d'un produit de fractions en x en rayant en rouge les termes communs, résultat x⁵/(x-3)" loading="lazy"/>
 </div>
 
 
@@ -68,7 +68,7 @@ Je rappelle que 5-5 = 0 et que $$ x^0=1$$.
 ### Un exemple plus vraisemblable
 
 <div align="center">
-<img src="./assets/fraction.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/fraction.webp" alt="Simplification manuscrite de (3x²-18x+27)/(6x-18) : on factorise en 3(x-3)²/6(x-3), on raye, résultat (x-3)/2" width="900" loading="lazy"/>
 </div>
 
 

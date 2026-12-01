@@ -14,7 +14,7 @@ last_modified_date: 2020-05-02 11:19:43
 # La table de multiplication
 
 <div align="center">
-<img src="./assets/TableDeMult.webp" width="450" alt="" loading="lazy"/>
+<img src="./assets/TableDeMult.webp" width="450" alt="Ancienne table de multiplication rose de dos de cahier, de 2 à 13 fois 1 à 10, avec signes d'arithmétique et chiffres romains" loading="lazy"/>
 </div>
 
 ## Introduction
@@ -224,7 +224,7 @@ C'est généralement dans cette colonne (ou cette ligne) qu'il reste pas mal de 
 Mais bon c'est mignon, ça fait marrer autour de la table en fin de repas mais c'est 10 fois trop lent et bon, il faut apprendre que 4x9=36. Point barre.
 
 <div align="center">
-<img src="./assets/MultiplierPar9.webp"  alt="" loading="lazy"/>
+<img src="./assets/MultiplierPar9.webp"  alt="Astuce des doigts pour 4 x 9 : on plie le 4e doigt, il reste 3 doigts à gauche et 6 à droite, soit 36" loading="lazy"/>
 </div>
 
 ## Une remarque

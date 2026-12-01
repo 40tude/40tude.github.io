@@ -33,7 +33,7 @@ Ce sont des choses que l'on commence à voir en cinquième je crois. De toute fa
 Voici un exemple typique
 
 <div align="center">
-<img src="./assets/priorité1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/priorité1.webp" alt="Calcul manuscrit pas à pas de (((6+7)·3+4)-9)/2 en partant de la parenthèse la plus interne : 13, 39, 43, 34/2, puis 17" width="900" loading="lazy"/>
 </div>
 
 
@@ -54,7 +54,7 @@ Voici un exemple typique
 Un autre exemple pour souligner le fait que l'on peut traiter en parallèle le contenu de plusieurs parenthèses indépendantes. On dit que 2 parenthèses sont indépendantes car le contenu de l'une ne modifie pas le contenu de l'autre. Pense aux parenthèses et à leur contenu comme à des conteneur. Ce qu'il y a dans un conteneur (des voitures) est indépendant de ce qu'il y a dans un autres (des vélos) 
 
 <div align="center">
-<img src="./assets/priorité2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/priorité2.webp" alt="Calcul manuscrit de 3-(6x5-2)+(12+3x4) en traitant les deux parenthèses en parallèle : 3-28+24, résultat -1" width="900" loading="lazy"/>
 </div>
 
 

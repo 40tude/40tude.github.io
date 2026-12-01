@@ -34,7 +34,7 @@ $$y = A \cos(kx)$$
 Cette onde ne se déplace pas. Par exemple ses maximums et ses minimums restent à la même place. Pensez à une corde de guitare que vous pincez. Les 2 extrémités sont fixes. Ci-dessous une illustration que l'on trouve sur [Wikipedia](https://fr.wikipedia.org/wiki/Onde_stationnaire)
 
 <div align="center">
-<img src="./assets/Standing_wave_2.gif" width=600 alt="" loading="lazy"/>
+<img src="./assets/Standing_wave_2.gif" width=600 alt="Animation Wikipedia d'une onde stationnaire : sinusoïde qui oscille sur place avec des nœuds fixes marqués de points rouges" loading="lazy"/>
 </div>
 
 
