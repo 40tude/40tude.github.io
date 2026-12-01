@@ -44,7 +44,7 @@ last_modified_date: 2026-06-09 09:00:35
 The other day I had a conversation with a female rider who had never set foot on a track and was dying to give it a try. Sure, there are the [Motorcycle Riding Notes]({%link docs/07_moto/001_notes_pilotage/index.md%}), but ideally she wanted something shorter, less comprehensive, something actionable for a complete beginner that would help her get the most out of her first time on track. Basically, a schedule she could print on a single sheet of paper and keep within reach during the track day.
 
 <div align="center">
-<img src="./assets/image-24.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Track day paddock: naked bikes parked in front of a white tent where riders in leathers get ready" width="450" loading="lazy"/>
 </div>
 
 I'm not going to talk about logistics or mechanics here. I'll assume the rider arrives at the track on their own bike, riding in from the road. I'm going to focus solely on riding technique and try not to say too many dumb things. On that note, if you disagree with something I say or have additional information to share, please do so via the [comments](https://github.com/40tude/40tude.github.io/discussions). They're most welcome. Same goes if you have questions I don't answer. Just one thing: be courteous and constructive.
@@ -107,7 +107,7 @@ Just grab the `.pdf` below and print it. It's written in shorthand. To understan
 ### 1. Track reconnaissance
 
 <div align="center">
-<img src="./assets/image-21-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21-1.webp" alt="Map of the La Ferté-Gaucher circuit with its named corners and the racing line drawn in red" width="450" loading="lazy"/>
 </div>
 
 
@@ -120,7 +120,7 @@ Two things to keep in mind, though:
 
 
 <div align="center">
-<img src="./assets/Screenshot_20230622_182719_Instagram.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/Screenshot_20230622_182719_Instagram.webp" alt="Instagram reel of a racer leaning into a corner at the Spa 24 hours, the balls of the feet on the pegs" width="450" loading="lazy"/>
 </div>
 
 
@@ -168,7 +168,7 @@ There's always something to learn and hear again. This goes for the rest of your
 
 
 <div align="center">
-<img src="./assets/image-21-2.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21-2.webp" alt="A rider lying on a long homemade drag bike doing a burnout in a cloud of tire smoke" width="450" loading="lazy"/>
 </div>
 
 
@@ -248,7 +248,7 @@ Add +1 and -1 on your track map.
 ### 3. Getting down on the bike
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="A rider lying flat on a red moped to go faster, legs stretched out behind" width="450" loading="lazy"/>
 </div>
 
 
@@ -259,7 +259,7 @@ During this session you're going to make the effort to get down on the tank on t
 Typically, during the first 2 sessions you had a motor officer riding position (no offense guys, please don't send me to Guantanamo for that). Arms straight, torso upright, head tilted in the opposite direction, Sunday cruise style. You won't be able to keep that position in the coming sessions. So you need to practice being dynamic and mobile on the bike, lowering your head, and seeing the track from that angle. You need to tell yourself that you're no longer just riding, you're starting to race. That's a completely different thing.
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img01.webp" alt="Two gendarmerie motorcycle officers leaning into a bend, sitting upright on their bikes" width="450" loading="lazy"/>
 </div>
 
 
@@ -313,7 +313,7 @@ For the next session, once you've strapped your helmet on, put a hand under the 
 ### 4. Apex and racing line
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img02.webp" alt="A rider tucked behind the fairing in a corner at the edge of a red and white curb, the circuit map in the corner" width="450" loading="lazy"/>
 </div>
 
 
@@ -347,7 +347,7 @@ Once you've done it once, you do it again but trying to exit the corner a bit fa
 We'll use the magnificent diagram below:
 
 <div align="center">
-<img src="./assets/image-20_us.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-20_us.webp" alt="Hand drawing of a turn with its key points TIP, PP, AP and EP and the racing line in blue" width="450" loading="lazy"/>
 </div>
 
 
@@ -431,7 +431,7 @@ Put another way, it helps—although it is not easy—to think of the braking ph
 Let's use the figure below, in which you're arriving from the bottom. You've exited a right-hand turn that was followed by a short straight. So at the exit of the first corner you were on the far left of the track, and now you need to negotiate the next corner, which turns left.
 
 <div align="center">
-<img src="./assets/img04_us.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img04_us.webp" alt="Hand drawing of the entry of a turn: arriving at the TIP along the edge gives a wider angle alpha toward the AP than beta" width="450" loading="lazy"/>
 </div>
 
 OK, is it clearer with this beautiful figure? Good... Actually, it's an efficiency problem. We are slow, very slow, when tipping the bike in. So we want to make things as easy on ourselves as possible.
@@ -497,7 +497,7 @@ That's because you're not accelerating hard enough. It's the acceleration that p
 ### 5. Braking
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="A stunt rider doing a stoppie, the bike balanced on its front wheel on a track" width="450" loading="lazy"/>
 </div>
 
 
@@ -578,7 +578,7 @@ You need to be **pro-gres-sive** and go easy so you don't upset the bike. You re
 ### 6. Driving the corner
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img03.webp" alt="A young man lying back relaxed on a black cafe racer motorcycle in front of a brick building" width="450" loading="lazy"/>
 </div>
 
 
@@ -713,7 +713,7 @@ Now there are two possible scenarios:
 It's nothing like the track, but you and the bike are going to do things you didn't think possible, you'll understand a lot, and above all, you'll gain confidence, a lot of confidence.
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Group photo of a dozen smiling riders around a motorcycle on a training track" width="450" loading="lazy"/>
 </div>
 
 Once that's done, give the track another chance and/or do a day course dedicated to Novices (that's the level before Beginner). The La Ferté Gaucher circuit organizes these kinds of days, but I'm sure they exist elsewhere too. It's great because there are even fewer riders per session (half as many as a typical track day where you have one bike per 100 meters of circuit), everyone is at the same level, it's supervised, there are classroom sessions, debriefs, etc.
