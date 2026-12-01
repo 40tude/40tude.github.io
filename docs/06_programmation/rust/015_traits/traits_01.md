@@ -45,7 +45,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
@@ -88,7 +88,7 @@ Where using the generic syntax allow to add more than one trait bounds to the pa
 
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Terminal in 03_multiple_traits: cargo run prints Sensor : NA (100 °C) and Sensor : thermo-8086 (-273.15 °C)" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -329,7 +329,7 @@ Where we learn to implement an external trait on one of our own data types.
 * `cargo run --example ex00`
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="VS Code with examples/ex00.rs implementing Measurable, Identifiable and Display for TempSensor100, output Id = Zoubida, temp 100" width="900" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -505,7 +505,7 @@ Where the compiler writes the code of the trait implementation for us.
 * `cargo run --example ex01`
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="cargo run --example ex01 warns about the unused variable bob, then prints sensors Zoubida at 25 and TempSensor02 - Roberta at 77" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -756,7 +756,7 @@ Where the compiler writes, once again, the code of the trait implementation for 
 * `cargo run --example ex02`
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="cargo run --example ex02 prints sensors Zoubida at 100 and TempSensor02 - Roberta at 200" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -921,14 +921,14 @@ Where the compiler warns us before we shoot ourselves in the foot.
 Remember the Alamo
 
 <div align="center">
-<img src="./assets/img25.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img25.webp" alt="Still from the western film The Alamo, a group of frontiersmen in buckskin and hats looking ahead, a nod to Remember the Alamo" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
 But remember, this code **does not compile**.
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="cargo run --example ex03 fails with error E0210, type parameter T must be used for some local type, and E0609 no field id on &T" width="900" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -1064,7 +1064,7 @@ Where the compiler writes implementation code for an *intermediate* data type.
 * `cargo run --example ex04`
 
 <div align="center">
-<img src="./assets/img13.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img13.webp" alt="cargo run --example ex04 prints id=Zoubida, temp=100" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -1279,7 +1279,7 @@ Where we use a convenient function call to hide the use of the ad hoc data type.
 * `cargo run --example ex05`
 
 <div align="center">
-<img src="./assets/img14.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="cargo run --example ex05 prints id=Zoubida, temp=100 and id=TempSensor02 - Roberta, temp=200" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
