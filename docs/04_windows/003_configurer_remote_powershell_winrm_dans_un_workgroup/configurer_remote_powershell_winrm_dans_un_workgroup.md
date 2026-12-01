@@ -87,7 +87,7 @@ IPv6Connectivity         : Internet
 Ci-dessus il n'y a rien à faire (`NetworkCategory` est égal à Private)
 
 <div align="center">
-<img src="./assets/image-52.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-52.webp" alt="Get-NetConnectionProfile montre que le réseau est en mode public et qu'il faut le faire passer en mode privé." width="900" loading="lazy"/>
 </div>
 
 
