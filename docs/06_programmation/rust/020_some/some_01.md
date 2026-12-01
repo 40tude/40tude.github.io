@@ -89,7 +89,7 @@ A Code-First Guide with Runnable Examples
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="B-movie style poster Option T Attacks! with a green alien holding a T box and crowds holding Some or None? signs, When values return... or don't!" width="300" loading="lazy"/><br/>
 </div>
 
 
@@ -173,7 +173,7 @@ The `?` operator says: "If this `Option<T>` is `None`, immediately return `None`
 In addition to the Playground it is useful to debug the code in VSCode. This really helps to visualize what happens.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="VS Code debugging 06ex.rs, stopped in get_first_char_verbose on the None arm, the terminal already shows Some('h')" width="600" loading="lazy"/><br/>
 </div>
 
 
