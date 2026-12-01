@@ -36,13 +36,15 @@ end
 
 Jekyll::Hooks.register :site, :pre_render do |site|
   baseurl = site.config["baseurl"].to_s
-  pages = site.pages.select { |p| p.url.include?(CipNav::SERIES_DIR) && p.name.end_with?(".md") }
-  series = pages.find { |p| p.name == "index.md" && p.dir.end_with?(CipNav::SERIES_DIR) }
-  chapters = pages.select { |p| p.name == "index.md" && p != series }.sort_by(&:dir)
+  # Pages are matched on their source path, not their URL: the series page has a permalink
+  # (/coding_interview_patterns/), so its URL no longer contains the folder name.
+  pages = site.pages.select { |p| p.path.include?(CipNav::SERIES_DIR) && p.name.end_with?(".md") }
+  series = pages.find { |p| p.path.end_with?("#{CipNav::SERIES_DIR}index.md") }
+  chapters = pages.select { |p| p.name == "index.md" && p != series }.sort_by(&:path)
   next if series.nil? || chapters.empty?
 
   chapters.each_with_index do |chapter, ci|
-    problems = pages.select { |p| p.dir == chapter.dir && p.name != "index.md" }
+    problems = pages.select { |p| File.dirname(p.path) == File.dirname(chapter.path) && p.name != "index.md" }
                     .sort_by { |p| CipNav.sort_key(p) }
     next_chapter = chapters[ci + 1]
 

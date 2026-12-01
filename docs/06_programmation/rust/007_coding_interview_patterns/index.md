@@ -8,10 +8,10 @@ parent: "Rust"
 has_toc: false   # the Just the Docs auto list of children (127 flat links) duplicates "All chapters and problems"
 # math: mathjax
 date:               2025-06-22 15:00:00 +0000
-last_modified_date: 2026-12-01 10:41:24
+last_modified_date: 1964-02-25 15:00:00 +0000   # Ne tient pas compte de cette page dans les pages récemment mises à jour car la vignette ne s'affiche pas bien
 # last_modified_date: 2025-11-19 11:00:00 +0000
 nav_order: 900
-# permalink: /programmation/
+permalink: /coding_interview_patterns/
 ---
 
 # Coding Interview Patterns in Rust
@@ -98,7 +98,8 @@ Given the nature of the project, external contributions are not actively sought 
 
 Each chapter page sums up the pattern in a few lines and links to its problems. In the book, regular problems come first, then the bonus ones.
 
-{%- assign cip_here = page.dir -%}
+{%- comment -%} Source folder, not page.dir: this page has a permalink, so its URL no longer contains the folder. {%- endcomment -%}
+{%- assign cip_here = page.path | remove: "index.md" | prepend: "/" -%}
 {%- assign cip_chapters = site.pages | where: "name", "index.md" | where_exp: "p", "p.dir contains cip_here" | where_exp: "p", "p.dir != cip_here" | sort: "dir" -%}
 {%- for ch in cip_chapters %}
 * **[{{ ch.title }}]({{ ch.url | relative_url }})**
