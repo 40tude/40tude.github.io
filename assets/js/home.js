@@ -1,7 +1,7 @@
 // Home page, "À découvrir" section: a new random draw on every visit.
 // The page ships with a draw made at build time (works without JS); this script
 // fetches /articles.json, then picks 5 top-level categories at random and one
-// random article in each. The "Autre tirage" button redraws without reloading.
+// random article in each. The "Autre sélection" button redraws without reloading.
 // The card template below must match _includes/home/article_card.html.
 (() => {
   const list = document.getElementById("home-random");

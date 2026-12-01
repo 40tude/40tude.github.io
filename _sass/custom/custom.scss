@@ -72,12 +72,17 @@ p.fortytude, blockquote.fortytude, blockquote.fortytude-title { background: rgba
     h2 { font-size: 1.25rem !important; margin: 0 !important; }
 }
 .home-reroll {
-    font: inherit; font-size: 0.875rem; color: $link-color; cursor: pointer;
-    background: none; border: 1px solid $border-color; border-radius: 999px; padding: 0.125rem 0.75rem;
+    // Orange like the ".fr" of the site title: bright logo orange for the icon,
+    // dark orange for the text (logo orange is too pale for text on white).
+    font: inherit; font-size: 0.875rem; font-weight: 500; color: $orange-300; cursor: pointer;
+    background: rgba($orange-000, 0.12); border: 1px solid transparent; border-radius: 999px;
+    padding: 0.25rem 0.875rem;
     display: inline-flex; align-items: center; gap: 0.375rem;
-    &:hover { border-color: $link-color; }
+    transition: background-color 0.15s, border-color 0.15s;
+    &:hover { background: rgba($orange-000, 0.22); border-color: rgba($orange-000, 0.5); }
+    &:focus-visible { outline: 2px solid $orange-000; outline-offset: 2px; }
     &[hidden] { display: none; }
-    svg { width: 14px; height: 14px; }
+    svg { width: 15px; height: 15px; color: $orange-000; }
 }
 
 ul.home-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
