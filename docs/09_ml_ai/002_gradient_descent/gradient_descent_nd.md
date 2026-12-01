@@ -36,7 +36,7 @@ Generalizing to real-world machine learning problems
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
 <span>Gradient Descent in ND.</span>
 </div>
 
@@ -252,7 +252,7 @@ $$\nabla C = \begin{bmatrix} \frac{\partial C}{\partial x} \\ \frac{\partial C}{
 Don't start to grumble. You already know the word gradient. So now, when you read $$\nabla C$$ you say "gradient of C" or "grad C". And yes, vectors are written vertically. Each line correspond to one dimension. This vector points in the direction of **steepest ascent**. It's like a compass that always points "uphill". Do you remember the 1D Tilt-O-Meter? Here is an example of a 2D version:
 
 <div align="center">
-<img src="./assets/img34.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34.webp" alt="Wyler BlueLEVEL-2D electronic inclinometer measuring tilt along the X and Y axes" width="450" loading="lazy"/><br/>
 <span>A 2D version of the Tilt-O_Meter.</span>
 </div>
 
@@ -272,7 +272,7 @@ Imagine... Imagine you're in the Alps, in Serre Chevalier. The name of the resor
 Have you ever watched a drop of water in a sink? It always follows the path where the gradient is strongest. Your are doing exactly the same thing but on the snow. Additionally you may visit the local hospital later today but this is a bonus.
 
 <div align="center">
-<img src="./assets/img35.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img35.webp" alt="Les Vallons chairlift arrival at Serre Chevalier, skiers and snowboarders at the foot of a snowy summit" width="450" loading="lazy"/><br/>
 <span>The start of Cucumelle (on the right) at Serre Chevalier ski resort.</span>
 </div>
 
@@ -287,7 +287,7 @@ Now, imagine you're standing in front of a complex control panel with N dials. E
 
 
 <div align="center">
-<img src="./assets/img31.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img31.webp" alt="Airliner cockpit instrument panel covered with dials and gauges, like N dials to adjust" width="450" loading="lazy"/><br/>
 <span>N independent parameters to optimize.</span>
 </div>
 
@@ -316,7 +316,7 @@ $$C = \frac{1}{2} \cdot error^2 = \frac{1}{2} \left( \sum_{i=1}^{N} w_i \cdot x_
 Again... Do not start to grumble. Remember the Alamo and remember what we had in 2D. It looked like that:
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
 <!-- <span>N independent parameters to optimize.</span> -->
 </div>
 
@@ -374,7 +374,7 @@ The gradient for $$w_4$$ is **7.5 times larger** than for $$w_1$$, not because $
 This causes a nasty problem: gradient descent will spend most of its effort adjusting $$w\_4$$ and will barely touch $$w\_1$$, $$w\_2$$, and $$w\_3$$.
 
 <!-- <div align="center">
-<img src="./assets/img32.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img32.webp" alt="Two plots of cost convergence over 1000 iterations: with normalization the cost drops almost instantly, without it slowly" width="600" loading="lazy"/><br/>
 <span>Without normalization, one dimension dominates.</span>
 </div> -->
 
@@ -633,7 +633,7 @@ print(f"  Iterations to converge: {len(x_norm)}")
 ```
 
 <div align="center">
-<img src="./assets/img33.webp" alt="" width="800" loading="lazy"/><br/>
+<img src="./assets/img33.webp" alt="Contour plots comparing descent paths without normalization (elongated valley) and with it (direct path), and convergence speed" width="800" loading="lazy"/><br/>
 <span>Without normalization: zigzag descent. With normalization: straight path.</span>
 </div>
 
@@ -844,7 +844,7 @@ print("\nConclusion: Normalization allows faster convergence and larger learning
 ```
 
 <div align="center">
-<img src="./assets/img32.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img32.webp" alt="Two plots of cost convergence over 1000 iterations: with normalization the cost drops almost instantly, without it slowly" width="900" loading="lazy"/><br/>
 <span>Gradient descent with and without normalization.</span>
 </div>
 
@@ -1264,7 +1264,7 @@ Now that you understand the fundamentals of gradient descent, you're ready to ex
 I recommend [this book](https://www.amazon.fr/dp/2100847686) (39€, Nov 2025) for your next steps.
 
 <div align="center">
-<img src="./assets/img38.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img38.webp" alt="Cover of Machine Learning avec Scikit-Learn, 3e édition, by Aurélien Géron, O'Reilly and Dunod, with a salamander" width="225" loading="lazy"/><br/>
 <span>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</span>
 </div>
 
