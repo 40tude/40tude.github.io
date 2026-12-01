@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 354
 date               : 2025-09-14 14:00:00
-last_modified_date : 2025-09-17 07:00:00
+last_modified_date : 2026-12-01 09:24:37
 ---
 
 
@@ -1034,91 +1034,3 @@ pub fn register() {
 * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-
-
-<!-- ## Template
-
-One sentence
-
-### Running the demo code
-{: .no_toc }
-
-* Right click on `assets/?????`
-* Select the option "Open in Integrated Terminal"
-* `cargo run`
-
-<div align="center">
-<img src="./assets/imgXX.webp" alt="" width="450" loading="lazy"/><br/>
-<span>Comment about the picture above</span>
-</div>
-
-
-
-### Explanations 1/2
-{: .no_toc }
-
-
-
-
-### Show me the code!
-{: .no_toc }
-
-```rust
-
-```
-
-
-### Explanations 2/2
-{: .no_toc }
-
-
-
-
-### Exercise
-{: .no_toc }
-
-
-
-
-### Summary
-{: .no_toc } -->
