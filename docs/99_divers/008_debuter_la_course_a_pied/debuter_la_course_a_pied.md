@@ -32,7 +32,7 @@ Si tu es jeune, beau et sportif... Passes ton chemin, cette page n'est pas pour 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img1.webp" alt="Coureur athlétique en maillot jaune fluo qui court dans les herbes en montagne" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -46,7 +46,7 @@ Cependant, si tu te sens lourd, gros, gras et qu'en complément d'un régime tu 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img2.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img2.webp" alt="Homme allongé sur un canapé, la télécommande à la main, endormi" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -64,7 +64,7 @@ Arrête de lire je te dis, vas marcher, là maintenant. Allez, ouste, dehors !
 
 <div align="center">
 &nbsp;
-<img src="./assets/img3_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img3_1.webp" alt="Couple de personnes âgées qui marche main dans la main sur un chemin en forêt" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -105,7 +105,7 @@ Heu... Je n'ai pas parlé de montre connectée (j'en ai une et j'en suis très c
 
 <div align="center">
 &nbsp;
-<img src="./assets/img4.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img4.webp" alt="Sportive avec écouteurs et montre qui regarde son téléphone sous un ciel bleu" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -119,7 +119,7 @@ C'est une très bonne question ! J'imagine qu'actuellement tu es en train de lir
 
 <div align="center">
 &nbsp;
-<img src="./assets/img5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img5.webp" alt="Homme musclé qui saute à la corde sur une piste d'athlétisme" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -131,7 +131,7 @@ OK, recommence à sautiller. Maintenant penche le haut de ton corps un peu vers 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img6.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img6.webp" alt="Femme qui sautille sur l'avant du pied dans un gymnase" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -142,7 +142,7 @@ De la même façon, si un jour tu réalise que tu fais autant de bruit qu'une ar
 
 <div align="center">
 &nbsp;
-<img src="./assets/img6_5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img6_5.webp" alt="Case de bande dessinée d'Astérix : la tortue des légionnaires romains, abrités sous leurs boucliers" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -155,7 +155,7 @@ Heu... Comment te dir mon petit lapin... Ne le prends pas mal mais je crains que
 
 <div align="center">
 &nbsp;
-<img src="./assets/img7.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img7.webp" alt="Photo en noir et blanc d'un coureur de fond dossard 350 sur une piste, foulée courte" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -178,7 +178,7 @@ Idéalement, il faudrait que le pied qui se pose au sol, se pose juste devant la
 
 <div align="center">
 &nbsp;
-<img src="./assets/img8.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img8.webp" alt="Femme qui court à petites foulées dans un gymnase, le pied avant juste devant l'autre" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -189,7 +189,7 @@ En revanche, il faut absolument éviter de voir le pied avant se poser à 40 ou 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img9.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img9.webp" alt="Coureuse en pleine foulée, le pied avant se posant loin devant" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -227,7 +227,7 @@ C'est sûr, le papy de 70 ans qui vient de te doubler t'as mis un coup au moral.
 
 <div align="center">
 &nbsp;
-<img src="./assets/img10.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img10.webp" alt="Deux coureurs de 80 ans, Joe et Kay, main dans la main à l'arrivée d'une course en ville" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -240,7 +240,7 @@ Quant aux minettes... De toute façon, elles allaient dans l'autre sens donc, da
 
 <div align="center">
 &nbsp;
-<img src="./assets/img11.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img11.webp" alt="Trois sauveteuses en maillot rouge courant sur la plage, bouées à la main, comme dans Alerte à Malibu" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -264,7 +264,7 @@ Je m'en fous. Ton problème c'est de te remettre à sortir et à te bouger. Si l
 
 <div align="center">
 &nbsp;
-<img src="./assets/img12.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img12.webp" alt="Quatre jeunes hommes torse nu qui courent ensemble sur une route" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -273,7 +273,7 @@ Attention à un truc si tu sors avec des potes. Il faut que les niveaux, les obj
 
 <div align="center">
 &nbsp;
-<img src="./assets/img13.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img13.webp" alt="Groupe de femmes souriantes qui marchent ensemble en tenue de sport" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -292,7 +292,7 @@ By the way, à l'occasion, achètes et lis [ce livre](https://www.amazon.fr/One-
 
 <div align="center">
 &nbsp;
-<img src="./assets/img14.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img14.webp" alt="Do ONE Thing RIGHT NOW à côté du livre The One Thing de Gary Keller" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -310,7 +310,7 @@ Simple... Arrêtes de courir. Remets-toi à la marche. Quand tu seras redescendu
 
 <div align="center">
 &nbsp;
-<img src="./assets/img15_5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img15_5.webp" alt="Coureuse essoufflée, penchée, mains sur les genoux" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -321,7 +321,7 @@ Pas de problème. Tu veux débuter la course à pied. C'est ce qu'il y a de plus
 
 <div align="center">
 &nbsp;
-<img src="./assets/img16_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img16_1.webp" alt="Homme qui marche d'un pas rapide le long de la mer" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -342,7 +342,7 @@ Focalise plutôt ton attention sur les choses importantes : avant du pied, regar
 
 <div align="center">
 &nbsp;
-<img src="./assets/img17.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img17.webp" alt="Forrest Gump barbu en casquette qui court, suivi de journalistes, dans le film Forrest Gump" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -373,7 +373,7 @@ Bon, maintenant si tu es déjà sorti plusieurs fois tu as dû remarquer que si 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img18.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img18.webp" alt="Coureur qui monte un escalier en bois au lever du jour" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -384,7 +384,7 @@ Perso, à part en vacances, l'été, je n'arrive pas à me lever pour aller cour
 
 <div align="center">
 &nbsp;
-<img src="./assets/img19.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img19.webp" alt="Jambes d'un coureur en short orange sur un sentier en forêt" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -404,7 +404,7 @@ Si maintenant tu as vraiment un problème emmène une "petite" bouteille d'eau e
 
 <div align="center">
 &nbsp;
-<img src="./assets/img20.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img20.webp" alt="Barre énergie fruitée Fenioux pomme poire" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -434,7 +434,7 @@ Par exemple, mollets 1/2 :
 
 <div align="center">
 &nbsp;
-<img src="./assets/img21.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img21.webp" alt="Homme qui étire ses mollets contre un mur, jambe arrière tendue" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -443,7 +443,7 @@ Puis mollets 2/2.
 
 <div align="center">
 &nbsp;
-<img src="./assets/img22.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img22.webp" alt="Second étirement des mollets contre le mur, genou arrière fléchi" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -466,7 +466,7 @@ Peu importe le temps que ça prend : 1 mois, 2 mois, 6 mois... Toujours est-il q
 
 <div align="center">
 &nbsp;
-<img src="./assets/img23.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img23.webp" alt="Panneau rond bleu de piste Marteau 6 de Serre Chevalier" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -492,7 +492,7 @@ Quelques mois sont peut-être passés mais depuis 3 ou 4 semaines tu tiens le 10
 
 <div align="center">
 &nbsp;
-<img src="./assets/img24.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img24.webp" alt="Panneau rond rouge de piste Cucumelle 2 de Serre Chevalier" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -510,7 +510,7 @@ Là, ça rigole plus. Ca a pris le temps que ça a pris mais depuis 1 mois tu ti
 
 <div align="center">
 &nbsp;
-<img src="./assets/img25.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img25.webp" alt="Panneau rond noir de piste Yret 9 de Serre Chevalier" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -555,7 +555,7 @@ Oui, oui je sais ton survet' te fais ressembler à Rocky et tu as la honte mais,
 
 <div align="center">
 &nbsp;
-<img src="./assets/img26.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img26.webp" alt="Rocky en survêtement gris qui court, le poing levé, dans le film Rocky" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -574,7 +574,7 @@ Oui, oui je sais, tu as au fond d'un placard les pompes que tu utilisais il y a 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img26_5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img26_5.webp" alt="Vieilles baskets montantes vertes usées et percées" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -585,7 +585,7 @@ Ne prends pas non plus un modèle fluo, hyper spécialisé. Tu ne pourras pas l'
 
 <div align="center">
 &nbsp;
-<img src="./assets/img27.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img27.webp" alt="Chaussure de running bleue et noire Kalenji" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -651,7 +651,7 @@ Dans la vidéo ci-dessous il est principalement question de nutrition mais vers 
 
 <div align="center">
 &nbsp;
-<img src="./assets/img28.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img28.webp" alt="Courbes de dépense en lipides et en glycogène selon la fréquence cardiaque, à côté du titre Glucose / Glycogen: Nitro Boost" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -667,7 +667,7 @@ Allez, un dernier pour la route... Sur [cette page](https://www.running-addict.f
 
 <div align="center">
 &nbsp;
-<img src="./assets/img29.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img29.webp" alt="Courbe d'énergie fournie par les lipides selon le pourcentage de fréquence cardiaque max, maximale entre 65 et 80 pour cent" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
