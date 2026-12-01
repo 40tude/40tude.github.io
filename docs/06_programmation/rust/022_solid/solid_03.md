@@ -49,7 +49,7 @@ A gentle introduction to SOLID principles using Rust. The focus is on Interface 
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Top Gun style poster of a pilot in a leather jacket and a woman in front of a US flag, with the logo SOLID" width="450" loading="lazy"/><br/>
 <span>1986</span>
 </div>
 
