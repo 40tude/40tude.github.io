@@ -26,7 +26,7 @@ Ok, ok, mais bon soyons honnêtes. Actuellement le marché est entièrement domi
 Bref, à ce stade, faites-lui confiance. De toute façon, [c'est un pro](https://www.docteur-feelgood.fr/) et le dimanche soir, il a plus de temps à vous consacrer puisque la vague des nouveaux arrivants du samedi est passée. Quoiqu'il en soit, il va vous passer une planche FreeStyle qui sera toute bonne pour ce que vous allez en faire. Attention quand même à ne pas accepter une planche trop grande. Typiquement, en FreeStyle elle ne devrait pas dépasser votre menton. Elle doit vous arriver à mi-coup typiquement.
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="Snowboard Lib Tech plantée debout dans la neige, avec ses fixations et une déco colorée" width="450" loading="lazy"/>
 </div>
 
 Enfin, quand je dis "faites-lui confiance", je ne veux pas dire "soyez crédules". Nan, ce que cela signifie c'est que la décoration de la planche n'a aucune importance, mais qu'en revanche, vous devez jeter un œil sur l'état des carres et de la semelle.
@@ -46,7 +46,7 @@ Là, il faut être plus critique et "choisir", autant que notre niveau nous le p
 Personnellement ce n'est pas celles que je préfère. En effet, on "en-clique" la chaussure et tout se passe toujours bien dans le magasin, sur la moquette, debout et au chaud.
 
 <div align="center">
-<img src="./assets/stepin.webp" alt="" loading="lazy"/>
+<img src="./assets/stepin.webp" alt="Plaque de fixation step-in Shimano dans laquelle la chaussure vient s'enclencher" loading="lazy"/>
 </div>
 
 
@@ -57,7 +57,7 @@ Ah oui, j'oubliais (mais on verra ça avec les chaussures) compte tenu du systè
 * **Flow :**
 
 <div align="center">
-<img src="./assets/flow.webp" alt="" loading="lazy"/>
+<img src="./assets/flow.webp" alt="Fixation Flow à grand dossier rabattable, on rentre le pied par l'arrière" loading="lazy"/>
 </div>
 
 
@@ -68,7 +68,7 @@ Si le troisième type de fixe vous intimide, choisissez les flow. Au pire, vous 
 * **Coque :**
 
 <div align="center">
-<img src="./assets/coque.webp" alt="" loading="lazy"/>
+<img src="./assets/coque.webp" alt="Fixation à coques classique avec ses deux languettes à cliquet et son dossier" loading="lazy"/>
 </div>
 
 
@@ -81,7 +81,7 @@ Une dernière remarque. Ne rêvez pas trop quand même... En effet, rares sont l
 ## Les shoes
 
 <div align="center">
-<img src="./assets/img_05.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_05.webp" alt="Chaussure de snowboard ThirtyTwo à lacets classiques" width="450" loading="lazy"/>
 </div>
 
 Je l'ai dit en haut de cette page, vous avez aux pieds les chaussettes que vous utiliserez le lendemain. Ce point étant acquis, la seule règle que je connaisse c'est : "**Ferme tes yeux et laisse parler tes pieds !**".
@@ -127,7 +127,7 @@ Il y a de plus en plus de chaussures sans lacet. Elles ont un système BOA. En g
 Ce qui a de bien c'est qu'on peut très facilement re-régler le serrage en cours de demi-journée.
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="Chaussure de snowboard Salomon à double molette BOA" width="450" loading="lazy"/>
 </div>
 
 
@@ -165,7 +165,7 @@ Quand c'est bon, vérifiez bien sur les fixations que lorsque vous serrez les la
 Le Mr te dit : serre les fixes gentiment et vérifie que les dents des languettes de tes coques ne sont pas abîmées justement à l'endroit où tu arrêtes de serrer. 
 
 <div align="center">
-<img src="./assets/img_07.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_07.webp" alt="Fixation à coques avec flèches : les dents de la languette et l'endroit où vérifier qu'elles ne sont pas abîmées" width="450" loading="lazy"/>
 </div>
 
 *Sinon ?* Ben sinon y a toutes les chances que demain la languette en question se desserre. Tu auras plein d'autres bonnes et mauvaises raisons de râler alors ce n'est pas la peine de rajouter des problèmes de languette. Faut bien penser à verifier les dents des 4 languettes (2x2 fixes)
@@ -189,20 +189,20 @@ Heu... Désolé, mais bon, faudrait peut-être faire un p'tit test avant d'aller
 Si vous avez des coques, un truc tout bête. Sans mettre les pieds dans les chaussures, prenez le temps de mettre une des chaussures dans les fixes et assurez-vous que la partie la plus large de la languette qui va sur votre coup de pied est bien centrée. 
 
 <div align="center">
-<img src="./assets/img_08.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_08.webp" alt="Fixation SP avec une flèche verte sur la coque de la languette des orteils dont parle le texte" width="450" loading="lazy"/>
 </div>
 
 
 Si ce n'est pas le cas, regardez attentivement le système de fixation. Y a forcément un moyen de décaler la languette un peu à droite ou un peu à gauche (généralement c'est un petit cliquet à lever, à décaler et à refermer). Ensuite passez à l'autre fixe. De la même façon, assurez-vous que la languette qui sera sur vos orteils n'est pas trop décalée et qu'il n'y a pas de problème quand vous serez tout ça. 
 
 <div align="center">
-<img src="./assets/img_09.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_09.webp" alt="Doigt montrant la languette des orteils d'une fixation sur une chaussure taille 42.5, centrée sur la chaussure" width="450" loading="lazy"/>
 </div>
 
 Soyez consciencieux, prenez votre temps. Si enfin, sur le bout des orteils ce n'est pas une languette mais une espèce de filet en caoutchouc, ou une languette avec une partie très large, dans ce cas, il ne faut pas mettre la languette "sur" les orteils mais tout au bout des orteils, à l'extrémité de la chaussure (comme si elle était positionnée pour empêcher la chaussure d'avancer). 
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="Languette des orteils serrée sur le bout d'une chaussure noire dans une fixation sur une planche bleue" width="450" loading="lazy"/>
 </div>
 
 
