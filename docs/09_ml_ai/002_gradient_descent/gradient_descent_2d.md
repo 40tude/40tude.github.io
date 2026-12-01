@@ -38,7 +38,7 @@ We continue our introduction to the gradient descent but with a 2D model.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
 <span>Gradient Descent in 2D.</span>
 </div>
 
@@ -68,7 +68,7 @@ This Episode follows [this one]({%link docs/09_ml_ai/002_gradient_descent/gradie
 The setup is similar to the previous one. Again, you do not know where is the target on the screen and you do not know the distance between you and the target. This time you can modify the $$y$$ and the $$x$$ of the laser point on the screen. Finally your friend tells you the two errors : "x centimeters too high and y centimeters on the left"
 
 <div align="center">
-<img src="./assets/img20.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img20.webp" alt="Diagram of the 2D laser setup: error_x and error_y between the laser dot and the target, the friend says 3 cm too high, 5 cm on the left" width="900" loading="lazy"/><br/>
 <span>Gradient Descent in 2D.</span>
 </div>
 
@@ -95,7 +95,7 @@ Where:
 Why? In fact, when one think about the situation he could imagine that a laser dot is a dot in a Cartesian coordinates system:
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -120,14 +120,14 @@ Now think about truly independent variables, like colors. You can’t describe a
 But if you *do* have both variables — blue and red — you can create an infinite number of purples by mixing $$x$$ amount of blue with $$y$$ amount of red. Just take a look below:
 
 <div align="center">
-<img src="./assets/img22.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img22.webp" alt="Hand drawing of four color dots at 60 and 120 on two independent axes, red and blue" width="450" loading="lazy"/><br/>
 <span>Above the scales in blue and red go from 0 to 255.</span>
 </div>
 
 Now we can draw/specify an infinite number of cost in the plan using the two independent variables: $$err\_x$$ and $$err\_y$$
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -138,7 +138,7 @@ Why is it so important? Simply because we can then divide and conquer. We can sa
 This is similar to say to go from from A to D I can go from A to B then from B to D or from A to C then from C to D.
 
 <div align="center">
-<img src="./assets/img26.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26.webp" alt="Hand drawing of points A, B, C, D: moving along x then y, or y then x, reaches the same point" width="450" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -254,7 +254,7 @@ Let's say:
 
 
 <div align="center">
-<img src="./assets/img25.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img25.webp" alt="Excel table of 2D gradient descent iterations: x and y go from 95 and 103 toward 100 with alpha 0.1" width="900" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -445,7 +445,7 @@ print(f"Cost reduction percentage: {(1 - cost_history[-1]/cost_history[0])*100:.
 When looking at the first plot on the left hand side below, keep in mind that on the x-axis we move from 95 to 100 in 50 steps while on the y-axis we are moving from 103 to 100 is 50 step as well. This explain the "slope" of the blue line.
 
 <div align="center">
-<img src="./assets/img23.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img23.webp" alt="Three plots: the straight 2D descent path to the target, the cost decreasing on a log scale, x and y converging to 100" width="900" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -454,7 +454,7 @@ In the figure below, when we are at error_x=95 and error_y=103 our "altitude" (c
 The 3D map is very symmetric. Indeed, if we only speak about the initial altitude, there are 4 ways to get there : (95, 103), (105, 103), (95, 106) and (105, 106).
 
 <div align="center">
-<img src="./assets/img24.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img24.webp" alt="3D bowl-shaped cost surface with the gradient descent path from start to the minimum" width="450" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -552,7 +552,7 @@ The 3D map is very symmetric. Indeed, if we only speak about the initial altitud
 In the mean time you can read [this book](https://www.amazon.fr/Coming-Wave-Technology-Twenty-first-Centurys/dp/0593728173).
 
 <div align="center">
-<img src="./assets/img29.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img29.webp" alt="Cover of The Coming Wave by Mustafa Suleyman with Michael Bhaskar" width="225" loading="lazy"/><br/>
 <span>The Coming Wave</span>
 </div>
 
