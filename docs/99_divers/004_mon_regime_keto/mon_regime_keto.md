@@ -97,7 +97,7 @@ Finalement, je suis dorénavant sur une répartition
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-1.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Conférencier devant un écran Keto/LCHF Macros sur 2000 calories : répartitions 10/20/70, 5/20/75 et 5/15/80 en grammes" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -110,7 +110,7 @@ Sinon, si vous souhaitez directement partir du nombre de calories dont vous avez
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-29.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-29.webp" alt="Calculateur en ligne du métabolisme de base : âge, taille, poids, sexe et méthode Oxford" width="450" loading="lazy"/>
 &nbsp;
 </div>
 
