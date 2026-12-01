@@ -16,28 +16,28 @@ last_modified_date: 2023-01-12 00:12:28
 We are in May 2021 and my version of Visual Studio Communitiy is 16.9.5
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="About Microsoft Visual Studio dialog: Visual Studio Community 2019 version 16.9.5" width="600" loading="lazy"/>
 </div>
 
 
 Launch Visual Studio Installer
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Visual Studio Installer component list with Windows 10 SDK 10.0.19041.0 checked" loading="lazy"/>
 </div>
 
 
 Make sure **C++ Modules for v142 build tools** are also installed
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Visual Studio Installer, Desktop development with C++ workload with C++ Modules for v142 build tools checked" loading="lazy"/>
 </div>
 
 
 Launch Visual Studio and create an empty project
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Visual Studio Create a new project window with the Empty Project template selected" width="900" loading="lazy"/>
 </div>
 
 
@@ -62,14 +62,14 @@ Note that there are no include file. For information, here are the main modules 
 Highlight the project name in Solution Explorer and hit ALT+ENTER to access its properties. Make sure /MD and /EHsc are selected. To do so, select the C/C++ category then the Code generation option. Make sure properties are set for all platforms. If the Runtime library says something like "multiple option" select Debug or Release in the Configuration list box. In Debug mode you should select /MDd and /MD otherwise.
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Project property pages, C/C++ Code Generation: C++ exceptions /EHsc and runtime library /MDd" width="900" loading="lazy"/>
 </div>
 
 
 In the Language subcategory make sure that "Preview..." is selected in the "C++ Norm" option and that the "Experimental Modules" are activated (see below). In the next picture, note that the Configuration and Platform options are set to "all configurations" and "all platforms".
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Project property pages, C/C++ Language: C++ standard set to Preview and experimental modules enabled" width="900" loading="lazy"/>
 </div>
 
 
@@ -82,40 +82,40 @@ Intermediate directory  : $(SolutionDir)build\intermediate\$(Platform)$(Configur
 ```
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Project property pages, General: output and intermediate directories under SolutionDir build" width="900" loading="lazy"/>
 </div>
 
 
 Click Apply then OK. When you're back in the IDE, select Debug and x64.
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Visual Studio editor with main.cpp using import std.core, configuration Debug x64" width="900" loading="lazy"/>
 </div>
 
 
 Hit F5. Welcome in a brand-new world!
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Debug console printing Grettings Professor Falken, then the program exits with code 0" width="900" loading="lazy"/>
 </div>
 
 
 Hopefully, the solution directory should not be too messy. Below the build directory contains all the files and directories generated during the builds.
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Solution folder with .vs, build, the .sln, .vcxproj files and main.cpp" width="900" loading="lazy"/>
 </div>
 
 
 At this point I would recommend saving this project as a template. This will speed up the start of your next C++20 project. To do so, select the Project menu then the "Export Template..." option. Then, follow the instructions and fill the dialog boxes. You can even add your own icon.
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Visual Studio Project menu with the Export Template option highlighted" width="600" loading="lazy"/>
 </div>
 
 
 Later, a ready to use project will be available. See below the Cpp20 template for example.
 
 <div align="center">
-<img src="./assets/image-12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="Create a new project window listing the new Cpp20 template next to CodinGame" width="900" loading="lazy"/>
 </div>
