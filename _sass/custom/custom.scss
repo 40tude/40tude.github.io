@@ -120,3 +120,12 @@ li.home-card {
     li.home-card img { width: 80px; height: 60px; }
     .home-desc { display: none !important; }
 }
+
+// -----------------------------------------------------------------------------
+// Social icons (_includes/nav_footer_custom.html). On small screens Just the Docs
+// moves the nav footer into .main-content, where every ul > li gets a grey bullet
+// through ::before. Remove it, and the underline of the whitespace around the SVGs.
+// -----------------------------------------------------------------------------
+ul.social-links > li::before { content: none; }
+ul.social-links > li { margin: 0; }
+ul.social-links a { text-decoration: none; }
