@@ -42,14 +42,14 @@ First thing first, few words about is the settings :
 
 
 <div align="center">
-<img src="./assets/CppVSCode1.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/CppVSCode1.webp" alt="VS Code extension page of C/C++ for Visual Studio Code by Microsoft (ms-vscode.cpptools)" width="600" loading="lazy"/>
 </div>
 
 
 * Since we are going to use [CMake](https://cmake.org/download/), it should be installed as well. If you run Windows 10, on the web page select the last stable version (as today, March 2018 select [cmake-3.10.3-win64-x64.msi](https://cmake.org/files/v3.10/cmake-3.10.3-win64-x64.msi)). Once downloaded, run the installer, says yes to everything. Done !
 
 <div align="center">
-<img src="./assets/CMakeVSCode8.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/CMakeVSCode8.webp" alt="CMake banner with its blue, red and green triangle logo: Build, Test and Package Your Software With CMake" width="600" loading="lazy"/>
 </div>
 
 
@@ -64,21 +64,21 @@ First thing first, few words about is the settings :
 From the Visual Studio 2017 group, open a Developer Command Prompt. If you either select the ``Developer Command Prompt`` or the Native x86 Developer Command Prompt then the generated code will be 32 bits. If you open the ``x64 Developper Command Prompt`` then the generated code will be 64 bits.
 
 <div align="center">
-<img src="./assets/CppVSCode2.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode2.webp" alt="Windows Start menu, Visual Studio 2017 group listing the Developer Command Prompt and native tools command prompts" loading="lazy"/>
 </div>
 
 
 Here, I choose the ``x64 Developper Command Prompt``. Once the console is open, move to the directory where you want to make your tests (see the ``cd`` command below)
 
 <div align="center">
-<img src="./assets/CMakeVSCode1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode1.webp" alt="x64 Native Tools Command Prompt for VS 2017, cd to the Test CMake VSCode folder" width="900" loading="lazy"/>
 </div>
 
 
 Make sure the directory is empty (see the ``dir`` command) then launch VS Code from there. To do so, type ``code .`` in the console. Do not forget the "." at the end of the command.
 
 <div align="center">
-<img src="./assets/CMakeVSCode2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode2.webp" alt="Same prompt: dir shows the folder is empty, then code . launches VS Code" width="900" loading="lazy"/>
 </div>
 
 ### Why do I need to open a Developer Command Prompt and launch VS Code manually?
@@ -88,28 +88,28 @@ Using a Developer Command Prompt (and not a basic/classic/regular console) helps
 Yes, this is specific to Microsoft compiler. For example, if you want to make your tests with clang front-end, before to run VS Code you need to make sure you can call "clang" from a console. In other words, you need to make sure that the path is set such that calling clang does not return any error. Once this is done, yes, you do not need to open a console and you can open VS Code as you use to (press the Win key, type "co", Visual Studio Code should appear first in the best results list, strike ENTER)
 
 <div align="center">
-<img src="./assets/CMakeVSCode34.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/CMakeVSCode34.webp" alt="Windows search for co with Visual Studio Code as the best match, a way to launch it without the right environment" width="450" loading="lazy"/>
 </div>
 
 
 Again, before to run VS Code, we make sure all the environment variables and paths are set up correctly. Just to make sure you realize what we are talking about, switch back to the console (ALT + TAB) and type "set" in the command line... Enjoy the reading. It is very instructive. Seriously, read it!
 
 <div align="center">
-<img src="./assets/CMakeVSCode11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode11.webp" alt="Output of the set command in the developer prompt listing the Visual Studio and Windows SDK environment variables" width="900" loading="lazy"/>
 </div>
 
 
 OK, switch back to VS Code with ALT + TAB. The directory (I should say workspace) from which we invoked VS Code should be visible on the left hand side of the environment. Remember that, in the Developer Command Prompt, before to call VS Code, we moved to a directory named ``Test CMake VSCode``. This is what we can see in VS Code below :
 
 <div align="center">
-<img src="./assets/CMakeVSCode3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode3.webp" alt="VS Code Welcome page with the TEST CMAKE VSCODE workspace circled in green" width="900" loading="lazy"/>
 </div>
 
 
 So far so good. Let's write some code... However, in order to have a well organized project we will put our source code in a subdirectory. In VS Code, bring the cursor on the name of the workspace (Test CMake VSCode) and click on the "+folder" icon when it becomes visible
 
 <div align="center">
-<img src="./assets/CMakeVSCode4.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/CMakeVSCode4.webp" alt="VS Code Explorer, New Folder icon circled in green next to the workspace name" width="450" loading="lazy"/>
 </div>
 
 
@@ -117,14 +117,14 @@ Type ``src``.
 Now highlight the subdirectory named ``src`` then click on the "+file" icon
 
 <div align="center">
-<img src="./assets/CMakeVSCode5.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/CMakeVSCode5.webp" alt="VS Code Explorer with the src folder selected and the New File icon circled in green" width="450" loading="lazy"/>
 </div>
 
 
 Finally type ``main.cpp``. You can now type the code of the application in ``main.cpp``. Your VS Code environment should be similar to the following :
 
 <div align="center">
-<img src="./assets/CMakeVSCode6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode6.webp" alt="VS Code with src/main.cpp containing a Hello World program" width="900" loading="lazy"/>
 </div>
 
 
@@ -176,7 +176,7 @@ At this point, this is not mandatory, but it doesn't hurt. You should install th
 
 <div align="center">
 &nbsp;
-<img src="./assets/CMakeVSCode7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode7.webp" alt="VS Code Extensions view showing the CMake extension by twxs, CMake language support for Visual Studio Code" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -186,7 +186,7 @@ Next, press **CTRL + N** to create a new file. Then press **CTRL + S** to save i
 
 <div align="center">
 &nbsp;
-<img src="./assets/CMakeVSCode9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode9.webp" alt="VS Code with a new empty CMakeLists.txt saved at the root of the workspace" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -206,7 +206,7 @@ add_executable (${PROJECT_NAME} ${SOURCE})
 VS Code should look like this :
 
 <div align="center">
-<img src="./assets/CMakeVSCode10-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode10-1.webp" alt="CMakeLists.txt with cmake_minimum_required, project Test, EXECUTABLE_OUTPUT_PATH and add_executable" width="900" loading="lazy"/>
 </div>
 
 
@@ -252,28 +252,28 @@ Again this is not a training course about CMake (do not hesitated to invest some
 Now we need to be able to call CMake from VS Code in order to generate a Makefile corresponding to the Debug version of our application. From inside VS Code let's press **F1** or **CTRL + SHIFT + P**. On the prompt (see the '>' in the bar) type ``task`` then use the down arrow key to select ``Configure task`` and hit **ENTER**.
 
 <div align="center">
-<img src="./assets/CMakeVSCode12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode12.webp" alt="VS Code command palette filtered on task, Tasks: Configure Task highlighted" width="900" loading="lazy"/>
 </div>
 
 
 Then select ``Create tasks.json file from a template``
 
 <div align="center">
-<img src="./assets/CMakeVSCode13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode13.webp" alt="VS Code prompt offering Create tasks.json file from template" width="900" loading="lazy"/>
 </div>
 
 
 Finally select ``Other`` since we don't want to use MSBuild, maven etc.
 
 <div align="center">
-<img src="./assets/CMakeVSCode14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode14.webp" alt="Task template list in VS Code with Others highlighted" width="900" loading="lazy"/>
 </div>
 
 
 Once the ``tasks.json`` file is visible I propose to modify it as follow :
 
 <div align="center">
-<img src="./assets/CMakeVSCode15.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode15.webp" alt="tasks.json with a CMake Debug task run in the build folder with -G NMake Makefiles -DCMAKE_BUILD_TYPE=Debug" width="900" loading="lazy"/>
 </div>
 
 
@@ -314,35 +314,35 @@ In fact VS Code knows nothing about CMake (or any other process) so we need to t
 Let's save the ``tasks.json`` file with **CTRL + S** and let's create a ``./build`` directory. Our workspace should look as follow :
 
 <div align="center">
-<img src="./assets/CMakeVSCode16.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/CMakeVSCode16.webp" alt="Workspace folder with .vscode, build, src and CMakeLists.txt" width="600" loading="lazy"/>
 </div>
 
 
 Back in VS Code press **ALT+T**, select ``Execute the task``
 
 <div align="center">
-<img src="./assets/CMakeVSCode17.webp" alt="" loading="lazy"/>
+<img src="./assets/CMakeVSCode17.webp" alt="VS Code Tasks menu open on Run Task" loading="lazy"/>
 </div>
 
 
 Select the task named ``CMake Debug``
 
 <div align="center">
-<img src="./assets/CMakeVSCode18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode18.webp" alt="VS Code task picker showing CMake Debug" width="900" loading="lazy"/>
 </div>
 
 
 Press **ENTER** again. If everything goes well, the console should appear in VS Code. At least, the very first time read the messages. At the end we are told that the build files are in the ./build directory.
 
 <div align="center">
-<img src="./assets/CMakeVSCode19.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode19.webp" alt="VS Code terminal after the CMake Debug task: compiler checks, Configuring done, Generating done, build files written" width="900" loading="lazy"/>
 </div>
 
 
 In effect here is the content of the ``./build`` directory
 
 <div align="center">
-<img src="./assets/CMakeVSCode20.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/CMakeVSCode20.webp" alt="build folder generated by CMake: CMakeFiles, Debug, cmake_install.cmake, CMakeCache.txt and Makefile" width="600" loading="lazy"/>
 </div>
 
 
@@ -351,7 +351,7 @@ Among others we find a ``Makefile`` that we need to process with ``NMake`` (or M
 To do so I propose to edit the tasks.json and to modify it as follow
 
 <div align="center">
-<img src="./assets/CMakeVSCode21.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode21.webp" alt="tasks.json with a second Make task that runs nmake in the build folder as the default build task" width="900" loading="lazy"/>
 </div>
 
 
@@ -400,7 +400,7 @@ Let's build the application by pressing **CTRL + SHIFT + B**. If everything goes
 
 <div align="center">
 &nbsp;
-<img src="./assets/CMakeVSCode22.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode22.webp" alt="VS Code terminal after CTRL+SHIFT+B: nmake links Debug/Test.exe, 100 percent Built target Test" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -408,7 +408,7 @@ In addition a ``./Debug`` directory should be created and the debug version of t
 
 <div align="center">
 &nbsp;
-<img src="./assets/CMakeVSCode23.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/CMakeVSCode23.webp" alt="build/Debug folder with Test.exe, Test.ilk and Test.pdb" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -430,28 +430,28 @@ In addition a ``./Debug`` directory should be created and the debug version of t
 This is all fine but now we would like to go one step further. In fact, it is time to debug our code... To do so, in the Debug menu (**ALT+D**), select the ``Open Configurations`` option with the down arrow key :
 
 <div align="center">
-<img src="./assets/CMakeVSCode24.webp" alt="" loading="lazy"/>
+<img src="./assets/CMakeVSCode24.webp" alt="VS Code Debug menu with Open Configurations circled in green" loading="lazy"/>
 </div>
 
 
 Then select ``C++ Windows``
 
 <div align="center">
-<img src="./assets/CMakeVSCode25.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode25.webp" alt="VS Code environment picker with C++ (Windows) highlighted" width="900" loading="lazy"/>
 </div>
 
 
 A ``launch.json`` file similar to the one below should appear
 
 <div align="center">
-<img src="./assets/CMakeVSCode26.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode26.webp" alt="Generated launch.json with a (Windows) Launch configuration and a placeholder program" width="900" loading="lazy"/>
 </div>
 
 
 As requested on line 11, let's modify the program entry. I propose the following modification :
 
 <div align="center">
-<img src="./assets/CMakeVSCode27.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode27.webp" alt="launch.json with program set to workspaceFolder/build/Debug/Test.exe, circled in green" width="900" loading="lazy"/>
 </div>
 
 
@@ -462,21 +462,21 @@ Save the ``launch.json`` file with **CTRL + S**
 Before to launch a debug session, it is time to go back to the source code and to set a breakpoint on line 4 for example (``std::cout...``)
 
 <div align="center">
-<img src="./assets/CMakeVSCode28.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode28.webp" alt="main.cpp with a breakpoint on line 4, the std::cout line" width="900" loading="lazy"/>
 </div>
 
 
 Ready? Let's strike **F5**. It's a kind of magic 🎶 I love it! Indeed, if everything goes well an empty console should appear on screen. Much more important, the code should stop on line 4 and VS Code should looks like this :
 
 <div align="center">
-<img src="./assets/CMakeVSCode29.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode29.webp" alt="Debug session stopped on line 4, the Locals view shows bob with an uninitialized value" width="900" loading="lazy"/>
 </div>
 
 
 This is a kind of little miracle... Again, I really like that. The code is stopped. Look on the left side, bob is set to a weird value. Now, if we press **F10**, we move one step forward and the canonical "Hello World" appears in the console. Strike **F10** again and bob variable is set to 3.
 
 <div align="center">
-<img src="./assets/CMakeVSCode30.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode30.webp" alt="Console printing Hello World while the debugger is on getchar() and bob equals 3" width="900" loading="lazy"/>
 </div>
 
 
@@ -496,7 +496,7 @@ Ok, let's imagine we fixed all the issues in the code and that everything works 
 This is very similar to what we did in the first place with the debug task. Let's edit the tasks.json and let's modify it as follow.
 
 <div align="center">
-<img src="./assets/CMakeVSCode31.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CMakeVSCode31.webp" alt="tasks.json with three tasks: CMake Debug, CMake Release and Make" width="900" loading="lazy"/>
 </div>
 
 
@@ -549,14 +549,14 @@ Let's save the new version of tasks.json
 Now press **ALT+T** to select the task
 
 <div align="center">
-<img src="./assets/CMakeVSCode32.webp" alt="" loading="lazy"/>
+<img src="./assets/CMakeVSCode32.webp" alt="VS Code task picker with Make, CMake Debug and CMake Release highlighted" loading="lazy"/>
 </div>
 
 
 Use the down arrow and select ``CMake Release`` option and press ENTER. You may have to select one additional option saying something like ``Continue without analyzing the output of the task`` (I'm still not sure about the purpose of the different options available here...). Press **ENTER** again.
 
 <div align="center">
-<img src="./assets/CppVSCode28.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode28.webp" alt="Problem matcher picker with Continue without scanning the task output highlighted" loading="lazy"/>
 </div>
 
 
@@ -565,7 +565,7 @@ We are not done yet since we generated the Makefile. In fact the very last step,
 At the end, a ``./Release`` subdirectory has been created and it should looks like this :
 
 <div align="center">
-<img src="./assets/CMakeVSCode33.webp" alt="" loading="lazy"/>
+<img src="./assets/CMakeVSCode33.webp" alt="build/Release folder with Test.exe of 12 KB and Test.exe.manifest" loading="lazy"/>
 </div>
 
 
@@ -574,7 +574,7 @@ The size of the executable is much smaller than the debug version (12 kB vs 50 k
 As a final touch, we can double click on ``Test.exe`` in the ``./Release`` directory. When the console is on screen while getchar() is waiting, we can press **CTRL + ALT + SUPP**, select the Task Manager and find ``Test.exe`` in the list
 
 <div align="center">
-<img src="./assets/CppVSCode30.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode30.webp" alt="Windows Task Manager listing test.exe among the running applications" loading="lazy"/>
 </div>
 
 
