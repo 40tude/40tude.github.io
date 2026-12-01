@@ -276,7 +276,7 @@ Autant avec le Mars Lander du niveau Medium j'ai eu du mal (et encore, je suis t
 Pour le reste, je me suis aussi "amusé" à faire une version à base de [régulateur PID](http://www.ferdinandpiette.com/blog/2011/08/implementer-un-pid-sans-faire-de-calculs/). Pour ce faire il a fallu que je retrouve le modèle utilisé dans la simulation et pour cela j'ai utilisé une feuille Excel. Dans le graphe ci-dessous, la vitesse régulée oscille car on ne peut utiliser que des valeurs discrètes pour la puissance moteur. De plus, on ne peut pas passer de 1 à 4 en une fois. La feuille Excel doit faire en sorte que si on veut passer de 1 à 4, alors le moteur passe successivement par les puissances, 1, 2, 3 et 4. Enfin bref, voilà ce à quoi j'arrive :
 
 <div align="center">
-<img src="./assets/PID.webp" alt="" loading="lazy"/>
+<img src="./assets/PID.webp" alt="Courbe Vitesse du Mars Lander piloté par PID : la vitesse descend de 0 à environ -39 puis se stabilise vers -40" loading="lazy"/>
 </div>
 
 
