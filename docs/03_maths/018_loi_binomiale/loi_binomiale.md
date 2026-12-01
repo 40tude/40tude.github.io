@@ -7,7 +7,7 @@ parent: Maths
 #nav_order: 100
 math: mathjax
 date:               2023-09-23 09:00:00
-last_modified_date: 2026-11-30 23:46:18
+last_modified_date: 2026-12-01 13:29:04
 ---
 
 # Loi binomiale
@@ -84,13 +84,19 @@ Essayons de nous représenter la scène :
 
 On est pile poil dans le cas demandé. On a tiré 5 processeurs et 3 passent le test à 5 GHz. Maintenant calculons la probabilité de ce tirage particulier. Quitte à être bien lourd voilà ce qui c'est passé : On a tiré un processeur qui passe **et** un autre qui passe **et** un dernier qui passe **et** un qui passe pas **et**, enfin, un dernier qui passe pas le test.
 
-La probabilité de cette configuration particulière est donc : $$ P(\textrm{passe}) * P(\textrm{passe}) * P(\textrm{passe}) * P(\textrm{passe pas}) * P(\textrm{passe pas})$$
+La probabilité de cette configuration particulière est donc :
 
-Ce qui peut encore s'écrire de la façon suivante : $$ P(\textrm{passe})^3 * P(\textrm{passe pas})^2 $$
+$$ P(\textrm{passe}) * P(\textrm{passe}) * P(\textrm{passe}) * P(\textrm{passe pas}) * P(\textrm{passe pas})$$
+
+Ce qui peut encore s'écrire de la façon suivante :
+
+$$ P(\textrm{passe})^3 * P(\textrm{passe pas})^2 $$
 
 Si c'est pas clair, imaginez un arbre binaire. Si le processeur passe le test je prends la branche du haut et s'il ne passe pas le test je prends la branche du bas. C'est binaire, un peu comme un interrupteur. Il est soit en position haute, soit en position basse. Jour, nuit....
 
-Au bout de la branche, "passe, passe, passe, passe pas, passe pas " la probabilité de cette configuration de tirages successifs est bien $$ P(\textrm{passe})^3 * P(\textrm{passe pas})^2 $$
+Au bout de la branche, "passe, passe, passe, passe pas, passe pas " la probabilité de cette configuration de tirages successifs est bien
+
+$$ P(\textrm{passe})^3 * P(\textrm{passe pas})^2 $$
 
 Si c'est toujours pas clair, dessinons carrément un arbre binaire (voir ci-dessous). Pour "simplifier" on va imaginer que l'on ne fait que 3 tirages et que dans ces tirages on s’intéresse à ceux qui comportent 2 processeurs qui passent le test. Commence pas à râler, je fais ça avec 3 tirages seulement car sinon avec 5, l'arbre est trop grand.
 
