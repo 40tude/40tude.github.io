@@ -21,6 +21,14 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   # is accessibility/SEO metadata, not content. To detect it, every alt value is
   # blanked in the removed and in the added lines; if both lists are then equal,
   # nothing else changed.
+  # Category and series index pages carry a fake 1964 date on purpose (keeps
+  # them out of "recently updated" and out of the sitemap lastmod): never
+  # overwrite it. Only the front matter is checked.
+  if [ -f "$file" ] && sed -n '2,/^---\r\?$/p' "$file" \
+      | grep -qE '^last_modified_date[[:space:]]*:[[:space:]]*1964'; then
+    echo "pre-commit: $file: 1964 date kept (index page)" >&2
+    continue
+  fi
   if git cat-file -e "HEAD:$file" 2>/dev/null; then
     other=$(git diff --cached -U0 -- "$file" \
       | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' \
