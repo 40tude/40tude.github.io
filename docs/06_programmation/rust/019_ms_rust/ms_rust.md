@@ -57,7 +57,7 @@ How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Judge Dredd in his helmet above the words Follow the Rules" width="600" loading="lazy"/><br/>
 <span>A step-by-step guide to leveraging Claude and Microsoft's Rust Guidelines in VSCode.</span>
 </div>
 
@@ -124,7 +124,7 @@ If you prefer the GUI remember you can use:
 * Type `%USERPRFILE%` or `%TMP%` when needed
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Windows File Explorer with %USERPROFILE% typed in the address bar" width="600" loading="lazy"/><br/>
 <!-- <span>A step-by-step guide to leveraging Claude and Microsoft's Rust Guidelines in VSCode.</span> -->
 </div>
 
@@ -620,7 +620,7 @@ At the end the directories look like this:
 Here is how it looks in the terminal
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="PowerShell running new-skills.ps1: it writes 12 guideline files into ms-rust and copies SKILL.md, then asks to review it" width="600" loading="lazy"/><br/>
 <span>Read the last 2 lines in color. I can't do it for you.</span>
 </div>
 
@@ -772,7 +772,7 @@ Once you are happy, copy and paste the `ms-rust` directory in `$env:USERPROFILE/
 
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="File Explorer on .claude skills ms-rust listing the 12 guideline files and SKILL.md" width="600" loading="lazy"/><br/>
 <!-- <span>Read the last 2 lines in color. I can't do it for you.</span> -->
 </div>
 
