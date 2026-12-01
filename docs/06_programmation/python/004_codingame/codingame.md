@@ -19,7 +19,7 @@ Les dernières versions de mes solutions, qu'elles soient documentées ou non su
 
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="560" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="VS Code sur le dépôt codingame_py, main.py du puzzle 23_1x1x1_rubik en débogage avec sa table LUT des rotations" width="560" loading="lazy"/>
 </div>
 
 
@@ -66,7 +66,7 @@ if RedirectIOtoFile:
 Voilà l'organisation des répertoires et des fichiers que j'utilise :
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="Arborescence des puzzles : chaque dossier, comme 23_1x1x1_rubik, contient input.txt, main.py et scrapbook.ipynb" loading="lazy"/>
 </div>
 
 
@@ -76,7 +76,7 @@ Voilà l'organisation des répertoires et des fichiers que j'utilise :
 Dans le ou les fichiers ``input.txt`` qui sont lus par le template pour alimenter le code (il suffit de modifier la ligne ``k_input = "input.txt"``), je recopie typiquement les textes des exemples 
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="Jeu de tests du puzzle CodinGame : One rotation, Two rotations, Give me five!, Identity, A long route et Stuttering" loading="lazy"/>
 </div>
 
 Ci-dessous un exemple typique de fichier ``input.txt``. Dans ce cas très précis, comme je sais que le code ne va lire que les 3 premères lignes, je peux écrire la solution attendue un peu plus bas.
@@ -199,7 +199,7 @@ C'est bien ce que l'on voit ci-dessous.
 
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="Page CodinGame du puzzle 1x1x1 Rubik's cube movements avec la solution Python, tous les tests réussis à 100 pour cent" loading="lazy"/>
 </div>
 
 
