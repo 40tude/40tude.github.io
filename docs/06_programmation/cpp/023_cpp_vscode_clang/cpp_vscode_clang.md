@@ -33,7 +33,7 @@ Bonjour. Today, under Windows, we will use VS Code to compile and link C++ code 
 * Launch VS Code and then install the C/C++ for Visual Studio Code extension. Use the extension icon on the left or press **CTRL + SHIFT + X**
 
 <div align="center">
-<img src="./assets/CppVSCode1.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode1.webp" alt="VS Code extension page of C/C++ for Visual Studio Code by Microsoft (ms-vscode.cpptools)" loading="lazy"/>
 </div>
 
 * [Install LLVM](http://releases.llvm.org/). In April 2018 you should install LLVM 6.0 or higher. During installation make sure to check the box saying "**Make LLVM Tools available in current user path**" or similar. By default LLVM tools are **NOT** in your path.
@@ -46,7 +46,7 @@ From the tooling stand point we are ready. Let's set up the "project".
 * Once the directory is created in file Explorer, open it, right click then select "Open with Code" option.
 
 <div align="center">
-<img src="./assets/vscode-clang.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/vscode-clang.webp" alt="File Explorer right-click menu in the empty Test folder with the Open with Code option" width="450" loading="lazy"/>
 </div>
 
 * Once in VS Code, create a new file, copy and paste the code below
@@ -65,7 +65,7 @@ int main(){
 VS Code should look like this :
 
 <div align="center">
-<img src="./assets/main.webp" alt="" loading="lazy"/>
+<img src="./assets/main.webp" alt="VS Code with main.cpp printing a std::string_view greeting to professor Falken" loading="lazy"/>
 </div>
 
 * Save the file as ``main.cpp`` in the current workspace (the directory from where you launched VSCode)
@@ -84,7 +84,7 @@ VS Code should look like this :
 * Select the ``C/Cpp : edit configuration`` option
 
 <div align="center">
-<img src="./assets/cpp-config.webp" alt="" loading="lazy"/>
+<img src="./assets/cpp-config.webp" alt="VS Code command palette filtered on cpp, C/Cpp: Edit Configurations at the top" loading="lazy"/>
 </div>
 
 * An auto-generated ``c_cpp_properties.json`` file should appear. Save it pressing **CTRL + S**
@@ -92,13 +92,13 @@ VS Code should look like this :
     * We can see it in the file tree on the left hand side of VS Code as well as in file Explorer. Here is how it looks in VS Code
 
 <div align="center">
-<img src="./assets/vscode-directory.webp" alt="" loading="lazy"/>
+<img src="./assets/vscode-directory.webp" alt="VS Code Explorer showing the new .vscode folder with c_cpp_properties.json next to main.cpp" loading="lazy"/>
 </div>
 
 * Here is what happen in file Explorer.
 
 <div align="center">
-<img src="./assets/vscode-directory2.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/vscode-directory2.webp" alt="File Explorer view of the Test folder with the .vscode folder and main.cpp" width="450" loading="lazy"/>
 </div>
 
 
@@ -119,7 +119,7 @@ VS Code should look like this :
 * Select ``Others`` since we don’t want to use MSBuild, maven etc. to build our application
 
 <div align="center">
-<img src="./assets/generate.webp" alt="" loading="lazy"/>
+<img src="./assets/generate.webp" alt="Task template list in VS Code: MSBuild, maven, .NET Core and Others" loading="lazy"/>
 </div>
 
 * Modify the generated file as follow
@@ -205,14 +205,14 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 * Save the ``tasks.json`` file with **CTRL + S**. The file will be saved in the ``./.vscode`` subdirectory
 
 <div align="center">
-<img src="./assets/tasks.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/tasks.webp" alt="File Explorer in the .vscode folder with c_cpp_properties.json and tasks.json" width="450" loading="lazy"/>
 </div>
 
 * Create a ``./Debug`` and a ``./Release`` subdirectories in the initial directory. This can be done with VS Code, with file Explorer or a terminal within VS Code.
 
 
 <div align="center">
-<img src="./assets/debug-release-dir.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/debug-release-dir.webp" alt="VS Code Explorer with the new Debug and Release folders in the workspace" width="450" loading="lazy"/>
 </div>
 
 
@@ -223,7 +223,7 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 
 
 <div align="center">
-<img src="./assets/test-debug.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/test-debug.webp" alt="VS Code Explorer with Test.exe, Test.ilk and Test.pdb in the Debug folder" width="450" loading="lazy"/>
 </div>
 
 
@@ -242,7 +242,7 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 
 
 <div align="center">
-<img src="./assets/debug1.webp" alt="" loading="lazy"/>
+<img src="./assets/debug1.webp" alt="VS Code environment picker with C++ (Windows) highlighted" loading="lazy"/>
 </div>
 
 
@@ -273,7 +273,7 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 
 
 <div align="center">
-<img src="./assets/brk.webp" alt="" loading="lazy"/>
+<img src="./assets/brk.webp" alt="main.cpp with a breakpoint on line 5, the string_view declaration" loading="lazy"/>
 </div>
 
 
@@ -283,7 +283,7 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 * Strike **F10** to go one step further. The string_view variable ``s`` should be initialized.
 
 <div align="center">
-<img src="./assets/brk2.webp" alt="" loading="lazy"/>
+<img src="./assets/brk2.webp" alt="Debug session paused on line 6, the Locals view shows s holding the greeting string" loading="lazy"/>
 </div>
 
 
@@ -310,7 +310,7 @@ Pay attention on how the **spaces are escaped** on the ``/o`` and ``/link`` line
 
 
 <div align="center">
-<img src="./assets/release.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/release.webp" alt="VS Code Explorer with Test.exe now present in the Release folder" width="450" loading="lazy"/>
 </div>
 
 
@@ -342,7 +342,7 @@ int main(){
 
 
 <div align="center">
-<img src="./assets/link-error.webp" alt="" loading="lazy"/>
+<img src="./assets/link-error.webp" alt="clang-cl link error LNK2019: unresolved external symbol __imp_MessageBoxW referenced in main" loading="lazy"/>
 </div>
 
 
@@ -389,7 +389,7 @@ int main(){
 
 
 <div align="center">
-<img src="./assets/msgbox.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/msgbox.webp" alt="main.cpp calling MessageBoxW and the resulting message box titled My title with My message" width="600" loading="lazy"/>
 </div>
 
 
