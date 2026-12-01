@@ -13,7 +13,7 @@ last_modified_date: 2025-03-27 19:00:00
 # Publish Slides On GitHub with revealjs
 
 <div align="center">
-<img src="./assets/img_99.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_99.webp" alt="The reveal.js logo, a yellow and pink slide shape next to the words reveal js" width="900" loading="lazy"/>
 </div>
 
 
@@ -25,7 +25,7 @@ choco install nodejs-lts -y
 ```
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="PowerShell running choco install nodejs-lts -y, which installs nodejs-lts 22.14.0" width="900" loading="lazy"/>
 </div>
 
 
@@ -37,7 +37,7 @@ npm -v
 
 ```
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="After refreshenv, node -v prints v22.14.0 and npm -v prints 10.9.2" width="900" loading="lazy"/>
 </div>
 
 Close the terminal
@@ -52,7 +52,7 @@ npm install -g reveal-md
 ```
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="npm install -g reveal-md adds 449 packages, with a notice that npm 11.2.0 is available" width="900" loading="lazy"/>
 </div>
 
 
@@ -97,13 +97,13 @@ reveal-md slides.md
 
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="VS Code with slide_deck.md and a terminal where reveal-md serves the slides at localhost:1948" width="900" loading="lazy"/>
 </div>
 
 **TADAA !**
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="Browser showing the third slide, CODE !, with a Python hello function printing Bonjour Pr Falken" width="900" loading="lazy"/>
 </div>
 
 
@@ -118,7 +118,7 @@ In my case I want to extend [40tude.fr](https://www.40tude.fr/) with some presen
 As you can see below, I added a `slides` directory. I have one directory per presentation. Each directory will have one ``./docs`` sub-directory and one ``index.html`` file. More info about ``./docs`` in the next paragraph.
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="VS Code Explorer of the 40tude.github.io repo with a slides folder holding presentation_1 and its docs" loading="lazy"/>
 </div>
 
 
@@ -134,7 +134,7 @@ reveal-md .\slides_01.md --static docs
 ```
 
 <div align="center">
-<img src="./assets/img_05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_05.webp" alt="Terminal running reveal-md slides_01.md --static docs, which writes the static site into docs" width="900" loading="lazy"/>
 </div>
 
 This create a local ``./docs`` dir which contains whats need to be committed onto GitHub. 
