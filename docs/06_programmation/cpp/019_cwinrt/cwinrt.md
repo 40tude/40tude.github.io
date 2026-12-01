@@ -26,14 +26,14 @@ Cela dit, après avoir exécuté les exemples, lu la doc et fouiné un peu sur l
 Attention, les préliminaires et pré-requis ci-dessous ne sont pas innocents. Je suis sous Windows Anniversary avec toutes les mises à jour qui vont bien. Voilà ce que cela donne pour Windows. Attention, le N° 14393.576 est important (plus d'infos un peu plus bas).
 
 <div align="center">
-<img src="./assets/ConfigWin.webp" alt="" loading="lazy"/>
+<img src="./assets/ConfigWin.webp" alt="Informations système : Windows 10 Professionnel version 1607, build 14393.576" loading="lazy"/>
 </div>
 
 
 J'utilise Visual Studio Community 2015 **Update 3** (attention l'update 3 est important). Voilà ce que cela donne pour Visual Studio Community. Notez que l'outil Visual Studio Tools for Universal Windows Apps doit être installé. Il faudra aussi le SDK Windows 10.
 
 <div align="center">
-<img src="./assets/ConfigMSVC.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/ConfigMSVC.webp" alt="Fenêtre About Microsoft Visual Studio : Community 2015 version 14.0.25431.01 Update 3" width="900" loading="lazy"/>
 </div>
 
 
@@ -45,56 +45,56 @@ Les préliminaires étant vérifiés, on passe aux choses sérieuses, on lance V
 Choisir Visual C++, puis Windows et enfin Blank App (Universal Windows). Ensuite il faut choisir un nom et un répertoire où déposer la solution. Enfin on clique sur OK.
 
 <div align="center">
-<img src="./assets/projet.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/projet.webp" alt="Boîte New Project de Visual Studio avec le modèle Blank App (Universal Windows) en Visual C++, nom FirstApp" width="900" loading="lazy"/>
 </div>
 
 
 Pour la version de plateforme choisir Build 14393 car c'est celle qui a été utilisée pour générer les headers de C++WinRT. C'est de là que vient cette histoire de N° de version de Windows dont je parlais dans les préliminaires.
 
 <div align="center">
-<img src="./assets/Target-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Target-1.webp" alt="New Universal Windows Project : versions cible et minimale Windows 10 Anniversary Edition, build 14393" width="900" loading="lazy"/>
 </div>
 
 
 Voilà la solution au tout départ telle qu'elle a été générée par l'assistant :
 
 <div align="center">
-<img src="./assets/Solution1.webp" alt="" loading="lazy"/>
+<img src="./assets/Solution1.webp" alt="Explorateur de solutions de App1 tel que généré : App.xaml, MainPage.xaml, pch.cpp, pch.h" loading="lazy"/>
 </div>
 
 
 Faisons un Run en mode Debug (F5) afin de vérifier que tout est OK
 
 <div align="center">
-<img src="./assets/Build1.webp" alt="" loading="lazy"/>
+<img src="./assets/Build1.webp" alt="Boîte Visual Studio : le projet App1 Debug Win32 n'est pas à jour, faut-il le construire ?" loading="lazy"/>
 </div>
 
 
 Normalement tout doit bien se passer et on obtient ça à l'écran.
 
 <div align="center">
-<img src="./assets/App1-Initiale.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/App1-Initiale.webp" alt="Fenêtre App1 vide de l'application générée par l'assistant, avec la barre d'outils de débogage" width="900" loading="lazy"/>
 </div>
 
 
 Après avoir fermé l'application et une fois de retour dans l'environnement de développement, on commence par faire le ménage dans le projet et on supprime App.xaml et MainPage.xaml (**CTRL + clic** pour les sélectionner l'un puis l'autre)
 
 <div align="center">
-<img src="./assets/Menage1.webp" alt="" loading="lazy"/>
+<img src="./assets/Menage1.webp" alt="Explorateur de solutions avec App.xaml et MainPage.xaml sélectionnés pour être supprimés" loading="lazy"/>
 </div>
 
 
 Après avoir appuyé sur "Suppr", quand on nous le demande, il faut confirmer qu'on souhaite bien supprimer les fichiers sur le disque dur. Ensuite, clic droit sur le nom du projet App1 et on demande à ajouter une nouvelle ressource (Add/New Items... ou **CTRL + SHIFT + A** pour les intimes)
 
 <div align="center">
-<img src="./assets/NewRessource.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/NewRessource.webp" alt="Clic droit sur le projet App1, menu Add ouvert sur New Item" width="900" loading="lazy"/>
 </div>
 
 
 On choisit d'ajouter un fichier .cpp et on le nomme App.cpp
 
 <div align="center">
-<img src="./assets/App.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/App.webp" alt="Boîte Add New Item avec C++ File (.cpp) sélectionné et le nom App.cpp" width="900" loading="lazy"/>
 </div>
 
 
@@ -192,7 +192,7 @@ Ensuite toujours dans la même section "General" de la boite de dialogue, il fau
 Enfin, pour faire bonne figure, on se met en Warning Level 4
 
 <div align="center">
-<img src="./assets/Config1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Config1.webp" alt="Propriétés de App1, C/C++ General : dossier include de cppwinrt, Consume Windows Runtime Extension à No, Warning Level 4" width="900" loading="lazy"/>
 </div>
 
 
@@ -203,21 +203,21 @@ Remarque 1 : c'est le fait d'utiliser /std:c++latest qui fait que l'on doit avoi
 Remarque 2 : l'exemple peut tourner même si on ne met pas l'option /await. Cela dit dans d'autres applications plus évoluées où l'on aura des coroutines, il faudra utiliser cette seconde directive expérimentale (pour plus d'infos [voir cette page](https://msdn.microsoft.com/en-us/magazine/mt573711.aspx))
 
 <div align="center">
-<img src="./assets/Config2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Config2.webp" alt="Propriétés C/C++ All Options : Additional Options /await /std:c++latest /bigobj" width="900" loading="lazy"/>
 </div>
 
 
 De retour dans l'éditeur, en ayant le code de App.cpp sous les yeux commencez par faire une compilation du code avec **CTRL + F7** (ou menu "Build" puis l'option "Compile" tout en bas). Normalement ça doit compiler sans Warning ni Error.
 
 <div align="center">
-<img src="./assets/Compile.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Compile.webp" alt="Fenêtre Output de Visual Studio : build de App1 réussi, 1 succeeded, 0 failed" width="900" loading="lazy"/>
 </div>
 
 
 Si c'est le cas on est presque bon. Y a plus qu'à lancer l'application en mode Debug avec F5. Voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/Appli.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Appli.webp" alt="Fenêtre App1 remplie de bleu, l'application C++/WinRT en cours d'exécution" width="900" loading="lazy"/>
 </div>
 
 
@@ -259,7 +259,7 @@ Dans le code source ci-dessus, on a les bons namespace et les bons fichiers head
 Quoiqu'il en soit, à ce stade si on lance l'application en appuyant sur F5 ça doit bien se passer et on retrouve le même type de fenêtre bleue qu'avant à l'écran.
 
 <div align="center">
-<img src="./assets/checkbox.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/checkbox.webp" alt="Fenêtre App1Bis bleue avec une case à cocher géante au centre" width="900" loading="lazy"/>
 </div>
 
 ### Note
@@ -267,7 +267,7 @@ Quoiqu'il en soit, à ce stade si on lance l'application en appuyant sur F5 ça 
 Je ne suis pas fichu de me rappeler comment c'est arrivé mais à un moment le link ne passait plus et l'environnement de développement me renvoyait un message du type : Could not copy the file "...\x64\Release\App1Bis\App1Bis.winmd" because it was not found". Afin de supprimer le message j'ai édité les propriétés du projet (ALT+ENTER sur le nom du projet). Ensuite il faut aller dans "Linker" puis "Windows Metadata" puis mettre à "No" le paramètre "Generate Windows Metadata". Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/metadata.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/metadata.webp" alt="Propriétés de App1Bis, Linker Windows Metadata : Generate Windows Metadata à No (/WINMD:NO)" width="900" loading="lazy"/>
 </div>
 
 
@@ -324,7 +324,7 @@ En ce qui concerne le fichier header voilà la version à utiliser :
 Voilà pour finir ce que l'on obtient à l'écran :
 
 <div align="center">
-<img src="./assets/Canvas.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Canvas.webp" alt="Fenêtre App1Bis avec un rectangle vert-gris dessiné dans le coin supérieur gauche" width="900" loading="lazy"/>
 </div>
 
 ## Conclusion
