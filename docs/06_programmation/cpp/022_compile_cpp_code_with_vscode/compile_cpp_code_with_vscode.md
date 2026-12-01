@@ -36,7 +36,7 @@ Bonjour. This is a step-by-step procedure (a checklist) which explains how to co
 * You don't have to but if you plan to edit some C++ code in VS Code I would recommend installing the **C/C++ for Visual Studio Code extension**.
 
 <div align="center">
-<img src="./assets/CppVSCode1.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode1.webp" alt="VS Code extension page of C/C++ for Visual Studio Code by Microsoft (ms-vscode.cpptools)" loading="lazy"/>
 </div>
 
 
@@ -50,21 +50,21 @@ Now, even if Visual Studio 2017 (not VS Code) is able to edit, run and debug a [
 From the Visual Studio 2017 group, open a Developer Command Prompt. If you either select the Developer Command Prompt or the Native x86 Developer Command Prompt, then the generated code will be 32 bits. If you open the ``x64 Developer Command Prompt``, then the generated code will be 64 bits.
 
 <div align="center">
-<img src="./assets/CppVSCode2.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode2.webp" alt="Windows Start menu, Visual Studio 2017 group listing the Developer Command Prompt and native tools command prompts" loading="lazy"/>
 </div>
 
 
 Here I picked the ``x64 Developer Command Prompt``. Once the console is open, move to a directory where you want to make your tests. Check the "cd" command below:
 
 <div align="center">
-<img src="./assets/CppVSCode2-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode2-1.webp" alt="x64 Native Tools Command Prompt for VS 2017, environment initialized for x64, cd to the Test VSCode folder" width="900" loading="lazy"/>
 </div>
 
 
 Make sure the directory is empty (check the "dir" command below) and launch VS Code from there. To do so, simply type "code ." in the console. Do not forget the "."
 
 <div align="center">
-<img src="./assets/CppVSCode3-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode3-1.webp" alt="Same prompt: dir shows the Test VSCode folder is empty, then code . launches VS Code" width="900" loading="lazy"/>
 </div>
 
 
@@ -77,7 +77,7 @@ Yes, this is specific to Microsoft compiler. However, if clang in installed, bef
 Once VS Code is launched, the directory (workspace) from which we invoked it should be visible on the left-hand side of the environment. Remember that, in the Developer Command Prompt, before to call VS Code, we moved to a directory named ``Test VS Code``. This is what we can see in VS Code hereafter.
 
 <div align="center">
-<img src="./assets/CppVSCode4.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode4.webp" alt="VS Code Welcome page with the TEST VSCODE workspace circled in red in the Explorer" loading="lazy"/>
 </div>
 
 
@@ -86,21 +86,21 @@ So far so good. Let's write some complex C++ code to stress our compiler...
 **CTRL + N** to create a new file. Then enter few lines of code.
 
 <div align="center">
-<img src="./assets/CppVSCode5.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode5.webp" alt="VS Code with a new untitled file containing a Hello World C++ program, not yet recognized as C++" loading="lazy"/>
 </div>
 
 
 At this point the code looks "bad" because it is not yet recognized as a C++ code. Let's save it. **CTRL + S** and let's call it main.cpp.
 
 <div align="center">
-<img src="./assets/CppVSCode6.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode6.webp" alt="The same code saved as main.cpp, now with C++ syntax highlighting" loading="lazy"/>
 </div>
 
 
 If the C/C++ extension is installed, then the source code looks much better now. If you find some red squiggles take the time to help Intellisense. This is a particularly worthwhile investment. Indeed, even at this point we can do some interesting stuff like reviewing the code and edit it with the help of Intellisense. See below:
 
 <div align="center">
-<img src="./assets/CppVSCode7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode7.webp" alt="IntelliSense completion list opened after typing std:: in main.cpp" width="900" loading="lazy"/>
 </div>
 
 
@@ -109,35 +109,35 @@ Ok, now the big question... How do we compile this source code? The point is tha
 So, we will create what VS Code call a ``Task``. Don't panic... From now, all the modifications will remain localized to the current directory. Nothing will be hidden in the Windows registry nor in some hidden files. In any case, if at one point you get lost... Just delete the ``.vscode`` directory which will be created soon in the current directory and start over the process.
 
 <div align="center">
-<img src="./assets/CppVSCode11.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode11.webp" alt="File Explorer view of the Test VSCode folder with the .vscode folder and main.cpp" loading="lazy"/>
 </div>
 
 
 Ok, now, inside VS Code let's press F1 (or **CTRL + SHIFT + P**). In the control bar, after the ">" sign, type the word "task" then select the ``Configure Default Build Task`` option.
 
 <div align="center">
-<img src="./assets/CppVSCode8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode8.webp" alt="VS Code command palette with Tasks: Configure Default Build Task at the top" width="900" loading="lazy"/>
 </div>
 
 
 Now, select the ``Create tasks.json file from a template`` option.
 
 <div align="center">
-<img src="./assets/CppVSCode9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode9.webp" alt="VS Code prompt offering Create tasks.json file from template" width="900" loading="lazy"/>
 </div>
 
 
 Finally select ``Other`` since we don't want to use MSBuild, maven etc. to build our application
 
 <div align="center">
-<img src="./assets/CppVSCode12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode12.webp" alt="Task template list in VS Code: MSBuild, maven, .NET Core and Others" width="900" loading="lazy"/>
 </div>
 
 
 Once the file is available on screen, I propose to modify it as follow:
 
 <div align="center">
-<img src="./assets/CppVSCode13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode13.webp" alt="tasks.json with a Build Debug shell task running cl with /MDd /W4 /EHsc /ZI main.cpp" width="900" loading="lazy"/>
 </div>
 
 
@@ -244,14 +244,14 @@ One could try ``tasks.json`` as below:
 Let's save the ``tasks.json`` file and let's press **CTRL + SHIFT + B**. If everything works fine the VS Code terminal should show up and display various messages during the build process.
 
 <div align="center">
-<img src="./assets/CppVSCode14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode14.webp" alt="VS Code terminal after the build task: cl compiles main.cpp with warning C4189 on the unused variable bob" width="900" loading="lazy"/>
 </div>
 
 
 Finally, we should see the following files in our current folder. Yes, I know, this is a mess...
 
 <div align="center">
-<img src="./assets/CppVSCode15.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode15.webp" alt="Workspace folder cluttered with main.exe, main.ilk, main.obj, main.pdb and vc140 files" loading="lazy"/>
 </div>
 
 
@@ -264,7 +264,7 @@ Few comments however:
 Let's modify the tasks.json file as follow.
 
 <div align="center">
-<img src="./assets/CppVSCode16.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode16.webp" alt="tasks.json updated with /Fe, /Fd and /Fo options sending outputs to the Debug folder as test.exe" width="900" loading="lazy"/>
 </div>
 
 
@@ -421,14 +421,14 @@ OK, let's get back on track. One last step to build the code and place it in a d
 The directory should now look like this:
 
 <div align="center">
-<img src="./assets/CppVSCode17-1.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode17-1.webp" alt="Workspace folder with .vscode, Debug, Release and main.cpp" loading="lazy"/>
 </div>
 
 
 Ready?  Press **CTRL + SHIFT + B**. If everything works fine, at the end of the compilation, no new file should be added in the workspace folder, but the Debug should look like this:
 
 <div align="center">
-<img src="./assets/CppVSCode18.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode18.webp" alt="Debug folder after the build: main.obj, test.exe, test.ilk, test.pdb and vc140 files" loading="lazy"/>
 </div>
 
 
@@ -439,28 +439,28 @@ Ready?  Press **CTRL + SHIFT + B**. If everything works fine, at the end of th
 This is all fine but now we would like to go one step further. In fact, it is time to debug our code... To do so, in the Debug menu, select the Open Configurations option
 
 <div align="center">
-<img src="./assets/CppVSCode19.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode19.webp" alt="VS Code Debug menu with Open Configurations circled in red" loading="lazy"/>
 </div>
 
 
 Then select C++ Windows
 
 <div align="center">
-<img src="./assets/CppVSCode20.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode20.webp" alt="VS Code environment picker listing Node.js, Python, C++ (GDB/LLDB) and C++ (Windows)" width="900" loading="lazy"/>
 </div>
 
 
 A ``launch.json`` file like the one below should appear
 
 <div align="center">
-<img src="./assets/CppVSCode21.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode21.webp" alt="Generated launch.json with a (Windows) Launch configuration of type cppvsdbg and a placeholder program" width="900" loading="lazy"/>
 </div>
 
 
 As requested on line 11, let's modify the program entry. I propose the following modification:
 
 <div align="center">
-<img src="./assets/CppVSCode22.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode22.webp" alt="launch.json with program set to workspaceFolder/Debug/test.exe" width="900" loading="lazy"/>
 </div>
 
 
@@ -472,21 +472,21 @@ I had no need to enclose the path of ``test.exe`` with ' and '.
 Finally, it is time to go back to the source code and to set a break point on line 5 for example (``int bob = 3;``)
 
 <div align="center">
-<img src="./assets/CppVSCode23.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode23.webp" alt="main.cpp in VS Code with a breakpoint on line 5, int bob = 3" width="900" loading="lazy"/>
 </div>
 
 
 Ready? Let's strike F5... If everything goes well a console with the canonical greeting message should appear. Much more important, the code should stop on line 5 and VS Code should look like this:
 
 <div align="center">
-<img src="./assets/CppVSCode24.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode24.webp" alt="Debug session stopped on line 5, the Locals view shows bob equal to 0" width="900" loading="lazy"/>
 </div>
 
 
 This is a little miracle... I really like that. The code is stopped. Look on the left hand side, ``bob`` is set to 0. Now, if we press F10, we move one step forward and ``bob`` is set to 3.
 
 <div align="center">
-<img src="./assets/CppVSCode25.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/CppVSCode25.webp" alt="After one step, the debugger is on getchar() and bob equals 3" width="900" loading="lazy"/>
 </div>
 
 
@@ -502,7 +502,7 @@ Ok, let's imagine we have fixed some issues in the code and that everything work
 This is like what we did in the first place with the debug task. Let's edit the ``tasks.json`` and let's modify it as follow.
 
 <div align="center">
-<img src="./assets/CppVSCode26.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode26.webp" alt="tasks.json with a second Build Release task using /MD /W4 /EHsc and the Release folder" loading="lazy"/>
 </div>
 
 
@@ -678,28 +678,28 @@ OK, let's save the latest version of ``tasks.json``
 Now click on the ``Tasks`` menu (ALT+T) and select the ``Execute Task`` option. In the list select the ``Build Release`` option. Alternatively, you can strike **CTRL + ALT + B** and select the ``Build Release`` option.
 
 <div align="center">
-<img src="./assets/CppVSCode27.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode27.webp" alt="VS Code task picker listing Build Debug and Build Release" loading="lazy"/>
 </div>
 
 
 You may have to select one additional option saying something like "Continue without analyzing the output of the task" (I'm not sure about the purpose of the different options available here...).
 
 <div align="center">
-<img src="./assets/CppVSCode28.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode28.webp" alt="Problem matcher picker with Continue without scanning the task output, terminal shows the release build" loading="lazy"/>
 </div>
 
 
 At the end, the ``Release`` subdirectory should look like this:
 
 <div align="center">
-<img src="./assets/CppVSCode29.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode29.webp" alt="Release folder containing only main.obj and test.exe of 13 KB" loading="lazy"/>
 </div>
 
 
 We can now double click on ``test.exe``. When the console is on screen while ``getchar()`` is waiting, we can press **CTRL + ALT + SUPP**, select the ``Task Manager`` and find ``test.exe`` in the list
 
 <div align="center">
-<img src="./assets/CppVSCode30.webp" alt="" loading="lazy"/>
+<img src="./assets/CppVSCode30.webp" alt="Windows Task Manager listing test.exe among the running applications" loading="lazy"/>
 </div>
 
 
@@ -715,7 +715,7 @@ Since there is no "(32 bits)" after the name of the application this confirms ou
 If the project includes multiple cpp files like the one below where ``myfunction()`` is hosted in ``mylib.cpp``
 
 <div align="center">
-<img src="./assets/image.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image.webp" alt="VS Code multi-file template: main.cpp includes mylib.h and calls myfunction(bob) defined in mylib.cpp" width="900" loading="lazy"/>
 </div>
 
 
@@ -801,7 +801,7 @@ Please note that the ``${file}`` had been replaced by ``${workspaceFolder}/*.cpp
 In the example below, ``mylib.h`` is in a directory named ``include``. Please note that now line 2 is ``#include <mylib.h>`` and no longer #include ``mylib.h``
 
 <div align="center">
-<img src="./assets/image_1.webp" alt="" loading="lazy"/>
+<img src="./assets/image_1.webp" alt="Same project with mylib.h moved to an include folder, main.cpp now includes mylib.h with angle brackets" loading="lazy"/>
 </div>
 
 
