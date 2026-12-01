@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Minimum Coin Combination
 
 <div align="center">
-<img src="../assets/chap_15.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_15.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 15 label, the chapter on dynamic programming" width="300" loading="lazy"/>
 </div>
 
 * You are given an array of coin values and a target amount
