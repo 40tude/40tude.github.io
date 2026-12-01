@@ -118,7 +118,7 @@ Je l'ai dit, l'IMC est plutôt un bon indicateur statistique. De son côté, le 
 
 <!-- <div align="center">
 &nbsp;
-<img src="./assets/image.webp" alt="" loading="lazy"/>
+<img src="./assets/image.webp" alt="Histogramme des années de vie perdues selon le rapport tour de taille sur taille, aux âges 30, 50 et 70 ans, qui grimpe au-delà de 0,6" loading="lazy"/>
 &nbsp;
 </div> -->
 
@@ -194,7 +194,7 @@ Ci-dessous les différentes courbes :
 
 <!-- <div align="center">
 &nbsp;
-<img src="./assets/image-25_1.webp" alt="" loading="lazy"/>
+<img src="./assets/image-25_1.webp" alt="Graphique du poids du 20 au 25 février : de 73,1 à 68,9 kg" loading="lazy"/>
 &nbsp;
 </div> -->
 <figure style="max-width: 450px; margin: auto; text-align: center;">
@@ -209,7 +209,7 @@ Ci-dessous les différentes courbes :
 
 <!-- <div align="center">
 &nbsp;
-<img src="./assets/image-26.webp" alt="" loading="lazy"/>
+<img src="./assets/image-26.webp" alt="Graphique des cétones du 20 au 25 février : de 0,1 à 6,3 mmol/l" loading="lazy"/>
 &nbsp;
 </div> -->
 <figure style="max-width: 450px; margin: auto; text-align: center;">
@@ -223,7 +223,7 @@ Ci-dessous les différentes courbes :
 
 <!-- <div align="center">
 &nbsp;
-<img src="./assets/image-27.webp" alt="" loading="lazy"/>
+<img src="./assets/image-27.webp" alt="Graphique de la glycémie du 20 au 25 février : de 98 à environ 61 mg/dl, puis 67" loading="lazy"/>
 &nbsp;
 </div> -->
 <figure style="max-width: 450px; margin: auto; text-align: center;">
