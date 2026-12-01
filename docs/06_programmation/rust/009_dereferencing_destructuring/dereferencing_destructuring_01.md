@@ -20,7 +20,7 @@ last_modified_date : 2025-06-30 12:00:00
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/cover.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450" loading="lazy"/>
 <!-- <p>Thanks Chat GPT</p> -->
 </div>
 
@@ -665,7 +665,7 @@ In fact, the content (the buffer) of a vector `vec0` is allocated on the heap (l
 Here is how it looks in memory:
 
 <div align="center">
-<img src="./assets/stack_heap.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/stack_heap.webp" alt="Memory diagram: vec0 on the stack holds pointer 0x7ffeefbff700, len 3 and capacity 10, pointing to 22, 44, 66 on the heap" width="900" loading="lazy"/>
 </div>
 
 We can interpret the situation as follows:
@@ -741,7 +741,7 @@ Boxed value: 123
 Here is how it looks in memory:
 
 <div align="center">
-<img src="./assets/b_stack_heap.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/b_stack_heap.webp" alt="Memory diagram: b on the stack holds address 0x5dcf88fe1b10, which points to the i32 value 123 on the heap" width="900" loading="lazy"/>
 </div>
 
 
