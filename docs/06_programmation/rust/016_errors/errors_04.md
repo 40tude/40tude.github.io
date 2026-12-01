@@ -36,7 +36,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -208,7 +208,7 @@ error: process didn't exit successfully: `target\debug\examples\ex21.exe` (exit 
 In VSCode, open `ex21.rs` and `ex17.rs` side by side and compare both contents. If you do so and rearrange the source code layout, here is what you should see:
 
 <div align="center">
-<img src="./assets/img22.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img22.webp" alt="ex17.rs and ex21.rs side by side: the custom ConfigError enum with map_err on the left, the shorter anyhow version with with_context on the right" width="900" loading="lazy"/><br/>
 <span>ex17.rs on lhs, ex21.rs on rhs</span>
 </div>
 
