@@ -35,7 +35,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -266,7 +266,7 @@ cargo run -p step_00
 Here is what I can see in VSCode:
 
 <div align="center">
-<img src="./assets/img31.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img31.webp" alt="step_00 main.rs with Result and Error aliases, cargo run -p step_00 fails with Error: Cannot list empty folder, exit code 1" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -373,7 +373,7 @@ crate           The crate root module is stored in main.rs
 
 
 <div align="center">
-<img src="./assets/img34.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34.webp" alt="cargo-modules structure --package step_01: modules error (Error, Result) and files::listing::list_files" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -389,7 +389,7 @@ crate           The crate root module is stored in main.rs
 Here is what I can see in the terminal
 
 <div align="center">
-<img src="./assets/img32.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img32.webp" alt="cargo run -p step_01 lists .gitignore, Cargo.lock, Cargo.toml, README.md, then fails with Cannot list empty folder" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -421,7 +421,7 @@ The answer goes like this:
 
 
 <div align="center">
-<img src="./assets/img43.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img43.webp" alt="A one-eyed girl Minion with orange pigtails and a polka-dot dress, smiling" width="225" loading="lazy"/><br/>
 <span>Tadaa!</span>
 </div>
 
@@ -434,7 +434,7 @@ It took me a while. Believe me, it's harder to write and explain than to make th
 You will be happy to learn that in the next step, you will create a library and expose an API... Welcome to the real world
 
 <div align="center">
-<img src="./assets/img33.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img33.webp" alt="Close-up of Morpheus's sunglasses reflecting Neo choosing between the red and blue pills, from The Matrix" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -486,7 +486,7 @@ pub use self::error::{Error, Result};
 * At this point, if I compare V2 on the left versus V1 of the file `main.rs` here is what I can see:
 
 <div align="center">
-<img src="./assets/img35.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img35.webp" alt="step_02 main.rs using the lib.rs re-exports, next to step_01 main.rs which declares mod error and mod files" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -542,7 +542,7 @@ fn main() -> Result<()> {
 Here is the output in the console
 
 <div align="center">
-<img src="./assets/img36.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img36.webp" alt="cargo run -p step_02 lists the current folder files, then fails with Cannot list empty folder, exit code 1" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -669,7 +669,7 @@ fn main() -> Result<()> {
 **Alice:** Here is what I see
 
 <div align="center">
-<img src="./assets/img37.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img37.webp" alt="cargo run -p step_03 on a non-existent folder: Error Os code 3, NotFound, path not found, exit code 1" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -932,7 +932,7 @@ And now I understand what happens!
 1. First call: No problemo! Files are listed as before.
 
     <div align="center">
-    <img src="./assets/img39.webp" alt="" width="450" loading="lazy"/><br/>
+    <img src="./assets/img39.webp" alt="The Terminator in sunglasses aiming a shotgun next to young John Connor on a motorbike, from Terminator 2" width="450" loading="lazy"/><br/>
     <!-- <span>Optional comment</span> -->
     </div>
 
@@ -944,7 +944,7 @@ To make a long story short: Now, when the app encounter an unknown I/O error it 
 Cool, it works. Now I can uncomment the line with `transparent` and run the application again. Here is what I see:
 
 <div align="center">
-<img src="./assets/img38.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img38.webp" alt="cargo run -p step_04 prints the files found, then Custom error Cannot list empty folder and os error 3" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1129,7 +1129,7 @@ In the code above, if we want to return `Err(Error::CantListEmptyFolder)` we nee
 If you run the app (`cargo run -p step_05`), here is what you should see:
 
 <div align="center">
-<img src="./assets/img41.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img41.webp" alt="cargo run -p step_04 after the change: Error detected: Cannot list an empty folder, then os error 3" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1244,7 +1244,7 @@ Here is what you should see after: `cargo test -p step_06`
 
 
 <div align="center">
-<img src="./assets/img42.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img42.webp" alt="cargo test -p step_06: the five listing tests pass, including test_empty_folder and test_non_existing_folder" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1372,7 +1372,7 @@ It's 6AM. Your sister is coming back home. You are "dead" but happy because you 
 You know what? Don't touch your PC for, at least, one day. And if you want to watch kitten's videos use your phone.
 
 <div align="center">
-<img src="./assets/img44.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img44.webp" alt="A fluffy gray and white kitten asleep on a red mouse pad next to a Lenovo laptop" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
