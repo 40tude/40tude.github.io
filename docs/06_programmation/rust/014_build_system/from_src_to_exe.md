@@ -25,7 +25,7 @@ last_modified_date : 2026-11-30 22:44:37
 * Do not explain how to navigate the module tree to call a function or how to decide what’s visible to the outside world. Read this [post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}) instead.
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img_00.webp" alt="Dark poster in the style of the Alien film with an old computer, titled From Source File to Executable: The Rust Build System" width="450" loading="lazy"/><br/>
 <span>In space, no one can hear you scream.</span>
 </div>
 
@@ -128,7 +128,7 @@ In that case the process is "straightforward":
 
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img_02.webp" alt="Cover of the 1986 Dragon Book, Compilers: Principles, Techniques, and Tools by Aho, Sethi and Ullman" width="450" loading="lazy"/><br/>
 <span>1986...</span>
 </div>
 
@@ -254,7 +254,7 @@ From the previous table:
 
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img_03.webp" alt="Cover of the 2024 book Writing a C Compiler by Nora Sandler, No Starch Press, with a robot and a dragon" width="450" loading="lazy"/><br/>
 <span>2024...</span>
 </div>
 
@@ -795,7 +795,7 @@ The situation is similar for files under `tests/` (integration tests), `benches/
 
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Build pipeline diagram: project files become one lib and two bin module trees, each compiled then linked with the preludes into main.exe and extra.exe" width="900" loading="lazy"/>
 </div>
 
 Cargo first compiles the library crate (`lib.rs`) into a Rust static library (`.rlib`). Then each binary crate (`main.rs`, `bin/extra.rs`) is compiled into object files (`.obj`). Finally, the linker combines those objects with the library and external crates to produce independent executables (`main.exe`, `extra.exe`).
