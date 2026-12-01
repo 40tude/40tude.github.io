@@ -14,7 +14,7 @@ last_modified_date: 2025-06-23 22:00:00
 # Using Rust in Jupyter Notebooks on Windows
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="The Rust logo, a black R inside a cog wheel" width="450" loading="lazy"/>
 </div>
 
 I highly recommend you to read this [checklist]({%link docs/06_programmation/cpp/026_cpp_jupyter/cpp_jupyter.md%}) where I explain, in 6 easy steps, how to install Jupyter Lab (Jupyter Server + Jupyter Lab UI) and xeus-cling (C++ kernel).
@@ -28,7 +28,7 @@ cd /mnt/c/Users/phili/OneDrive/Documents/Programmation/rust_jupyter
 ```
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Ubuntu terminal, cd to the rust_jupyter folder of the Windows host through /mnt/c" width="900" loading="lazy"/>
 </div>
 
 * 3 - Activate the conda virtual environment in which Jupyter has been installed
@@ -44,13 +44,13 @@ jupyter lab --no-browser --ip=0.0.0.0
 ```
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="JupyterLab Launcher with Python 3 and C++11, C++14, C++17 kernels, no Rust yet" width="900" loading="lazy"/>
 </div>
 
 * 5 - Exit the server using the ``File/Shut Down`` option in Jupyter Lab UI
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="Terminal after File, Shut Down in JupyterLab: the server shuts down its extensions" width="900" loading="lazy"/>
 </div>
 
 
@@ -98,7 +98,7 @@ curl https://sh.rustup.rs -sSf | sh -s -- -y
 ```
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="Terminal running the rustup install script with curl, downloading Rust 1.85.1 components" width="900" loading="lazy"/>
 </div>
 
 
@@ -110,7 +110,7 @@ cargo --version
 ```
 
 <div align="center">
-<img src="./assets/img_05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_05.webp" alt="rustc --version and cargo --version both report 1.85.1" width="900" loading="lazy"/>
 </div>
 
 
@@ -127,7 +127,7 @@ evcxr_jupyter --install
 ```
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="cargo install evcxr_jupyter finishes, then evcxr_jupyter --install writes the rust kernel files" width="900" loading="lazy"/>
 </div>
 
 Let's check everything is OK
@@ -137,7 +137,7 @@ jupyter kernelspec list
 ```
 
 <div align="center">
-<img src="./assets/img_07.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_07.webp" alt="jupyter kernelspec list showing python3, xcpp11, xcpp14, xcpp17 and the new rust kernel" width="900" loading="lazy"/>
 </div>
 
 Above I see the Python kernel, 3 C++ kernels and the Rust kernel.
@@ -155,7 +155,7 @@ jupyter lab --no-browser --ip=0.0.0.0
 ```
 
 <div align="center">
-<img src="./assets/img_08.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_08.webp" alt="Terminal running jupyter lab with the server URLs and token" width="900" loading="lazy"/>
 </div>
 
 Click on the line that says : `http://127.0.0.1:8888/lab?token=741904a7a2dfdbca843ca947031cd6a4810f02625c41d2fc`
@@ -165,7 +165,7 @@ Click on the line that says : `http://127.0.0.1:8888/lab?token=741904a7a2dfdbca8
 **Tadaa !**
 
 <div align="center">
-<img src="./assets/img_09.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_09.webp" alt="JupyterLab Launcher now offering a Rust kernel next to Python 3 and the C++ kernels" width="900" loading="lazy"/>
 </div>
 
 
@@ -173,7 +173,7 @@ Click on the line that says : `http://127.0.0.1:8888/lab?token=741904a7a2dfdbca8
 Let's write some code
 
 <div align="center">
-<img src="./assets/img_10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_10.webp" alt="midpoint.ipynb in JupyterLab: println Hello from Rust! then the linked list midpoint algorithm in Rust" width="900" loading="lazy"/>
 </div>
 
 
@@ -344,7 +344,7 @@ jupyter lab --no-browser --ip=0.0.0.0
 Today, I'm still waiting for the book : [The Rust Programming Language](https://www.amazon.fr/gp/product/1718503105)
 
 <div align="center">
-<img src="./assets/img_11.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/img_11.webp" alt="Cover of The Rust Programming Language, second edition, by Steve Klabnik and Carol Nichols, with Ferris the crab" width="225" loading="lazy"/>
 </div>
 
 
