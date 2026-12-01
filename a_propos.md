@@ -3,10 +3,10 @@ title: À propos
 layout: default
 lang: fr
 nav_exclude: true
-permalink: /a-propos/
+permalink: /a_propos/
 description: "40tude.fr : pourquoi ce nom, comment commenter, et l'histoire du site (de WordPress chez OVH à Jekyll sur GitHub)."
 date:               2026-11-30 18:00:00
-last_modified_date: 2026-11-30 18:28:22
+last_modified_date: 2026-12-01 12:11:32
 ---
 
 # À propos

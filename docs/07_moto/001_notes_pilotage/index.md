@@ -10,9 +10,9 @@ description: "Introduction et présentation des chapitres des notes de pilotage 
 parent: "Motos"
 nav_order: 2
 date:               2025-01-16 16:00:00 +0000
-last_modified_date: 2026-06-11 11:00:15
+last_modified_date: 2026-12-01 12:11:32
 #last_modified_date: 2025-01-16 16:00:00 +0000
-permalink: /notes_pilotage_moto/
+permalink: /pilotage_moto/
 ---
 
 # Notes de Pilotage Moto

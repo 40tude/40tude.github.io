@@ -5,10 +5,10 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-11-21 11:11:07
+last_modified_date: 2026-12-01 12:11:32
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
-permalink: /rust
+permalink: /rust/
 image: docs/06_programmation/rust/assets/img00.webp
 ---
 
