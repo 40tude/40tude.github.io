@@ -714,7 +714,7 @@ Ce qui me chagrine c'est qu'il fait de plus en plus de "trailer" afin qu'on paie
 
 <figure style="max-width: 560px; margin: auto; text-align: center;">
 <img src="./assets/image-4_1.webp"
-    alt=""
+    alt="Filtre Dates précises de Google : recherche limitée du 1/1/2018 au 1/1/2020"
     style="width: 100%; height: auto;"
     loading="lazy"
 />
@@ -726,7 +726,7 @@ Résultats des recherches ainsi paramétrées:
 
 <figure style="max-width: 560px; margin: auto; text-align: center;">
 <img src="./assets/image-5.webp"
-    alt=""
+    alt="Recherche Google Vidéos hot tire dave moss sur 2018-2020 : la vidéo FasterClass Motorcycle Tire Cold and Hot Tears"
     style="width: 100%; height: auto;"
     loading="lazy"
 />
