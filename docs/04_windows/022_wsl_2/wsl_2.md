@@ -18,7 +18,7 @@ WSL 2 utilise une machine virtuelle plutôt qu'une couche de traduction entre Wi
 Il faut être en Windows 10 Version 1903 ou supérieure. À vérifier avec l'utilitaire WinVer (à lancer avec **WIN + R**). En octobre 2020 je suis sous la version 2004.
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Fenêtre À propos de Windows : Windows 10 version 2004, build 19041.572" width="600" loading="lazy"/>
 </div>
 
 ## Installation
@@ -28,7 +28,7 @@ Il faut être en Windows 10 Version 1903 ou supérieure. À vérifier avec l'uti
 * Choisir "Activer ou Désactiver des fonctionnalités Windows"
 
 <div align="center">
-<img src="./assets/image.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image.webp" alt="Fonctionnalités de Windows avec Plateforme d'ordinateur virtuel et Sous-système Windows pour Linux cochés" width="600" loading="lazy"/>
 </div>
 
 
@@ -80,7 +80,7 @@ PS C:\Users\phili> wsl --set-default-version 2
 Dans PowerShell, pour passer en mode Linux, je tape wsl. Le prompt change. Au pire je peux saisir une commande du type "lsb_release -a" pour me rassurer. Pour quitter la session et revenir à Powershell je tape "exit".
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="PowerShell où la commande wsl ouvre une session Ubuntu 20.04.1 LTS dans le dossier Windows courant" width="900" loading="lazy"/>
 </div>
 
 
@@ -95,7 +95,7 @@ Il peut être utile de lire cette page : <https://docs.microsoft.com/fr-fr/windo
 Si j'utilise le Windows Terminal je peux lancer une session Ubuntu dans un autre onglet.
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Windows Terminal, menu des profils ouvert sur Ubuntu-20.04, et lsb_release -a qui confirme Ubuntu 20.04 focal" width="900" loading="lazy"/>
 </div>
 
 
@@ -107,7 +107,7 @@ Pour lancer une console Linux dans une console indépendante
 * Cliquer sur Enter
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Console Ubuntu lancée seule, prompt philippe@SURFACE dans le dossier personnel" width="900" loading="lazy"/>
 </div>
 
 
@@ -161,7 +161,7 @@ philippe@SURFACE:~$ code .
 L'application Windows VS Code se lance. À gauche, en bas et en vert, je retrouve la connexion à WSL Ubuntu-20.04 et en haut j'ai bien la liste des fichiers du répertoire Linux à partir duquel j'ai invoqué VS Code.
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="VSCode lancé depuis Linux, connecté à WSL: Ubuntu-20.04 en bas à gauche, fichiers du dossier personnel Linux à gauche" width="600" loading="lazy"/>
 </div>
 
 
@@ -176,7 +176,7 @@ philippe@SURFACE:~/Tmp$ sudo apt install python3-pip
 Ensuite, je relance VS Code à partir de la console Linux. VS Code me propose d'installer une extension pour Python puis un Linter. Je dis oui à tout. Bref, à un moment je peux taper F5 puis F10 pour tracer mon code. Là aussi, c'est que du bonheur. Merci les gars ✌
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Débogage de test.py dans VSCode via WSL : arrêt sur print Hello 2, Hello 1 affiché dans le terminal" width="900" loading="lazy"/>
 </div>
 
 
@@ -187,7 +187,7 @@ Je n'ai pas encore fait le test avec un bout de code C++ mais j'imagine que c'es
 Depuis la console Linux, si je veux accéder à me fichiers Windows je vais dans /mnt/c. Ne pas hésiter à utiliser "sudo" dans certains cas.
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Explorateur Windows dans Réseau, wsl$, Ubuntu-20.04, home, philippe, avec les fichiers cachés de Linux" width="900" loading="lazy"/>
 </div>
 
 
@@ -202,7 +202,7 @@ Là, je peux faire ce que je veux. Copier, modifier, supprimer. Bien sûr, si je
 Depuis Windows, je peux bien sûr lancer Explorer (**WIN + E**) puis taper \\wsl$ dans la barre d'adresse. C'est quand même plus pratique que ce que l'on avait avant. Lire le premier point de [cette page](https://www.40tude.fr/windows-10-notes-diverses/) si besoin.
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Explorateur Windows sur le chemin réseau wsl$ qui contient la distribution Ubuntu-20.04" width="900" loading="lazy"/>
 </div>
 
 

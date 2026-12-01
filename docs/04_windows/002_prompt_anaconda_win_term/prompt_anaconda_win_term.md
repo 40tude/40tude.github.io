@@ -17,14 +17,14 @@ last_modified_date: 2026-11-30 18:28:21
 À la fin je souhaite pouvoir choisir un prompt Anaconda dans la liste des terminaux que propose l'excellent Win Terminal
 
 <div align="center">
-<img src="./assets/image.webp" alt="" loading="lazy"/>
+<img src="./assets/image.webp" alt="Menu déroulant de Windows Terminal avec le profil Conda en tête, au-dessus de Windows PowerShell, Invite de commandes et Ubuntu" loading="lazy"/>
 </div>
 
 
 Et me retrouver dans une console avec mon environnement virtuel Anaconda classique
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Onglet Conda de Windows Terminal ouvert sur le prompt (base) PS dans le dossier utilisateur, l'environnement Anaconda de base" width="900" loading="lazy"/>
 </div>
 
 ## Méthode
@@ -37,14 +37,14 @@ Ouvrir les settings de Win Terminal (**CTRL + ,** )
 En bas, à gauche, choisir "Ouvrir le fichier JSON". En ce qui me concerne, la suite va se faire sous l'excellent VSCode.
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Paramètres de Windows Terminal, avec le lien Ouvrir le fichier JSON en bas à gauche" loading="lazy"/>
 </div>
 
 
 Retrouver la section "profiles" dans le fichier (plutôt en haut de ce dernier). Si vous êtes perdu, faites une recherche (**CTRL + F**) sur le mot "profiles"
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Section profiles du fichier settings.json dans VSCode, avec le profil Conda et ses clés commandline, guid, hidden, icon et name" width="900" loading="lazy"/>
 </div>
 
 
@@ -68,7 +68,7 @@ On va rajouter un nouveau profile en haut de la liste. Ce dernier est contenu da
 * ``guid`` : Il faut aller dans une session Powershell et taper "New-Guid", copier l'id généré et le coller dans le profile. Toujours pareil, n'oubliez pas la virgule en fin de ligne.
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="PowerShell exécutant New-Guid, qui affiche un nouvel identifiant à copier dans le profil" width="900" loading="lazy"/>
 </div>
 
 
@@ -76,28 +76,28 @@ On va rajouter un nouveau profile en haut de la liste. Ce dernier est contenu da
 Il faut commencer par retrouver le prompt PowerShell de Anaconda. J'appuie sur la touche Windows puis je tape ``ana``. Je vois alors les informations ci-dessous :
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Recherche ana dans le menu Démarrer, qui propose Anaconda Navigator, Anaconda Powershell Prompt et Anaconda Prompt" loading="lazy"/>
 </div>
 
 
 Clic droit sur "Anaconda PowerShell Prompt" et choisir l'option "Ouvrir l'emplacement du fichier"
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Clic droit sur Anaconda Powershell Prompt, option Ouvrir l'emplacement du fichier" loading="lazy"/>
 </div>
 
 
 On arrive dans l'explorateur de fichiers :
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="Explorateur de fichiers dans Start Menu, Programs, Anaconda3 (64-bit), raccourci Anaconda Powershell Prompt sélectionné" width="900" loading="lazy"/>
 </div>
 
 
 J'appuie sur ALT + ENTER pour faire apparaitre les propriétés du fichier sélectionné :
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Propriétés du raccourci Anaconda Powershell Prompt, onglet Raccourci, champ Cible contenant la commande powershell.exe à copier" loading="lazy"/>
 </div>
 
 
@@ -157,7 +157,7 @@ J'ai installé [Oh-my-posh](https://ohmyposh.dev/) dans Win Terminal.
 Cependant, dans un terminal Conda, ce dernier ajoute le nom de l'environnement virtuel dans lequel on est. Cela décale tout est ce n'est pas très joli. Un exemple ci-dessous :
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Prompt Oh My Posh dans un terminal Conda, décalé par le préfixe (base) ajouté devant" width="900" loading="lazy"/>
 </div>
 
 
@@ -170,7 +170,7 @@ conda config --set changeps1 False
 Voilà ce que cela donne.
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Prompt Oh My Posh propre dans le terminal Conda une fois le préfixe (base) supprimé" width="900" loading="lazy"/>
 </div>
 
 

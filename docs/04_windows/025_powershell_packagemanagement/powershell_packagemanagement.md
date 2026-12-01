@@ -70,7 +70,7 @@ Find-Package NotepadPlusplus -ProviderName chocolatey |Install-Package -Force
 Youpi ! Notepad++ est dispo sur ma machine et je le retrouve dans les logiciels installés. Je suis bluffé et le Package Management de Powershell est mon nouvel ami de la semaine😁
 
 <div align="center">
-<img src="./assets/img1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img1.webp" alt="Programmes et fonctionnalités avec Notepad++ 6.8.2 installé le 29/08/2015, sélectionné dans la liste" width="900" loading="lazy"/>
 </div>
 
 

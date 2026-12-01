@@ -42,7 +42,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
@@ -85,7 +85,7 @@ Where the `once_cell` crate lets us define a global list of sensors dynamically 
 * `cargo run --example ex00`
 
 <div align="center">
-<img src="./assets/img30.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img30.webp" alt="Terminal in 11_once_cell_0: the registry demo reads Thermocouple 01 and RTD 01, ex00 reports sensor temp42 not found in registry" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -202,7 +202,7 @@ In `main.rs`, let's start with `sensors::register();`. If you use VSCode I recom
 * Select the option "Reveal in File Explorer"
 
 <div align="center">
-<img src="./assets/img32.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img32.webp" alt="VS Code Explorer, right-click on the 11_once_cell_0 folder with Reveal in File Explorer highlighted" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -212,14 +212,14 @@ Once in File Explorer
 * Select the option "Open with VSCode"
 
 <div align="center">
-<img src="./assets/img33.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img33.webp" alt="Windows File Explorer context menu on the 11_once_cell folder with Ouvrir dans le Terminal and Ouvrir avec Code" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
 Once in the new instance of VSCode, open `main.rs` click on the word `register` of `sensors::register`. You can either press `F12` or right click and select the option "Go to Definition"
 
 <div align="center">
-<img src="./assets/img34.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34.webp" alt="Right-click on sensors::register() in main.rs, menu with Go to Definition, Implementations and References" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -522,7 +522,7 @@ Where we have 2 registries. One for temperature sensors and another for pH senso
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img35.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img35.webp" alt="Terminal in 12_once_cell_1: cargo run reads three thermocouples, RTD 01, IsFET_01 and Probe_42" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -752,7 +752,7 @@ Other than that, I think we're done.
         * `cargo run`
 
 <div align="center">
-<img src="./assets/img38.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img38.webp" alt="Terminal in 12_once_cell_1_bis: the same six sensor readings, thermocouples, RTD, IsFET and Probe_42" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -817,7 +817,7 @@ Where the application finally uses sensors and actuators.
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img36.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img36.webp" alt="Terminal in 13_once_cell_2: sensor readings followed by actuators motor_01 and solenoid_01 going from Stopped to Running" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 

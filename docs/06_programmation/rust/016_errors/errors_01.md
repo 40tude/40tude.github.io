@@ -35,7 +35,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -93,7 +93,7 @@ It’s a generic `enum` with two variants:
 For example, when we try to open a file, the success type `T` is a file handle ( `std::fs::File` ), and the error type `E` is `std::io::Error`.
 
 <div align="center">
-<img src="./assets/img23.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img23.webp" alt="The Rust logo next to Result with a green check mark and a red cross as its two type parameters" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -234,7 +234,7 @@ fn main() {
 With this code it might be a good idea to open `ex06.rs` in the editor, set a breakpoint on line 5, press F5, click on the `DEBUG CONSOLE` tab when the execution is paused and then to press F10 to step over line by line.
 
 <div align="center">
-<img src="./assets/img18.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img18.webp" alt="ex06.rs comparing unwrap_or_else on Some(42) and None, the debugger stopped on line 18, console shows Some(42) gives 42" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -432,7 +432,7 @@ While `ex07.rs` is open in VSCode:
 
 
 <div align="center">
-<img src="./assets/img19.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img19.webp" alt="DEBUG CONSOLE of ex07.exe printing Username: Zorg, then exit code 0" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -470,7 +470,7 @@ fn main() -> Result<(), Box<dyn Error>> {
 ```
 
 <div align="center">
-<img src="./assets/img20.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img20.webp" alt="DEBUG CONSOLE of ex08.exe printing File opened successfully with the file handle, then exit code 0" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

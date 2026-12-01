@@ -41,14 +41,14 @@ add_executable (TestNoProject main.cpp)
 * À partir de là, Visual Studio utilise les infos du fichier ``CMakeLists.txt`` pour générer les cibles nécessaires. Comme il est gentil il nous dit ce qu'il fait dans la console de sortie.
 
 <div align="center">
-<img src="./assets/noproject1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/noproject1.webp" alt="Fenêtre Sortie de Visual Studio : CMake génère le cache et extrait les informations des cibles du dossier" width="900" loading="lazy"/>
 </div>
 
 
 Ensuite on retrouve bien les cibles
 
 <div align="center">
-<img src="./assets/noproject2.webp" alt="" loading="lazy"/>
+<img src="./assets/noproject2.webp" alt="Visual Studio sur le dossier Test No Project, main.cpp affiche Hello No Project, cibles x86 et x64 Debug et Release" loading="lazy"/>
 </div>
 
 
@@ -58,7 +58,7 @@ Ensuite on retrouve bien les cibles
 * Ce qu'il y a de bien c'est qu'on part avec presque rien (2 fichiers) et finalement on a juste un sous répertoire ``.vs`` créé et dont on peut s'en débarrasser très facilement.
 
 <div align="center">
-<img src="./assets/noproject3.webp" alt="" loading="lazy"/>
+<img src="./assets/noproject3.webp" alt="Dossier du projet : seulement .vs, CMakeLists.txt et main.cpp" loading="lazy"/>
 </div>
 
 

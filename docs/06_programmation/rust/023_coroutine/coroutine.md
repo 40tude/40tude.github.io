@@ -47,7 +47,7 @@ A short, practical reminder with working examples.
 The [companion project](https://github.com/40tude/coroutines_and_friends) with all the examples is available on GitHub.
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="1024" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A 1992 desk with a beige PC running Windows 3.1, Learning C++ books and floppy disks, a Batman Returns poster and Batman at the window" width="1024" loading="lazy"/><br/>
 <span>1992: When Batman returned and Windows 3.1 relied on cooperative multitasking via coroutines.</span>
 </div>
 
@@ -565,7 +565,7 @@ Total async time: 158.943537ms
 ```
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Rust Playground running an async tokio example: sequential requests take 329 ms, async requests 158 ms" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

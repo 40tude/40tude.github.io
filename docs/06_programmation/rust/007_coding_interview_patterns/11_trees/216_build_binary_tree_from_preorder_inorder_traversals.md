@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Build Binary Tree from Preorder and Inorder Traversals
 
 <div align="center">
-<img src="../assets/chap_11.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300" loading="lazy"/>
 </div>
 
 * Construct a binary tree using arrays of values obtained after a preorder traversal and an inorder traversal of the tree

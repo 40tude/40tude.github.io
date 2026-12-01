@@ -36,7 +36,7 @@ last_modified_date : 2025-09-20 10:00:00
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Affiche rétro VO2Max l'essentiel, trois coureurs sur une plage en noir et blanc" width="450" loading="lazy"/><br/>
 <span>T'as vu le film "Les Chariots de feu"?</span>  
 </div>
 
@@ -60,7 +60,7 @@ La VO2Max (pour “Volume d’Oxygène Maximal”) désigne la **consommation ma
 Maintenant, on veut mesurer combien de millilitres d'oxygène tu es capable de transformer par minute. En fait c'est ça le truc qui est le plus important. OK... Du coup quand tu vas dans un centre médical pour sportifs, on te met un masque sur la tronche avec une entrée et une sortie d'air, tu montes sur un tapis et tu courre en suivant les instructions qu'on te donne. Là, on est capable de mesurer ce qui rentre et ce qui sort et plus tu vas transformer d'oxygène plus ton score va augmenter. Imagine... Je courre et je consomme 100 litres en 10 minutes (ici on se fiche des unités, c'est juste pour fixer les idées). Résultat : je consomme 10l/min. Toi tu arrives et tu consommes 20l/min. Au final, ton score est donc 2 fois meilleur que le mien.  
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Test de VO2Max en laboratoire : une coureuse sur tapis avec un masque relié à un analyseur de gaz" width="450" loading="lazy"/><br/>
 <span>Y a un ptit côté Dark Vador fait du sport...</span>  
 </div>
 
@@ -86,7 +86,7 @@ En d’autres termes, une VO2Max élevée implique à la fois un **cœur puissan
 ***La cylindrée d'un moteur d'une voiture... T'explique?*** Imagine le moteur d'une voiture. La VO2Max, c'est la cylindrée (exprimée en $$cm^3$$) du moteur. Elle représente ta puissance aérobie brute potentielle. Un moteur avec une plus grosse cylindrée peut potentiellement produire plus de puissance et te faire aller plus vite. Bien sûr, si tu compare les 1.6 litres d'un moteur de F1 (si si je t'assure un moteur de F1 c'est 1600 $$cm^3$$, pas plus) à celui de ta Citroën C5 Aircross... Y a pas photo... Y a un des deux moteurs qui est affûté et l'autre... Comment te dire les choses sans être désobligeant... On va dire qu'il y a encore un peu de boulot et pas mal de poids à perdre.
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="Deux moteurs côte à côte, un moteur de voiture de série et un moteur de Formule 1 exposé" width="450" loading="lazy"/><br/>
 </div>
 
 ### Rôle de la VO2Max dans la course à pied. 
@@ -127,7 +127,7 @@ Il est possible **d’estimer** sa [VO2Max][2] en conditions de running, sans pa
 Faut juste se calmer et toujours garder en tête que ta Garmin ne mesure pas directement la VO2Max comme le ferait un test en labo avec un masque et en meuserant les volumes de gaz qui rentrent et qui sortent. Elle **l'estime** et ce qui va compter pour toi c'est pas tant sa valeur à l'instant `t` mais **son évolution dans le temps**. Sur les 6 derniers mois, ta VO2Max monte ou descend?
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="Montre Garmin Forerunner blanche et jaune affichant 10:10 et une VO2Max de 52" width="450" loading="lazy"/><br/>
 </div>
 
 
@@ -211,7 +211,7 @@ On l'a dit aussi, la VO2Max a une composante génétique et tend à plafonner à
 Mais bon, un entraînement régulier permet de retarder et de réduire cette baisse liée à l’âge, et même d’améliorer la VO2Max jusqu’à un certain point.
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Montre Garmin affichant une VO2max de 46, Excellent, au poignet sur un chemin" width="450" loading="lazy"/><br/>
 </div>
 
 
@@ -232,7 +232,7 @@ Enfin, le volume d’endurance fondamentale (allures faciles) constitue la base 
 1. **HIIT court** – Des intervalles très rapides de **15 s à 1 min**, alternant avec des récupérations équivalentes ou légèrement plus longues. Par exemple, les classiques **30-30** (30 secondes à haute intensité ≈ 100 % VMA, suivies de 30 s de récupération, répétées en séries). Ces efforts **brefs et violents** sollicitent le cœur à des fréquences proches de la FCmax et engagent un grand volume musculaire, ce qui stimule l’augmentation du débit cardiaque et la capacité enzymatique des muscles. Ils permettent d’accumuler plusieurs minutes à intensité VO2max sur une séance.
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Sprinteur torse nu au départ d'un sprint sur une piste d'athlétisme" width="450" loading="lazy"/><br/>
 </div>
 
 
@@ -243,7 +243,7 @@ Enfin, le volume d’endurance fondamentale (allures faciles) constitue la base 
 1. **VMA et côtes** - VMA = Vitesse Maximale Aérobie. C'est la vitesse atteinte lorsque tu consommes ta VO2Max lors d’un test progressif. Travailler à des vitesses proches de la VMA revient à travailler à VO2Max. Les séances de VMA sont donc généralement des fractions intenses comme décrites ci-dessus (30/30, 400 m répétitions, etc.) et sont très efficaces pour développer la VO2Max. Par ailleurs, intégrer du travail en côte (sprints en montée sur 100 à 200 m, ou **côtes de 30 s à 1 min**) peut être un excellent moyen d’augmenter l’intensité tout en te [renforçant musculairement][1]. Les montées font rapidement grimper le cardio et la puissance développée, participant aux mêmes adaptations bénéfiques.
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Deux traileurs montant vers le sommet rocailleux du mont Ventoux et son antenne" width="450" loading="lazy"/><br/>
 </div>
 
 
@@ -319,7 +319,7 @@ Faut pas oublier que le repos fait partie intégrante de l’entraînement : c�
     *   **Ski de fond** : Les sports qui sollicitent le plus de groupes musculaires ont souvent les VO2Max les plus élevées (Exemple : Bjørn Dæhlie ~96, record mesuré en labo).
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Traileur barbu soufflant dans ses mains devant des montagnes enneigées, une montre au poignet" width="450" loading="lazy"/><br/>
 </div>
 
 

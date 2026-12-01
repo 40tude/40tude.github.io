@@ -80,7 +80,7 @@ int main(){
 Voilà ce que j'obtiens en sortie :
 
 <div align="center">
-<img src="./assets/accents1.webp" alt="" loading="lazy"/>
+<img src="./assets/accents1.webp" alt="Console TestSTL dont les accents sont mal affichés, avec les éléments du vecteur avant et après le tri" loading="lazy"/>
 </div>
 
 
@@ -231,21 +231,21 @@ int main (int argc, char *argv[]) {
 On va commencer simple. Je met un point d'arrêt sur la ligne 20 et je lance le code. Dans l'onglet "Variables" je double clique le contenu de la variable str.  La fenêtre "String Display" apparaît :
 
 <div align="center">
-<img src="./assets/img1.webp" alt="" loading="lazy"/>
+<img src="./assets/img1.webp" alt="Fenêtre String Display de CVI sur la variable str qui contient Bel été et je dépense mes €" loading="lazy"/>
 </div>
 
 
 Dans le menu Format je sélectionne l'option Hexadecimal.
 
 <div align="center">
-<img src="./assets/img2.webp" alt="" loading="lazy"/>
+<img src="./assets/img2.webp" alt="Même chaîne affichée en hexadécimal : é codé E9 et le signe euro codé 80" loading="lazy"/>
 </div>
 
 
 On remarque donc que le 'é' de "été" est codé avec le code OxE9 et que le signe '€' est codé avec le signe Ox80.
 
 <div align="center">
-<img src="./assets/img3.webp" alt="" loading="lazy"/>
+<img src="./assets/img3.webp" alt="Console Accents en page de code 850 : l'affichage simple déforme été et le signe euro" loading="lazy"/>
 </div>
 
 
@@ -256,14 +256,14 @@ Autrement dit, par défaut la console effectue ses sorties en utilisant le code 
 Aux lignes 67-68 on utilise directement les codes hexadécimaux de la page de code 850 afin d'afficher correctement les caractères accentués. C'est franchement pas pratique mais au moins ça marche pour la plupart des caractères. Faut quand même pas oublier qu'on a pas le moyen d'afficher le caractère euro.
 
 <div align="center">
-<img src="./assets/img4.webp" alt="" loading="lazy"/>
+<img src="./assets/img4.webp" alt="Console Accents : l'affichage avec des codes hexa donne Bel été, mais pas de code pour le caractère euro" loading="lazy"/>
 </div>
 
 
 Une solution serait de faire comprendre à la console qu'on souhaite travailler avec la page de code 1252 qui est historiquement la page de code utilisée par Windows (<http://fr.wikipedia.org/wiki/Windows-1252>). C'est ce que fait l'appel à SetConsoleOutputCP à la ligne 78. Ceci dit, à l'affichage une grande déception nous attend :
 
 <div align="center">
-<img src="./assets/img5.webp" alt="" loading="lazy"/>
+<img src="./assets/img5.webp" alt="Console Accents passée en page de code 1252 : les accents restent faux sans police TrueType" loading="lazy"/>
 </div>
 
 
@@ -274,14 +274,14 @@ En fait l'explication se trouve dans la documentation de la fonction SetConsoleO
 Normalement vous êtes en mode Debug et une console est à l'écran. Dans la console, cliquez en haut à gauche sur l'icône et choisissez Proprités. Dans l'onglet Polices on réalise que le police actuelle de la console est de type Raster.
 
 <div align="center">
-<img src="./assets/img6.webp" alt="" loading="lazy"/>
+<img src="./assets/img6.webp" alt="Propriétés de la console, onglet Police, Polices Raster sélectionnées, Consolas et Lucida Console proposées" loading="lazy"/>
 </div>
 
 
 Faisons un tour de magie... Choisissez la police "Lucida Console". Abracadabra, la dernières sortie console s'affiche dorénavant correctement (notez que la toute première sortie écran est elle aussi corrigée et qu'on voit bien le signe €).
 
 <div align="center">
-<img src="./assets/img7.webp" alt="" loading="lazy"/>
+<img src="./assets/img7.webp" alt="Console Accents avec la police Lucida Console : en 1252, Bel été et je dépense mes € s'affichent correctement" loading="lazy"/>
 </div>
 
 
@@ -292,7 +292,7 @@ Dans le déroulement du code on est déjà en mode 1252. Il faut donc utiliser d
 Dans le code ci-dessus, notez qu'après avoir sélectionné une police TrueType, on repasse en page de code 850 et que, bien sûr, l'affichage des caractères accentués ne passe plus.
 
 <div align="center">
-<img src="./assets/img8.webp" alt="" loading="lazy"/>
+<img src="./assets/img8.webp" alt="Console Accents où le programme force une police TrueType : affichage 1252 correct, affichage 850 de nouveau faux" loading="lazy"/>
 </div>
 
 

@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Lowest Common Ancestor
 
 <div align="center">
-<img src="../assets/chap_11.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300" loading="lazy"/>
 </div>
 
 * Return the lowest common ancestor (LCA) of 2 nodes

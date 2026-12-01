@@ -32,7 +32,7 @@ Il faut récupérer :
 Attention, si vous n'avez pas l'intention de recompiler Freeglut, dans la page Download du site précédent il faut prendre les binaires pour MSVC. Quand c'est fait, on dézippe les 2 fichiers en question. Je me retrouve donc avec la configuration suivante :
 
 <div align="center">
-<img src="./assets/repertoire1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/repertoire1.webp" alt="Dossier tools contenant les dossiers freeglut et glew-1.10.0 et leurs archives zip" width="900" loading="lazy"/>
 </div>
 
 ## Le projet
@@ -162,7 +162,7 @@ Quand le code est collé, faites une sauvegarde du source. Je vous propose de sa
 Maintenant il est temps d'essayer de compiler le projet (**CTRL + K**). CVI vous demande de sauvegarder le projet. Faites simple, nommez ce dernier **Test1** et sauvez-le à côté du code source précédent. Clang, le compilateur de CVI 2013 devrait se plaindre. Voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/compile1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/compile1.webp" alt="Projet Test1 dans CVI : la compilation échoue sur glew.h, type inconnu int64_t et uint64_t" width="900" loading="lazy"/>
 </div>
 
 ## Qu'est-ce qui peut ratatouiller ?
@@ -218,7 +218,7 @@ Faites de même avec **glew32.lib** qui se trouve dans le répertoire **./tmp/Op
 A ce stade le projet doit ressembler à ce qui suit :
 
 <div align="center">
-<img src="./assets/compile2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/compile2.webp" alt="Projet Test1 dans CVI avec freeglut.lib et glew32.lib ajoutés dans Library Files" width="900" loading="lazy"/>
 </div>
 
 
@@ -263,7 +263,7 @@ Je vous propose de modifier la ligne 124 ainsi :
 **CTRL + S** pour sauver le fichier **glew.h**. Ensuite **CTRL + M** pour construire le projet. Là, ça doit passer mais attention, ce n'est pas tout à fait terminé. Cela dit voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/compile3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/compile3.webp" alt="Projet Test1 avec OpenGL32.lib en plus : Build succeeded, Test1.exe créé" width="900" loading="lazy"/>
 </div>
 
 ## Exécution
@@ -271,7 +271,7 @@ Je vous propose de modifier la ligne 124 ainsi :
 En l'état, si on lance l'application (**SHIFT + F5**), voilà ce que l'on obtient :
 
 <div align="center">
-<img src="./assets/erreur.webp" alt="" loading="lazy"/>
+<img src="./assets/erreur.webp" alt="Erreur système de Test1.exe : impossible de démarrer le programme car il manque freeglut.dll" loading="lazy"/>
 </div>
 
 
@@ -280,7 +280,7 @@ Pour remédier à ça je vous propose de copier dans le répertoire **./tmp/Open
 Voilà l'organisation de mes fichiers :
 
 <div align="center">
-<img src="./assets/repertoire2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/repertoire2.webp" alt="Dossier Test1 avec freeglut.dll et glew32.dll copiés à côté de Test1.exe" width="900" loading="lazy"/>
 </div>
 
 
@@ -289,7 +289,7 @@ Si maintenant, dans CVI on fait **SHIFT + F5**, ce coup-ci ça tourne et c'est q
 Voilà ce que j'obtiens à l'écran:
 
 <div align="center">
-<img src="./assets/resultat.webp" alt="" loading="lazy"/>
+<img src="./assets/resultat.webp" alt="Fenêtre OpenGL Chapter 1 à 64 images par seconde en 800 x 600 et console INFO OpenGL Version 4.0.0" loading="lazy"/>
 </div>
 
 
@@ -300,7 +300,7 @@ Bon, c'est un peu tout noir, il n'y a rien de sexy mais bon, ce n'est pas grave.
 Afin d'améliorer le nombre de frames par seconde, via le panneau de contrôle NVIDIA, si je désactive la synchronisation verticale alors je passe à 400 frames par sec. Au besoin faites une recherche sur VSync et OpenGL sur le web. En fait les 64 frames qu'on avait tout à l'heure c'est bêtement le taux de rafraîchissement de mon écran. Pour le vérifier faites : Click droit sur  l'écran, Résolution d'écran, Paramètres avancés, onglet Ecran.
 
 <div align="center">
-<img src="./assets/frequence.webp" alt="" loading="lazy"/>
+<img src="./assets/frequence.webp" alt="Propriétés du moniteur Intel HD Graphics 3000 : fréquence de rafraîchissement 60 hertz entourée en rouge" loading="lazy"/>
 </div>
 
 ## Qu'est ce qui peut ratatouiller encore ?
@@ -312,7 +312,7 @@ Par exemple, sur mon portable j'ai deux cartes graphiques (Intel et NVIDIA). Si 
 Voilà ma configuration via l'application NVIDIA :
 
 <div align="center">
-<img src="./assets/nvidia.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/nvidia.webp" alt="Panneau de configuration NVIDIA, Gérer les paramètres 3D : processeur graphique préféré NVIDIA hautes performances" width="900" loading="lazy"/>
 </div>
 
 
@@ -323,7 +323,7 @@ Un autre test possible. Laissez votre votre carte graphique par défaut, allez d
 Dans mon cas voilà ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/resultat_intel.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/resultat_intel.webp" alt="Fenêtre Chapter 1 à 808 images par seconde avec la carte Intel, OpenGL version 3.1.0" width="900" loading="lazy"/>
 </div>
 
 
@@ -334,7 +334,7 @@ On note que la version OpenGL utilisée est alors 3.1 et qu'on tourne à 800 fra
 Je vous propose d'aller dans le menu Build/Target Settings... et d'appliquer les paramètres suivants :
 
 <div align="center">
-<img src="./assets/target_settings.webp" alt="" loading="lazy"/>
+<img src="./assets/target_settings.webp" alt="Target Settings de CVI : All Configurations et Create console application entourés en rouge" loading="lazy"/>
 </div>
 
 

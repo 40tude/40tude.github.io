@@ -16,7 +16,7 @@ Je travaille avec CVI 2012. Dès sa sortie j'ai installé Visual Studio Express 
 Pour rappel, afin de compiler ses codes avec un compilateur optimisé il faut aller dans Options, Build Options, onglet Build Process Options puis selon que vous travaillez en 32 ou en 64 bits, dans le cadre "Compiler for Release Configurations" il faut cliquer sur le bon bouton "..."
 
 <div align="center">
-<img src="./assets/eccmsvc2012.webp" alt="" loading="lazy"/>
+<img src="./assets/eccmsvc2012.webp" alt="Build Options de CVI 2012, onglet Build Process Options, compilateurs 32 et 64 bits actifs sur Standard CVI Compiler" loading="lazy"/>
 </div>
 
 

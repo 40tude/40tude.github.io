@@ -61,7 +61,7 @@ TODO
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600" loading="lazy"/><br/>
 <span>Great Scott!</span>
 </div>
 
@@ -124,7 +124,7 @@ Before we start, let's make sure we're on the same page:
 - You have **read** at least half of **THE** book, [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html) (aka TRPL book).
 
 <div align="center">
-<img src="./assets/img15.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="Cover of The Rust Programming Language, second edition, by Steve Klabnik and Carol Nichols, with Ferris the crab" width="300" loading="lazy"/><br/>
 <span>The Rust Programming Book</span>
 </div>
 - You are somewhat frustrated because you tried but, most of the time you don't understand what you see in the Standard Library documentation.
@@ -140,7 +140,7 @@ Before we start, let's make sure we're on the same page:
 - **Browser:** Any browser with [docs.rust-lang.org/std](https://doc.rust-lang.org/std/) open
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="Home page of the Rust standard library documentation, Crate std 1.91.1, with its sections sidebar" width="600" loading="lazy"/><br/>
 <span>Click the images to zoom in. The Standard Library Documentation Home Page</span>
 </div>
 
@@ -193,7 +193,7 @@ Filtered   : [None, Some(15), Some(25), None, None]
 ```
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Rust Playground filtering a vector of Option values with iter, map and filter, output Raw numbers then Filtered" width="600" loading="lazy"/><br/>
 <span>Run the code in Rust Playground</span>
 </div>
 
@@ -232,7 +232,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 **Emmett:** Two ways. First, the easy way, directly in VS Code.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="VS Code tooltip on vec! in 01ex.rs: the macro_rules definition and its documentation with examples" width="600" loading="lazy"/><br/>
 <span>Getting help in VScode. Again click the images to zoom in and see the tooltip. </span>
 </div>
 
@@ -247,7 +247,7 @@ Creates a [Vec] containing the arguments.
 But let's also learn to use the official documents. Go to [doc.rust-lang.org/std](https://doc./rust-lang.org/std/) and use the search bar at the top. Type "vec" and you'll see results. Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Rust documentation search for vec: module std::vec, struct std::vec::Vec and macro std::vec at the top" width="600" loading="lazy"/><br/>
 <span>Searching in the Standard Library</span>
 </div>
 
@@ -255,7 +255,7 @@ But let's also learn to use the official documents. Go to [doc.rust-lang.org/std
 **Marty:** Found it! [macro std::vec](https://doc.rust-lang.org/std/macro.vec.html). Okay, it says it "creates a `Vec` containing the arguments." Simple enough.
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Documentation page of Macro vec with its macro_rules definition, Creates a Vec containing the arguments" width="600" loading="lazy"/><br/>
 <span>The Rust documentation page for <code>Macro vec</code></span>
 </div>
 
@@ -284,7 +284,7 @@ But let's also learn to use the official documents. Go to [doc.rust-lang.org/std
 The top of the page looks like:
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Documentation page of Struct Vec: pub struct Vec with an Allocator parameter, a contiguous growable array type" width="600" loading="lazy"/><br/>
 <span>The Rust documentation page for <code>Struct Vec</code></span>
 </div>
 
@@ -316,21 +316,21 @@ This is important because once we are comfortable with the documentation of the 
 This is obvious but, too often forgotten, note that 4 buttons are at our disposal on every page.
 
 <div align="center">
-<img src="./assets/img34.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img34.webp" alt="Page header buttons of the docs: Search, Settings, Help and Summary" width="600" loading="lazy"/><br/>
 <span>Buttons available on every page</span>
 </div>
 
 Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did you know about `_`? Try them all.
 
 <div align="center">
-<img src="./assets/img35.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img35.webp" alt="rustdoc help dialog with Keyboard Shortcuts and Search Tricks" width="600" loading="lazy"/><br/>
 <span>Help information & keyboard shortcuts</span>
 </div>
 
 Press `ESC` to close the Help window then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
 
 <div align="center">
-<img src="./assets/img36.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img36.webp" alt="Struct Vec page in summary mode: description collapsed, Implementations listing new, with_capacity and from_raw_parts" width="600" loading="lazy"/><br/>
 <span>Summary of the page</span>
 </div>
 
@@ -342,7 +342,7 @@ As with your beloved code editor it is important to be able to use the keyboard 
 **1. Sidebar Navigation (Left Panel)**
 
 <div align="center">
-<img src="./assets/img16.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img16.webp" alt="Struct Vec page with the left sidebar framed in green: Sections and the alphabetical list of Methods" width="600" loading="lazy"/><br/>
 <span>Sidebar Navigation</span>
 </div>
 
@@ -370,7 +370,7 @@ The sidebar allows us to jump directly to the part of the page we’re intereste
 **2. Main Header and Description**
 
 <div align="center">
-<img src="./assets/img17.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img17.webp" alt="Struct Vec page with the main content framed in green: signature, description and Examples" width="600" loading="lazy"/><br/>
 <span>Main content</span>
 </div>
 
@@ -396,7 +396,7 @@ At the top of the main content area (on the right), again, but it doesn't hurt t
 **3. Detailed Description and Examples**
 
 <div align="center">
-<img src="./assets/img18.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img18.webp" alt="Slicing and Capacity and reallocation sections of the Vec documentation" width="600" loading="lazy"/><br/>
 <span>Main content</span>
 </div>
 
@@ -416,7 +416,7 @@ This section can be expanded or collapsed to quickly access to the Implementatio
 **4. Implementations Section**
 
 <div align="center">
-<img src="./assets/img19.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img19.webp" alt="Implementations section of Vec: new and with_capacity with their documentation" width="600" loading="lazy"/><br/>
 <span>Implementations section - The description is collapsed</span>
 </div>
 
@@ -436,14 +436,14 @@ Take your time to visit your new home... Scroll down and find out `impl<T> Vec<T
 **5. Methods from Deref**
 
 <div align="center">
-<img src="./assets/img26.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img26.webp" alt="Methods from Deref to a slice of Vec: iter and iter_mut documented as slice methods" width="600" loading="lazy"/><br/>
 <span>Methods from Deref for <code>std::vec::Vec</code></span>
 </div>
 
 In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case. Duplicate the tab in your favorite browser, press `/` (or `s`) to search, type `string`, once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String`, press ENTER, scroll down the sidebar to find the section **Methods from Deref**, it should say : `Methods from Deref<Target = str>`. Don't trust me. Do it and do it now!
 
 <div align="center">
-<img src="./assets/img27.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img27.webp" alt="Struct String page with the sidebar section Methods from Deref to str: as_ascii, as_bytes, bytes, chars, contains" width="600" loading="lazy"/><br/>
 <span>Methods from Deref for <code>std::string::String</code></span>
 </div>
 
@@ -455,7 +455,7 @@ Some types implement the `Deref` trait to behave like another underlying type. W
 **Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is used. Don't you remember what you **read** in Chap 15 of the TRPL book about the implicit deref coercions: "*Deref coercion* convert a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::String::string` is still available in the brwoser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
 
 <div align="center">
-<img src="./assets/img28.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img28.webp" alt="len() listed under Methods from Deref to str: returns the length of self in bytes, not chars" width="600" loading="lazy"/><br/>
 <!-- <span>.len()  <code>std::string::String</code></span> -->
 </div>
 
@@ -477,7 +477,7 @@ fn main() {
 **Marty:** I know, I **read** the documentation for `.is_ascii()`. Ok... It says...
 
 <div align="center">
-<img src="./assets/img29.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img29.webp" alt="Documentation of is_ascii: checks if all characters in this string are within the ASCII range, with an example" width="600" loading="lazy"/><br/>
 <!-- <span>.len()  <code>std::string::String</code></span> -->
 </div>
 
@@ -518,13 +518,13 @@ Now, Marty, give me a favor. Show me how you would trace the deref chain using o
 **Marty:** Well... Here are the steps I would follow:
 1. On the tab where the Standard Library page is, press `/` and type `box` or `Box<T>`
     <div align="center">
-    <img src="./assets/img30.webp" alt="" width="600" loading="lazy"/><br/>
+    <img src="./assets/img30.webp" alt="Rust documentation search for box: std::boxed::Box, the std::boxed module and box_new" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
     </div>
 1. Navigate with the down arrow ⬇️ and highlight the line `struct std::boxed::Box` then press `ENTER` to land on the page `std::boxed::Box`.
 1. I scroll down the sidebar and I look for the section "Trait Implementations" and find `Deref`. I **read** that `Box<T>` implements `impl<T, A> Deref for Box<T, A>`.
     <div align="center">
-    <img src="./assets/img31.webp" alt="" width="600" loading="lazy"/><br/>
+    <img src="./assets/img31.webp" alt="Trait implementation Deref for Box: type Target = T and fn deref returning a reference to T" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
     </div>
     I don't know yet what `A` is (more info later) but **reading** the signature of `deref` I understand that for a `Box<String>`, dereferencing gives me a `&String`.
@@ -532,17 +532,17 @@ Now, Marty, give me a favor. Show me how you would trace the deref chain using o
 1. Here I realize I have 2 possibilities.
     1. As before, I can scroll down the sidebar and Look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it
     <div align="center">
-    <img src="./assets/img32.webp" alt="" width="600" loading="lazy"/><br/>
+    <img src="./assets/img32.webp" alt="is_ascii under Methods from Deref to str in the String page sidebar" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
     </div>
     1. Or, I can scroll down the sidebar and look for the section "Trait Implementations" and find `Deref` and click on it. I **read** that `String` implements `Deref<Target = str>`.
     <div align="center">
-    <img src="./assets/img33.webp" alt="" width="600" loading="lazy"/><br/>
+    <img src="./assets/img33.webp" alt="Trait Implementations of String: impl Deref for String with type Target = str" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
     </div>
     On the line `type Target = str` I click on the word `str` (in green) and I land on the `str` documentation page. In the "Methods" section, I find `is_ascii()`
     <div align="center">
-    <img src="./assets/img41.webp" alt="" width="600" loading="lazy"/><br/>
+    <img src="./assets/img41.webp" alt="is_ascii documented as a const fn of str, 1.23.0, with its ASCII and non-ASCII examples" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
     </div>
 
@@ -558,7 +558,7 @@ Hey Doc, you know what?
 **6. Trait, Auto-Trait, and Blanket Implementations**
 
 <div align="center">
-<img src="./assets/img20.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img20.webp" alt="Auto Trait Implementations of Vec (Freeze, RefUnwindSafe, Send, Sync, Unpin) and the Blanket Implementations list" width="600" loading="lazy"/><br/>
 <span>Trait, Auto-Trait, and Blanket Implementations</span>
 </div>
 
@@ -610,7 +610,7 @@ These sections really help to understand how the type interacts with Rust’s tr
 **Marty:** Waouh... This is a lot of information. I didn't know all that. Hm... Can we go back to the top of the page? What's that `A = Global` thing? I met it already when I checked that `Box<T>` implements `impl<T, A> Deref for Box<T, A>`. Last time I ignored it but here, it comes again...
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Documentation page of Struct Vec: pub struct Vec with an Allocator parameter, a contiguous growable array type" width="600" loading="lazy"/><br/>
 <span>The Rust documentation page for <code>Struct Vec</code></span>
 </div>
 
@@ -662,14 +662,14 @@ fn main() {
 **Emmett:** Let's use VS Code first. Put your cursor on `.iter()` and hover over it. Alternatively you can right click on `.iter()` then select **F12** (Go to Definition), or click on it and press **F12** directly.
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Right-click on .iter() in VS Code with Go to Definition highlighted" width="600" loading="lazy"/><br/>
 <span>Right click on <code>.iter()</code></span>
 </div>
 
 **Marty:** If I hover over `.iter()` and **read** the content of the IntelliTooltip
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="VS Code hover on iter(): core::slice, pub const fn iter(&self), returns an iterator over the slice, T = Option of i32" width="600" loading="lazy"/><br/>
 <span>IntelliTooltip, Intellisense or Hover Information</span>
 </div>
 
@@ -718,7 +718,7 @@ The story told in these four lines is as follows: "This is the `iter()` method f
 **Emmett:** Here is <span style="color:orange"><b>THE trick of the day</b></span>. Move the cursor over `.map()` and **read** the tooltip.
 
 <div align="center">
-<img src="./assets/img37.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img37.webp" alt="VS Code hover on map(): core::iter::traits::iterator::Iterator, pub fn map with its signature and description" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -728,7 +728,7 @@ The story told in these four lines is as follows: "This is the `iter()` method f
 * **Line 1:** `core::iter::traits::iterator::Iterator`. This tells us we're looking at documentation for the `map` method from the `Iterator`. At this point, I'm not sure to know what is an `Iterator`. However I know it is one of the core element of the Rust language since it is available "before" (or outside) the `std` crate... Anyway, the full path shows it's in the core library, under iter, then traits, then iterator. On the Standard Library documentation home page, `core` is at the same level than `std`. Theses are 2 different beasts.
 
 <div align="center">
-<img src="./assets/img40.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img40.webp" alt="Home page of the Rust core library documentation, Crate core 1.91.1" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -776,7 +776,7 @@ At this point, the rest looks to me like Klingon.
 So I go on the page with the Standard Library documentation, press `/`, type `Iter`, select the `std::slice::Iter`, press `ENTER`
 
 <div align="center">
-<img src="./assets/img38.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img38.webp" alt="Rust documentation search for Iter listing many Iter structs, std::slice::Iter, immutable slice iterator, highlighted" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -784,7 +784,7 @@ So I go on the page with the Standard Library documentation, press `/`, type `It
 In the side bar of the `std::slice::Iter`, I find the `Trait Implementations` section. Tadaa! The struct implement the `Iterator` trait and the type of the item it iterates over is `&a' T`. So in my case it will return `&Option<i32>`.
 
 <div align="center">
-<img src="./assets/img39.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img39.webp" alt="Trait Implementations of slice Iter: impl Iterator for Iter with type Item = &'a T framed in green" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -909,7 +909,7 @@ Think of it like two people building a bridge from opposite sides of a river:
 
 
 <div align="center">
-<img src="./assets/img46.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img46.webp" alt="Aerial view of a cable-stayed bridge under construction over a river, its deck not yet joined" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -1111,7 +1111,7 @@ I don't get it. Why is `words` "moved"? I just wanted to iterate over it!
 **Marty:** Okay, I'll hover over `.into_iter()` in VS Code...
 
 <div align="center">
-<img src="./assets/img47.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img47.webp" alt="VS Code hover on .into_iter() of a Vec of String: impl IntoIterator for Vec, creates a consuming iterator" width="600" loading="lazy"/><br/>
 <span>Hovering over <code>.into_iter()</code></span>
 </div>
 
@@ -1146,14 +1146,14 @@ T = &str, A = Global
 **Marty:** In the browser, on any tab where a page of the Standard Library is display, I press `/`, enter `into_iter`. Wow! It’s packed tonight at the club entrance.
 
 <div align="center">
-<img src="./assets/img48.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img48.webp" alt="Rust documentation search for into_iter: many IntoIter structs and into_iter methods, std::vec::Vec::into_iter highlighted" width="600" loading="lazy"/><br/>
 <span>Searching for <code>into_iter</code></span>
 </div>
 
 I use the down arrow ⬇️, highlight the line `method std::vec::Vec::into_iter`, press ENTER, land on the page
 
 <div align="center">
-<img src="./assets/img49.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img49.webp" alt="Documentation of impl IntoIterator for Vec: fn into_iter, its example, type Item = T and type IntoIter" width="600" loading="lazy"/><br/>
 <!-- <span>Searching for <code>into_iter</code></span> -->
 </div>
 
@@ -1181,7 +1181,7 @@ I use the down arrow ⬇️, highlight the line `method std::vec::Vec::into_iter
 **Marty:** We used `.iter()`! Let me check its signature in the documentation. I'll go to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/), search for `Vec`, and look for the `iter` method.
 
 <div align="center">
-<img src="./assets/img50.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img50.webp" alt="iter found in the Vec sidebar: pub fn iter(&self), returns an iterator over the slice, with an example" width="600" loading="lazy"/><br/>
 <span>Finding <code>.iter()</code> in the Vec documentation</span>
 </div>
 
@@ -1290,7 +1290,7 @@ fn main() {
 Let me hover over it...
 
 <div align="center">
-<img src="./assets/img43.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img43.webp" alt="VS Code hover on map(): pub trait Iterator, pub fn map, Self = Iter of Option of i32, takes a closure and creates an iterator" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -1450,7 +1450,7 @@ fn main() {
 Here's what the docs show:
 
 <div align="center">
-<img src="./assets/img42.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img42.webp" alt="VS Code hover on filter(): core::option::Option, pub const fn filter, returns None if the option is None" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -1468,14 +1468,14 @@ where
 Using the Standard Library documentation web page I make sure to filter the results and to restrict them to the crate `core`
 
 <div align="center">
-<img src="./assets/img44.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img44.webp" alt="Rust core library search for filter, search scope set to core and framed in green, Option::filter highlighted" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
 If I click, I realize that the documentation slightly differs from what I can see int the code. For example `const` had been lost.
 
 <div align="center">
-<img src="./assets/img45.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img45.webp" alt="Documentation of Option::filter: returns None if None, otherwise calls predicate and keeps Some(t) if it returns true" width="600" loading="lazy"/><br/>
 <!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
 </div>
 
@@ -1882,7 +1882,7 @@ See those `type Item = T` and `type IntoIter = ...` lines? Those are the associa
 You can also find them in VS Code. Hover over or go to definition of the trait, and you'll see the associated types declared.
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="VS Code hover on iter() with the Go to links at the bottom, Iterator framed in yellow" width="600" loading="lazy"/><br/>
 <span>Click on the <code>Iterator</code> link</span>
 </div>
 
@@ -1890,14 +1890,14 @@ You can also find them in VS Code. Hover over or go to definition of the trait, 
 Let's look at the [`Iterator` trait](https://doc.rust-lang.org/std/iter/trait.Iterator.html):
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="Rust documentation search for Iterator: std::iter::Iterator, a trait for dealing with iterators, at the top" width="600" loading="lazy"/><br/>
 <span>Search for "Iterator" in the Rust Standard Library documentation</span>
 </div>
 
 Then
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="Rust documentation search for Iterator: std::iter::Iterator, a trait for dealing with iterators, at the top" width="600" loading="lazy"/><br/>
 <span>Click on <code>std::iter::Iterator</code></span>
 </div>
 
@@ -2013,7 +2013,7 @@ Look at [`From` for `PathBuf`](https://doc.rust-lang.org/std/path/struct.PathBuf
 Welcome home!
 
 <div align="center">
-<img src="./assets/img13.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img13.webp" alt="Rust documentation search for pathbuf: std::path::PathBuf, to_path_buf and into_path_buf" width="600" loading="lazy"/><br/>
 <span>Search for "pathbuf" in the Rust Standard Library documentation</span>
 </div>
 
@@ -2021,7 +2021,7 @@ Welcome home!
 Scroll down on the left
 
 <div align="center">
-<img src="./assets/img14.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="Trait Implementations of PathBuf: several From implementations converting from an OsStr reference, Box of Path or Cow of Path" width="600" loading="lazy"/><br/>
 <span>Trait Implementations</span>
 </div>
 

@@ -74,7 +74,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Floating mountains covered with jungle in the mist, like the landscapes of the film Avatar" width="450" loading="lazy"/><br/>
 <span></span>
 </div>
 
@@ -586,7 +586,7 @@ Goodbye!
 <!-- ###################################################################### -->
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="A large standing stone in a field with Stonehenge in the background" width="450" loading="lazy"/><br/>
 <span></span>
 </div>
 
@@ -654,7 +654,7 @@ Now go build something real. And if you have time, check out the [Bonus episode]
 ## Webliography
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="The black monolith among prehistoric apes in a rocky desert, from 2001: A Space Odyssey" width="450" loading="lazy"/><br/>
 <!-- <span></span> -->
 </div>
 
@@ -694,7 +694,7 @@ Now go build something real. And if you have time, check out the [Bonus episode]
 -->
 
 <!-- <div align="center">
-<img src="./assets/img99.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img99.webp" alt="Retro comic drawing of an astronaut near a rocket entering a door in a huge stone monolith, a ringed planet behind, saying Hello, Buck." width="450" loading="lazy"/><br/>
 <span></span>
 </div> -->
 

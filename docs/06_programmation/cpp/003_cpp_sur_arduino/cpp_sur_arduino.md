@@ -87,21 +87,21 @@ sudo apt-get install arduino
 * Aller dans préférences et checker la case "Afficher les résultats détaillés pendant la compilation"
 
 <div align="center">
-<img src="./assets/Capture-Préférences.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-Préférences.webp" alt="Préférences de l'IDE Arduino avec la case Afficher les résultats détaillés pendant la compilation cochée" width="900" loading="lazy"/>
 </div>
 
 
 * Ouvrir l'exemple de base Blink. Brancher le Arduino. Compiler et déployer
 
 <div align="center">
-<img src="./assets/Capture-Blink-Arduino-21.0.5dfsg2-4-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-Blink-Arduino-21.0.5dfsg2-4-1.webp" alt="IDE Arduino avec l'exemple Blink et la sortie détaillée de avr-g++ qui montre le dossier temporaire de build" width="900" loading="lazy"/>
 </div>
 
 
 * Aller dans le répertoire temporaire où l'environnement a déposé les fichiers compilés et repérer `core.a`
 
 <div align="center">
-<img src="./assets/Capture-build1302400902515499433.tmp_.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Capture-build1302400902515499433.tmp_.webp" alt="Dossier temporaire build1302400902515499433.tmp avec les fichiers compilés et core.a sélectionné" width="900" loading="lazy"/>
 </div>
 
 

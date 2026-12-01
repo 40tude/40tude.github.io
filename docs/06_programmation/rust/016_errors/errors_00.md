@@ -116,7 +116,7 @@ fn main() -> Result<()> {
 -->
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -157,14 +157,14 @@ fn main() -> Result<()> {
 A long time ago (2010, may be) I read a `.pdf` about the N-Body Simulations. Too bad, I can't find it on the web anymore, but here's a copy of [volume 1]({%link docs/06_programmation/rust/016_errors/assets/volume1.pdf%}). It was based on Ruby but it was great, easy to follow etc. One thing was that it was written as a conversation between **Bob** and **Alice**. Later the code was re-written in Python and the set of `.pdf` was merged into an expensive printed book (55$ when I bought my copy). Today (sept 2025) you can find it on [AMZN](https://www.amazon.fr/Moving-Planets-Around-Introduction-Exoplanetary/dp/0262539349) for 28€.
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Cover of Moving Planets Around, An Introduction to N-Body Simulations Applied to Exoplanetary Systems" width="225" loading="lazy"/><br/>
 <span>Moving Planets Around</span>
 </div>
 
 Last week I start reading `The Basics of Bitcoins and Blockchains` ([AMZN](https://www.amazon.fr/dp/1642506737?ref=ppx_yo2ov_dt_b_fed_asin_title)).
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Cover of The Basics of Bitcoins and Blockchains by Antony Lewis" width="225" loading="lazy"/><br/>
 <span>The Basics of Bitcoins and Blockchains</span>
 </div>
 
@@ -335,7 +335,7 @@ Now, having this in mind here is what I do and why.
 At the time of writing here is what I see:
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="VS Code with the 00_u_are_errors project, examples ex00.rs to ex07.rs, and ex00.rs open with a breakpoint on line 5" width="450" loading="lazy"/><br/>
 <span>Click on the image to zoom in</span>
 </div>
 
@@ -365,7 +365,7 @@ At the time of writing here is what I see:
 * This set a breakpoint on line 5. See below:
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img02.webp" alt="ex00.rs in VS Code: let bob = 5 and println, a red breakpoint on line 5" width="450" loading="lazy"/>
 </div>
 
 
@@ -373,7 +373,7 @@ At the time of writing here is what I see:
 * In the list box, select the option corresponding to your configuration (LLDB or MSVC). See below:
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img05.webp" alt="VS Code Run and Debug configuration list: Debug (MSVC), Release (MSVC) and Debug (CodeLLDB)" width="450" loading="lazy"/>
 </div>
 
 
@@ -384,7 +384,7 @@ At the time of writing here is what I see:
     * The execution stops on line 5. See below:
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img03.webp" alt="Debugger stopped on line 5 of ex00.rs, Local variables still empty" width="450" loading="lazy"/>
 </div>
 
 * Press `F10` to move forward
@@ -392,7 +392,7 @@ At the time of writing here is what I see:
     * On the left hand side, in the Local subset of variables, we can check that `bob` is now equal to 5. See below:
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img04.webp" alt="After one step the debugger is on line 6 and the Local view shows bob = 5" width="450" loading="lazy"/>
 </div>
 
 * Press `F5` to continue and reach the end  of the code
@@ -491,7 +491,7 @@ To see the list of `tasks`, in VSCode, press `ALT+T` then press `R`. Below we ca
 
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img06.webp" alt="VS Code Run Task picker with cargo-build-release and cargo-build-debug at the top" width="450" loading="lazy"/>
 </div>
 
 
@@ -579,7 +579,7 @@ To see the list of `tasks`, in VSCode, press `ALT+T` then press `R`. Below we ca
 Let's take some time and see how one could work on the second exercice. If I search "Rust open txt file" on Google, one of the links drive me to the excellent [Rust By Example](https://doc.rust-lang.org/rust-by-example/std_misc/file/open.html). See below:
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Rust By Example page on std::fs::File::open with its read-only open and read_to_string example" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -600,7 +600,7 @@ This is great because on line 11 it uses `std::fs::File::open()` but the code is
 Copy/paste/save the file as `ex01.rs` or open your eyes: the code is already in `00_u_are_errors/examples/ex01.rs`. To make sure the code works as expected I can press F5 or open a terminal then enter `cargo run -p u_are_errors --example ex01`. Here is what I see in the Debug Console once I pressed F5:
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="DEBUG CONSOLE: thread main panicked at examples/ex01.rs:12:21, couldn't open hello.txt, os error 2" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -649,7 +649,7 @@ The program '[30708] ex02.exe' has exited with code 0 (0x0).
 In fact, with [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}), if I press `CTRL+ALT` I can reveal the datatype. Click on the screen capture below and look for the data type in gray:
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="ex02.rs with inlay hints: f is a Result<File, Error> returned by std::fs::File::open(foo.txt)" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -683,7 +683,7 @@ fn main() {
 On the lhs of the equal sign, I express my expectation. I expect a `std::fs::File`. Obviously this does not fly very well. We don't even need to try to build. Indeed, the red squiggles warn us and if we hover them with the cursor we get a clear explanation and some advises. See below:
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="Compiler error in ex03.rs: mismatched types, expected std::fs::File, found Result<File, io::Error>, with a hint to use expect" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -789,21 +789,21 @@ This said, let's go back to the source code:
 
 
 <div align="center">
-<img src="./assets/img13.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img13.webp" alt="Two grinning puppet airline pilots in a cockpit, illustrating the advice not to push the little button on the joystick" width="450" loading="lazy"/><br/>
 <span>Don't push the little button on the joystick</span>
 </div>
 
 Run the code (F5) to see it in `panic!()`
 
 <div align="center">
-<img src="./assets/img14.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="ex05.rs panics in the DEBUG CONSOLE: Panic! opening the file, Os code 2, NotFound, file not found" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
 Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors/`) to `foo.txt` and run the code (F5)
 
 <div align="center">
-<img src="./assets/img15.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="Once foo.txt exists, ex05.rs prints the File handle then the lorem ipsum content and exits with code 0" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -837,7 +837,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 1. We get access to the type alias `pub type Result<T> = result::Result<T, Error>`
 
 <div align="center">
-<img src="./assets/img16.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img16.webp" alt="Hover on io::Result in the Read trait source: pub type Result<T> = result::Result<T, Error>, a specialized Result for I/O" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -861,7 +861,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
     * Because at the top of the source code if I hover the line `use std::io::Read;` I'm told `Read` is a trait.
 
 <div align="center">
-<img src="./assets/img17.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img17.webp" alt="Hover on use std::io::Read in ex05.rs: pub trait Read, the trait for reading bytes from a source" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

@@ -21,7 +21,7 @@ Typiquement voilà ce que cela peut donner dans un PowerShell sous Win Terminal.
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-16.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="PowerShell dans Windows Terminal avec un prompt Oh My Posh indiquant le dossier modern-cmake et la branche Git master" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -123,7 +123,7 @@ En haut à gauche de la fenêtre PowerShell qu'on a sous les yeux, il faut aller
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-17.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="Propriétés de la console Windows PowerShell, onglet Police, police MesloLGM NF sélectionnée en taille 18" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -133,7 +133,7 @@ Pour voir ce que peut donner Oh my Posh on peut saisir la commande suivante dans
 Oh my Posh va alors afficher tous les thèmes dont il dispose. Par exemple, voilà ce que cela donne chez moi.
 
 <div align="center">
-<img src="./assets/image-18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Sortie de Get-PoshThemes montrant plusieurs thèmes de prompt, dont spaceship, star, stelbent.minimal, ys et zash" width="900" loading="lazy"/>
 </div>
 
 
@@ -180,7 +180,7 @@ Ensuite on affiche les paramètres : **CTRL + virgule**
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-19.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Paramètres de Windows Terminal, page Démarrage, profil par défaut Windows PowerShell" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -189,7 +189,7 @@ Enfin, il faut cliquer sur la roue crantée en bas à gauche. VSCode doit s'ouvr
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-21.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Menu des terminaux de VSCode ouvert, option Configure Terminal Settings en bas" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -198,7 +198,7 @@ Afin d'éditer les settings en mode texte plutôt qu'en mode graphique, lorsque 
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-22.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Barre des paramètres de VSCode, 63 Settings Found, avec l'icône d'ouverture du fichier settings.json en haut à droite" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -207,7 +207,7 @@ Voilà à quoi ressemble les settings du terminal de mon VSCode
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-23_1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-23_1.webp" alt="settings.json de VSCode avec terminal.integrated.fontFamily réglé sur MesloLGM NF" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -218,7 +218,7 @@ Exemple de que cela donne finalement dans VSCode
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-23.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="VSCode avec un fichier C++ ouvert et le terminal intégré qui affiche le prompt Oh My Posh" width="900" loading="lazy"/>
 &nbsp;
 </div>
 

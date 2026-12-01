@@ -57,13 +57,13 @@ Cela veut dire :
 Si on revoit l'action au ralenti, voilà ce que cela donne à l'écran. Appui sur les touches Windows et "r". Pas besoin de saisir un "R" majuscule, il faut juste appuyer sur la touche "r". La boite de dialogue pour la saisie de la commande apparaît.
 
 <div align="center">
-<img src="./assets/image-75_1.webp" width=450 alt="" width=450 loading="lazy"/>
+<img src="./assets/image-75_1.webp" width=450 alt="Boîte de dialogue Exécuter ouverte avec WIN + R, champ Ouvrir vide, au-dessus de la barre des tâches" width=450 loading="lazy"/>
 </div>
 
 Saisie de la commande "winver" puis appui sur ENTER
 
 <div align="center">
-<img src="./assets/image-76.webp" width=450 alt="" width=450 loading="lazy"/>
+<img src="./assets/image-76.webp" width=450 alt="Boîte Exécuter avec la commande winver saisie avant d'appuyer sur ENTER" width=450 loading="lazy"/>
 </div>
 
 ### 2eme Cas
@@ -82,21 +82,21 @@ Cela veut dire :
 À l'écran, voilà ce que cela donne. Appui sur la touche Win. Le menu Windows apparaît.
 
 <div align="center">
-<img src="./assets/image-75.webp" width=450 alt="" width=450 loading="lazy"/>
+<img src="./assets/image-75.webp" width=450 alt="Menu Démarrer de Windows 10 ouvert après un appui sur la touche WIN, liste des applications" width=450 loading="lazy"/>
 </div>
 
 
 Il ne faut pas se poser de question et commencer à taper le mot "info" au clavier. Quand je tape les lettres, les différentes applications susceptibles d'être lancées apparaissent. Quand je vois celle que je veux en haut de la liste je clique sur ENTER.
 
 <div align="center">
-<img src="./assets/image-75-1.webp" width=450  alt="" width=450 loading="lazy"/>
+<img src="./assets/image-75-1.webp" width=450  alt="Recherche du menu Démarrer : en tapant info, Informations système apparaît en meilleur résultat" width=450 loading="lazy"/>
 </div>
 
 
 Dans le cas où il faudrait lancer l'application en question en mode **Administrateur**, pas besoin d'utiliser la souris. Il suffit d'utiliser les flèches du clavier pour se déplacer une fois à droite puis une fois vers le bas pour mettre le focus sur l'option "Exécuter en tant que...". Quand c'est fait, on appuie sur ENTER.
 
 <div align="center">
-<img src="./assets/image-77.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-77.webp" alt="Volet de droite de la recherche avec l'option Exécuter en tant qu'administrateur sélectionnée au clavier" width="450" loading="lazy"/>
 </div>
 
 ## Version de Windows
@@ -109,7 +109,7 @@ Allez, c'est parti je vérifie la version de Windows que j'utilise :
 * "winver" + ENTER
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Fenêtre À propos de Windows : Windows 10 version 22H2, build 19045.2311" width="450" loading="lazy"/>
 </div>
 
 
@@ -119,7 +119,7 @@ On va aller jeter un oeil dans les informations système
 * "info" + ENTER
 
 <div align="center">
-<img src="./assets/image-61.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-61.webp" alt="Informations système : Windows 10 Professionnel, version 10.0.19045, ordinateur SURF-PHILIPPE, modèle Surface Book" width="450" loading="lazy"/>
 </div>
 
 ### Ligne de commande (PowerShell ou WT)
@@ -135,7 +135,7 @@ Get-ComputerInfo -Property WindowsUBR
 ```
 
 <div align="center">
-<img src="./assets/image-124.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-124.webp" alt="PowerShell 7.3.0 affiche la version 22H2, l'OSVersion 10.0.19045 et WindowsUBR 2311" width="900" loading="lazy"/>
 </div>
 
 
@@ -158,7 +158,7 @@ Je vais prendre un peu de temps pour expliquer, promouvoir et illustrer. L'idée
 * Si besoin je sélectionne le disque C (celui où Windows est installé) et j'appuie sur Configurer...
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Propriétés système, onglet Protection du système, protection activée sur Windows (C:) avec les boutons Configurer et Créer" width=450 loading="lazy"/>
 </div>
 
 
@@ -172,29 +172,29 @@ Là, j'active la protection et je réserve un certain pourcentage du disque pour
 À titre informatif, en ce qui me concerne, j'ai 2 points de restauration qui prennent 15.5 GB
 
 <div align="center">
-<img src="./assets/image-78.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-78.webp" alt="Restauration du système listant deux points : Before using W10DebloaterGUI.ps1 et RestorePoint1" width="450" loading="lazy"/>
 </div>
 
 
 Bon bref, quand la première boite de dialogue est à l'écran, j'appuie sur Créer, je donne un nom au point de restauration et c'est terminé.
 
 <div align="center">
-<img src="./assets/image-79.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-79.webp" alt="Fenêtre Créer un point de restauration avec la description 20221127 - Redaction billet blog" width=450 loading="lazy"/>
 </div>
 
 
 En cas de problème il faudra revenir sur la boite de dialogue initiale et appuyer sur le bouton "Restauration de système...". Il suffira alors de choisir le nom du bon point de restauration
 
 <div align="center">
-<img src="./assets/image-23_2022_11.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-23_2022_11.webp" alt="Propriétés système, onglet Protection du système, avec le bouton Restauration du système en haut" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-81.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-81.webp" alt="Assistant Restauration du système : restauration recommandée ou choix d'un autre point de restauration" width="450" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-82.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-82.webp" alt="Liste des points de restauration avec le nouveau point manuel 20221127 - Redaction billet blog en tête" width="450" loading="lazy"/>
 </div>
 
 
@@ -212,7 +212,7 @@ Si un jour il faut trouver de la place on peut supprimer les points de restaurat
 * Bouton "Supprimer" sur la boîte de dialogue
 
 <div align="center">
-<img src="./assets/image-140.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-140.webp" alt="Nettoyage de disque, onglet Autres options : confirmation pour supprimer tous les points de restauration sauf le plus récent" width="450" loading="lazy"/>
 </div>
 
 
@@ -234,7 +234,7 @@ Si un jour il faut trouver de la place on peut supprimer les points de restaurat
   + Checkpoint-Computer –Description "20221129 - Billet Blog"
 
 <div align="center">
-<img src="./assets/image-125.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-125.webp" alt="Get-ComputerRestorePoint liste quatre points de restauration, de RestorePoint1 à O&O ShutUp10++" width="450" loading="lazy"/>
 </div>
 
 
@@ -256,7 +256,7 @@ L'idée c'est d'avoir une photographie du système avant de faire quoique ce soi
 * **CTRL + TAB** pour aller sur l'onglet performance
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Onglet Performance du Gestionnaire des tâches au démarrage : 192 processus, 2821 threads, processeur à 30 pour cent" width="450" loading="lazy"/>
 </div>
 
 
@@ -269,7 +269,7 @@ Au bas de la page, je vois qu'il y a 192 processus qui tournent. Idéalement je 
 ### Les process les plus gourmands en processeur
 {: .no_toc }
 <div align="center">
-<img src="./assets/image-26.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-26.webp" alt="Gestionnaire des tâches trié par Processeur : l'indexeur Microsoft Windows Search en tête à 10 pour cent" width="450" loading="lazy"/>
 </div>
 
 
@@ -278,7 +278,7 @@ Au bas de la page, je vois qu'il y a 192 processus qui tournent. Idéalement je 
 ### Les process les plus gourmands en mémoire
 {: .no_toc }
 <div align="center">
-<img src="./assets/image-62.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-62.webp" alt="Gestionnaire des tâches trié par Mémoire : Dropbox en tête avec 293 Mo, suivi de Google Chrome" width="450" loading="lazy"/>
 </div>
 
 ### Ligne de commande (PowerShell ou WT)
@@ -296,14 +296,14 @@ Cela se fait via le gestionnaire de tâches
 * Faire clic droit dans l'en-tête et cliquer sur toutes des cases à cocher
 
 <div align="center">
-<img src="./assets/image-63.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-63.webp" alt="Clic droit sur l'en-tête des colonnes de l'onglet Détails, toutes les colonnes cochées sauf Ligne de commande" width="450" loading="lazy"/>
 </div>
 
 
 * Faire ensuite le tri dans les informations que vous souhaitez garder. Par exemple, j'aime bien voir la ligne de commande utilisée
 
 <div align="center">
-<img src="./assets/image-83.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-83.webp" alt="Gestionnaire des tâches avec la colonne Ligne de commande affichée pour chaque processus" width="450" loading="lazy"/>
 </div>
 
 
@@ -313,7 +313,7 @@ Cela se fait via le gestionnaire de tâches
 * Si besoin double clic sur une ligne et la mettre en "Désactivé"
 
 <div align="center">
-<img src="./assets/image-64.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-64.webp" alt="Onglet Démarrage : Dropbox, OneDrive et Windows Security activés, les autres applications désactivées" width="450" loading="lazy"/>
 </div>
 
 ## Visite de la base de registre
@@ -324,7 +324,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * "regedit" + ENTER
 
 <div align="center">
-<img src="./assets/image-114.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-114.webp" alt="Éditeur du Registre ouvert sur Ordinateur avec les cinq ruches HKEY à gauche" width="450" loading="lazy"/>
 </div>
 
 
@@ -334,7 +334,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * Voilà alors ce que je vois
 
 <div align="center">
-<img src="./assets/image-115.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-115.webp" alt="Clé Run de HKEY_CURRENT_USER contenant les lancements de Microsoft Edge et de OneDrive" width="450" loading="lazy"/>
 </div>
 
 
@@ -345,7 +345,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
     * ``HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run``
 
 <div align="center">
-<img src="./assets/image-116.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-116.webp" alt="Clé Run de HKEY_LOCAL_MACHINE ne contenant que SecurityHealth" width="450" loading="lazy"/>
 </div>
 
 
@@ -364,7 +364,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * Appuyer sur la flèche de la barre de taches
 
 <div align="center">
-<img src="./assets/image-30.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-30.webp" alt="Zone de notification ouverte par la flèche de la barre des tâches, info-bulle Dropbox 161.4.4923 à jour" width="450" loading="lazy"/>
 </div>
 
 
@@ -382,7 +382,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * Vérifier que le switch est off dans "Redémarrer des applications"
 
 <div align="center">
-<img src="./assets/image-106.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-106.webp" alt="Options de connexion, section Redémarrer des applications avec le switch sur Désactivé" width="450" loading="lazy"/>
 </div>
 
 
@@ -396,7 +396,7 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * "%temp%" + ENTER
 
 <div align="center">
-<img src="./assets/image-34.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-34.webp" alt="Recherche %temp% saisie dans la zone de recherche de la barre des tâches" width=450 loading="lazy"/>
 </div>
 
 
@@ -404,14 +404,14 @@ Il y a encore 2 endroits où on peut trouver des lancements de programmes au dé
 * **SHIFT + SUPPR** pour supprimer les fichiers sans les mettre dans la corbeille
 
 <div align="center">
-<img src="./assets/image-65.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-65.webp" alt="Dossier Temp de l'utilisateur dans AppData Local, rempli de dossiers aux noms de GUID" width="450" loading="lazy"/>
 </div>
 
 
 * Si besoin cocher la case "Faire ceci..." et appuyer sur le bouton "Ignorer".
 
 <div align="center">
-<img src="./assets/image-66.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-66.webp" alt="Message Dossier en cours d'utilisation avec la case Faire ceci pour tous les éléments actuels cochée et le bouton Ignorer" width="450" loading="lazy"/>
 </div>
 
 
@@ -437,7 +437,7 @@ Allez, on y va
 * S'assurer que les cases "Extensions de noms de fichiers" et "Eléments masqués" sont bien cochées
 
 <div align="center">
-<img src="./assets/image-109.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-109.webp" alt="Ruban Affichage de l'explorateur avec Extensions de noms de fichiers et Éléments masqués cochés" width="450" loading="lazy"/>
 </div>
 
 
@@ -447,13 +447,13 @@ Allez, on y va
 * Assurez-vous que Dropbox est à jour et qu'il n'y a pas de transfers en cours
 
 <div align="center">
-<img src="./assets/image-112.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-112.webp" alt="Icône Dropbox de la zone de notification avec l'info-bulle Dropbox 161.4.4923 à jour" width=450 loading="lazy"/>
 </div>
 
 * Double cliquer sur .dropbox.cache
 
 <div align="center">
-<img src="./assets/image-110.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-110.webp" alt="Dossier Dropbox dans l'explorateur, le dossier caché .dropbox.cache en tête de liste" width="450" loading="lazy"/>
 </div>
 
 
@@ -461,7 +461,7 @@ Allez, on y va
 * **SHIFT + SUPPR** pour les supprimer sans les stocker dans la corbeille
 
 <div align="center">
-<img src="./assets/image-111.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-111.webp" alt="Contenu du dossier .dropbox.cache : app_fs_ephemeral_files, new_files, old_files, tmp_dirs et autres" width="450" loading="lazy"/>
 </div>
 
 
@@ -481,14 +481,14 @@ Allez, on y va
 * "shell:startup"
 
 <div align="center">
-<img src="./assets/image-96.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-96.webp" alt="Boîte Exécuter avec la commande shell:startup" width=450 loading="lazy"/>
 </div>
 
 
 On arrive sur le répertoire de démarrage qui est propre à l'utilisateur courant. Y a-t-il des choses à supprimer ?
 
 <div align="center">
-<img src="./assets/image-97.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-97.webp" alt="Dossier Démarrage de l'utilisateur dans AppData Roaming, qui ne contient que le raccourci Envoyer à OneNote" width="450" loading="lazy"/>
 </div>
 
 
@@ -496,14 +496,14 @@ On arrive sur le répertoire de démarrage qui est propre à l'utilisateur coura
 * "shell:common startup"
 
 <div align="center">
-<img src="./assets/image-98.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-98.webp" alt="Boîte Exécuter avec la commande shell:common startup" width=450 loading="lazy"/>
 </div>
 
 
 On arrive sur le répertoire de démarrage qui est commun à tous les utilisateurs. Apparemment je n'ai rien à supprimer.
 
 <div align="center">
-<img src="./assets/image-99.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-99.webp" alt="Dossier Démarrage commun dans ProgramData : le dossier est vide" width="450" loading="lazy"/>
 </div>
 
 
@@ -527,7 +527,7 @@ Pareil. Ça ne va pas nous faire gagner de la puissance CPU ni de la mémoire ma
 * Lancer en tant qu'**Administrateur**
 
 <div align="center">
-<img src="./assets/image-67_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-67_1.webp" alt="Recherche cle dans le menu Démarrer : Nettoyage de disque, avec l'option Exécuter en tant qu'administrateur" width="450" loading="lazy"/>
 </div>
 
 
@@ -535,7 +535,7 @@ Pareil. Ça ne va pas nous faire gagner de la puissance CPU ni de la mémoire ma
 * OK
 
 <div align="center">
-<img src="./assets/image-29.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-29.webp" alt="Nettoyage de disque pour C: avec toutes les catégories cochées, 204 Mo à libérer" width=450 loading="lazy"/>
 </div>
 
 
@@ -557,14 +557,14 @@ C'est sans doute un peu redondant avec ce que l'on vient de faire mais bon...
 * "temp" + ENTER
 
 <div align="center">
-<img src="./assets/image-84-scaled.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-84-scaled.webp" alt="Paramètres Stockage : Assistant de stockage désactivé, Windows (C:) 236 Go dont 138 utilisés, répartition par catégorie" width="450" loading="lazy"/>
 </div>
 
 
 * Cliquer sur le premier lien "Configurer l'Assistant de stockage..."
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Page Configurer l'Assistant de stockage : suppression des fichiers temporaires, de la Corbeille après 30 jours" width="450" loading="lazy"/>
 </div>
 
 
@@ -574,7 +574,7 @@ Il y a là moyen de paramétrer certains nettoyages ou allègements. Par exemple
 * Revenir à la première page
 
 <div align="center">
-<img src="./assets/image-85.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-85.webp" alt="Haut de la page Stockage avec la catégorie Applications et fonctionnalités à 45,3 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -582,7 +582,7 @@ Il y a là moyen de paramétrer certains nettoyages ou allègements. Par exemple
   Cela dit, avec le temps, je me dis qu'il est sans doute plus efficace de faire le ménage dans les applications installées avec l'outil **OOAppBuster** : voir cette [section](#OOAppBuster) du billet.
 
 <div align="center">
-<img src="./assets/image-86.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-86.webp" alt="Liste Applications et fonctionnalités avec Drawboard PDF sélectionné et le bouton Désinstaller" width="450" loading="lazy"/>
 </div>
 
 
@@ -592,21 +592,21 @@ Il y a là moyen de paramétrer certains nettoyages ou allègements. Par exemple
 * Je regarde la taille des différentes catégories. Dans mon cas, je vois que le Bureau est à 4 GB et que "Autre" est à 16 GB. Le Bureau, je sais ce qui se passe, c'est une image ISO. Il faut que je la range ailleurs.
 
 <div align="center">
-<img src="./assets/image-84-scaled_2022_11.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-84-scaled_2022_11.webp" alt="Paramètres Stockage : Bureau à 4,22 Go et Autre à 15,5 Go dans la répartition de Windows (C:)" width="450" loading="lazy"/>
 </div>
 
 
 * Allez, je clique sur Autre. En fait c'est mon dossier Dropbox qui prend de la place. Il faudra que je pense à mettre ses fichiers en ligne et/ou à le paramétrer de manière plus fine. En revanche, .vscode à 700MB... Aucune idée de ce qui se passe là.
 
 <div align="center">
-<img src="./assets/image-87.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-87.webp" alt="Détail de la catégorie Autre de 15,5 Go : le dossier Dropbox occupe 11,7 Go et le dossier .vscode 702 Mo" width="450" loading="lazy"/>
 </div>
 
 
 * Quand je clique sur la ligne, je vérifie rapidement que ce sont les extensions qui prennent de la place. Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-88.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-88.webp" alt="Dossier .vscode extensions de l'explorateur listant les extensions VSCode installées" width="450" loading="lazy"/>
 </div>
 
 
@@ -642,7 +642,7 @@ Sors le popcorn et regardons cette vidéo : <https://youtu.be/9a_BHAMrdsw?t=94>
 * Le projet semble assez vieux et pas mis à jour depuis quelques temps déjà. Voir ci-dessous les dates de mise à jour : 2 ans, 17 mois...
 
 <div align="center">
-<img src="./assets/image-89.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-89.webp" alt="Dépôt GitHub Sycnex Windows10Debloater : derniers commits vieux de 17 mois à 5 ans" width="450" loading="lazy"/>
 </div>
 
 
@@ -652,7 +652,7 @@ Sors le popcorn et regardons cette vidéo : <https://youtu.be/9a_BHAMrdsw?t=94>
   + Cliquer sur le bouton vert et tout en bas cliquer sur "Download Zip"
 
 <div align="center">
-<img src="./assets/image-101.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-101.webp" alt="Menu du bouton vert Code sur GitHub avec l'option Download ZIP en bas" width=450 loading="lazy"/>
 </div>
 
 
@@ -665,7 +665,7 @@ Lancer un terminal en mode **Administrateur**
 * Se déplacer dans le répertoire où on a décompressé Windows10Debloater
 
 <div align="center">
-<img src="./assets/image-31.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-31.webp" alt="PowerShell dans le dossier Windows10Debloater-master : ls liste Windows10Debloater.ps1, la version GUI et SysPrep" width="450" loading="lazy"/>
 </div>
 
 
@@ -676,31 +676,31 @@ Lancer un terminal en mode **Administrateur**
 * Ne **PAS** lancer la version GUI (Windows10DebloaterGUI.ps1) car lancer Windows10Debloater.ps1 est le seul moyen que j'ai touvé pour contrôler ce qu'il fait. En effet avec Windows10Debloater.ps1 des boites de dialogue apparaissent et aux étapes importantes on peut répondre "Oui", "Non"... Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-67.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-67.webp" alt="Boîte Debloat or Revert du script : Oui pour nettoyer Windows 10, Non pour annuler les changements" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-68.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-68.webp" alt="Boîte Everything or Specific : Oui pour tout supprimer, Non pour supprimer les applications d'une liste noire" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-25.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-25.webp" alt="Boîte Edge PDF demandant d'empêcher Edge de devenir la visionneuse PDF par défaut" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-69.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-69.webp" alt="Boîte Delete OneDrive demandant s'il faut désinstaller OneDrive, le focus sur Annuler" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-32.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-32.webp" alt="Boîte Unpin demandant s'il faut désépingler tous les éléments du menu Démarrer" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-27.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-27.webp" alt="Boîte Install .Net demandant s'il faut installer .NET 3.5" width=450 loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-28.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-28.webp" alt="Boîte Reboot recommandant de redémarrer la machine pour appliquer les changements" width=450 loading="lazy"/>
 </div>
 
 
@@ -709,7 +709,7 @@ Lancer un terminal en mode **Administrateur**
 ### Ce que je n'aime pas dans la version GUI
 {: .no_toc }
 <div align="center">
-<img src="./assets/image-90.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-90.webp" alt="Interface graphique de Windows10Debloater avec les boutons Remove all bloatware, Cortana, Edge PDF, Uninstall OneDrive" width="450" loading="lazy"/>
 </div>
 
 
@@ -719,7 +719,7 @@ Lancer un terminal en mode **Administrateur**
 * Bon la version GUI c'est une bonne idée mal exécutée. À éviter je pense.
 
 <div align="center">
-<img src="./assets/image-57.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-57.webp" alt="Sortie PowerShell de la version GUI, Disabling scheduled tasks et Unpinning tiles from the Start Menu encadrés" width="450" loading="lazy"/>
 </div>
 
 
@@ -734,14 +734,14 @@ Lancer un terminal en mode **Administrateur**
 * Choisir "Epingler au menu Démarrer"
 
 <div align="center">
-<img src="./assets/image-120_1.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-120_1.webp" alt="Clic droit sur Visual Studio Code dans le menu Démarrer, option Épingler au menu Démarrer" width=450 loading="lazy"/>
 </div>
 
 
 * Faut ensuite aller chercher les autres... Good luck
 
 <div align="center">
-<img src="./assets/image-120-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-120-1.webp" alt="Menu Démarrer avec la tuile Visual Studio Code épinglée à droite de la liste des applications" width="450" loading="lazy"/>
 </div>
 
 
@@ -751,7 +751,7 @@ Une fois qu'on a au moins une tuile on peut suivre la méthode suivante
 * explorer shell:AppsFolder
 
 <div align="center">
-<img src="./assets/image-119.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-119.webp" alt="Dossier Applications ouvert avec explorer shell:AppsFolder, grille de toutes les applications installées" width="450" loading="lazy"/>
 </div>
 
 
@@ -759,7 +759,7 @@ Une fois qu'on a au moins une tuile on peut suivre la méthode suivante
 * Choisir l'option "Epingler à l'écran de démarrage" (je pense qu'il y a là un souci de traduction)
 
 <div align="center">
-<img src="./assets/image-120.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-120.webp" alt="Clic droit sur Resolve dans shell:AppsFolder, option Épingler à l'écran de démarrage" width="450" loading="lazy"/>
 </div>
 
 
@@ -776,7 +776,7 @@ Une fois qu'on a au moins une tuile on peut suivre la méthode suivante
 Après l'utilisation de Windows10Debloater.ps1 le PC passe de 192 à 160 process (-16% quand même). Je pense qu'on peut faire mieux.
 
 <div align="center">
-<img src="./assets/image-47.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-47.webp" alt="Onglet Performance après Windows10Debloater : 159 processus, 2287 threads, processeur à 51 pour cent" width="450" loading="lazy"/>
 </div>
 
 
@@ -799,28 +799,28 @@ Un peu comme le ménage sur le disque dur, ça ne va pas nous faire gagner de la
 Quelques exemples qui me semblent importants ci-dessous :
 
 <div align="center">
-<img src="./assets/image-39.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-39.webp" alt="Paramètres Confidentialité, Général : options d'identifiant de publicité, de langues et de suivi toutes désactivées" width="450" loading="lazy"/>
 </div>
 
 
 Localisation
 
 <div align="center">
-<img src="./assets/image-61_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-61_1.webp" alt="Paramètres Localisation : l'accès à l'emplacement exact est désactivé pour Caméra, Cartes, Courrier, Météo et Skype" width="450" loading="lazy"/>
 </div>
 
 
 Arrêter les applications en arrière-plan
 
 <div align="center">
-<img src="./assets/image-63_1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-63_1.webp" alt="Paramètres Applications en arrière-plan : l'exécution en arrière-plan est désactivée" width="450" loading="lazy"/>
 </div>
 
 
 Diagnostic
 
 <div align="center">
-<img src="./assets/image-61-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-61-1.webp" alt="Paramètres Diagnostics de l'application : accès aux informations de diagnostic désactivé" width="450" loading="lazy"/>
 </div>
 
 
@@ -844,7 +844,7 @@ Diagnostic
 * Propriétés
 
 <div align="center">
-<img src="./assets/image-92.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-92.webp" alt="Clic droit sur le disque Windows (C:) dans Ce PC, menu ouvert sur Propriétés" width="450" loading="lazy"/>
 </div>
 
 
@@ -852,7 +852,7 @@ Diagnostic
 * Cliquer sur OK
 
 <div align="center">
-<img src="./assets/image-36.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-36.webp" alt="Propriétés de Windows (C:) avec la case Autoriser l'indexation du contenu des fichiers en bas" width="450" loading="lazy"/>
 </div>
 
 
@@ -899,7 +899,7 @@ Ou alors, si tu as l'excellent [Windows Terminal](http://ibit.ly/2NkQ) sur ton P
 Quand l'interface graphique est à l'écran, cliquer sur Tweaks puis sur Laptop (ou autre selon la situation) dans la section "Recommended Selections".
 
 <div align="center">
-<img src="./assets/image-43.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-43.webp" alt="Outil de Chris Titus, onglet Tweaks, avec les sélections recommandées Desktop et Laptop" width="450" loading="lazy"/>
 </div>
 
 
@@ -916,7 +916,7 @@ Quand l'interface graphique est à l'écran, cliquer sur Tweaks puis sur Laptop 
 On passe de 159 à 95 process. Depuis le départ on a diminué le nombre de process de près de 50%. On est sous la barre des 100. Je pense que ce n'est pas trop mal.
 
 <div align="center">
-<img src="./assets/image-70.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-70.webp" alt="Onglet Performance après les réglages de Chris Titus : 97 processus, 1963 threads, processeur à 40 pour cent" width="450" loading="lazy"/>
 </div>
 
 
@@ -936,14 +936,14 @@ Sors les Curly et regardons cette vidéo : <https://youtu.be/AAC0Jb4YRc0>
 * Tout en bas de la page, récupérer la version portable (pas d'installeur, rien dans la base de registre etc.)
 
 <div align="center">
-<img src="./assets/image-93.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-93.webp" alt="Page de Pegasun System Utilities 7.7 avec les liens de téléchargement Installer (.exe) et Portable (.zip)" width="450" loading="lazy"/>
 </div>
 
 
 * Il suffit de décompresser le fichier et de double cliquer sur SystemUtilities.exe
 
 <div align="center">
-<img src="./assets/image-94.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-94.webp" alt="Dossier SystemUtilities décompressé contenant bin, SystemUtilities.exe et son fichier .config" width="450" loading="lazy"/>
 </div>
 
 
@@ -960,7 +960,7 @@ On commence à aller chercher les derniers %. Je vais donc affiner un peu les ch
 * Je lance OneNote et je colle l'image dedans
 
 <div align="center">
-<img src="./assets/image-53.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-53.webp" alt="Gestionnaire des tâches 5 minutes après le reboot : 95 processus, processeur à 2 pour cent, mémoire 3,6 sur 7,9 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -970,21 +970,21 @@ On commence à aller chercher les derniers %. Je vais donc affiner un peu les ch
 * Je lance OneNote et je colle la copie dedans
 
 <div align="center">
-<img src="./assets/image-71.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-71.webp" alt="Gestionnaire des tâches 10 minutes après le reboot : 98 processus, processeur à 2 pour cent" width="450" loading="lazy"/>
 </div>
 
 
 * Si je refais la même chose 5 minutes plus tard
 
 <div align="center">
-<img src="./assets/image-59.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-59.webp" alt="Gestionnaire des tâches 15 minutes après le reboot : 97 processus, processeur à 2 pour cent" width="450" loading="lazy"/>
 </div>
 
 
 * Lancer "SystemUtilities.exe" en double cliquant dessus. Voilà l'IHM :
 
 <div align="center">
-<img src="./assets/image-48.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-48.webp" alt="Interface de Pegasun System Utilities avec ses outils rapides, dont Optimize PC et Boost PC Startup" width="450" loading="lazy"/>
 </div>
 
 
@@ -992,14 +992,14 @@ On commence à aller chercher les derniers %. Je vais donc affiner un peu les ch
 * Clique sur bouton radio "Maximum" puis sur le bouton vert "Optimize" (en bas)
 
 <div align="center">
-<img src="./assets/image-45.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-45.webp" alt="Pegasun Service Manager en mode Maximum, liste des services avec Adobe Acrobat Update Service sélectionné" width="450" loading="lazy"/>
 </div>
 
 
 * Avant de faire quoi que ce soit, il montre ce qu'il va optimiser. Faut lire le contenu des colonne "Currently" et "New"
 
 <div align="center">
-<img src="./assets/image-72.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-72.webp" alt="Fenêtre Service Optimizer listant les services à passer de Manual à Disabled, 39 services optimisables" width="450" loading="lazy"/>
 </div>
 
 
@@ -1008,7 +1008,7 @@ On commence à aller chercher les derniers %. Je vais donc affiner un peu les ch
   + Voir aussi le bouton Describe qui peut aider quand on passe en revue certaines lignes
 
 <div align="center">
-<img src="./assets/image-73.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-73.webp" alt="Service Optimizer avec le Service du clavier tactile (TabletInputService) sélectionné et sa description" width="450" loading="lazy"/>
 </div>
 
 
@@ -1016,21 +1016,21 @@ On commence à aller chercher les derniers %. Je vais donc affiner un peu les ch
 * De retour dans l'interface du Service Manager de Pegasun on peut encore faire des ajustements manuels
 
 <div align="center">
-<img src="./assets/image-45_2022_11.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-45_2022_11.webp" alt="Pegasun Service Manager en mode Maximum, Adobe Acrobat Update Service sélectionné" width="450" loading="lazy"/>
 </div>
 
 
 * Par exemple, clic droit sur Adobe Update pour le désactiver au démarrage.
 
 <div align="center">
-<img src="./assets/image-95.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-95.webp" alt="Clic droit sur Adobe Acrobat Update Service, menu Set Service Startup ouvert sur Set to Disable" width="450" loading="lazy"/>
 </div>
 
 
 Voilà ce qui reste quand je cache les services Microsoft et que je liste en premier les services qui sont lancés au démarrage. Il y a peut-être encore des trucs encore à virer
 
 <div align="center">
-<img src="./assets/image-51.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-51.webp" alt="Pegasun Service Manager avec les services Microsoft masqués : NordSec, NVIDIA, Intel et autres services tiers lancés" width="450" loading="lazy"/>
 </div>
 
 
@@ -1039,14 +1039,14 @@ Voilà ce qui reste quand je cache les services Microsoft et que je liste en pre
 * Cliquer sur Boost PC Start Up à droite
 
 <div align="center">
-<img src="./assets/image-38.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-38.webp" alt="Quick Tools de Pegasun System Utilities avec Boost PC Startup sous Clean your PC" width=450 loading="lazy"/>
 </div>
 
 
 * Voilà ce que je vois
 
 <div align="center">
-<img src="./assets/image-50.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-50.webp" alt="Pegasun Startup Manager, Boost Startup : Dropbox, OneDrive, Edge et Envoyer à OneNote listés, Teams introuvable en rouge" width="450" loading="lazy"/>
 </div>
 
 
@@ -1054,14 +1054,14 @@ Voilà ce qui reste quand je cache les services Microsoft et que je liste en pre
 * Voilà ce que je vois alors
 
 <div align="center">
-<img src="./assets/image-54.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-54.webp" alt="Pegasun Startup Manager après Scan Items : Dropbox et OneDrive marqués To Disable, 1 élément optimisable" width="450" loading="lazy"/>
 </div>
 
 
 * Je peux faire du ménage et supprimer carrément la ligne en rouge
 
 <div align="center">
-<img src="./assets/image-74.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-74.webp" alt="Clic droit sur la ligne com.squirrel.Teams en rouge, option Delete Selected Item(s)" width=450 loading="lazy"/>
 </div>
 
 
@@ -1078,7 +1078,7 @@ Voilà ce qui reste quand je cache les services Microsoft et que je liste en pre
 Après reboot et attente de 10 minutes voilà ce que je vois à l'écran :
 
 <div align="center">
-<img src="./assets/image-60.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-60.webp" alt="Gestionnaire des tâches 10 minutes après le reboot : 94 processus, processeur à 2 pour cent, mémoire 3,6 sur 7,9 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -1090,7 +1090,7 @@ On fait passer le nombre de processus de 97 à 94 mais on fait baisser le nombre
 * Exit
 
 <div align="center">
-<img src="./assets/image-100.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-100.webp" alt="Clic droit sur l'icône Pegasun de la zone de notification, menu avec Exit en bas" width=450 loading="lazy"/>
 </div>
 
 
@@ -1112,7 +1112,7 @@ On fait passer le nombre de processus de 97 à 94 mais on fait baisser le nombre
 * Retrouver Windows Search dans la liste
 
 <div align="center">
-<img src="./assets/image-52.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-52.webp" alt="Console Services avec la ligne Windows Search sélectionnée, en cours d'exécution" width="450" loading="lazy"/>
 </div>
 
 
@@ -1121,7 +1121,7 @@ On fait passer le nombre de processus de 97 à 94 mais on fait baisser le nombre
 * Cliquer sur OK
 
 <div align="center">
-<img src="./assets/image-44.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-44.webp" alt="Propriétés de Windows Search : type de démarrage Désactivé, état du service Arrêté" width=450 loading="lazy"/>
 </div>
 
 
@@ -1136,7 +1136,7 @@ On fait passer le nombre de processus de 97 à 94 mais on fait baisser le nombre
 J'ai toujours Dropbox et l'antivirus qui prennent pas mal de ressources. Je me demande si il n'y a pas un truc à faire pour Dropbox… Voilà ce que je vois au bout de 5 min.
 
 <div align="center">
-<img src="./assets/image-55.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-55.webp" alt="Gestionnaire des tâches 4 minutes après le reboot : 94 processus, processeur à 3 pour cent" width="450" loading="lazy"/>
 </div>
 
 ## Faisons un break
@@ -1159,14 +1159,14 @@ On va utiliser un de leurs outils : Autoruns. Cela dit comme les outils de la su
 * Y créer un raccourci
 
 <div align="center">
-<img src="./assets/image-102.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-102.webp" alt="Clic droit dans un dossier, menu Nouveau ouvert sur Raccourci" width="450" loading="lazy"/>
 </div>
 
 
 * Dans la boite de dialogue qui s'ouvre, taper
 
 <div align="center">
-<img src="./assets/image-103.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-103.webp" alt="Assistant Créer un raccourci demandant l'emplacement de l'élément" width="450" loading="lazy"/>
 </div>
 
 
@@ -1174,7 +1174,7 @@ On va utiliser un de leurs outils : Autoruns. Cela dit comme les outils de la su
 * Quand on clique ensuite sur le lien qu'on vient de créer on arrive sur cette page qui contiendra toujours la dernière version des différents exécutables de la suite SysInternals.
 
 <div align="center">
-<img src="./assets/image-104.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-104.webp" alt="Page live.sysinternals.com listant les exécutables de la suite Sysinternals, dont Autoruns64.exe" width="450" loading="lazy"/>
 </div>
 
 
@@ -1182,7 +1182,7 @@ On va utiliser un de leurs outils : Autoruns. Cela dit comme les outils de la su
 * L'application se télécharge et se lance
 
 <div align="center">
-<img src="./assets/image-126.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-126.webp" alt="Autoruns en administrateur, onglet Everything : entrées NVIDIA, Dropbox, Google, Intel et NordVPN" width="450" loading="lazy"/>
 </div>
 
 
@@ -1190,56 +1190,56 @@ On va utiliser un de leurs outils : Autoruns. Cela dit comme les outils de la su
 * Une fois à l'écran, allez dans le menu File et choisissez "Run As Administrator"
 
 <div align="center">
-<img src="./assets/image-137.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-137.webp" alt="Menu File d'Autoruns ouvert sur Run As Administrator" width=450 loading="lazy"/>
 </div>
 
 
 En haut il y a un onglet par catégorie : Everything, Logon... Pour l'instant on a "Everything" sous les yeux. Autrement dit on voit tout ce qui se lance. Histoire alléger l'affichage je vous propose de choisir les options ci-dessous :
 
 <div align="center">
-<img src="./assets/image-138.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-138.webp" alt="Menu Options d'Autoruns avec Hide Empty Locations et Hide Microsoft Entries cochés" width=450 loading="lazy"/>
 </div>
 
 
 Si je déroule la catégorie "Everything", je retrouve le service d'Acrobat qui est désactivé
 
 <div align="center">
-<img src="./assets/image-127.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-127.webp" alt="Autoruns, onglet Everything : la tâche Adobe Acrobat Update Task apparaît décochée" width="450" loading="lazy"/>
 </div>
 
 
 De la même façon on retrouve dans ``HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run`` les entrées correspondantes à OneDrive et Edge. Ensuite, si on déroule encore la liste "Everything", on "découvre" tous les autres process qui sont lancés.
 
 <div align="center">
-<img src="./assets/image-136.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-136.webp" alt="Autoruns, onglet Logon : la clé Run de HKCU contient MicrosoftEdgeAutoLaunch et OneDrive" width="450" loading="lazy"/>
 </div>
 
 
 Si je prends une autre catégorie moins bondée (Drivers par exemple), voilà ce que je vois sur ma machine.
 
 <div align="center">
-<img src="./assets/image-129.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-129.webp" alt="Autoruns, onglet Drivers : la ligne dg_ssudbus en jaune, fichier introuvable, au milieu des pilotes" width="450" loading="lazy"/>
 </div>
 
 
 La ligne en jaune correspond à un fichier qui n'a pas été trouvé par Autoruns. Cela ne veut pas dire qu'il est plus sur le disque. Cela veut dire qu'il n'a pas été trouvé. Si après avoir vérifié que le fichier en question n'est pas ailleurs sur le disque, je peux donc supprimer la ligne avec un clic droit (**CTRL + D**). À noter les options "Search Online" et "Properties" (qu'on ne voit pas sur la capture d'écran ci-dessous). Allez, je supprime la ligne.
 
 <div align="center">
-<img src="./assets/image-130.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-130.webp" alt="Clic droit sur le pilote dg_ssudbus dans Autoruns, menu ouvert sur Delete" width=450 loading="lazy"/>
 </div>
 
 
 Il y a quand même une boite de confirmation
 
 <div align="center">
-<img src="./assets/image-131.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-131.webp" alt="Confirmation d'Autoruns avant de supprimer l'entrée dg_ssudbus, action irréversible" width=450 loading="lazy"/>
 </div>
 
 
 Voilà la liste mise à jour
 
 <div align="center">
-<img src="./assets/image-132.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-132.webp" alt="Liste des pilotes d'Autoruns mise à jour, la ligne dg_ssudbus a disparu" width="450" loading="lazy"/>
 </div>
 
 
@@ -1249,7 +1249,7 @@ Du coup, je peux aller dans la catégorie Everything, vérifier s'il y a d'autre
 * Clic sur l'option "Check Virue Total"
 
 <div align="center">
-<img src="./assets/image-133.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-133.webp" alt="Clic droit sur le pilote BthA2dp dans Autoruns, option Check VirusTotal" width="450" loading="lazy"/>
 </div>
 
 
@@ -1258,7 +1258,7 @@ Du coup, je peux aller dans la catégorie Everything, vérifier s'il y a d'autre
 * Ci-dessous: 0/76
 
 <div align="center">
-<img src="./assets/image-134.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-134.webp" alt="Colonne Virus Total d'Autoruns : le pilote BthA2dp obtient 0/76" width="450" loading="lazy"/>
 </div>
 
 
@@ -1266,7 +1266,7 @@ Du coup, je peux aller dans la catégorie Everything, vérifier s'il y a d'autre
 * On arrive sur une page qui contient un rapport spécifique. À priori ici tout va bien, aucun des anti-virus utilisés n'a trouvé quoique ce soit. Il ne faut pas hésiter à visiter les autres onglets du rapport web.
 
 <div align="center">
-<img src="./assets/image-135.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-135.webp" alt="Rapport VirusTotal du fichier btha2dp.sys : 0 sur 71, aucun antivirus ne le signale comme malveillant" width="450" loading="lazy"/>
 </div>
 
 
@@ -1293,14 +1293,14 @@ Sors les Knackis et la moutarde et regardons ces vidéos
 * **WIN + Fleche HAUT**
 
 <div align="center">
-<img src="./assets/image-105.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-105.webp" alt="Planificateur de tâches, Bibliothèque : liste des tâches Adobe, Dropbox, Google, Edge et NVIDIA" width="450" loading="lazy"/>
 </div>
 
 
 Typiquement, il faut relire la liste et désactiver ce qui peut l'être. Par exemple la mise à jour d'Adobe (encore lui!) et les rapports de crash de Nvidia. Il vaut mieux désactiver les lignes car si besoin, bien sûr, on peut les réactiver (con, mais pas con Jean-Pierre).
 
 <div align="center">
-<img src="./assets/image-113.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-113.webp" alt="Planificateur de tâches : Adobe Acrobat Update Task et les quatre NvTmRep_CrashReport désactivés" width="450" loading="lazy"/>
 </div>
 
 
@@ -1321,7 +1321,7 @@ Là c'est facile c'est de l'utilisation d'application.
 * Récupérer et lancer l'application
 
 <div align="center">
-<img src="./assets/image-117.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-117.webp" alt="O&O AppBuster en administrateur listant les applications installées, plusieurs cochées pour suppression" width="450" loading="lazy"/>
 </div>
 
 
@@ -1330,7 +1330,7 @@ Là c'est facile c'est de l'utilisation d'application.
 * Confirmer le choix
 
 <div align="center">
-<img src="./assets/image-118.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-118.webp" alt="Confirmation Remove apps d'O&O AppBuster pour 7 applications, dont Drawboard PDF et Flipboard, pour l'utilisateur courant" width="450" loading="lazy"/>
 </div>
 
 
@@ -1354,14 +1354,14 @@ L'idée est d'utiliser un soft qui va pour nous aller positionner tous les switc
 * Récupérer et lancer l'application
 
 <div align="center">
-<img src="./assets/image-121.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-121.webp" alt="O&O ShutUp10++ en administrateur, liste de paramètres de confidentialité avec leurs interrupteurs et recommandations" width="450" loading="lazy"/>
 </div>
 
 
 * Dans Actions cliquer sur "Appliquer tous les paramètres recommandés"
 
 <div align="center">
-<img src="./assets/image-122.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-122.webp" alt="Menu Actions de ShutUp10++ ouvert sur Appliquer tous les paramètres recommandés" width="450" loading="lazy"/>
 </div>
 
 
@@ -1420,7 +1420,7 @@ J'ai eu l'occasion de faire les manipulations ci-dessus sur une machine assez an
 * J'avais vraiment l'impression (pas de mesure) que le PC démarrait plus vite.
 
 <div align="center">
-<img src="./assets/image.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image.webp" alt="Gestionnaire des tâches en fin de nettoyage, 5 minutes après le démarrage : 85 processus, 1352 threads, mémoire 2,2 sur 15,9 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -1434,7 +1434,7 @@ J'ai dû réinstaller un Windows 10 2022H2 Home (pas pro) sur un Dell XPS 13 934
 Après l'installation je déroule la séquence. J'arrive à ça. Je suis content le PC démarre rapidement et utilise que 55 process et 2 GB de RAM. Cela dit, on ne peut pas faire grand-chose avec car il manque la plupart des softs...
 
 <div align="center">
-<img src="./assets/Img1.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/Img1.webp" alt="Gestionnaire des tâches du Dell XPS 13 réinstallé : 55 processus, mémoire 2,1 sur 7,9 Go" width=450 loading="lazy"/>
 </div>
 
 
@@ -1452,7 +1452,7 @@ Sauf erreur de ma part j'ai installé
 La plupart ont été installés avec l'excellent Chocolatey, d'autres avec winget et d'autres encore "à la main" (Windows 365 par exemple). J'ai dû réinstaller un driver son qui est venu avec 3 ou 4 soft parasites qu'il a fallu éradiquer. Ensuite, j'ai fait une repasse sur la séquence. J'arrive à ça :
 
 <div align="center">
-<img src="./assets/Img4.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/Img4.webp" alt="Gestionnaire des tâches du Dell XPS 13 après installation des applications : 63 processus, mémoire 1,5 sur 7,9 Go" width="450" loading="lazy"/>
 </div>
 
 
@@ -1468,7 +1468,7 @@ Je ne suis franchement pas sûr que ce soit une bonne idée. De toute façon il 
 * "services.msc"
 
 <div align="center">
-<img src="./assets/image-91.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-91.webp" alt="Propriétés du service Windows Update : type de démarrage Manuel, service arrêté" width=450 loading="lazy"/>
 </div>
 
 
@@ -1483,7 +1483,7 @@ Je ne suis pas vraiment chaud non plus pour cet ajustement. Si on en est là, c'
 * "adv" + ENTER
 
 <div align="center">
-<img src="./assets/image-107.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-107.webp" alt="Recherche adv dans le menu Démarrer : Afficher les paramètres système avancés" width="450" loading="lazy"/>
 </div>
 
 
@@ -1491,7 +1491,7 @@ Je ne suis pas vraiment chaud non plus pour cet ajustement. Si on en est là, c'
 * Cliquer sur le bouton Paramètres...
 
 <div align="center">
-<img src="./assets/image-107_1.webp" alt="" width=450 loading="lazy"/>
+<img src="./assets/image-107_1.webp" alt="Propriétés système, onglet Paramètres système avancés, bouton Paramètres de la section Performances" width=450 loading="lazy"/>
 </div>
 
 
@@ -1499,5 +1499,5 @@ Je ne suis pas vraiment chaud non plus pour cet ajustement. Si on en est là, c'
 * OK
 
 <div align="center">
-<img src="./assets/image-108.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-108.webp" alt="Options de performances, onglet Effets visuels, avec l'option Ajuster afin d'obtenir les meilleures performances" width="450" loading="lazy"/>
 </div>

@@ -14,7 +14,7 @@ last_modified_date : 2026-03-07 18:00:00
 ---
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Glowing purple troll-like character holding a UV capsule, under the title UV Package Manager, Python logos around" width="450" loading="lazy"/><br/>
 <span>UV Python Package Manager: The Essentials</span>
 </div>
 
@@ -157,7 +157,7 @@ uv run main.py
 A `.venv` is created
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Terminal in prj_51: uv run main.py creates the .venv with CPython 3.14.0, then ls shows .venv and uv.lock" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -169,7 +169,7 @@ uv add numpy
 ```
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Terminal running uv add numpy, which installs numpy 2.3.4" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -231,7 +231,7 @@ uv run main.py
 
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="uv run main.py prints Hello NumPy!, a 2 by 3 array, sum of all elements 21 and mean value 3.5" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -244,7 +244,7 @@ uv run main.py
 ```
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="The same uv run main.py output in a PowerShell tab: array, sum 21 and mean 3.5" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -257,7 +257,7 @@ python main.py
 
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="After activating .venv, python main.py gives the same NumPy output, the prompt showing prj-51 3.14.0" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -440,7 +440,7 @@ uv pip install -r requirements.txt # or uv pip install numpy
    ```
 
    <div align="center">
-   <img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+   <img src="./assets/img01.webp" alt="uv venv my_project --python 3.12 creates a virtual environment with CPython 3.12.12" width="450" loading="lazy"/><br/>
    <span>Optional comment</span>
    </div>
 
@@ -459,7 +459,7 @@ uv pip install -r requirements.txt # or uv pip install numpy
    The prompt should now show `(my_project_312)` at the beginning.
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="cd my_project then Set-Env activates it, the prompt now starts with (my_project)" width="450" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 
@@ -477,7 +477,7 @@ uv pip install -r requirements.txt # or uv pip install numpy
      `Python 3.12.12 (my_project) .\Scripts\python.exe`
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="VS Code interpreter picker with Python 3.12.12 (my_project) marked Recommended" width="450" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 
@@ -493,7 +493,7 @@ Open a terminal in VSCode (CTRL + ù with FR keyboard)
    ```
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="uv pip install numpy in the my_project environment installs numpy 2.3.4" width="450" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 
@@ -507,7 +507,7 @@ Open a terminal in VSCode (CTRL + ù with FR keyboard)
    ```
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="python -c import numpy and print its version, output 2.3.4" width="450" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 
@@ -541,7 +541,7 @@ print("Mean value:", np.mean(arr))
 9. **Run**
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="python main.py in my_project prints Hello NumPy!, the array, sum 21 and mean 3.5" width="450" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 

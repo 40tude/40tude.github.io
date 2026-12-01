@@ -14,7 +14,7 @@ last_modified_date : 2026-01-09 19:00:00
 # Rust on Windows 11, My Complete Setup Guide
 
 <div align="center">
-<img src="./assets/rust_analyzer.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/rust_analyzer.webp" alt="The rust-analyzer logo, a black r and dot above a white a on a dark square" width="225" loading="lazy"/>
 </div>
 
 ## Install Rust
@@ -24,7 +24,7 @@ last_modified_date : 2026-01-09 19:00:00
 * Open a terminal and run this command `rustc --version` just to make sure everything is OK.
 
 <div align="center">
-<img src="./assets/rustc_version.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/rustc_version.webp" alt="PowerShell running rustc --version, which prints rustc 1.87.0" width="450" loading="lazy"/>
 </div>
 
 
@@ -39,7 +39,7 @@ last_modified_date : 2026-01-09 19:00:00
     * Or from this [page](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
 * Install ``rust-analyzer``
 <div align="center">
-<img src="./assets/rust-analyzer.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/rust-analyzer.webp" alt="VS Code extension page of rust-analyzer by The Rust Programming Language, Rust language support" width="900" loading="lazy"/>
 </div>
 
 
@@ -54,7 +54,7 @@ last_modified_date : 2026-01-09 19:00:00
 * Replace ``check`` by `clippy` in the ``Rust-analyzer > Check : Command`` (see below)
 
 <div align="center">
-<img src="./assets/linting.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/linting.webp" alt="VS Code settings searched for rust-analyzer check, Check: Command set to clippy and framed in red" width="900" loading="lazy"/>
 </div>
 
 
@@ -73,12 +73,12 @@ By default, I find the type information a little too invasive, unnecessarily len
 * Then press `CTRL + ALT` in the editor when you want to check the types of the variables
 
 <div align="center">
-<img src="./assets/inlay_hints.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/inlay_hints.webp" alt="VS Code setting Editor, Inlay Hints: Enabled set to offUnlessPressed" width="450" loading="lazy"/>
 </div>
 
 ### Not pressing CTRL+ALT
 <div align="center">
-<img src="./assets/types_no.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/types_no.webp" alt="main.rs in VS Code without inlay hints: let x = 5, let y = 6u8, let mut zoubida = 18" width="450" loading="lazy"/>
 </div>
 
 ### Pressing CTRL+ALT
@@ -86,7 +86,7 @@ By default, I find the type information a little too invasive, unnecessarily len
 Do you see the `i32` and `u8` in gray ?
 
 <div align="center">
-<img src="./assets/types_yes.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/types_yes.webp" alt="The same main.rs while pressing CTRL+ALT: inferred types i32 and u8 appear in gray after each variable" width="450" loading="lazy"/>
 </div>
 
 
@@ -131,7 +131,7 @@ target-dir = "<%USERPROFILE%>/rust_builds/Documents/Tmp/042_deleteme"
 Here is an example:
 
 <div align="center">
-<img src="./assets/onedrive_00.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/onedrive_00.webp" alt="The .cargo/config.toml file setting build target-dir to a rust_builds folder outside OneDrive" width="900" loading="lazy"/><br/>
 <span><code>.cargo/config.toml</code> file</span>
 </div>
 
@@ -167,7 +167,7 @@ Here is an example:
     * Others may install [CodeLLDB VSCode extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb). It only provides a debugger. May be enough if you plan to only use Rust.
 
 <div align="center">
-<img src="./assets/visual_studio_ build_tools.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/visual_studio_ build_tools.webp" alt="Visual Studio downloads page, Build Tools for Visual Studio 2022 framed in red" width="900" loading="lazy"/>
 </div>
 
 <!-- https://visualstudio.microsoft.com/visual-cpp-build-tools/ -->
@@ -178,7 +178,7 @@ Here is an example:
 * Create a project (`cargo new rust_test4web`)
 
 <div align="center">
-<img src="./assets/debug_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_01.webp" alt="PowerShell running cargo new rust_test4web, which creates a binary package" width="900" loading="lazy"/>
 </div>
 
 * `cd .\rust_test4web\`
@@ -207,20 +207,20 @@ fn main() {
 * In the editor click on the "Debug" (see below in the red rectangle)
 
 <div align="center">
-<img src="./assets/debug_02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/debug_02.webp" alt="main.rs with a breakpoint on line 8, the Debug link above fn main framed in red" width="450" loading="lazy"/>
 </div>
 
 * A `target/debug` directory is created
 * While looking for the outputs, keep in mind they occurs in the ``DEBUG CONSOLE`` **not** in the `TERMINAL`. See below
 
 <div align="center">
-<img src="./assets/debug_03.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/debug_03.webp" alt="Debug session stopped on line 8, the DEBUG CONSOLE shows rust_test4web.exe loading its DLLs" width="450" loading="lazy"/>
 </div>
 
 * Once the code stops on the line, you can then inspect variables, go step by step...
 
 <div align="center">
-<img src="./assets/debug_04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_04.webp" alt="VS Code debugger paused on line 8, the Locals view shows x = 5 and y = 6" width="900" loading="lazy"/>
 </div>
 
 
@@ -400,7 +400,7 @@ If you want to debug code when you press F5 and have more options (like passing 
 Here is how it should look like
 
 <div align="center">
-<img src="./assets/debug_05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_05.webp" alt="tasks.json in .vscode with two cargo tasks, cargo-build-debug and cargo-build-release" width="900" loading="lazy"/>
 </div>
 
 
@@ -409,7 +409,7 @@ Here is how it should look like
     * See below
 
 <div align="center">
-<img src="./assets/debug_07.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/debug_07.webp" alt="VS Code Run and Debug panel with the Debug configuration selected" width="450" loading="lazy"/>
 </div>
 
 
@@ -421,7 +421,7 @@ Here is how it should look like
     * The debugger stops on the breakpoint
 
 <div align="center">
-<img src="./assets/debug_06.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_06.webp" alt="Debugger stopped inside pair_sum_sorted, the Locals view shows left, right, nums, sum and target" width="900" loading="lazy"/>
 </div>
 
 
@@ -440,7 +440,7 @@ Make sure the current configuration is still `Debug`
 * Click `Run` (instead of `Debug`)
 
 <div align="center">
-<img src="./assets/run.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/run.webp" alt="Clicking Run above fn main: the terminal runs cargo and prints 5, 6, 18 and 19" width="450" loading="lazy"/>
 </div>
 
 ### Option 3 :
@@ -449,7 +449,7 @@ Make sure the current configuration is still `Debug`
 * Enter `cargo run`
 
 <div align="center">
-<img src="./assets/cargo_run.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/cargo_run.webp" alt="VS Code terminal running cargo run, output 5, 6, 18 and 19" width="450" loading="lazy"/>
 </div>
 
 
@@ -475,7 +475,7 @@ Make sure the current configuration is still `Debug`
     * Make sure the current config is set on ``Release``
 
 <div align="center">
-<img src="./assets/release.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/release.webp" alt="VS Code Run and Debug panel with the Release configuration selected" width="450" loading="lazy"/>
 </div>
 
 * You can either press F5 or CTRL+F5
@@ -500,7 +500,7 @@ Make sure the current configuration is still `Debug`
 * Select ``cargo-build-debug`` or ``cargo-build-release``
 
 <div align="center">
-<img src="./assets/tasks.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/tasks.webp" alt="VS Code Run Task picker listing cargo-build-debug and cargo-build-release" width="900" loading="lazy"/>
 </div>
 
 ### Option 2 :
@@ -537,7 +537,7 @@ Make sure the current configuration is still `Debug`
 * In VSCode install "Even Better TOML" extension
 
 <div align="center">
-<img src="./assets/even_better_toml.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/even_better_toml.webp" alt="VS Code extension page of Even Better TOML by tamasfe, fully-featured TOML support" width="450" loading="lazy"/>
 </div>
 
 
@@ -547,7 +547,7 @@ Make sure the current configuration is still `Debug`
 * In VSCode install "dependi" extension (crates extension is now deprecated)
 
 <div align="center">
-<img src="./assets/dependi.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/dependi.webp" alt="VS Code extension page of Dependi by Fill Labs, a dependency management tool" width="450" loading="lazy"/>
 </div>
 
 
@@ -573,7 +573,7 @@ Remove-Item -Path $env:USERPROFILE/OneDrive/Documents/Tmp/042_deleteme -Recurse 
 **DO NOT COPY** the script below as is. Indeed I had lot of difficulties to render it since it contains backticks etc. It is safer to download it. However if you really want to copy and paste the code below, then, modify the `DOCUMENTATION FILES` section and surround the 3 `cargo` instructions with 6 backticks as shown below:
 
 <div align="center">
-<img src="./assets/backticks.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/backticks.webp" alt="Rendered README snippet with Installation, Usage and Testing sections whose powershell code fences show stray backticks" width="450" loading="lazy"/><br/>
 </div>
 
 

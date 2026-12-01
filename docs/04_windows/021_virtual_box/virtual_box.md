@@ -23,7 +23,7 @@ Of course, you can install any other ISO
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-4.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Gestionnaire de machines Oracle VM VirtualBox, menu Outils avec les boutons Install et Uninstall" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -40,7 +40,7 @@ Of course, you can install any other ISO
 
 <div align="center">
 &nbsp;
-<img src="./assets/InstallCD.webp" alt="" width="400" loading="lazy"/>
+<img src="./assets/InstallCD.webp" alt="Bureau de la VM Mint21 dans VirtualBox avec le CD VBox_GAs_7.0.4 des Guest Additions" width="400" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -48,7 +48,7 @@ Of course, you can install any other ISO
 
 <div align="center">
 &nbsp;
-<img src="./assets/SetResolution.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/SetResolution.webp" alt="Menu Écran virtuel de VirtualBox listant les résolutions, de 640x480 à 1920x1200, et les facteurs d'échelle" width="600" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -56,6 +56,6 @@ Of course, you can install any other ISO
 
 <div align="center">
 &nbsp;
-<img src="./assets/Mint21.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/Mint21.webp" alt="VM Linux Mint 21 dans VirtualBox à la bonne résolution, un terminal ouvert sur le bureau" width="900" loading="lazy"/>
 &nbsp;
 </div>

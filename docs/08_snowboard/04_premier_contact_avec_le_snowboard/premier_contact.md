@@ -39,7 +39,7 @@ Pour fixer les idées. Si on imagine qu'on est sur la piste de 14H à 17H je pen
 Ah, au fait, bien sûr, si vous avez un collègue qui débute aussi, emmenez-le avec vous. Vous vous sentirez moins seul dans l'adversité et vous pourrez toujours comparer vos sensations.
 
 <div align="center">
-<img src="./assets/fautyaller.webp" alt="" loading="lazy"/>
+<img src="./assets/fautyaller.webp" alt="Deux jeunes snowboarders en combinaison jaune posent avec leur planche, prêts à y aller" loading="lazy"/>
 </div>
 
 
@@ -97,7 +97,7 @@ Non ! ne regardez pas vos pieds, ne pliez pas le corp, ne baissez pas le tronc. 
 Le truc c'est qu'il ne faut pas vouloir aller trop vite. Commence doucement, laisse ton corps apprendre le mouvement. Ensuite tu peux executer le mouvement un peu plus vite. 
 
 <div align="center">
-<img src="./assets/patiner.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/patiner.webp" alt="Pied arrière libre qui pousse sur la neige à côté de la planche, le pied avant fixé, pour patiner" width="450" loading="lazy"/>
 </div>
 
 
@@ -112,7 +112,7 @@ Autrement dit, pour regarder ce qui se passe devant (tu confirmes, tu regardes p
 Pour les bras, faites simple, écartez-les dans l'axe de la planche puis ramenez-les le long du corps quand vous vous sentez plus à l'aise. Dans tous les cas, chaque main doit être à la verticale de la planche. 
 
 <div align="center">
-<img src="./assets/attitude.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/attitude.webp" alt="Snowboarder en veste orange debout sur sa planche, buste relevé, bras écartés et regard vers l'avant" width="450" loading="lazy"/>
 </div>
 
 
@@ -165,7 +165,7 @@ Une fois la fixe arrière bloquée, passez de la position quatre pattes à la po
 À 5 ou 10 m d’écart d'un de vos potes, ne soyez pas étonné si vos planches, perpendiculaires à vos lignes de pente respectives, n'ont pas exactement la même orientation. Heu... ceci dit, sur Pitchoun qui est généralement une piste large et rectiligne, si les orientations diffèrent de plus de 30°, vérifiez que votre collègue ne surfe pas avec 4 grammes dans le nez...
 
 <div align="center">
-<img src="./assets/ligne.webp" alt="" loading="lazy"/>
+<img src="./assets/ligne.webp" alt="Surface 3D colorée avec des lignes de plus grande pente, illustrant la ligne de pente" loading="lazy"/>
 </div>
 
 ## 4. Se relever
@@ -173,7 +173,7 @@ Une fois la fixe arrière bloquée, passez de la position quatre pattes à la po
 Bien, vous avez les fesses dans le neige, les genoux pliés, la planche sur une carre... Y a plus qu'à se relever... Là, il y a 2 possibilités.
 
 <div align="center">
-<img src="./assets/relever.webp" alt="" loading="lazy"/>
+<img src="./assets/relever.webp" alt="Enfant en combinaison jaune assis dans la neige, la planche sur la carre, prêt à se relever" loading="lazy"/>
 </div>
 
 ### Facile :
@@ -224,7 +224,7 @@ En étant souple sur les genoux, faites en sorte que la carre aval se rapproche 
 En fait vous avez mis plus de pression sur une jambe que sur l'autre, un pied c'est donc retrouvé plus haut que l'autre et naturellement la planche est partie soit de l'arrière, soit de l'avant. Bon allez, mettez la planche perpendiculaire à la ligne de pente, relevez-vous, écartez largement les bras dans l'axe longitudinal de la planche (cela permet de s'assurer une meilleure répartition de la pression sur les pieds) et recommencez...
 
 <div align="center">
-<img src="./assets/deraper.webp" alt="" loading="lazy"/>
+<img src="./assets/deraper.webp" alt="Snowboarder de dos face à la montagne, la planche en travers de la pente, qui dérape" loading="lazy"/>
 </div>
 
 
@@ -237,18 +237,18 @@ Ah oui, ne faites pas la "mitraillete"...
 Très simple! Au début la tentation est grande de faire des micro-glissades de quelques centimètres (5 à 10 cm). C'est **PAS** ce que l'on recherche ici. Il faut vraiment essayer de faire des dérapages relativement longs.
 
 <div align="center">
-<img src="./assets/deraper2.webp" alt="" loading="lazy"/>
+<img src="./assets/deraper2.webp" alt="Le même snowboarder de dos qui dérape sur une piste damée" loading="lazy"/>
 </div>
 
 
 Bien sûr, ce que l'on a fait dans un sens, on peut le faire dans l'autre. Autrement dit, ce coup-ci vous allez faire déraper la planche alors que vous avez la montagne dans le dos (c'est la carre côté talons qui mord la neige). C'est exactement le même principe. Vous faites varier l'angle entre vos pieds et vos tibias et la planche dérape ou s'arrête.
 
 <div align="center">
-<img src="./assets/deraper3.webp" alt="" loading="lazy"/>
+<img src="./assets/deraper3.webp" alt="Enfant en combinaison jaune qui dérape face à la pente, la montagne dans le dos" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/deraper4.webp" alt="" loading="lazy"/>
+<img src="./assets/deraper4.webp" alt="Snowboarder en veste orange qui dérape face à la pente, bras légèrement écartés" loading="lazy"/>
 </div>
 
 

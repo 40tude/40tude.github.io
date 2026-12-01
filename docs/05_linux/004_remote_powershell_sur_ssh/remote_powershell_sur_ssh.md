@@ -72,12 +72,12 @@ sudo systemctl restart sshd.service
 ### Invoke-Command
 
 <div align="center">
-<img src="./assets/image.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image.webp" alt="Invoke-Command -HostName 192.168.1.44 -UserName philippe exécute Get-ChildItem puis Get-Process sur la machine Linux" width="900" loading="lazy"/>
 </div>
 
 
 ### Enter-PSSession
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Enter-PSSession -HostName philippe@MINT-PHILIPPE, ls du dossier personnel Linux puis exit-PSSession" width="900" loading="lazy"/>
 </div>

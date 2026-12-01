@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Introduction
 
 <div align="center">
-<img src="../assets/chap_06.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300" loading="lazy"/>
 </div>
 
 If sorted data set => binary tree

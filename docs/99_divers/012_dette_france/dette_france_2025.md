@@ -35,7 +35,7 @@ last_modified_date : 2025-09-02 08:00:00
 
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img_00.webp" alt="Affiche Le déficit de la République, un homme en costume bras croisés sous une pluie de billets, 1000 milliards, 3 coupables, 80/20" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span>  -->
 </div>
 
@@ -57,7 +57,7 @@ Je veux juste m'assurer qu'on est bien sur la même ligne.
 Le **principe de Pareto**, aussi appelé **règle des 80/20**, tire son nom de l’économiste italien [Vilfredo Pareto](https://fr.wikipedia.org/wiki/Vilfredo_Pareto) qui avait observé au XIXᵉ siècle que 80 % des terres en Italie étaient possédées par 20 % de la population. Plus largement, ce principe décrit une régularité fréquente : **une minorité de causes produit la majorité des effets**. Cela ne signifie pas que les chiffres soient toujours exactement 80/20, mais plutôt que les phénomènes sont souvent très concentrés.
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img_03.webp" alt="Portrait en noir et blanc de l'économiste Vilfredo Pareto, barbu" width="225" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span>  -->
 </div>
 
@@ -119,7 +119,7 @@ On l'a dit, en France, la dette publique englobe l’État (budget de l’État 
 
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img_01.webp" alt="Camembert de la dette publique 2023 par sous-secteur : État 81 pour cent, sécurité sociale 9, administrations locales 8, organismes centraux 2" width="900" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span>  -->
 </div>
 
@@ -132,7 +132,7 @@ Depuis **1975, le budget de l’État est chaque année déficitaire** en France
 
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img_02.webp" alt="Courbes de la dette publique française de 1978 à 2023 en milliards d'euros et en pourcentage du PIB, par présidence de Giscard à Macron" width="900" loading="lazy"/><br/>
 <span>Milliards à gauche - % du PIB à droite.</span> 
 </div>
 
@@ -573,7 +573,7 @@ plt.show()
 Puis sous forme de graphe
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img_04.webp" alt="Graphique des effectifs de la fonction publique en France de 1914 à 2022, de moins de 1 million à environ 6 millions" width="900" loading="lazy"/><br/>
 <!-- <span></span>  -->
 </div>
 

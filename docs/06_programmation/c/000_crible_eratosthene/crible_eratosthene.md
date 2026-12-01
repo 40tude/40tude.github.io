@@ -58,7 +58,7 @@ int main (int argc, char *argv[]) {
 ```
 
 <div align="center">
-<img src="./assets/img1.webp" alt="" loading="lazy"/>
+<img src="./assets/img1.webp" alt="Console crible affichant les nombres premiers inférieurs à 100, de 2 à 97" loading="lazy"/>
 </div>
 
 

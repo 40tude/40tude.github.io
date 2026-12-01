@@ -49,7 +49,7 @@ All the [examples](https://github.com/40tude/hexagonal_lite) are on GitHub
 The [companion project](https://github.com/40tude/coroutines_and_friends) with all the examples is available on GitHub. -->
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="1024" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="War of the Worlds style scene: giant tripod machines attacking a city under a beam of light marked Rust" width="1024" loading="lazy"/><br/>
 <span>2005: When Hexagonal Architecture emerged and War of the Worlds hit theaters.</span>
 </div>
 
@@ -99,7 +99,7 @@ This said... Don't ask me why but our company wants to develop its own Orders Ma
 If we must write an application for these guys one of the idea is to decouple the business from the external concerns like user interfaces, databases... What  "Uncle Bob's" call the "details" in the book [Clean Architecture](https://www.amazon.fr/dp/0134494164).
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Cover of Clean Architecture, A Craftsman's Guide to Software Structure and Design, by Robert C. Martin" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -118,7 +118,7 @@ At the heart of Hexagonal Architecture are the concepts of **Ports** and **Adapt
 Think of it that way: "Ciao ragazze! I'm the latest Ferrari cell phone and you know what? If you want to reload my battery, connect an external drive or a ledger, like on any car you will have to use an OBD-II port."
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="An OBD-II diagnostic connector under a car dashboard, a real-world example of a port" width="450" loading="lazy"/><br/>
 <span>This is an OBD-II connector</span>
 </div>
 
@@ -361,7 +361,7 @@ From a pragmatic point of view I would suggest to:
 * The arrows show the dependencies: `ports` depends on `domain`, `domain` depends on no one.
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Diagram: domain defines Order and Error, ports defines the trait Sender, application and adapters depend on them, main() wires a concrete Mean" width="900" loading="lazy"/><br/>
 <span>Visual Representation of our Hexagonal Architecture </span>
 </div>
 
@@ -402,7 +402,7 @@ Skim over the code because, compared to `ex00.rs` I just renamed some variables.
 
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="A red and white circus big top lit up at night among city towers" width="900" loading="lazy"/><br/>
 <span>Optional comment</span>
 </div>
 
@@ -500,7 +500,7 @@ Finally, let's realize that tests are not special. They are just another driving
 In order to keep `ex00.rs` as simple as possible I used a trick and I'm not very proud of. So let's look at it in detail because, as you know... The evil is in the details.
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Poster of the film Liar Liar with Jim Carrey, arms wide open, under the words Trust me" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -638,7 +638,7 @@ In VSCode if you compare `ex03.rs` and `ex04.rs` you should realize that:
 You should see something like this:
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="VS Code diff of ex04.rs and ex03.rs: two adapters on the same port, a RefCell import added on the left" width="900" loading="lazy"/><br/>
 <span><code>domain</code>, <code>ports</code> and <code>application</code> modules remain untouched when adding a new adapter.</span>
 </div>
 
@@ -712,7 +712,7 @@ Expected output:
 ## Tea Time! Let's take a break
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Rage comic of a programmer staring at a screen: It doesn't work... why? then It works... why?" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -973,7 +973,7 @@ May be, one key to understand Hexagonal Architecture, as well as the behavior of
 The distinction is not between layers or milestones, no, the distinction is between **inside** and **outside**. The hexagon provides an image with 6 ports where more than one adapter can be plugged.
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Hexagonal architecture diagram: domain at the center, use cases in the application, ports on the hexagon sides and adapters outside" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

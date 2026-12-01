@@ -92,7 +92,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="An astronaut walking toward a glowing door at the foot of a giant stone monolith on a planet, a ringed planet behind, saying Hello, Buck." width="450" loading="lazy"/><br/>
 <span></span>
 </div>
 
@@ -162,7 +162,7 @@ Here's the thing: modular monoliths are not a new idea. Not even close. Like fas
 Back in the **1990s**, with Turbo C or Borland C++, we were already doing modular development. You'd pick a graphics library here, a math library there, link everything together, and produce a single `.exe`. One binary, multiple components. Sound familiar?
 
 <div align="center">
-<img src="./assets/img15.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="Turbo C++ blue DOS editor with KILLERT.CPP open, includes of iostream.h, time.h, fstream.h and the structs Note and Row" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -212,7 +212,7 @@ Again, don't worry, at every step, we keep the application running and the tests
 Alright, let's get started, let's print "Hello World!" again.
 
 <div align="center">
-<img src="./assets/img14.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="Page of The C Programming Language book showing the printf hello, world program" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

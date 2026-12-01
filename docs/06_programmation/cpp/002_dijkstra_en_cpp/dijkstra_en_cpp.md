@@ -165,7 +165,7 @@ Dernier fichier correspondant à la vidéo [YouTube](https://www.youtube.com/wat
 Exemple de sortie console quand on utilise le troisième fichier.
 
 <div align="center">
-<img src="./assets/im2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/im2.webp" alt="Console Dijkstra.exe : chemins et coûts depuis le noeud 0, par exemple noeud 6 coût 70 via 3, 2, 5, 1" width="900" loading="lazy"/>
 </div>
 
 

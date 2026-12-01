@@ -24,7 +24,7 @@ Puisque la pente est faible, mettez le nez de la planche dans la pente. Vous gar
 Une petite remarque : quand je dis, "mettez le nez de la planche dans la pente", il ne s'agit pas de débouler à 100 km/h ou d'aller sauter un mur avec les cameramen de M6 en dessous. Du calme, on est d'accord, vous êtes sur Pitchoun... Alors même si la phrase semble "agressive" et tonique, je ne vous demande pas d'aller vous fracasser mais plutôt d'être volontaire, physique et de ne pas avoir peur de glisser à plat sur une faible distance (2-3 m par exemple).
 
 <div align="center">
-<img src="./assets/nezdanslapente.webp" alt="" loading="lazy"/>
+<img src="./assets/nezdanslapente.webp" alt="Snowboarder en veste orange, le nez de la planche dans la pente faible, bras tendus" loading="lazy"/>
 </div>
 
 
@@ -33,7 +33,7 @@ On en était où ? Ah, oui, on en était à : "Ooops ! Ça va bien vite tout d'u
 *Ouais, mais ça marche pas, la planche continue tout droit !*
 
 <div align="center">
-<img src="./assets/findevirage.webp" alt="" loading="lazy"/>
+<img src="./assets/findevirage.webp" alt="Le même snowboarder qui finit son virage frontside, la planche qui commence à tourner" loading="lazy"/>
 </div>
 
 
@@ -42,14 +42,14 @@ Encore une fois, pas de panique, regardez, ça y est elle commence à tourner. F
 Vous avez commencé en mettant le nez de la planche dans la pente vous devriez être maintenant à l'arrêt, perpendiculaire à la ligne de pente et bien équilibré sur vos deux pieds (dans la même position qu'au départ avant que vous ne "plongiez" dans la pente, mais un peu plus bas).
 
 <div align="center">
-<img src="./assets/frontparfait.webp" alt="" loading="lazy"/>
+<img src="./assets/frontparfait.webp" alt="Enfant en combinaison rouge qui tourne en frontside, un moniteur en noir à côté" loading="lazy"/>
 </div>
 
 
 En fait, on a pas fait un vrai virage mais juste une partie de virage. Comme en plus on s'est arrêté, y a encore du boulot...
 
 <div align="center">
-<img src="./assets/marie.webp" alt="" loading="lazy"/>
+<img src="./assets/marie.webp" alt="Enfant en combinaison rouge accompagnée par un adulte en noir dans son premier virage" loading="lazy"/>
 </div>
 
 
@@ -62,15 +62,15 @@ Allez, faites en quelques uns comme ça. Quand vous en aurez marre d'avoir les b
 Enfin, quand vous en aurez marre de passer pour un danseur Russe qui aurait du mal à se recycler, essayez d'être "surf attitude" et continuez à faire des virages mais en laissant vos bras à la verticale. Attention comme il faut impérativement que vos épaules tournent, vos bras, même verticaux, vont tourner aussi. Aidez-vous du regard... Vous partez "nez dans la pente", quand vous faites pivoter vos épaules, votre regard lui aussi remonte vers la montagne. Allez, faites encore des virages frontside, expérimentez, faites des tests. Ah oui, puisqu'on est en front, c'est genoux pliés et c'est "orteils, orteils, orteils".
 
 <div align="center">
-<img src="./assets/arthur.webp" alt="" loading="lazy"/>
+<img src="./assets/arthur.webp" alt="Enfant en combinaison jaune qui enchaîne les virages bras écartés" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/arthur2.webp" alt="" loading="lazy"/>
+<img src="./assets/arthur2.webp" alt="Enfant en jaune qui tourne en surf attitude, d'autres élèves et un moniteur derrière" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/marie2.webp" alt="" loading="lazy"/>
+<img src="./assets/marie2.webp" alt="Enfant en rouge qui tourne pendant qu'une autre élève est assise dans la neige" loading="lazy"/>
 </div>
 
 ## Virage Backside
@@ -78,7 +78,7 @@ Enfin, quand vous en aurez marre de passer pour un danseur Russe qui aurait du 
 Tout ce que l'on vient de dire à propos du front est valable en back. Ici vous partez assis, vous vous relevez avec grâce, vous mettez le nez de la planche dans la "pente", vous tournez vos épaules vers la montagne etc. Tout pareil je vous dis. Bien sûr, vous étiez fléchi, vous pesez sur votre jambe avant et c'est "talons, talons, talons".
 
 <div align="center">
-<img src="./assets/degaine.webp" alt="" loading="lazy"/>
+<img src="./assets/degaine.webp" alt="Snowboarder en veste orange en virage backside sur une piste damée, bras ouverts" loading="lazy"/>
 </div>
 
 

@@ -124,7 +124,7 @@ take the output on faith. But in three years? We will trust the agent the same w
 So the question is not whether to adapt: it is when. Staying anchored to the old workflow is a "Who Moved My Cheese" problem. The cheese moved.
 
 <figure style="text-align: center;">
-<img src="./assets/img09.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/img09.webp" alt="Cover of the book Who Moved My Cheese? by Dr Spencer Johnson, with a cheese wedge in the title" width="225" loading="lazy"/>
 <figcaption><a href="https://amzn.eu/d/0imuD1an">The book on Amazon</a></figcaption>
 </figure>
 
@@ -846,7 +846,7 @@ heroku run bash
 
 
 <figure style="text-align: center;">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img05.webp" alt="git push heroku main builds bmi_sdd in release and deploys it, then heroku run bash and ls show the app files" width="450" loading="lazy"/>
 <figcaption>...</figcaption>
 </figure>
 
@@ -931,7 +931,7 @@ Labels: enhancement
 - From here I follow the standard Spec Kit workflow to implement the feature.
 
 <figure style="text-align: center;">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img02.webp" alt="GitHub issue #2 feat: add BMI calculation history (last 5 entries), with its Summary and Behavior sections" width="450" loading="lazy"/>
 <figcaption>...</figcaption>
 </figure>
 
@@ -1144,7 +1144,7 @@ See the previous "Test & Check Local" section
 ## Improve the array rendering
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="BMI Calculator web page at localhost:3000: 90 kg and 2 m give BMI 22.5 Normal, with a plain history table of 5 entries" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1175,7 +1175,7 @@ Requirements:
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Improved BMI Calculator page: BMI 30 Obese and a history table with right-aligned numbers and colored category badges" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

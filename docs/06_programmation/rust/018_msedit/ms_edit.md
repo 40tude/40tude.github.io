@@ -46,7 +46,7 @@ A beginner-friendly guide from our first fork to our first pull request.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="The WOPR War Operation Plan Response screen from WarGames listing games from Chess to Global Thermonuclear War" width="900" loading="lazy"/><br/>
 <span>From Zero to Ready to Contribute: Illustrated with Microsoft Edit.</span>
 </div>
 
@@ -136,7 +136,7 @@ A beginner-friendly guide from our first fork to our first pull request.
 3. Create a branch, make modifications, and submit a PR
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="GitHub issues page of microsoft/edit with 110 open issues, such as Add Shift+Ctrl+Home and Ctrl+End support" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -184,7 +184,7 @@ Regarding setting up Rust on Windows, you can read [dedicated post]({%link docs/
 And if you dont know it yet, here how edit looks like:
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="Microsoft Edit running in a terminal window, editing a Rust main.rs file" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -202,7 +202,7 @@ And if you dont know it yet, here how edit looks like:
 * This creates a copy of the project on **YOUR** GitHub account.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="GitHub repo header of microsoft/edit with the Fork button framed in green, 575 forks and 12.8k stars" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -241,7 +241,7 @@ This will help to keep our repo in sync with the original.
 
 
 <div align="center">
-<img src="./assets/img03_01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img03_01.webp" alt="git remote -v in the edit folder: origin points to 40tude/edit, upstream to microsoft/edit" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -411,7 +411,7 @@ cargo run
 ```
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="cargo build in the 004_edit folder compiles edit v1.2.1 in debug mode" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -433,7 +433,7 @@ cargo run -- do_not_exist.md
 ```
 
 <div align="center">
-<img src="./assets/img06_01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img06_01.webp" alt="Microsoft Edit opened from the VS Code terminal on the project README.md" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -568,7 +568,7 @@ git push --force-with-lease origin my_branch # work then push to our repo
 Most of the git command can be executed using the GUI. See below an example with `git fetch upstream`:
 
 <div align="center">
-<img src="./assets/fetch.gif" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/fetch.gif" alt="Animation of VS Code Source Control: running git fetch upstream from the menus instead of the terminal" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -788,7 +788,7 @@ In VSCode, `F12` (Go to Definition), `SHIFT+F12` (Go to Reference) and `CTRL+F12
 * Inspect variables values on the left hand side
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="VS Code debugging edit with LLDB, stopped on line 62 of main.rs at sys::init(), local variables listed on the left" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1025,7 +1025,7 @@ A --- B --- C --- D --- E --- F --- G --- H
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/img13_01.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img13_01.webp" alt="New York buried under snow and ice with a frozen Statue of Liberty, from The Day After Tomorrow" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1077,7 +1077,7 @@ If the PR is accepted, `Y` will be merged with `H`.
 
 
 <div align="center">
-<img src="./assets/img13_02.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img13_02.webp" alt="Helicopters flying in front of a huge orange sun over a jungle, from Apocalypse Now" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

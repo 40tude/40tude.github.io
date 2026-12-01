@@ -17,7 +17,7 @@ last_modified_date : 2025-07-01 18:00:00
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/cover.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450" loading="lazy"/>
 <!-- <p>Thanks Chat GPT</p> -->
 </div>
 
@@ -975,13 +975,13 @@ The key point here is that in a `for` loop, the variable immediately after the `
 ***Hum, hum... How can you be so sure about what you say ?*** "Trust in me, just in me...". No, don't trust people, check by yourself and here the debugger is your best friend. Below I put a breakpoint on the first `println!` and hover `name`. Do you see the data type in the yellow rectangle?
 
 <div align="center">
-<img src="./assets/debug_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_01.webp" alt="VS Code hover on name in a for loop over characters.iter().enumerate(): let name: &&str, framed in yellow" width="900" loading="lazy"/>
 </div>
 
 Under VSCode, with my [setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}), if I hit CTRL + ALT I can see the data type as overlays. Can you see the content of the red rectangle?
 
 <div align="center">
-<img src="./assets/debug_02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_02.webp" alt="The same loop with inlay hints shown: name: &&str framed in red" width="900" loading="lazy"/>
 </div>
 
 

@@ -14,7 +14,7 @@ last_modified_date: 2023-11-05 15:34:54
 # Install Windows 11 with a USB key
 
 <div align="center">
-<img src="./assets/image-47.webp" alt="" loading="lazy"/>
+<img src="./assets/image-47.webp" alt="An ISO disc image file icon next to the blue Windows logo, the two ingredients of a bootable Windows 11 USB key" loading="lazy"/>
 </div>
 
 ## Check the target PC
@@ -30,21 +30,21 @@ You may be able to get the latest ISO by your own means. On my side, I used to g
 Click on the link "Télécharger..." (blue banner at the bottom)
 
 <div align="center">
-<img src="./assets/image-37.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-37.webp" alt="Download page for the Windows 11 22H2 64-bit French ISO, 5.2 GB, with its SHA-1 and a blue Telecharger button at the bottom" width="900" loading="lazy"/>
 </div>
 
 
 Then, at the bottom of the next page, click on the link which says "Télécharger ...".
 
 <div align="center">
-<img src="./assets/image-38.webp" alt="" loading="lazy"/>
+<img src="./assets/image-38.webp" alt="Blue Telecharger Windows 11 22H2 (64 bits) button to click at the bottom of the next page" loading="lazy"/>
 </div>
 
 
 You may have to fill this kind of popup.
 
 <div align="center">
-<img src="./assets/image-39.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-39.webp" alt="Download popup asking to type the characters of a captcha image before clicking Envoyer" width="900" loading="lazy"/>
 </div>
 
 
@@ -84,56 +84,56 @@ Rufus is the software which create the bootable USB key. I tried to use [Ventoy]
 Get Rufus from this [page](https://rufus.ie/en/). I used to download the portable version (no installation on your PC)
 
 <div align="center">
-<img src="./assets/image-31.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-31.webp" alt="Rufus download page listing Rufus 3.21 and Rufus 3.21 Portable, about 1.3 MB each" width="900" loading="lazy"/>
 </div>
 
 
 Once downloaded, double click on rufus-X.YZp.exe in file explorer, in the Downloads directory.
 
 <div align="center">
-<img src="./assets/image-33.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-33.webp" alt="File Explorer Downloads folder containing rufus-3.21p.exe, ready to be double-clicked" width="900" loading="lazy"/>
 </div>
 
 
 The very first time you may be asked if you're OK to let Rufus looking for updates online.
 
 <div align="center">
-<img src="./assets/image-32.webp" alt="" loading="lazy"/>
+<img src="./assets/image-32.webp" alt="Rufus dialog asking whether it may check for updates online, with Oui and Non buttons" loading="lazy"/>
 </div>
 
 
 Then the main window appears on screen
 
 <div align="center">
-<img src="./assets/image-34.webp" alt="" loading="lazy"/>
+<img src="./assets/image-34.webp" alt="Rufus 3.21 main window at startup, no device found and boot selection still empty" loading="lazy"/>
 </div>
 
 
 Now, it is time to plug in a "not too slow" USB key. I used to use a [USB 3.1, 32 GB SanDisk](https://amzn.eu/d/afimwSC) key. Finally, you should fill the different options as below. The most crucial point is to select GPT in the "Partition scheme" and NOT MBR (the "old" Master Boot Record). Once this is done, press the Start button.
 
 <div align="center">
-<img src="./assets/image-40.webp" alt="" loading="lazy"/>
+<img src="./assets/image-40.webp" alt="Rufus settings for the key: Win11 22H2 ISO, partition scheme GPT, target UEFI (non CSM), volume label WIN11, NTFS" loading="lazy"/>
 </div>
 
 
 On the next popup window, you may select additional options. I used to leave everything empty.
 
 <div align="center">
-<img src="./assets/image-41.webp" alt="" loading="lazy"/>
+<img src="./assets/image-41.webp" alt="Rufus Customize Windows installation popup with options such as removing the TPM 2.0 or online account requirements, all unchecked" loading="lazy"/>
 </div>
 
 
 Press OK on the warning window.
 
 <div align="center">
-<img src="./assets/image-42.webp" alt="" loading="lazy"/>
+<img src="./assets/image-42.webp" alt="Rufus warning that all data on the 32 GB USB device D: will be destroyed, with OK and Annuler buttons" loading="lazy"/>
 </div>
 
 
 Green tea time 🍵 !
 
 <div align="center">
-<img src="./assets/image-43.webp" alt="" loading="lazy"/>
+<img src="./assets/image-43.webp" alt="Rufus copying the ISO files to the USB key, progress bar at 42.9 percent" loading="lazy"/>
 </div>
 
 ## How to get a Windows Product Key
@@ -143,7 +143,7 @@ Here we are talking about legal Windows product key.
 For example, you can go on this kind of [site](https://fr.shopping.rakuten.com/offer/buy/7318179745/microsoft-windows-11-pro-cle-d-activation-en-livraison-2h-par-email.html). I used to buy from DA-Licences. I'm not affiliated but so far, so good, I get the key in a matter of minutes by mail and I never had any problem.
 
 <div align="center">
-<img src="./assets/image-45_1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-45_1.webp" alt="Rakuten page selling Windows 11 Pro activation keys for 0.90 euro, including an offer from DA-LICENCES" width="900" loading="lazy"/>
 </div>
 
 
@@ -201,7 +201,7 @@ OK, OK, Windows is installed but this is the beginning of the journey not the en
 Give your brand-new PC few minutes to recover then press **WIN + I** and click on the Windows Update option at the bottom of the list. You may have to go thru this process one or two times and your PC may restart one or two times as well.
 
 <div align="center">
-<img src="./assets/image-48.webp" alt="" loading="lazy"/>
+<img src="./assets/image-48.webp" alt="Windows 11 Settings menu with Windows Update selected at the bottom of the list" loading="lazy"/>
 </div>
 
 ## BIOS update
@@ -214,7 +214,7 @@ For example, I was not able to make the mic working. There are plenty of web sit
 mmsys.cpl
 ```
 <div align="center">
-<img src="./assets/image.webp" alt="" loading="lazy"/>
+<img src="./assets/image.webp" alt="Sound control panel opened with mmsys.cpl, Recording tab listing the Realtek microphones and stereo mix" loading="lazy"/>
 </div>
 
 
@@ -227,7 +227,7 @@ If you have a recent Lenovo laptop, read the paragraph about the Legion Toolkit 
 It all depends on the brand of your video card, but you need to get the latest driver. In the case of my Lenovo, I have a GeForce 3070 Ti. I go the NVIDIA web site. The experience should be similar with other suppliers.
 
 <div align="center">
-<img src="./assets/image-45.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-45.webp" alt="NVIDIA Driver Downloads form filled for a GeForce RTX 3070 Ti Laptop GPU on Windows 11, Game Ready Driver" width="900" loading="lazy"/>
 </div>
 
 
@@ -245,7 +245,7 @@ Using the Legion Toolkit allow you to NOT install the software from Lenovo, whic
 Go to GitHub page of the [Legion Toolkit page](https://github.com/BartoszCichecki/LenovoLegionToolkit) and click on the "Latest" release button. See the bottom left corner of the capture below.
 
 <div align="center">
-<img src="./assets/image-46.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-46.webp" alt="GitHub page of the LenovoLegionToolkit repository, with the latest release 2.9.1 in the bottom right corner" width="900" loading="lazy"/>
 </div>
 
 
@@ -320,7 +320,7 @@ The `-y` option is here to answer "Yes" automatically during the installation pr
 To speed things during your search, you could use Google and search for: "vscode chocolatey". You then reach the dedicated web page where you can copy the command to use in PowerShell (don't forget the `-y)`.
 
 <div align="center">
-<img src="./assets/image-44.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-44.webp" alt="Chocolatey package page for Visual Studio Code 1.75.1 showing the install command choco install vscode" width="900" loading="lazy"/>
 </div>
 
 

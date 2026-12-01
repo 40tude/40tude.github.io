@@ -81,14 +81,14 @@ Là aussi chacun fait ce qu'il veut mais j'ai installé les mêmes soft que dans
 A ce niveau, si on branche le myRIO sur un port USB il doit être détecté. Le Wizard doit apparaître etc. mais bon, on ne peut pas faire grand-chose encore car on a aucun outil de développement.
 
 <div align="center">
-<img src="./assets/USBMonitor.webp" alt="" loading="lazy"/>
+<img src="./assets/USBMonitor.webp" alt="Fenêtre NI myRIO USB Monitor : myRIO-1900 détecté à l'adresse 172.22.11.2, avec les options du Getting Started Wizard" loading="lazy"/>
 </div>
 
 {: .note }
 S'il y a des problèmes de détection du myRIO dans la VM VirtualBox il faut peut-être vérifier que la VM utilise bien USB 2.0 et ajouter un filtre. Pour cela il faut brancher le myRIO puis, dans la boite de dialogue ci-dessous, cliquer sur la prise usb avec le plus vert à droite.
 
 <div align="center">
-<img src="./assets/img1.webp" alt="" loading="lazy"/>
+<img src="./assets/img1.webp" alt="Paramètres USB de la VM VirtualBox MyRIO : contrôleur USB 2.0 activé et filtre pour le NI myRIO" loading="lazy"/>
 </div>
 
 ## Installation d'Eclipse (C/C++ Development Tools for NI Linux Real-Time, Eclipse Edition)
@@ -114,21 +114,21 @@ Une dernière remarque avant de partir en pause pour quelques jours/nuits. On ma
 Dans "**Mes Documents**" créer un répertoire "**Eclipse Workspace**" puis lancer Eclipse. Tout à droite de l'écran d'accueil, cliquez sur l'espèce de flèche en 3D pour faire apparaître l'environnement de développement.
 
 <div align="center">
-<img src="./assets/welcome.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/welcome.webp" alt="Écran d'accueil Welcome to the Eclipse IDE for C/C++ Developers" width="900" loading="lazy"/>
 </div>
 
 
 Quand la première boite de dialogue apparaît choisir le répertoire qu'on vient de créer (**Eclipse Workspace)**et cliquer sur la check box "Use this as the default..."
 
 <div align="center">
-<img src="./assets/workspace.webp" alt="" loading="lazy"/>
+<img src="./assets/workspace.webp" alt="Workspace Launcher d'Eclipse : dossier Documents Eclipse Workspace, case par défaut cochée" loading="lazy"/>
 </div>
 
 
 Pas de panique. Il est très facile par la suite de changer de workspace. Là, le truc c'est de faire simple. Bref, à la fin, l'environnement de développement apparaît :
 
 <div align="center">
-<img src="./assets/IDE.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/IDE.webp" alt="Environnement Eclipse C/C++ vide avec Project Explorer et la vue Problems" width="900" loading="lazy"/>
 </div>
 
 
@@ -147,28 +147,28 @@ Forcément, avec un tel "cahier des charges", va y avoir 12 000 paramètres à s
 En haut, tout à droite de l'environnement de développement, cliquez sur **C/C++** (pour être dans une vue, une "perspective", développement C++). Là on retombe sur nos pattes, c'est juste un IDE après tout. Il faut faire **File/New/ C++ Project**. La boîte de dialogue suivante arrive. Il faut bien penser à choisir le **Cross Compiler GCC** dans la colonne de droite. En effet, on l'a déjà dit plus haut, on va faire une compilation croisée :
 
 <div align="center">
-<img src="./assets/newproject.webp" alt="" loading="lazy"/>
+<img src="./assets/newproject.webp" alt="Assistant C++ Project : projet Demo1, Hello World C++ Project, chaîne d'outils Cross GCC" loading="lazy"/>
 </div>
 
 
 On continue avec les paramètres de base
 
 <div align="center">
-<img src="./assets/Basic-Settings.webp" alt="" loading="lazy"/>
+<img src="./assets/Basic-Settings.webp" alt="Basic Settings du projet : auteur, message Hello World et dossier source src" loading="lazy"/>
 </div>
 
 
 Ensuite on sélectionne les configurations que l'on souhaite supporter pour ce projet.
 
 <div align="center">
-<img src="./assets/SelectConfigurations.webp" alt="" loading="lazy"/>
+<img src="./assets/SelectConfigurations.webp" alt="Select Configurations : Debug et Release cochés pour Cross GCC" loading="lazy"/>
 </div>
 
 
 Bon, là, attention... Faut être précis. En fait dans l'étape suivante on indique à l'environnement de développement où aller chercher ses petits :
 
 <div align="center">
-<img src="./assets/GCCCommand.webp" alt="" loading="lazy"/>
+<img src="./assets/GCCCommand.webp" alt="Page Cross GCC Command avec les champs Cross compiler prefix et Cross compiler path vides" loading="lazy"/>
 </div>
 
 
@@ -180,7 +180,7 @@ Moi avec mon myRIO tout neuf
 En fait, si on va faire un tour par ses propres moyens dans le répertoire `C:\Program Files (x86)\National Instruments\Eclipse\14.0\arm\sysroots\i686-nilrtsdk-mingw32\usr\bin\armv7a-vfp-neon-nilrt-linux-gnueabi` on retrouve tout un tas d'outils classiques (compilateur, assembleur, linkeur...) qui ont été spécialement compilés pour fonctionner sur processeur Intel mais pour générer du code pour le processeur ARM. Pas de surprise, tous ces outils ont le même préfix (`arm-nilrt-linux-gnueabi-`)
 
 <div align="center">
-<img src="./assets/Tools.webp" alt="" loading="lazy"/>
+<img src="./assets/Tools.webp" alt="Dossier usr/bin de la chaîne armv7a-vfp-neon-nilrt-linux-gnueabi avec les outils arm-nilrt-linux-gnueabi g++, gcc, gdb" loading="lazy"/>
 </div>
 
 
@@ -191,21 +191,21 @@ Quand on clique sur le bouton **Finish**, on retrouve un superbe source C++ dans
 Lors de cette étape on va indiquer à l'IDE la façon de construire l'application qui va être déployée. Dans l'environnement, à gauche, il faut cliquer sur le projet Demo1 puis sur **ALT+ENTER** afin de faire apparaître la fenêtre des propriétés. Cliquez sur **C/C++ Build** dans la liste à gauche. Dans l'onglet **Builder Settings** faut choisir **Internal builder** dans la liste déroulante.
 
 <div align="center">
-<img src="./assets/BuilderType.webp" alt="" loading="lazy"/>
+<img src="./assets/BuilderType.webp" alt="Propriétés de Demo1, C/C++ Build : Builder type Internal builder entouré en rouge" loading="lazy"/>
 </div>
 
 
 Ensuite déroulez l'option **C/C++ Build**, cliquez sur **Settings**, cliquez sur l'onglet **Tool Settings**, cliquez sur  **Cross G++ Compiler,** cliquez sur **Miscellaneous.** Dans le champ **Other flags** ajoutez : -mfpu=vfpv3 -mfloat-abi=softfp
 
 <div align="center">
-<img src="./assets/OtherFlags.webp" alt="" loading="lazy"/>
+<img src="./assets/OtherFlags.webp" alt="Settings, Cross G++ Compiler Miscellaneous : Other flags avec -mfpu=vfpv3 -mfloat-abi=softfp" loading="lazy"/>
 </div>
 
 
 Quand c'est fait il faut cliquer sur **Project/Build Project**. En ce qui me concerne, voilà ce que je récupère dans la console de l'IDE. On retrouve bien le préfix "arm-nilrt-linux-gnueabi-" suivi de "g++" car on compile en c++. On retrouve aussi les flags supplémentaires qu'on avait passé.
 
 <div align="center">
-<img src="./assets/compilation.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/compilation.webp" alt="Console de build Eclipse : arm-nilrt-linux-gnueabi-g++ compile Demo1.cpp, Build Finished en 480 ms" width="900" loading="lazy"/>
 </div>
 
 
@@ -216,42 +216,42 @@ On a donc un code qui a été "cross compilé" qui n'est pas utilisable sur une 
 Il faut aller dans le menu **Window/Open Perspective/Other/Remote System Explorer**
 
 <div align="center">
-<img src="./assets/RemoteSystemExplorer.webp" alt="" loading="lazy"/>
+<img src="./assets/RemoteSystemExplorer.webp" alt="Boîte Open Perspective d'Eclipse avec Remote System Explorer sélectionné" loading="lazy"/>
 </div>
 
 
 Une fois la "perspective" à l'écran il faut cliquer sur le petit "+" afin de définir une nouvelle connexion à un système distant
 
 <div align="center">
-<img src="./assets/DefineAConnection.webp" alt="" loading="lazy"/>
+<img src="./assets/DefineAConnection.webp" alt="Vue Remote Systems, bouton de définition d'une nouvelle connexion entouré en rouge" loading="lazy"/>
 </div>
 
 
 Sur la fenêtre New Connection cliquez sur **SSH Only**
 
 <div align="center">
-<img src="./assets/SSH-Only.webp" alt="" loading="lazy"/>
+<img src="./assets/SSH-Only.webp" alt="Assistant New Connection, type de système SSH Only sélectionné" loading="lazy"/>
 </div>
 
 
 Sur la boîte de dialogue suivante, je rentre, "au pif", **MyRIO** comme nom de connexion.
 
 <div align="center">
-<img src="./assets/NewConnection.webp" alt="" loading="lazy"/>
+<img src="./assets/NewConnection.webp" alt="Remote SSH Only System Connection : nom de connexion MyRIO" loading="lazy"/>
 </div>
 
 
 On se retrouve normalement avec une configuration similaire à ce qui suit dans la perspective
 
 <div align="center">
-<img src="./assets/RemoteSystemExplorer2.webp" alt="" loading="lazy"/>
+<img src="./assets/RemoteSystemExplorer2.webp" alt="Vue Remote Systems avec la connexion MyRIO, ses Sftp Files My Home et Root, Ssh Shells et Ssh Terminals" loading="lazy"/>
 </div>
 
 
 Si on essaie de cliquer sur **MyHome** ou sur **Root** ça ne **marche pas**. Pas de panique et arrêtez de râler... Un clic droit sur **myRIO** puis **Properties**. Quand la boite de dialogue arrive on voit qu'on a laissé **LOCALHOST** alors qu'il faudrait mettre l'adr IP de la cible (172.22.11.2 par défaut). Quand c'est corrigé, voilà ce que cela donne chez moi.
 
 <div align="center">
-<img src="./assets/MyRIOProperties.webp" alt="" loading="lazy"/>
+<img src="./assets/MyRIOProperties.webp" alt="Propriétés de la connexion MyRIO : hôte 172.22.11.2, utilisateur par défaut admin, SSH Only" loading="lazy"/>
 </div>
 
 
@@ -260,7 +260,7 @@ Là, ensuite on peut se connecter à la cible et voir ce qu'il y a dessus. Atten
 S'il y a des problèmes pour circuler sur la cible, lancez **MAX** (Measurement & Automation Explorer), vérifiez l'adresse IP et surtout le fait que SSH soit autorisé sur la cible.
 
 <div align="center">
-<img src="./assets/MaxSSH.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/MaxSSH.webp" alt="Measurement & Automation Explorer sur le myRIO-1900 : Activer le serveur Secure Shell (sshd) coché et entouré" width="900" loading="lazy"/>
 </div>
 
 ## Les Run Settings en mode Debug
@@ -272,7 +272,7 @@ Dans le code source, poser le curseur sur la ligne 13 : `cout << "blah blah blah
 Allez dans le menu **Run/Debug Configuration...** Quand la boîte de dialogue est à l'écran, cliquez sur **C/C++ Remote Application** (liste de gauche). Attention, ne cliquez pas sur **C/C++ Application** mais cliquez sur **C/C++ Remote Application**.  Quand c'est fait, en haut de la liste de gauche, cliquez sur l'icône en forme de listing avec un plus jaune (elle est tout à gauche). Quand la boîte de dialogue apparaît il faut cliquer sur la liste déroulante **Connection** et retrouver la connexion que l'on a paramètré précédemment (ici il faut retrouver MyRIO).
 
 <div align="center">
-<img src="./assets/DebugConfig0.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/DebugConfig0.webp" alt="Debug Configurations, C/C++ Remote Application Demo1 Debug : connexion MyRIO, chemin distant /home/admin/Demo1/Debug/Demo1" width="900" loading="lazy"/>
 </div>
 
 
@@ -281,14 +281,14 @@ Ensuite, dans **l'onglet Main**, dans le champs "**Remote Absolute...**" (en bas
 Cliquez ensuite sur l'onglet **Debugger**. Là aussi il faut préciser le chemin complet au débogger. Attention ce coup-ci il faut non seulement le chemin mais aussi le nom de l'application à utiliser. Bref, il ne faut pas oublier de préciser `arm-nilrt-linux-gnueabi-gdb.exe` tout à la fin du chemin. En ce qui me concerne voilà ce que j'ai rentré : `C:\Program Files (x86)\National Instruments\Eclipse\14.0\arm\sysroots\i686-nilrtsdk-mingw32\usr\bin\armv7a-vfp-neon-nilrt-linux-gnueabi\arm-nilrt-linux-gnueabi-gdb.exe`
 
 <div align="center">
-<img src="./assets/DebugConfig2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/DebugConfig2.webp" alt="Onglet Debugger de Demo1 Debug : chemin du gdb arm-nilrt-linux-gnueabi-gdb.exe et fichier de commandes .gdbinit" width="900" loading="lazy"/>
 </div>
 
 
 Quand c'est paramétré il faut cliquer sur **Apply** puis sur **Debug**. Normalement l'environnement devrait vous proposer de changer de perspective et de passer en vue **Debug**. Faites-lui confiance. Le code démarre et s'arrête sur le point d'arrêt. Voilà ce que cela donne chez moi quand je passe la ligne "cout..." en ayant appuyé sur F6.
 
 <div align="center">
-<img src="./assets/DebugSession.webp" alt="" loading="lazy"/>
+<img src="./assets/DebugSession.webp" alt="Session de débogage Eclipse arrêtée sur return 0 de Demo1.cpp, console distante qui affiche !!!Hello World!!!" loading="lazy"/>
 </div>
 
 ## Amélioration du code
@@ -303,7 +303,7 @@ Tout simplement parce que le code est alors plus simple, plus propre, plus rapid
 On va passer en en C++11. Pour cela dans la perspective C/C++, clic droit sur le projet puis Properties (ou ALT+ENTER). Enfin, dans l'option **C/C++ Build** puis dans **Settings** puis dans **Cross G++ Compiler** puis dans **Dialect** il faut choisir **ISO C++11** comme ci-dessous. Bien penser à choisir **All Configurations** dans la liste déroulante **Configuration** en haut de la boîte de dialogue.
 
 <div align="center">
-<img src="./assets/c-111.webp" alt="" loading="lazy"/>
+<img src="./assets/c-111.webp" alt="Settings, Cross G++ Compiler Dialect : Language standard ISO C++11 (-std=c++0x)" loading="lazy"/>
 </div>
 
 
@@ -327,7 +327,7 @@ int main() {
 Bon, ben là c'est que du bonheur... On peut utiliser les lambdas, les auto... Oui, oui je sais, la variable **bob** n'est pas utilisée par la suite mais bon, c'est la fête. Pour Déboguer il faut juste se mettre en perspective Debug et cliquer sur "l'icône du cafard".
 
 <div align="center">
-<img src="./assets/ReleaseBuilderType.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/ReleaseBuilderType.webp" alt="Propriétés de Demo1, C/C++ Build en configuration Release : Internal builder" width="900" loading="lazy"/>
 </div>
 
 
@@ -341,7 +341,7 @@ Toujours avec la même fenêtre sous les yeux il faut aller vérifier que :
 Quand c'est fait, il faut construire l'application avec le menu **Project/Build Project.** Normalement un dossier **Release** doit apparaître dans le Project Explorer.
 
 <div align="center">
-<img src="./assets/ReleaseBuild.webp" alt="" loading="lazy"/>
+<img src="./assets/ReleaseBuild.webp" alt="Demo1.cpp avec un lambda C++11, console de build Release : g++ -std=c++0x -O3, Build Finished en 630 ms" loading="lazy"/>
 </div>
 
 {: .note }
@@ -350,28 +350,28 @@ En fait le truc important que je n'avais pas compris, c'est qu'il faut d'abord c
 Quand le code est compilé, on va s'occuper des options de déploiement. En effet le paramétrage de la liaison à la cible est identique que le code soit en version Debug ou Release. Bref, dans le menu **Run/Run Configurations...** Dans la liste de gauche il faut bien choisir **C/C++ Remote Application** puis cliquez sur l'icône **New Launch Configuration** en haut à gauche
 
 <div align="center">
-<img src="./assets/ReleaseConfiguration.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/ReleaseConfiguration.webp" alt="Run Configurations d'Eclipse, bouton New configuration entouré en rouge, C/C++ Remote Application sélectionné" width="900" loading="lazy"/>
 </div>
 
 
 Normalement l'environnement va alors créer une Launch Configuration nommée Demo1 Release. La **Connection** doit être positionnée sur **myRIO.**Ensuite en utilisant le bouton **Browse** du "**Remote Absolute File...**" je vous propose de créer sur la cible, un répertoire **MyHome/Demo1/Release**
 
 <div align="center">
-<img src="./assets/ReleaseRemoteC-.webp" alt="" loading="lazy"/>
+<img src="./assets/ReleaseRemoteC-.webp" alt="Select Remote C/C++ Application File : connexion MyRIO, dossier /home/admin/Demo1/Release" loading="lazy"/>
 </div>
 
 
 De retour dans la boite de dialogue, il ne faut surtout pas oublier de rajouter le nom de l'application à la fin du chemin. Ici moi j'ai donc : `/home/admin/Demo1/Release/Demo1`
 
 <div align="center">
-<img src="./assets/ReleaseRunConfig.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/ReleaseRunConfig.webp" alt="Run Configuration Demo1 Release : connexion MyRIO, chemin distant /home/admin/Demo1/Release/Demo1" width="900" loading="lazy"/>
 </div>
 
 
 Quand tout est paramétré et que l'on appuie sur Run voilà ce que je vois
 
 <div align="center">
-<img src="./assets/ReleaseOnTarget.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/ReleaseOnTarget.webp" alt="Console Eclipse après exécution sur le myRIO : my_lambda: 8 puis Hello C++11 Debug World" width="900" loading="lazy"/>
 </div>
 
 {: .note }
@@ -415,7 +415,7 @@ Lors de l'installation nous avions copié certains code ANSI C de démonstration
 Ensuite, pour faire court et brutal, une méthode pour avoir un premier code qui tourne consiste à faire la chose suivante :
 
 <div align="center">
-<img src="./assets/1erProjetFPGA.webp" alt="" loading="lazy"/>
+<img src="./assets/1erProjetFPGA.webp" alt="Projet Demo1 avec les fichiers C de NI pour le myRIO dans src, Demo1.cpp appelle MyRio_Open puis MyRio_Close" loading="lazy"/>
 </div>
 
 
@@ -428,14 +428,14 @@ En deux mots, dans ce qui suit, on va garder notre projet tel quel et on va le "
 Bon maintenant qu'on a justifié ce que l'on allait faire, zou, c'est parti. Clic droit sur le projet puis New/Folder. Donnez un nom quelconque dans le champs **Folder Name**. C'est le nom tel qu'il apparaîtra dans le projet (rien à voir avec le nom réel du dossier. Ici je vais utiliser **Zoubida**). Cliquez sur le bouton **Advanced>>** puis cliquez sur "**Link to alternate...**" et utilisez le bouton **Browse** afin de retrouver le répertoire `C Support for NI myRIO/source`. Un nouveau dossier apparaît dans le projet. On voit qu'il est lié car son icône est doté d'une petite flèche.
 
 <div align="center">
-<img src="./assets/c-c-support1.webp" alt="" loading="lazy"/>
+<img src="./assets/c-c-support1.webp" alt="Project Explorer avec le projet Demo1 et un dossier lié Zoubida" loading="lazy"/>
 </div>
 
 
 Ensuite (et là franchement, je ne suis pas trop sûr de mon coup) clic droit sur Demo1 puis New/Source Folder. Dans la boite de dialogue choisir Zoubida. Le projet devrait ressembler à ceci :
 
 <div align="center">
-<img src="./assets/RefInProject.webp" alt="" loading="lazy"/>
+<img src="./assets/RefInProject.webp" alt="Dossier Zoubida du projet Demo1 contenant les sources NI : MyRio.c, NiFpga.c, visa.h, fichiers .lvbitx" loading="lazy"/>
 </div>
 
 
@@ -467,7 +467,7 @@ Finalement j'avais : `/${ProjName}/Zoubida`
 Attention, ne pas oublier de cocher la case **Is a workspace Path**
 
 <div align="center">
-<img src="./assets/ChangeDirPath2.webp" alt="" loading="lazy"/>
+<img src="./assets/ChangeDirPath2.webp" alt="Boîte Change directory path : /${ProjName}/Zoubida avec Is a workspace path coché" loading="lazy"/>
 </div>
 
 
@@ -476,7 +476,7 @@ De retour dans la **perspective C/C++** si on Build le projet, ça ne passe touj
 Clic droit sur le projet puis **Properties** (ou ALT+ENTER directement). Dans **C/C++ General/ Path and Symbols** onglet **Symbols** sélectionner **GNU C++** en s'assurant que **Configuration** est bien sur **All Configurations**. Cliquer sur le bouton **Add** et taper `MyRio_1900` (ou `MyRIO_1950` selon votre modèle). Il n'y a pas besoin de saisir une valeur particulière dans le champ **Value**.
 
 <div align="center">
-<img src="./assets/AddSymbol.webp" alt="" loading="lazy"/>
+<img src="./assets/AddSymbol.webp" alt="Boîte Add symbol avec le nom MyRio_1900" loading="lazy"/>
 </div>
 
 
@@ -498,7 +498,7 @@ Ce fut long et fastidieux mais au moins on comprend vraiment comment le projet e
 Typiquement, voilà le genre de code LabVIEW que l'on met dans les mains de ceux qui débute avec le myRIO (il est dispo p 23 de ce [manuel en ligne](http://www.udppc.asso.fr/lyon2014/conf_textes/A32_NI%20myRIO%20Seminar%20Manual_1.3.14_FR.pdf))
 
 <div align="center">
-<img src="./assets/codeLV.webp" alt="" loading="lazy"/>
+<img src="./assets/codeLV.webp" alt="Diagramme LabVIEW Main.vi pour myRIO-1900 : boucle principale qui lit l'accéléromètre X, Y, Z jusqu'au bouton Stop" loading="lazy"/>
 </div>
 
 

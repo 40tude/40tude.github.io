@@ -13,7 +13,7 @@ last_modified_date: 2023-03-01 23:48:57
 # Anki - PowerShell pour importer un .csv
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise" loading="lazy"/>
 </div>
 
 ## Les épisodes de la série
@@ -31,7 +31,7 @@ Je travaille sur un deck Anki conçu pour réviser le langage de scripting Power
 Ci-dessous un extrait caractéristique de ce que j'ai sous Excel
 
 <div align="center">
-<img src="./assets/image.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image.webp" alt="Extrait Excel de trois questions PowerShell dont les réponses contiennent du code aligné et un schéma en ASCII" width="900" loading="lazy"/>
 </div>
 
 
@@ -49,28 +49,28 @@ Plusieurs remarques
 On va importer l'extrait de feuille précédente tel quel. Pour cela je commence à la sauvegarder au format .csv.
 
 <div align="center">
-<img src="./assets/image-88.webp" alt="" loading="lazy"/>
+<img src="./assets/image-88.webp" alt="Boîte Enregistrer sous d'Excel avec le format CSV UTF-8 (délimité par des virgules) sélectionné" loading="lazy"/>
 </div>
 
 
 Du côté de Anki j'ai créé un deck de type basic que j'ai nommé Test. Voilà les paramètres d'importation du fichier .csv que je viens de sauver :
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Import de Source2.csv dans Anki : séparateur point-virgule, HTML désactivé, type Basic, deck Test" width="900" loading="lazy"/>
 </div>
 
 
 Enfin voici ce que cela donne dans Anki :
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Carte Anki sur les couches de l'architecture PowerShell, le schéma ASCII centré et désaligné" width="900" loading="lazy"/>
 </div>
 
 
 Le texte est centré mais ce n'est pas le plus grave. On voit tout de suite que même si on aligne à gauche, on va perdre la "mise en page" (les alignements). On peut avoir une idée de ce qui va se passer si on va dans le Browser et qu'on retrouve la carte en question.
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="Navigateur Anki : le champ Back de la carte montre que le schéma ASCII a perdu ses espaces d'alignement" width="900" loading="lazy"/>
 </div>
 
 
@@ -82,46 +82,46 @@ Il y a 2 problèmes à résoudre :
 Pour appliquer ces corrections (et les suivantes si besoin) on va créer notre propre Type de Note. Pour ça, dans le ``Browser`` je fais un clic droit sur ``Note Type`` et je choisi ``Manage Note Types``
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="Clic droit sur Note Types dans le navigateur Anki, option Manage Note Types" loading="lazy"/>
 </div>
 
 
 ``Basic`` est sélectionné, j'appuie sur ``Add``
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="Fenêtre Note Types avec Basic [4 notes] sélectionné et le bouton Add" loading="lazy"/>
 </div>
 
 
 Je choisis ``Clone: Basic`` un peu au hasard.
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="Fenêtre Add Note Type avec l'option Clone: Basic sélectionnée" loading="lazy"/>
 </div>
 
 
 Je donne un nom à mon type de note
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="Boîte de dialogue où le nouveau type de note est nommé TestPwsh" loading="lazy"/>
 </div>
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="Fenêtre Note Types où le nouveau type TestPwsh [0 notes] est sélectionné" loading="lazy"/>
 </div>
 
 
 Ensuite je modifie le contenu de ``Styling`` comme ci-dessous :
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="Onglet Styling du type TestPwsh : police consolas 14px, texte aligné à gauche" loading="lazy"/>
 </div>
 
 
 Je supprime les cartes du deck de test et je refais une importation pour voir comment ça se passe. Je prends bien soin de mettre exactement les mêmes paramètres d'importation. C'est mieux, mais ce n'est pas encore ça. Voici par exemple le rendu de la question 2.
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Carte importée avec le nouveau style : police à chasse fixe et alignée à gauche, mais les espaces sont encore perdus" width="900" loading="lazy"/>
 </div>
 
 
@@ -139,21 +139,21 @@ En fait, on l'a vu quand on a modifié le code CSS de la section ``Styling``, le
 Faisons un test et modifions une seule cellule, la réponse 2, de cette façon :
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Cellule Excel de la réponse 2 encadrée par les balises pre et /pre autour du schéma ASCII" width="900" loading="lazy"/>
 </div>
 
 
 Je passe les détails et je refais un import en prenant bien soin de préciser cette fois-ci que mon fichier .csv contient du code HTML. Voir ci-dessous le switch "Allow HTML in fields" qui est dorénavant à un :
 
 <div align="center">
-<img src="./assets/image-12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="Import de Source3.csv avec le type TestPwsh et le switch Allow HTML in fields activé" width="900" loading="lazy"/>
 </div>
 
 
 Nous avons fait un grand pas en avant. Voilà à quoi ressemble la seconde carte dorénavant :
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Carte de la question 2 rendue dans Anki avec le schéma ASCII parfaitement aligné" width="900" loading="lazy"/>
 </div>
 
 
@@ -164,7 +164,7 @@ Alleluia! Nous sommes des Dieux, on a tous compris... Heu, capitaine, mon capita
 Ci-dessous, dans le fond il y a l'original, la feuille Excel et au premier plan Anki. C'est un peu le jeu des 7 erreurs mais si on regarde la seconde ligne, on voit qu'il n'y a plus rien après [-Name]. Il y a un grand vide jusqu'au dernier crochet fermant. En fait il nous manque `<System.String[]>`. C'est peut-être rien pour vous, mais pour moi ça veut dire beaucoup🎶.
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Comparaison Excel et Anki pour la réponse 1 : le texte entre chevrons après [-Name] a disparu dans Anki" width="900" loading="lazy"/>
 </div>
 
 
@@ -173,14 +173,14 @@ Pour faire simple... En HTML il existe une autre balise `<code>` et `</code>` qu
 En fait, on n'a pas d'autre solution que de remplacer "`<`" par "`&lt;`" et "`>`" par "`&gt;`". Faisons un test sur le premier couple de "<" et de ">" de la réponse 1. Voilà ce que cela donne dans Excel :
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="Cellule Excel où le premier couple de chevrons de la réponse 1 est remplacé par &amp;lt; et &amp;gt;" width="900" loading="lazy"/>
 </div>
 
 
 Voilà ce que cela donne dorénavant
 
 <div align="center">
-<img src="./assets/image-16.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="Excel et Anki côte à côte : seul le System.String[] remplacé par &amp;lt; et &amp;gt; s'affiche désormais" width="900" loading="lazy"/>
 </div>
 
 
@@ -284,7 +284,7 @@ Janvier 2025 : Je n'utilise plus WP. La phrase ci-dessous n'a plus lieu d'être.
 ~~Je suis confronté à un souci. Ce que vous voyez à l'écran n'est PAS ce qui est dans le code source. Je me bats avec cette saloperie d'éditeur de Wordpress mais bon, impossible de lui faire afficher ce que je veux. Normalement vous devriez lire ce qu'il y a ci-dessous. Si pour une raison ou une autre vous faisiez un copier-coller du code pensez-y :~~
 
 <div align="center">
-<img src="./assets/image-18.webp" alt="" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Quatre lignes PowerShell qui remplacent les chevrons par &amp;lt; et &amp;gt; dans les champs Question et Response" loading="lazy"/>
 </div>
 
 
@@ -299,7 +299,7 @@ Format-CsvForAnki -Path "./Anki PowerShell.csv"
 * C'est juste pour des raisons pratiques. En fait j'appelle **toujours** ``Anki PowerShell.csv`` le fichier issu de Excel. Ensuite, dans un terminal, si mon script s'appelle ``Anki5.ps1`` et si il est à côté du fichier ``.csv``, j'ai juste à taper `./Anki5.ps1` (au lieu de taper `./Anki5.ps1 -Path "./Anki PowerShell.csv"` ) et c'est terminé. Il traite le fichier Anki PowerShell.csv et génère le fichier ``Anki PowerShell-20230301.csv`` (c'est ce dernier que je vais importer dans Anki). Voir ci-dessous :
 
 <div align="center">
-<img src="./assets/image-17.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="Dossier Anki contenant Anki PowerShell.csv et anki5.ps1, avec un terminal PowerShell 7.3.3 qui lance le script anki5.ps1" width="900" loading="lazy"/>
 </div>
 
 ## Conclusion

@@ -20,7 +20,7 @@ Ouvrez l'exemple life.cws qui se trouve dans ../samples/apps/life
 **SHIFT + F5**. Le code se compile en mode debug et la fenêtre suivante apparaît :
 
 <div align="center">
-<img src="./assets/life1.webp" alt="" loading="lazy"/>
+<img src="./assets/life1.webp" alt="Exemple CVI Life en mode debug : génération 651 avec ses motifs de cellules bleues" loading="lazy"/>
 </div>
 
 
@@ -31,7 +31,7 @@ Dans le menu Build/Configuration choisissez Release.
 Dans le menu Options/Build Options... cliquez sur l'onglet Build Process Options. La fenêtre suivante apparaît :
 
 <div align="center">
-<img src="./assets/BuildOptions.webp" alt="" loading="lazy"/>
+<img src="./assets/BuildOptions.webp" alt="Build Options de CVI, onglet Build Process Options : compilateur 32 bits actif Standard CVI Compiler" loading="lazy"/>
 </div>
 
 
@@ -42,7 +42,7 @@ Vérifiez simplement que le "Active 32-bit compiler" est bien Standard CVI Compi
 Dans le menu Options/Build Options... cliquez sur l'onglet Build Process Options. Cliquez sur le bouton "..." à droite de la liste "Active 32-bit compiler". Cliquez sur New et la boîte de dialogue suivant apparaît :
 
 <div align="center">
-<img src="./assets/newconf.webp" alt="" loading="lazy"/>
+<img src="./assets/newconf.webp" alt="Boîte New 32-Bit Configuration avec le modèle clang 1.0 (clang-cc.exe)" loading="lazy"/>
 </div>
 
 
@@ -53,21 +53,21 @@ En fait depuis la version 2010, CVI distribue le compilateur clang qui est le fr
 Une fois le chemin spécifié, cliquez sur OK. Vous revenez dans la boîte de dialogue précédente. Dorénavant le bouton "Edit..." n'est plus grisé. Cliquez dessus pour vérifier les paramètres de bases.
 
 <div align="center">
-<img src="./assets/setup.webp" alt="" loading="lazy"/>
+<img src="./assets/setup.webp" alt="Compiler Setup de la configuration clang : fichier CLANG.ecc, Optimize for Speed, avertissements par défaut" loading="lazy"/>
 </div>
 
 
 Les paramètres avancés sont bien sûr accessibles via le bouton "Advanced..."
 
 <div align="center">
-<img src="./assets/advanced.webp" alt="" loading="lazy"/>
+<img src="./assets/advanced.webp" alt="Advanced Compiler Options de clang : chemin de clang-cc.exe, drapeaux C89 et C99, aperçu de la ligne de commande avec -O2" loading="lazy"/>
 </div>
 
 
 Cliquez sur OK et revenez à la boîte de dialogue Build Options. Normalement l'Active 32-bit Compiler devrait être "clang" comme ci-dessous :
 
 <div align="center">
-<img src="./assets/clang.webp" alt="" loading="lazy"/>
+<img src="./assets/clang.webp" alt="Build Options de CVI avec clang comme compilateur 32 bits actif" loading="lazy"/>
 </div>
 
 

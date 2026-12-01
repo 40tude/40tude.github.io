@@ -74,7 +74,7 @@ J'ajoute maintenant dans la solution un second projet vide que j'appelle lua. Da
 Afin de tester tout ça, dans le gestionnaire de fichier je double clic sur lua.exe et je rentre 2 ou 3 commandes. Super tout roule !
 
 <div align="center">
-<img src="./assets/testmsvc.webp" alt="" loading="lazy"/>
+<img src="./assets/testmsvc.webp" alt="Console lua.exe compilé avec MSVC 2012 : Lua 5.2.1, print Hello affiche Hello" loading="lazy"/>
 </div>
 
 
@@ -93,14 +93,14 @@ Je lance CVI 2012 et rebelote je crée un workspace lua 5.2.1.cws dans lequel je
 Dans le menu Build/Target Type je m'assure que la cible est une DLL. Ensuite dans Build/Target Settings je clique sur le bouton Change dans le cadre Exports
 
 <div align="center">
-<img src="./assets/cvi1.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi1.webp" alt="Target Settings de CVI pour lualib.dll, cadre Exports avec le bouton Change" loading="lazy"/>
 </div>
 
 
 Là je choisi "Symbols marked for export"
 
 <div align="center">
-<img src="./assets/cvi2.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi2.webp" alt="Boîte DLL Export Options avec Export what réglé sur Symbols marked for export" loading="lazy"/>
 </div>
 
 
@@ -109,7 +109,7 @@ Je clique sur OK, OK et je reviens dans l'IDE CVI. Afin de compiler lualib sous 
 Afin de trouver la source du souci je copie "lua_popen" et je fais **CTRL + F**. Dans la boite de dialogue qui apparait je fais bien attention de choisir l'option "Multiple Files" et je clique sur le bouton "Mark Files in Project" et je clique sur Find Next pour lancer la recherche.
 
 <div align="center">
-<img src="./assets/cvi3.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi3.webp" alt="Boîte Find de CVI cherchant lua_popen dans plusieurs fichiers .c et .h du dossier lua-5.2.1" loading="lazy"/>
 </div>
 
 
@@ -174,14 +174,14 @@ Ce faisant on peut gentiment construire le projet avec **CTRL + M**. A la fin da
 Pour le reste j'ajoute un projet lua au workspace. J'ajoute simplement le fichier lua.c dans le répertoire Source Files et j'ajoute lualib.lib au projet. Avant de compiler quoi que ce soit je m'assure que l'application sera une application de type console. Pour cela je vais dans Build/Target Settings et je coche la case à cocher qui va bien.
 
 <div align="center">
-<img src="./assets/cvi35.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi35.webp" alt="Target Settings de l'exécutable lua.exe avec Create console application coché" loading="lazy"/>
 </div>
 
 
 Je construis le projet lua avec **CTRL + M** et je retrouve un fichier lua.exe dans le répertoire CVI2012. Pour tester lua.exe compilé avec CVI un bon SHIFT F5 suffit :
 
 <div align="center">
-<img src="./assets/cvi4.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi4.webp" alt="Console lua compilé avec CVI : print Hello CVI affiche Hello CVI" loading="lazy"/>
 </div>
 
 
@@ -190,14 +190,14 @@ Afin de bien vérifier que je ne triche pas, vérifiez la tête de l'icône en h
 Peut-on aller plus loin ? Bien sûr, c'est la fête on est sous CVI donc tout est permis ! Plus sérieusement je vais dans Options/Build Options, je clique sur tout et je mets les Warning et les Debugging Options à fond.
 
 <div align="center">
-<img src="./assets/cvi5.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi5.webp" alt="Build Options de CVI en Debug avec toutes les détections cochées et le niveau Extended" loading="lazy"/>
 </div>
 
 
 Si je recompile (**CTRL + M**) lualib.dll et lua.exe avec ces options et si refais le même test alors quand je suis de retour dans l'IDE CVI je remarque que la fenêtre Resource Tracking est à l'écran et que cette dernière est remplie de fragment de mémoire qui n'ont pas été relâchés.
 
 <div align="center">
-<img src="./assets/cvi6.webp" alt="" loading="lazy"/>
+<img src="./assets/cvi6.webp" alt="Fenêtre Resource Tracking de CVI listant des blocs mémoire non libérés, pile d'appel dans lauxlib.c et lstate.c" loading="lazy"/>
 </div>
 
 

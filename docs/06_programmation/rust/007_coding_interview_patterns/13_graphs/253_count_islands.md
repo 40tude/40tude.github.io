@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Count Islands
 
 <div align="center">
-<img src="../assets/chap_13.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_13.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 13 label, the chapter on graphs" width="300" loading="lazy"/>
 </div>
 
 * Given a binary matrix (1=land, 0=water) 

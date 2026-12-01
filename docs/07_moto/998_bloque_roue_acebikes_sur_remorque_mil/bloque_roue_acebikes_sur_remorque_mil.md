@@ -18,7 +18,7 @@ Pour une fois je vais commencer par la fin et montrer ce que cela donne une fois
 Le gros plus, c'est que dorénavant, une fois que la roue AV est dans le bloque roue, je peux tout lâcher et la moto tient toute seule. Magique ! C'est un vrai plus au moment où il faut installer les sangles.
 
 <div align="center">
-<img src="./assets/2020-06-14-12.34.06-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-14-12.34.06-scaled.webp" alt="Kawasaki ZX-6R Ninja verte tenue seule dans le bloque roue AceBikes monté sur la remorque orange" width="900" loading="lazy"/>
 </div>
 
 
@@ -43,28 +43,28 @@ Franchement je ne recommande pas. Comme je ne recevais rien, pas de produit ni d
 Finalement je reçois un SMS, je vais chercher le colis et je le déballe sur l'établi. Ça va bien se passer, je le sens, dans une heure c'est terminé...
 
 <div align="center">
-<img src="./assets/2020-06-06-12.08.41-1-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-12.08.41-1-scaled.webp" alt="Carton ouvert du bloque roue AceBikes, la pièce noire et la notice sous plastique" width="900" loading="lazy"/>
 </div>
 
 
 Le produit et l'emballage donnent confiance. C'est propre et pro.
 
 <div align="center">
-<img src="./assets/2020-06-06-12.22.04-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-12.22.04-scaled.webp" alt="Bloque roue AceBikes en acier galvanisé déballé sur l'établi, à côté des outils et de la notice" width="900" loading="lazy"/>
 </div>
 
 
 Je prends deux minutes pour poser le bloque roue dans le rail, à blanc, afin de voir ce que cela va donner. Pil-poil ce que je voulais. Je suis content, je sens que ça va être vite fait cette histoire...
 
 <div align="center">
-<img src="./assets/2020-06-06-14.50.20-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-14.50.20-scaled.webp" alt="Bloque roue posé à blanc dans le rail de la remorque MIL orange" width="900" loading="lazy"/>
 </div>
 
 
 En fait, la remorque est équipée d'une "pédale" qui participe à la cinématique du plateau. Cette dernière est indispensable. En effet quand la roue avant roule dessus ça fait basculer le plateau et ça verrouille ce dernier en position horizontale. On voit dans la photo précédente la "pédale" qui lève le bloque roue. Ci-dessous la "pédale" toute seule.
 
 <div align="center">
-<img src="./assets/2020-06-06-15.20.26-1-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-15.20.26-1-scaled.webp" alt="La pédale métallique de la remorque qui gêne la mise en place du bloque roue" width="900" loading="lazy"/>
 </div>
 
 
@@ -80,28 +80,28 @@ J'ai beau retourner le problème dans tous les sens, afin de faire un travail pr
 Je suis hyper prudent et je fais quelques tests avant de me lancer. Oh, by the way, je prends soins de mettre ma blouse d'atelier, d'avoir les bras, les pieds et les jambes couverts. Pour finir je mets des gants et, à l'aide de serre-joint, je fixe solidement la pédale à la table qui me sert d'établit.
 
 <div align="center">
-<img src="./assets/2020-06-06-19.02.15-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-19.02.15-scaled.webp" alt="La pédale découpée posée sur une table à côté d'une disqueuse et d'une lime" width="900" loading="lazy"/>
 </div>
 
 
 Je suis tout simplement bluffé par la qualité du travail effectué. C'est hyper propre, la disqueuse suit parfaitement la ligne tracée. Un demi-coup de lime à droite et à gauche et c'est terminé pour l'ajustement en largeur.
 
 <div align="center">
-<img src="./assets/2020-06-06-15.37.31-1-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-15.37.31-1-scaled.webp" alt="Vue de dessus de la pédale découpée qui coulisse désormais dans le rail" width="900" loading="lazy"/>
 </div>
 
 
 Maintenant il faut ajuster la longueur de la pédale car ci-dessous, on voit bien que si la "pédale" peut dorénavant coulisser dans le bloque roue elle coince en longueur...
 
 <div align="center">
-<img src="./assets/2020-06-06-15.37.22-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-15.37.22-scaled.webp" alt="La pédale dans le rail, encore trop longue et qui touche le bloque roue" width="900" loading="lazy"/>
 </div>
 
 
 On ne change pas une méthode qui gagne. Un coup de disqueuse dans la largeur et c'est réglé. Je peux alors positionner le bloque roue où je veux sur la remorque et faire librement fonctionner la pédale.
 
 <div align="center">
-<img src="./assets/2020-06-06-15.34.57-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2020-06-06-15.34.57-scaled.webp" alt="Vue de dessus du bloque roue en place au-dessus de la pédale raccourcie" width="900" loading="lazy"/>
 </div>
 
 

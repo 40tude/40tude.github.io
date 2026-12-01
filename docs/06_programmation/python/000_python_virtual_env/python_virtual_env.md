@@ -34,7 +34,7 @@ This launches VSCode "in" the current directory
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="PowerShell creating the My Project folder, py -m venv PrjVEnv to create the virtual environment, then code ." width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -53,7 +53,7 @@ This launches VSCode "in" the current directory
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="VS Code command palette with Python: Select Interpreter" width="900" loading="lazy"/>
 &nbsp;
 
 </div>
@@ -65,7 +65,7 @@ This launches VSCode "in" the current directory
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="VS Code interpreter picker with Python 3.10.8 from the PrjVEnv venv marked Recommended" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -75,7 +75,7 @@ This launches VSCode "in" the current directory
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="VS Code terminal where the PrjVEnv activation script runs, the prompt now starts with (PrjVEnv)" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -85,7 +85,7 @@ This installs the lib needed by the project
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-13.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="VS Code terminal in the PrjVEnv venv: python -m pip install numpy installs numpy 1.23.5" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -114,7 +114,7 @@ if __name__ == '__main__':
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-15.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="main.py importing numpy, with a breakpoint on line 5 inside MyFunction" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -124,7 +124,7 @@ if __name__ == '__main__':
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-14.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="VS Code debug configuration picker with Python File, Debug the currently active Python file" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -135,7 +135,7 @@ if __name__ == '__main__':
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-16.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="Debug session paused on line 6, the Locals view shows A as array([0, 1, 2, 3])" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -145,7 +145,7 @@ if __name__ == '__main__':
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-17.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="VS Code terminal in the PrjVEnv venv showing the program output (4,) 4" width="900" loading="lazy"/>
 &nbsp;
 </div>
 

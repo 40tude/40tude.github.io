@@ -76,7 +76,7 @@ Oui, oui c'est parti... Mais, bon, tout le monde le sait, avant de partir, il fa
 * En haut du code source ouvert, on lit que le fichier "actif" `main.rs` s'appelle normalement `main_00.rs` Ça peut aider en cas de "poliotage" et oui, ça sent le vécu.
 
 <div align="center">
-<img src="./assets/vscode.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/vscode.webp" alt="VSCode sur le projet 99_mandelbrot : les versions main_01.rs à main_11.rs à gauche, main.rs ouvert sur la version initiale" width="900" loading="lazy"/>
 </div>
 
 * Dans chaque code source il y a, en haut, un récapitulatif des principales modifications
@@ -253,7 +253,7 @@ Dans la fonction `save_image()`
 Voilà ce que je vois :
 
 <div align="center">
-<img src="./assets/run_00.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/run_00.webp" alt="Terminal VSCode : cargo run compile les dépendances num-complex et png puis lance target/debug/mandel.exe" width="900" loading="lazy"/>
 </div>
 
 À la fin, dans le répertoire ``./assets`` je retrouve une image ``image_00.png`` bien moche, en noir et blanc.
@@ -299,7 +299,7 @@ Je te propose de créer un répertoire ``.vscode`` et d'y déposer le fichier `l
 Ensuite tu poses un point d'arrêt sur une des lignes et enfin tu appuies sur F5. Ci-dessous on voit que j'ai posé un point d'arrêt sur la ligne 19 et que l'exécution s'y arrête. Je peux alors inspecter mes variables etc.
 
 <div align="center">
-<img src="./assets/debug_00.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/debug_00.webp" alt="Débogueur VSCode arrêté ligne 19 de main.rs, sur la déclaration du coin inférieur gauche du plan complexe" width="900" loading="lazy"/>
 </div>
 
 
@@ -348,7 +348,7 @@ png = "0.17.16"
 Enfin tu peux relancer le code avec un `cargo run`. Voilà ce que je vois alors dans mon terminal sous VSCode.
 
 <div align="center">
-<img src="./assets/run_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/run_01.webp" alt="cargo run avec png 0.17.16 : les dbg! affichent image.len() 0 puis 307200 et une capacité de 307200" width="900" loading="lazy"/>
 </div>
 
 On voit bien que pour ce run, il est allé cherché les lib ``png`` et ``num-complex`` dans leurs dernières versions. J'ai laissé les affichages du run précédent pour pouvoir comparer.
@@ -814,7 +814,7 @@ Ci-dessous l'image obtenue. On remarque que l'ensemble de Mandelbrot a "reculé"
 Surtout, dorénavant, au niveau de la console, on affiche combien de temps il faut pour calculer l'image. Ci-dessous on est en mode Debug.
 
 <div align="center">
-<img src="./assets/console_06.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/console_06.webp" alt="cargo run en mode Debug : image.len() passe de 0 à 921600, calcul monothread en 899 ms" width="900" loading="lazy"/>
 </div>
 
 
@@ -1189,7 +1189,7 @@ Dans la fonction ``mt_build_mandelbrot()``
 On voit que le code détecte dorénavant les 20 coeurs de ma machine. Pour le reste on a de nouveaux timings en mode Debug et Release.
 
 <div align="center">
-<img src="./assets/run_09.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/run_09.webp" alt="Timings avec 20 threads : Debug 496 ms en monothread contre 119 ms, Release 64 ms contre 15 ms" width="900" loading="lazy"/>
 </div>
 
 Les images elles, restent identiques
@@ -1464,7 +1464,7 @@ Voilà le résultat des courses graphique : aucun changement
 Du point de vue de la console voilà ce que j'observe :
 
 <div align="center">
-<img src="./assets/run_10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/run_10.webp" alt="Nouveaux timings avec 20 threads : Debug 423 ms contre 81 ms, Release 55 ms contre 11 ms" width="900" loading="lazy"/>
 </div>
 
 
@@ -1515,7 +1515,7 @@ Bon, voilà, notre petite histoire avance plutôt bien… Cela dit, pour être h
 Bref, de fil en aiguille (certains appellent ça du compiler-driven development : tu compiles, ça plante, tu lis attentivement les messages d’erreur et tu essaies de contenter la bête), j’en suis venu à protéger l’accès à l’image avec un Arc et un Mutex. Mauvaise idée. Certes, c’est très sécurisé, mais ça force un accès exclusif : un seul thread peut manipuler l’image à la fois. Imagine 20 personnes de bonne volonté prêtes à faire la vaisselle… mais avec un seul évier ! Résultat : c’est contre-productif et, au final, plus lent qu’en single-thread.
 
 <div align="center">
-<img src="./assets/vaisselle.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/vaisselle.webp" alt="Dessin d'une femme qui fait la vaisselle seule pendant que trois personnes attendent derrière elle, bras croisés" width="450" loading="lazy"/>
 </div>
 
 
@@ -1678,5 +1678,5 @@ Les images générées :
 Du point de vue de la console voilà ce que j'observe :
 
 <div align="center">
-<img src="./assets/run_11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/run_11.webp" alt="Timings de cette version : Debug 428 ms contre 421 ms, Release 56 ms contre 58 ms, le multithread ne gagne plus rien" width="900" loading="lazy"/>
 </div>

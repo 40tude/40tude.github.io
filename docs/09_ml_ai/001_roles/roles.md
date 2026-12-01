@@ -62,7 +62,7 @@ Un billet très court et non exhaustif afin de dégrossir les principaux métier
 On regarde ici les rôle le long du pipeline qui va du Data Collection au Deployment & Monitoring.
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Schéma du pipeline de la collecte des données au déploiement, avec les zones couvertes par Data Engineer, Data Analyst, ML Engineer, DL Engineer et Data Scientist" width="900" loading="lazy"/>
 </div>
 
 - **ML Engineer** :

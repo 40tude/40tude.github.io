@@ -24,7 +24,7 @@ last_modified_date : 2025-08-01 16:00:00
 * The project is on [GitHub](https://github.com/40tude/bmi_api)
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="Retro sunburst poster with the Rust logo and the words Rust, API, Heroku" width="450" loading="lazy"/>
 </div>
 
 
@@ -134,7 +134,7 @@ cargo run
 `http://localhost:8080/`
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Browser on localhost:8080 showing BMI API is up and running" width="900" loading="lazy"/>
 </div>
 
 This is `http`, NOT `https`.
@@ -145,7 +145,7 @@ This is `http`, NOT `https`.
 `curl -X GET  http://localhost:8080/ `
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="VS Code with the calculate_bmi handler, terminal running curl GET on localhost:8080 which answers BMI API is up and running" width="900" loading="lazy"/>
 </div>
 
 
@@ -155,7 +155,7 @@ This is `http`, NOT `https`.
 `curl -X POST http://localhost:8080/bmi  -H "Content-Type: application/json" -d '{"height": 1.69, "weight": 71.0}'`
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="curl POST to localhost:8080/bmi with height 1.69 and weight 71.0 returns bmi 24.86" width="900" loading="lazy"/>
 </div>
 
 
@@ -197,7 +197,7 @@ README.md
 It is time to commit on GitHub. You can either use the integrated terminal or use VSCode features.
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="GitHub page of the 40tude/bmi_api repository after the first commit: src, Cargo files and Procfile" width="900" loading="lazy"/>
 </div>
 
 
@@ -224,7 +224,7 @@ origin  https://github.com/40tude/bmi_api.git (push)
 ```
 
 <div align="center">
-<img src="./assets/img_05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_05.webp" alt="heroku create rust-bmi-api with the emk/rust buildpack, then git remote -v lists the heroku and origin remotes" width="900" loading="lazy"/>
 </div>
 
 
@@ -255,7 +255,7 @@ git config --global --get credential.helper # verification
 
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="git push to Heroku: release build of bmi_api, Procfile web type, app deployed to rust-bmi-api on herokuapp.com" width="900" loading="lazy"/>
 </div>
 
 At the end of the build, select and copy the URL. Here : `https://rust-bmi-api-b4fd519caa8f.herokuapp.com/`
@@ -271,7 +271,7 @@ At the end of the build, select and copy the URL. Here : `https://rust-bmi-api-b
 Paste the copied URL in your browser (here, `https://rust-bmi-api-b4fd519caa8f.herokuapp.com/`). You should see :
 
 <div align="center">
-<img src="./assets/img_07.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_07.webp" alt="Browser on the Heroku app URL showing BMI API is up and running" width="900" loading="lazy"/>
 </div>
 
 Please note this is now https and NOT http.
@@ -284,7 +284,7 @@ curl -X POST https://rust-bmi-api-b4fd519caa8f.herokuapp.com/bmi  -H "Content-Ty
 ```
 
 <div align="center">
-<img src="./assets/img_08.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_08.webp" alt="curl POST to the Heroku /bmi endpoint returns bmi 24.86" width="900" loading="lazy"/>
 </div>
 
 
@@ -359,7 +359,7 @@ cargo run --example client
 ```
 
 <div align="center">
-<img src="./assets/img_09.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_09.webp" alt="cargo run --example client compiles the client and prints BMI = 24.16" width="900" loading="lazy"/>
 </div>
 
 
@@ -387,7 +387,7 @@ $ exit
 ```
 
 <div align="center">
-<img src="./assets/img_10.webp" alt="" width="642" loading="lazy"/>
+<img src="./assets/img_10.webp" alt="heroku run bash, then ls -al target/release shows the bmi_api binary of 3,192,720 bytes" width="642" loading="lazy"/>
 </div>
 
 In order to reduce the size of the application we can add the following sections in `Cargo.toml`
@@ -412,7 +412,7 @@ $ exit
 ```
 
 <div align="center">
-<img src="./assets/img_11.webp" alt="" width="630" loading="lazy"/>
+<img src="./assets/img_11.webp" alt="heroku run bash after optimizing the build: the bmi_api binary is now 2,502,088 bytes" width="630" loading="lazy"/>
 </div>
 
 

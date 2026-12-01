@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Dutch National Flag
 
 <div align="center">
-<img src="../assets/chap_17.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_17.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 17 label, the chapter on sort and search" width="300" loading="lazy"/>
 </div>
 
 * Given an array of 0s, 1s, and 2s representing red, white, and blue, respectively

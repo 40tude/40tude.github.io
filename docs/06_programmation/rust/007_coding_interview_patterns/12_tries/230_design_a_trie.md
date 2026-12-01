@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Design a Trie
 
 <div align="center">
-<img src="../assets/chap_12.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_12.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 12 label, the chapter on tries" width="300" loading="lazy"/>
 </div>
 
 * Design and  implement a trie data structure

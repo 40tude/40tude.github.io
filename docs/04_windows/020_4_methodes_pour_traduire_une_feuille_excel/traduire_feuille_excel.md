@@ -38,7 +38,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-21.webp" alt="" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Ruban Révision d'Excel sur Anki PowerShell.xlsx avec le bouton Traduire du groupe Langue" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -46,7 +46,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-22.webp" alt="" width="300" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Volet Traducteur d'Excel : une question PowerShell en français traduite en anglais" width="300" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -87,7 +87,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-17.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-17.webp" alt="Google Sheets avec la colonne Question des cartes PowerShell collée depuis Excel" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -99,7 +99,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 ```
 <div align="center">
 &nbsp;
-<img src="./assets/image-18.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-18.webp" alt="Google Sheets : la formule GOOGLETRANSLATE(A2,fr,en) traduit la première question en anglais en colonne B" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -114,7 +114,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-19.webp" alt="" loading="lazy"/>
+<img src="./assets/image-19.webp" alt="Menu contextuel d'Excel, options de collage avec Conserver uniquement le texte encadré" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -136,7 +136,7 @@ Vous trouverez-ci dessous les tests que j'ai faits ainsi que mes remarques sur l
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-20.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Traduction de Quel est le cmdlet correspondant à pwd en What is the CMDLET corresponding to PWD, majuscules modifiées" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -160,7 +160,7 @@ Une fois que les données à traduire sont dans la feuille on va écrire une fon
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-23.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Google Sheets, menu Extensions ouvert sur Apps Script" width="900" loading="lazy"/>
 &nbsp;
 </div>
 
@@ -190,7 +190,7 @@ function deepl(cell) {
 
 <div align="center">
 &nbsp;
-<img src="./assets/image-24.webp" alt="" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Cellule Google Sheets avec la formule personnalisée =deepl(D2)" loading="lazy"/>
 &nbsp;
 </div>
 

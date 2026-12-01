@@ -30,7 +30,7 @@ Je sais, c'est le problème ceci dit, en tant que débutant vous allez passer vo
 Et le pire, c'est que si vous ne faites pas l'investissement de suite, il faudra 2 ou 3 semaines (saisons) pour que vous compreniez qu'il faut que vous investissiez une bonne fois pour toute et que là, il sera trop tard, vous ne mettrez pratiquement plus les mains par terre. Enfin bref, après avoir loué votre matériel, si après un ou deux jours vous êtes sûr de vouloir continuer le snowboard et que vos gants de ski ne sont pas à la hauteur, achetez des gants de snowboard corrects (ou ajoutez ça à votre liste de Noyel)
 
 <div align="center">
-<img src="./assets/gants.webp" alt="" loading="lazy"/>
+<img src="./assets/gants.webp" alt="Paire de gants de ski noirs et gris montant haut sur l'avant-bras" loading="lazy"/>
 </div>
 
 
@@ -39,7 +39,7 @@ Et le pire, c'est que si vous ne faites pas l'investissement de suite, il faudra
 De mon point de vue, ce sont des gants qui montent haut sur l'avant du bras, en Gore-Tex, avec une Polaire en interne et des systèmes de resserrage au niveau du poignet et de l'avant bras (cela évite que la neige rentre dans le gant quand on prend une pelle). De plus, vérifiez bien qu'il n'y a pas de coutures aux bouts des doigts. Facile. Prenez, deux paires de gants, une chère, l'autre pas, inspectez-les point par point (surtout les coutures) et zou, vous comprendrez rapidement dans quelle paire il faut investir.
 
 <div align="center">
-<img src="./assets/gants2.webp" alt="" loading="lazy"/>
+<img src="./assets/gants2.webp" alt="Gant de ski noir à manchette longue et serrage au poignet" loading="lazy"/>
 </div>
 
 ## Pantalon
@@ -73,7 +73,7 @@ Ceci dit, au tout début, vous allez être sur une verte à quatre pattes, bien 
 Par contre attention, quand vous commencerez à croire que vous dominez le sujet, c'est là que les plus méchantes fautes de carres vont survenir. Il faudra alors que vous preniez une décision vis à vis du casque. Même si je ne l'ai pas encore fait, je vote pour !
 
 <div align="center">
-<img src="./assets/casque.webp" alt="" loading="lazy"/>
+<img src="./assets/casque.webp" alt="Casque de ski noir et gris, jugulaire attachée" loading="lazy"/>
 </div>
 
 ### Mars 2005
@@ -83,7 +83,7 @@ Je confirme. Ayé, j'ai acheté un casque. Bon remettons tout ça dans le contex
 Comment j'ai choisi le casque? Simple, après discussion avec mon vendeur préféré, j'ai décidé d'acheter plutôt que de louer (il est fort mon vendeur, non ?). Ceci dit c'est surtout histoire de faire la mousse intérieure à mes dimensions (un peu comme pour les casques de moto). Ensuite, j'en ai testé 5 ou 6 et j'ai vraiment pris celui qui était le plus confortable (je porte des lunettes de vue ce qui n'arrange rien), celui dans lequel j'étais le moins sourd et enfin celui qui tenait le mieux sur ma tête sans que j'ai besoin de fermer la jugulaire.
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="Casque de ski Cébé orange avec visière intégrée" width="450" loading="lazy"/>
 </div>
 
 Heu... Un dernier truc tout bête pour ceux qui ont des gamins. En discutant avec d'autres parents, j'ai appris que mettre un casque permettait d'inciter les ados (pas les moins de 12 ans) à faire de même... Qu'est-ce qui faut pas faire pour ces chères petites têtes blondes...

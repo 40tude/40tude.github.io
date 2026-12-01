@@ -47,7 +47,7 @@ A data-driven investigation into one of the most repeated claims in software eng
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A developer with a laptop and a small white robot standing side by side in a spaceship, looking out at a galaxy" width="450" loading="lazy"/><br/>
 <!-- <span>A step-by-step guide to leveraging Claude and Microsoft's Rust Guidelines in VSCode.</span> -->
 </div>
 

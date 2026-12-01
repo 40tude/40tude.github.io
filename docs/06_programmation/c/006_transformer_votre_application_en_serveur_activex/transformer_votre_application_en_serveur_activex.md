@@ -20,7 +20,7 @@ En fait je n'ai pas pu  rappeler mon pote dans la journée  (trop de boulot) et 
 ## Un projet CVI de base
 
 <div align="center">
-<img src="./assets/application.webp" alt="" loading="lazy"/>
+<img src="./assets/application.webp" alt="Fenêtre Demo Server ActiveX qui multiplie x = 1.00 par y = -2.00 et affiche xy = -2.00" loading="lazy"/>
 </div>
 
 
@@ -125,7 +125,7 @@ L'application commence par se connecter au serveur ActiveX puis le "cache" en le
 Bon ça va ?  Ça  n'a pas été trop long ? Allez, voilà la sortie console afin de prouver que je ne raconte pas trop d'histoires.
 
 <div align="center">
-<img src="./assets/client.webp" alt="" loading="lazy"/>
+<img src="./assets/client.webp" alt="Console du client ActiveX : The current result is : -12.000000" loading="lazy"/>
 </div>
 
 
@@ -135,14 +135,14 @@ Ok, ok... Alors on fait comment... Le projet initial ouvert dans CVI, on va dans
 Soyez convaincu que vous ne risquez rien. Bref, si tout part en vrille, pas de panique. Vous pourrez toujours éditer tous les paramètres, renommer ce qui doit l'être, faire et refaire. Pour cela le truc magique c'est : double clic sur le fichier ".axs" puis clic sur le bouton "Save and Generate". Mais bon n'anticipons pas...
 
 <div align="center">
-<img src="./assets/wizard.webp" alt="" loading="lazy"/>
+<img src="./assets/wizard.webp" alt="Assistant ActiveX Server Wizard de LabWindows/CVI, page Server Settings avec le nom du serveur et le type DLL ou EXE" loading="lazy"/>
 </div>
 
 
 Ensuite, laissez CVI faire un backup de votre projet (pas utile si vous faites un test en 2 minutes). Notez que votre projet se voit dorénavant adjoindre un sous-répertoire "ActiveX Server Files" et que pour finir vous arrivez sur une boîte de dialogue très importante lorsqu'on joue avec un serveur ActiveX dans CVI.
 
 <div align="center">
-<img src="./assets/EditServer.webp" alt="" loading="lazy"/>
+<img src="./assets/EditServer.webp" alt="Boîte Edit ActiveX Server avec les boutons Edit Interface(s), Edit Object(s) et Edit Server Settings" loading="lazy"/>
 </div>
 
 
@@ -161,14 +161,14 @@ Dans notre cas, afin de mettre tout ça en œuvre, notre serveur ne va publier q
 Cliquez sur "Edit Interfaces", cliquez sur "Add..." et nommez la première interface IApp.
 
 <div align="center">
-<img src="./assets/IApp.webp" alt="" loading="lazy"/>
+<img src="./assets/IApp.webp" alt="Boîte Edit ActiveX Interface de l'interface IApp, Dual Interface, bouton Add Property" loading="lazy"/>
 </div>
 
 
 Cliquez sur "Add Property". En effet, le fait d'être visible est une propriété de l'application, pas une fonction. Nommez-la "Visible" et assurez-vous que "Dimension" est calé sur "Scalar", que le "Type" est "boolean" et qu'enfin Get et Put sont cochées.
 
 <div align="center">
-<img src="./assets/Visible.webp" alt="" loading="lazy"/>
+<img src="./assets/Visible.webp" alt="Boîte Edit ActiveX Property : propriété Visible, Scalar, de type boolean, avec Get et Put cochés" loading="lazy"/>
 </div>
 
 
@@ -177,7 +177,7 @@ Cliquez sur "OK". Ajoutez une seconde interface et nommez-la "IScalar". Ajoutez 
 En cliquant sur OK le nombre de fois qui va bien vous revenez à la boîte de dialogue de départ. Cliquez alors sur "Edit Objects". Cliquez sur "Add" et nommez l'objet "MultObj" par exemple. Comme vous voulez que l'objet en question rendent public les deux interfaces précédentes vous cochez les lignes "IScalar" et "IApp" dans la liste à droite. Afin d'assurer le coup vous vérifiez bien que "Default Interface" contient "IApp".
 
 <div align="center">
-<img src="./assets/Object.webp" alt="" loading="lazy"/>
+<img src="./assets/Object.webp" alt="Boîte Edit ActiveX Object : objet MultObj regroupant les interfaces IApp et IScalar, IApp par défaut" loading="lazy"/>
 </div>
 
 
@@ -489,14 +489,14 @@ Bon, allez, passons à l'écriture de l'application cliente. Vous allez voir ça
 Commencez par créer un nouveau projet dans le WorkSpace en cours et assurez -vous qu'il est bien le projet actif (son nom doit être en gras). Ensuite cliquez sur le menu "Tools", option "Create ActiveX Controller" et cliquez sur "Next". Dans la fenêtre suivante, retrouvez votre serveur.
 
 <div align="center">
-<img src="./assets/Controller.webp" alt="" loading="lazy"/>
+<img src="./assets/Controller.webp" alt="Assistant ActiveX Controller Wizard, liste des serveurs avec BCR - Zoubida sélectionné" loading="lazy"/>
 </div>
 
 
 Quand c'est fait, cliquez sur "Next". En fait CVI va créer à la volée un driver d'instrument qui sera ajouté au projet. Sur la fenêtre suivante, faites simple et assurez-vous que "Per Property" est sélectionné. Cliquez encore sur "Next" dans la fenêtre suivante. Si tout se passe bien vous devriez avoir un projet qui ressemble à ce qui suit :
 
 <div align="center">
-<img src="./assets/prj_client.webp" alt="" loading="lazy"/>
+<img src="./assets/prj_client.webp" alt="Arborescence du projet client : instrument Zoubida.fp avec les fonctions des interfaces IApp et IScalar" loading="lazy"/>
 </div>
 
 
@@ -505,7 +505,7 @@ On retrouve bien les deux interfaces et dans chacune les fonctions que nous avio
 Créez un nouveau code source. Insérez une fonction main() ou winmain() via le menu "Edit" et l'option "Insert Construct". Placez le curseur sur la ligne 8 en dessous du return -1. Double cliquez sur "NewIScalar" dans l'arborescence à gauche. Le panneau de fonction apparaît. Dans le paramètre "ObjectHandle" tapez "hScalar" et cliquez sur **CTRL + D** . Dans la boîte de dialogue assurez-vous que l'option "Add déclaration to current block..." est sélectionnée (c'est la troisième, tout en bas).
 
 <div align="center">
-<img src="./assets/functionpanel.webp" alt="" loading="lazy"/>
+<img src="./assets/functionpanel.webp" alt="Panneau de fonction Zoubida avec Object Handle hScalar et la boîte Declare Variable de type CAObjHandle" loading="lazy"/>
 </div>
 
 
@@ -554,7 +554,7 @@ Pour aller plus loin inspirez-vous du code de l'application du début et amusez-
 Pour aller plus loin, allez dans le menu Options, choisissez Build Options. Mettez ceinture et bretelles comme le montre l'image ci-dessous.
 
 <div align="center">
-<img src="./assets/BuildOptions.webp" alt="" loading="lazy"/>
+<img src="./assets/BuildOptions.webp" alt="Build Options de CVI en Debug : niveau Extended, détection des variables non initialisées et avertissements agressifs" loading="lazy"/>
 </div>
 
 
@@ -563,7 +563,7 @@ Allez dans le menu Windows et  sélectionnez l'option "Resource Tracking". Relan
 Bon allez... La question a 1M$... Dans ce contexte, comment on debug le client et le serveur ? Notez que pour l'instant notre client n'utilise que l'interface IScalar. Ok ? Ok ! Double cliquez sur le fichier ".axs" du projet. Cliquez sur "Edit Object", demandez à éditer le seul objet du serveur. Assurez-vous que le champ "Default Interface" est positionné sur "IScalar" comme ci-dessous.
 
 <div align="center">
-<img src="./assets/debug.webp" alt="" loading="lazy"/>
+<img src="./assets/debug.webp" alt="Boîte Edit ActiveX Object de MultObj avec l'interface par défaut passée à IScalar" loading="lazy"/>
 </div>
 
 
@@ -586,7 +586,7 @@ Dans ce cas, au lieu de créer une nouvelle interface IScalar, le client va essa
 Après avoir vérifié qu'il y avait bien un point d'arrêt sur la ligne "Zoubida_ActiveIScalar" on lance le client avec **SHIFT + F5**. Quand le client s'arrête sur la ligne  "Zoubida_ActiveIScalar" et qu'on avance avec F8 rien ne se passe. Ceci dit, quand on fait F8 sur la ligne "Zoubida_IScalarGetz", l'autre instance de CVI passe au premier plan et on arrive dans "MultObjIScalarget_z" sur la ligne "GetCtrlVal" où on avait mis un point d'arrêt.
 
 <div align="center">
-<img src="./assets/debug2.webp" alt="" loading="lazy"/>
+<img src="./assets/debug2.webp" alt="Deux instances de CVI côte à côte en débogage, le client à gauche et le serveur arrêté sur un point d'arrêt à droite" loading="lazy"/>
 </div>
 
 

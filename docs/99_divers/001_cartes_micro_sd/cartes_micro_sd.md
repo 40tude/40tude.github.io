@@ -31,7 +31,7 @@ Elles définissent la capacité maximale de la carte :
 Dans l'image ci-dessous on retrouve bien le logo microSDXC. La carte faisant 64GB (giga octets) c'est obligatoirement une carte de type microSDXC.
 
 <div align="center">
-<img src="./assets/ExtremePRO_microSDHC-II_U3_64GB.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/ExtremePRO_microSDHC-II_U3_64GB.webp" alt="Carte SanDisk Extreme PRO de 64 Go, logos microSDXC, UHS-II et classe U3" width="450" loading="lazy"/>
 </div>
 
 
@@ -70,7 +70,7 @@ Ceci dit, à l'instar de ce qui se passe avec USB, les cartes UHS II  sont rét
 
 
 <div align="center">
-<img src="./assets/pinout.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/pinout.webp" alt="Cartes SD et microSD UHS-I à gauche, UHS-II à droite avec leur seconde rangée de broches entourée, Extra Pins" width="450" loading="lazy"/>
 </div>
 
 
@@ -88,7 +88,7 @@ On retrouve tout ça dans le tableau de la [SD Association](https://www.sdcard.o
 
 
 <div align="center">
-<img src="./assets/SD-Speed-Class.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/SD-Speed-Class.webp" alt="Tableau des classes de vitesse SD : Speed Class 2 à 10, UHS U1 et U3, Video V6 à V90, et formats vidéo correspondants jusqu'à la 8K" width="450" loading="lazy"/>
 </div>
 
 

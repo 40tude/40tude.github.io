@@ -15,7 +15,7 @@ last_modified_date: 2023-01-12 00:12:49
 
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="The vcpkg word over the VS Code and CMake logos" width="450" loading="lazy"/>
 </div>
 
 
@@ -83,7 +83,7 @@ On a **non-English configuration** you may have to install the English package f
 * Once the English Pack is installed, restart the ``.\vcpkg install sqlite3:x64-windows`` command
 
 <div align="center">
-<img src="./assets/image-2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-2.webp" alt="Visual Studio Installer, Language packs tab: only French is checked, English must be added for vcpkg" width="900" loading="lazy"/>
 </div>
 
 
@@ -122,7 +122,7 @@ code .
 In VSCode, make sure C/C++, CMake and CMake Tools extensions are installed. Open the Extensions pane (**CTRL + SHIFT + X**) and check what is missing. See below:
 
 <div align="center">
-<img src="./assets/image-3.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-3.webp" alt="VS Code Extensions pane with C/C++, Clang-Format, CMake and CMake Tools installed" width="450" loading="lazy"/>
 </div>
 
 
@@ -145,7 +145,7 @@ Anyway, to edit, ``settings.json``
 * To switch in text mode, click the first of the 3 icons on the top right-hand side (the one looking like a file)
 
 <div align="center">
-<img src="./assets/image-4.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-4.webp" alt="VS Code settings.json tab with the Open Settings (JSON) icon at the top right" width="900" loading="lazy"/>
 </div>
 
 
@@ -193,14 +193,14 @@ Just to make sure, here is the content of my ``settings.json`` as it is today.
 **CTRL + SHIFT + P** and type ``CMake`` then select ``CMake Quick Start``
 
 <div align="center">
-<img src="./assets/image-5.webp" alt="" loading="lazy"/>
+<img src="./assets/image-5.webp" alt="VS Code command palette with CMake: Quick Start" loading="lazy"/>
 </div>
 
 
 When asked to select a target, pick ``Visual Studio Community 2019 Release - amd64`` for example. Remember initially we installed sqlite3:x64-windows
 
 <div align="center">
-<img src="./assets/image-6.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-6.webp" alt="CMake kit picker for TestSQL-vcpkg listing Clang 11.1.0 and Visual Studio Community 2019 Release amd64, x86 and cross kits" width="900" loading="lazy"/>
 </div>
 
 
@@ -248,14 +248,14 @@ TARGET_LINK_LIBRARIES(TestSQL
 Everything seems to be configured. **CTRL + SHIFT + P** then type ``CMake`` and select ``CMake: Build``. You can also strike **F7** which is much faster.
 
 <div align="center">
-<img src="./assets/image-7.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-7.webp" alt="VS Code command palette filtered on cmak, CMake: Build bound to F7" width="900" loading="lazy"/>
 </div>
 
 
 If everything went well, you should have a ``Debug`` directory hosting a ``TestSQL.exe`` debug version.
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="VS Code Explorer: build/Debug holds sqlite3.dll, TestSQL.exe, TestSQL.ilk and TestSQL.pdb" width="450" loading="lazy"/>
 </div>
 
 
@@ -264,14 +264,14 @@ If everything went well, you should have a ``Debug`` directory hosting a ``TestS
 It is time to Debug our code. Set a breakpoint on line 5 and then strike **F5**. When asked, select C++(Windows).
 
 <div align="center">
-<img src="./assets/image-8.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-8.webp" alt="VS Code environment picker with C++ (Windows), main.cpp printing sqlite3_libversion() with a breakpoint on line 5" width="900" loading="lazy"/>
 </div>
 
 
 Later select ``cl.exe``
 
 <div align="center">
-<img src="./assets/image-9.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-9.webp" alt="VS Code configuration picker with cl.exe - Build and debug active file" width="900" loading="lazy"/>
 </div>
 
 
@@ -328,7 +328,7 @@ Now, here is the modified version where ``preLaunchTask`` is commented and where
 Press **F5**. If everything works as expected the program should stop on line 5. You should know what to do from this point 😁
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Debug session stopped on line 5 of main.cpp, the sqlite3_libversion() call" width="900" loading="lazy"/>
 </div>
 
 
@@ -351,14 +351,14 @@ Press **F5**. If everything works as expected the program should stop on line 5.
 At the bottom of VSCode, click on ``CMake: [Debug]: Ready``
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="VS Code status bar showing CMake: [Debug]: Ready and the Visual Studio Community 2019 Release - amd64 kit" width="900" loading="lazy"/>
 </div>
 
 
 And select ``Release`` in the popup list.
 
 <div align="center">
-<img src="./assets/image-12.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="CMake build variant picker: Debug, Release, MinSizeRel and RelWithDebInfo" width="900" loading="lazy"/>
 </div>
 
 
@@ -380,7 +380,7 @@ LINK_DIRECTORIES(
 Anyway, press **F7** to build the release version. At the end of the build, a ``Release`` directory with a brand new ``TestSQL.exe`` should be available.
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="VS Code Explorer: build/Release holds sqlite3.dll and TestSQL.exe" width="450" loading="lazy"/>
 </div>
 
 

@@ -36,7 +36,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -99,7 +99,7 @@ Defining a custom error type is common in libraries because, once this is done, 
 **Bob:** As I said, usually it is an `enum`, you know, the Rust's jewel of the crown...
 
 <div align="center">
-<img src="./assets/img40.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img40.webp" alt="A jeweled royal crown with purple velvet and an ermine band, the jewel in the crown" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -253,7 +253,7 @@ Find below `ex17.rs` complete source code because **I hate** partial source code
 * In VSCode, set a breakpoint and take the time to go through the code line by line (F10).
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="560" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Rust Playground with a ConfigError enum, load_config and load_or_init using map_err, output Invalid JSON in bad_config, exit status 1" width="560" loading="lazy"/><br/>
 <span>Click the image to zoom in</span>
 </div>
 

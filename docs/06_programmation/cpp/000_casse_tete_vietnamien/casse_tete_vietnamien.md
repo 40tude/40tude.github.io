@@ -18,7 +18,7 @@ Je suis tombé dessus par hasard le weekend dernier. Dans le serpentin ci-dessou
 Je suppose dans la suite que les divisions sont des divisions entières.
 
 <div align="center">
-<img src="./assets/serpent.webp" alt="" loading="lazy"/>
+<img src="./assets/serpent.webp" alt="Grille en forme de serpent du casse-tête vietnamien : cases vides à remplir de 1 à 9 entre des opérations, le tout égal à 66" loading="lazy"/>
 </div>
 
 

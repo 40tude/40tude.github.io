@@ -45,7 +45,7 @@ A gentle introduction to SOLID principles using Rust. The focus is on Open-Close
 * [Episode 04]({%link docs/06_programmation/rust/022_solid/solid_04.md%}): Dependency Inversion Principle + Conclusion
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Top Gun style poster of a pilot in a leather jacket and a woman in front of a US flag, with the logo SOLID" width="450" loading="lazy"/><br/>
 <span>1986</span>
 </div>
 
@@ -561,7 +561,7 @@ Here too, OCP is respected: `XmlFormatter` is added without modifying Report.
 Now, if we compare both files (in VSCode for example), except for the signature of the `.generate()` method and some comments, remarkably, they are the same.
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="VS Code diff of two OCP versions: generate taking a dyn ReportFormatter on the left, a generic static dispatch version on the right" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

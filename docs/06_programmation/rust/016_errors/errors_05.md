@@ -35,7 +35,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
@@ -76,7 +76,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 There is, may be, one last thing I would like to discuss with you. I know, I'm still a young Padawan, and most of my projects are just experiments I tinker with on weekends. Ok, ok, ok... But I'm wondering how errors are managed in more "serious" code. I mean, I would like to learn more so that I will not be "lost" while reading code from others on GitHub. More importantly, I would like to put in place the good practices, up front, so that I can transition happily to production.
 
 <div align="center">
-<img src="./assets/img24.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img24.webp" alt="Yoda and Luke Skywalker sitting on the forest floor of Dagobah in The Empire Strikes Back" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -108,7 +108,7 @@ Do you agree?
 **Bob:** Have you ever heard about the [Gall’s law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#galls-law)? No? It translates in words your intuition. Indeed you feel the Force but you also feel that, ideally, your sample code will evolve. The law says (read it with a strong voice like in the film The Ten Commandments): "A complex system that works is invariably found to have evolved from a simple system that worked..."
 
 <div align="center">
-<img src="./assets/img29.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img29.webp" alt="Moses holding his staff with arms spread under a stormy sky, from the film The Ten Commandments" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -128,7 +128,7 @@ Now, I have a question for you. Without entering in the technical details, what 
 * What else? An espresso? More seriously, I don’t have much to add, except that I’d like to avoid rewriting my code when transitioning to production.
 
 <div align="center">
-<img src="./assets/img25.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img25.webp" alt="A Krups Nespresso coffee machine with a full glass cup of espresso" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -150,7 +150,7 @@ Now, I have a question for you. Without entering in the technical details, what 
 **Bob:** It is Saturday night. The house is silent, your young sister is out (you don't want to kow where nor with who). This is the best time to play with Rust. No?
 
 <div align="center">
-<img src="./assets/img26.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26.webp" alt="A couple dancing under a disco ball, the man in a white suit, from the film Saturday Night Fever" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -194,7 +194,7 @@ fn main() -> Result<()> {
 **Bob:** Pretty cool. Now, I want you to *trust in me, just in me...*.
 
 <div align="center">
-<img src="./assets/img27.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img27.webp" alt="Mowgli walking along Kaa the python coiled around a tree branch, from Disney's The Jungle Book" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -626,7 +626,7 @@ fn list_files(path: &str) -> Result<Vec<String>> {
 **Alice:** It turned out to be a real caving expedition, and it took me more time than I had anticipated. Sorry about that.
 
 <div align="center">
-<img src="./assets/img30.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img30.webp" alt="A caver with a helmet lamp standing in a cave full of white stalactites and stalagmites" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -656,7 +656,7 @@ In Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for 
 
 
 <div align="center">
-<img src="./assets/img28.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img28.webp" alt="The prince kissing the sleeping Snow White, from Disney's Snow White and the Seven Dwarfs" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

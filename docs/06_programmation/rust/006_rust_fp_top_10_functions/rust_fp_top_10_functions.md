@@ -25,7 +25,7 @@ These functions come from the [`Iterator`](https://doc.rust-lang.org/std/iter/tr
     * In Rust if is an expression
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="The Rust logo, a black R inside a cog wheel" width="225" loading="lazy"/>
 </div>
 
 
@@ -243,7 +243,7 @@ This means there is no need for mutability. So? Here are some of the arguments f
 How do I do tomorow in the real life? If you did'nt yet, read that book ISBN-10: [1736049135](https://amzn.eu/d/e3MFYEf)
 
 <div align="center">
-<img src="./assets/book_cover.png" alt="" width="225" loading="lazy"/>
+<img src="./assets/book_cover.png" alt="Cover of the book Coding Interview Patterns, Nail Your Next Coding Interview, by Alex Xu and Shaun Gunawardane, ByteByteGo" width="225" loading="lazy"/>
 </div>
 
 You can "read" [my solutions in Rust](https://github.com/40tude/rust_coding_interview) on this GitHub repo.

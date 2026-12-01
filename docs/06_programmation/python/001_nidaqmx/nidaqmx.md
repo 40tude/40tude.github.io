@@ -29,7 +29,7 @@ NIDaqmx, Python et Visual Studio 2017. Ah la belle brochette ! NI vient (enfin) 
   + Laisser les paramètres par défaut (3.6, pas d'installation de Anaconda etc.)
 
 <div align="center">
-<img src="./assets/MSVC2017.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/MSVC2017.webp" alt="Visual Studio Installer 2017 avec la charge de travail Développement Python cochée et Python 3 64 bits (3.6.0)" width="900" loading="lazy"/>
 </div>
 
 
@@ -39,14 +39,14 @@ NIDaqmx, Python et Visual Studio 2017. Ah la belle brochette ! NI vient (enfin) 
 * Choisir "Installer le package Python..."
 
 <div align="center">
-<img src="./assets/DAQmx2.webp" alt="" loading="lazy"/>
+<img src="./assets/DAQmx2.webp" alt="Clic droit sur l'environnement Python 3.6 (64-bit) de Visual Studio, option Installer le package Python" loading="lazy"/>
 </div>
 
 
 * Taper "daqmx"
 
 <div align="center">
-<img src="./assets/DAQmx.webp" alt="" loading="lazy"/>
+<img src="./assets/DAQmx.webp" alt="Recherche daqmx dans les packages Python de Visual Studio, l'option Installer nidaqmx en bas de la liste" loading="lazy"/>
 </div>
 
 
@@ -59,7 +59,7 @@ NIDaqmx, Python et Visual Studio 2017. Ah la belle brochette ! NI vient (enfin) 
   + Choisir "Périphérique NI-DAQmx simulé" puis choisir une carte d'acquisition quelconque 62xx par exemple.
 
 <div align="center">
-<img src="./assets/Device.webp" alt="" loading="lazy"/>
+<img src="./assets/Device.webp" alt="Fenêtre Créer un périphérique NI-DAQmx simulé avec la carte NI PCI-6289 sélectionnée" loading="lazy"/>
 </div>
 
 
@@ -112,7 +112,7 @@ with nidaqmx.Task() as task:
 * Voilà par exemple ce que j'obtiens :
 
 <div align="center">
-<img src="./assets/test1.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/test1.webp" alt="Console python.exe affichant des lectures simulées : 1 voie 1 échantillon, 1 voie 10 échantillons, 4 voies" width="900" loading="lazy"/>
 </div>
 
 {: .note }
@@ -122,7 +122,7 @@ Je ne comprends pas pourquoi mais ça prend 2H avant d'afficher quoique ce soit 
 Un des nombreux avantages à travailler avec Visual Studio c'est **IntelliSense**. Par exemple, si à la suite du code précédent on commence à taper "task." alors, dès qu'on a tapé le point ".", la liste des fonctions membres et les propriétés de l'objet courant apparaît. Cerise sur le gâteau on a aussi l'aide en ligne...
 
 <div align="center">
-<img src="./assets/intellisense.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/intellisense.webp" alt="IntelliSense de Visual Studio après task. : liste des membres, add_global_channels sélectionné avec son aide" width="900" loading="lazy"/>
 </div>
 
 
@@ -130,7 +130,7 @@ Un des nombreux avantages à travailler avec Visual Studio c'est **IntelliSense*
 * À la fin, on a l'aide qui ne concerne que le ou les paramètres apparaît aussi dans l'environnement
 
 <div align="center">
-<img src="./assets/intellisense2.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/intellisense2.webp" alt="Info-bulle IntelliSense de add_ai_voltage_chan avec ses paramètres min_val -5.0 et max_val 5.0" width="900" loading="lazy"/>
 </div>
 
 
@@ -162,7 +162,7 @@ plt.show()
 * Voilà ce que j'obtiens
 
 <div align="center">
-<img src="./assets/sinus.webp" alt="" loading="lazy"/>
+<img src="./assets/sinus.webp" alt="Figure matplotlib d'une sinusoïde rouge d'amplitude 5 sur 1000 points acquise sur la carte simulée" loading="lazy"/>
 </div>
 
 ## Troisième test
@@ -190,7 +190,7 @@ plt.show()
 * La raison pour laquelle j'affiche les 2 courbes en utilisant 2 lignes de code c'est que si je pose un point d'arrêt dans la marge de la ligne 10, quand le débogueur s'arrête dessus, voilà ce que je peux voir dans mon environnement
 
 <div align="center">
-<img src="./assets/Debug.webp" alt="" loading="lazy"/>
+<img src="./assets/Debug.webp" alt="Débogueur Visual Studio arrêté ligne 10 : la variable data contient deux tableaux, un par voie ai0 et ai1" loading="lazy"/>
 </div>
 
 
@@ -198,7 +198,7 @@ plt.show()
 * Pour finir, voilà ce que j'obtiens à l'écran :
 
 <div align="center">
-<img src="./assets/2sinus.webp" alt="" loading="lazy"/>
+<img src="./assets/2sinus.webp" alt="Figure matplotlib de deux sinusoïdes presque superposées, rouge pour ai0 et bleue pour ai1" loading="lazy"/>
 </div>
 
 

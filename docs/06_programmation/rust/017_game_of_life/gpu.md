@@ -51,7 +51,7 @@ A beginner-friendly guide to exploring GPU backends in Rust using Pixels, Winit,
 * I use VSCode + Win11 (not tested elsewhere)
 
 <div align="center">
-<img src="./assets/img00_gpu.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img00_gpu.webp" alt="Poster with the Rust logo and a graphics card, titled GPU Backend Benchmark, with the words pixels, winit, wgpu" width="900" loading="lazy"/><br/>
 <span>Rust, Winit & Pixels: Understanding GPU Selection and Performance.</span>
 </div>
 
@@ -82,7 +82,7 @@ Before we dive into the subject, let's get in sync about **my** configuration be
 * To check your hardware config you can `WIN+X` then select `Device manager` then select `Video boards` in the tree:
 
 <div align="center">
-<img src="./assets/img26_4.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_4.webp" alt="Windows Device Manager, display adapters: Intel Iris Xe Graphics and NVIDIA GeForce RTX 3070 Ti Laptop GPU" width="450" loading="lazy"/><br/>
 <!-- <span>cargo run -p step_11 --example demo_00</span> -->
 </div>
 
@@ -94,7 +94,7 @@ dxdiag /t "./dxdiag.txt"
 ```
 
 <div align="center">
-<img src="./assets/img36.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img36.webp" alt="DirectX Diagnostic Tool on the 5PRO laptop: Windows 11 Pro, i7-12700H, 32 GB RAM, DirectX 12 framed in red" width="450" loading="lazy"/><br/>
 <span>dxdiag</span>
 </div>
 
@@ -110,7 +110,7 @@ To do so, follow me blindly and once in VSCode, open a terminal (CTRL+ù on FR k
 You should see a blue window like the one below and some logging messages in the terminal.
 
 <div align="center">
-<img src="./assets/img26_09.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_09.webp" alt="Step 11 GPU Version 00 window filled with blue" width="450" loading="lazy"/><br/>
 <span><code>cargo run -p step_11 --example demo_00</code></span>
 </div>
 
@@ -123,7 +123,7 @@ The Rust workspace includes many different packages : `00_winit_029`, `05`, `15`
 Open the directory `11`. It should look like this:
 
 <div align="center">
-<img src="./assets/img26_08.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img26_08.webp" alt="Explorer tree of package 11 with examples demo_00.rs to demo_05.rs, shader.wgsl, Cargo.toml and README.md" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -172,7 +172,7 @@ OK... Now, having all this in mind let's see what happens on **my** system and d
 
 
 <div align="center">
-<img src="./assets/img26_0.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_0.webp" alt="demo_00 blue window, the log shows wgpu picked the Vulkan adapter on the Intel Iris Xe Graphics" width="450" loading="lazy"/><br/>
 <span><code>cargo run -p step_11 --example demo_00</code></span>
 </div>
 
@@ -334,7 +334,7 @@ The GPU doesn’t understand Rust nor `wgpu` directly. It understands specific g
 
 
 <div align="center">
-<img src="./assets/img26_11.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_11.webp" alt="The book OpenGL SuperBible, the complete guide to OpenGL programming for Windows NT and Windows 95, on a desk" width="450" loading="lazy"/><br/>
 <span>Do you remember OpenGL?</span>
 </div>
 
@@ -434,7 +434,7 @@ With this single line:
 
 
 <div align="center">
-<img src="./assets/img26_1.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_1.webp" alt="demo_01 blue window, the log now shows the Vulkan adapter on the NVIDIA GeForce RTX 3070 Ti Laptop GPU" width="450" loading="lazy"/><br/>
 <span><code>cargo run -p step_11 --example demo_01</code></span>
 </div>
 
@@ -453,7 +453,7 @@ The last `INFO` line confirms that `wgpu` now chose the `NVIDIA GeForce RTX 3070
 
 
 <div align="center">
-<img src="./assets/img26_2.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_2.webp" alt="demo_01 window after a resize: the blue area no longer fills the window, black bands appear" width="450" loading="lazy"/><br/>
 <span>Ooops... I tried to resize the window</span>
 </div>
 
@@ -607,7 +607,7 @@ let mut pixels = builder.build().expect("create pixels");
 Play the game. In VSCode open `demo_00.rs` and `demo_01.rs` side by side and check the modifications.
 
 <div align="center">
-<img src="./assets/img26_5.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_5.webp" alt="demo_00.rs and demo_01.rs side by side: demo_01 uses PixelsBuilder with request_adapter_options and HighPerformance" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -655,7 +655,7 @@ Alternatively you can right click on `demo_00.rs` and select `Select For Compare
 * Run the experiment with this command: `cargo run -p step_11 --example demo_02`
 
 <div align="center">
-<img src="./assets/img26_3.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_3.webp" alt="demo_02 blue window, the log shows the Dx12 backend on the NVIDIA GeForce RTX 3070 Ti Laptop GPU" width="450" loading="lazy"/><br/>
 <span><code>cargo run -p step_11 --example demo_02</code></span>
 </div>
 
@@ -796,7 +796,7 @@ One word of caution. For example with my system I must make sure
 * For the last benchmark, make sure the pipeline goes directly to the board. See below:
 
 <div align="center">
-<img src="./assets/img26_8.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_8.webp" alt="NVIDIA Control Panel, Manage display mode: NVIDIA GPU only selected" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -852,7 +852,7 @@ FPS (Fifo): 222.8
 This should not be a surprise since my screen frequency is 240Hz. This means that if the code is able to do what it has to do in less than 1/240 second then the maximum FPS will be 240 Hz. Remember here the code is basic: it uses a for loop to fill the background of the window with blue cells. It could be optimized but I want to keep the code of the [initial article]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}).
 
 <div align="center">
-<img src="./assets/img26_9.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_9.webp" alt="Windows advanced display settings: internal display at 2560 x 1600, 240 Hz refresh rate" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -903,7 +903,7 @@ One could argue that the `println!()` in the console "break" the bench. Indeed t
 Here are the results I get when I run `demo_03` then `demo_03bis`
 
 <div align="center">
-<img src="./assets/img26_10.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_10.webp" alt="demo_03 and demo_03bis on the Intel GPU: about 1200 to 1300 FPS in both Fifo and Immediate modes" width="450" loading="lazy"/><br/>
 <span>Asynchronous and synchronous versions of the benchmark compared</span>
 </div>
 
@@ -933,7 +933,7 @@ This said, let's try something more intensive and where we are sure the cache is
 * `cargo run -p step_11 --release --example demo_04`
 
 <div align="center">
-<img src="./assets/img26_7.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_7.webp" alt="demo_04 GPU Benchmark window with a rainbow diagonal pattern, about 97 FPS at 800x600" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1000,7 +1000,7 @@ if let Some(pixels) = &mut self.pixels {
 * `cargo run -p step_11 --release --example demo_05`
 
 <div align="center">
-<img src="./assets/img26_6.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26_6.webp" alt="demo_05 GPU Shader Benchmark window with the same rainbow pattern, about 2600 FPS" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

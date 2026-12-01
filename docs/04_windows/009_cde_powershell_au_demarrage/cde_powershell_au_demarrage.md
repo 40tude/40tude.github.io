@@ -20,7 +20,7 @@ Je souhaite afficher aléatoirement l'un des "about_*" de la documentation Power
 * taskschd.msc
 
 <div align="center">
-<img src="./assets/image-10.webp" alt="" loading="lazy"/>
+<img src="./assets/image-10.webp" alt="Boîte de dialogue Exécuter avec la commande taskschd.msc pour ouvrir le Planificateur de tâches" loading="lazy"/>
 </div>
 
 
@@ -28,7 +28,7 @@ Je souhaite afficher aléatoirement l'un des "about_*" de la documentation Power
 * Choisir l'option "Créer une tâche..."
 
 <div align="center">
-<img src="./assets/image-11.webp" alt="" loading="lazy"/>
+<img src="./assets/image-11.webp" alt="Clic droit sur Bibliothèque du Planificateur de tâches, menu avec l'option Créer une tâche" loading="lazy"/>
 </div>
 
 
@@ -36,7 +36,7 @@ Je souhaite afficher aléatoirement l'un des "about_*" de la documentation Power
 * Il faut donner un nom à la tâche
 
 <div align="center">
-<img src="./assets/image-12.webp" alt="" loading="lazy"/>
+<img src="./assets/image-12.webp" alt="Propriétés de la tâche BCR-Task, onglet Général, exécutée avec le compte phili seulement s'il est connecté" loading="lazy"/>
 </div>
 
 
@@ -45,7 +45,7 @@ Je souhaite afficher aléatoirement l'un des "about_*" de la documentation Power
 * Je souhaite que le script se déroule à chaque fois que je déverrouille le PC. C'est l'option que je choisi dans la liste. Je précise aussi l'utilisateur
 
 <div align="center">
-<img src="./assets/image-13.webp" alt="" loading="lazy"/>
+<img src="./assets/image-13.webp" alt="Fenêtre Modifier le déclencheur : lancer la tâche au déverrouillage de la station de travail pour un utilisateur spécifique" loading="lazy"/>
 </div>
 
 
@@ -58,7 +58,7 @@ Je souhaite afficher aléatoirement l'un des "about_*" de la documentation Power
 get-process pwsh | ls | Format-List
 ```
 <div align="center">
-<img src="./assets/image-14.webp" alt="" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="Fenêtre Modifier une action : démarrer le programme pwsh.exe de PowerShell 7 avec des arguments -Command" loading="lazy"/>
 </div>
 
 
@@ -83,14 +83,14 @@ Get-Random -InputObject (Get-Help about*) | Get-Help -ShowWindow
 * Comme je suis sur portable, dans l'onglet Conditions je m'assure que la case de la catégorie Alimentation est décochée.
 
 <div align="center">
-<img src="./assets/image-15.webp" alt="" loading="lazy"/>
+<img src="./assets/image-15.webp" alt="Onglet Conditions de BCR-Task, la case Ne démarrer la tâche que si l'ordinateur est relié au secteur est décochée" loading="lazy"/>
 </div>
 
 
 * Je ne crois pas avoir changé quoique ce soit dans l'onglet Paramètres
 
 <div align="center">
-<img src="./assets/image-16.webp" alt="" loading="lazy"/>
+<img src="./assets/image-16.webp" alt="Onglet Paramètres de BCR-Task laissé par défaut : exécution à la demande autorisée, arrêt après 3 jours" loading="lazy"/>
 </div>
 
 

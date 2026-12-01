@@ -102,7 +102,7 @@ About the code
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Top Gun style poster of a pilot in a leather jacket and a woman in front of a US flag, with the logo SOLID" width="450" loading="lazy"/><br/>
 <span>1986</span>
 </div>
 
@@ -156,7 +156,7 @@ In the following, I put black on white what I understand, take the time to confi
 Anyway, I'm reading Uncle Bob's [Clean Architecture](https://amzn.eu/d/2khTpqS) book and wondering how these principles, born in the world of Java and C#, apply to Rust. After all, we're not dealing with inheritance hierarchies, we don't have traditional classes, and most of the time everything compiles into a single binary. So what gives?
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="Cover of Clean Architecture, A Craftsman's Guide to Software Structure and Design, by Robert C. Martin" width="450" loading="lazy"/><br/>
 <span>2017 - <a href="https://amzn.eu/d/2khTpqS" target="_blank">Clean Architecture</a></span>
 </div>
 
@@ -165,7 +165,7 @@ Anyway, I'm reading Uncle Bob's [Clean Architecture](https://amzn.eu/d/2khTpqS) 
 Here's the thing: **SOLID** isn't about the language features - it's about **organizing our code so it doesn't turn into a tangled mess that makes us want to rage-quit and become a farmer**.
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="A pioneer family with a dog in front of a wooden cabin, from the TV series Little House on the Prairie" width="450" loading="lazy"/><br/>
 <span>Can you hear the theme music? I do!</span>
 </div>
 
@@ -566,7 +566,7 @@ impl EmployeeReporter {
 Again, I hate code snippets we can't "play" with. This is why you can find below a multi modal, yet monolithic version of the previous code that you can copy and paste in [Rust Playground](https://play.rust-lang.org/). It is not yet perfect but we are moving in the right direction and keep in mind we focus on separating the actors.
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Rust Playground running the SRP solution: accounting pay 950, operations overtime 5 hours, SQL insert, then text and JSON HR reports" width="900" loading="lazy"/><br/>
 <span>A solution to our SRP violation running in the Rust Playground</span>
 </div>
 
@@ -783,7 +783,7 @@ HR JSON Report:
 In this [GitHub repo](https://github.com/40tude/solid_test) you can find in the workspace `ex_03_srp` (in the `srp_03/` folder) a version of the previous code where the modules are indeed scattered among different folders and files. See below:
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="srp_03 project split into accounting, domain, hr, infrastructure and operations modules, cargo run prints the same reports" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -918,7 +918,7 @@ Context: It is 8 AM. Coffee in one hand, eyes on the screen, we are reviewing ye
 
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Cover of the album Solid by Ashford and Simpson, the singers posing in black and white outfits" width="450" loading="lazy"/><br/>
 <span><a href="https://youtu.be/KrLFEHeKNBw?si=cpM1aUZl3V5-6yx_&t=28" target="_blank">1984</a></span>
 </div>
 
