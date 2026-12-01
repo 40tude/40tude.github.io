@@ -44,7 +44,7 @@ last_modified_date: 2026-06-17 16:05:44
 J'ai eu l'occasion de discuter l'autre jour avec une motarde qui n'avait jamais mis les pieds sur un circuit et qui avait une furieuse envie de le faire. Alors oui, il y a bien les [Notes de Pilotage Moto]({%link docs/07_moto/001_notes_pilotage/index.md%}) mais idéalement, elle aurait souhaité quelque chose de plus court, de moins complet, un truc actionnable par quelqu'un qui découvre tout et qui l'aide à tirer le meilleur de sa première fois sur circuit. Bref, idéalement, un planning qu'elle pourrait imprimer sur une feuille A4 et garder à portée de main lors de la journée de roulage.
 
 <div align="center">
-<img src="./assets/image-24.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-24.webp" alt="Paddock d'une journée piste : motos roadsters garées devant une tente blanche où des pilotes en combinaison se préparent" width="450" loading="lazy"/>
 </div>
 
 Lors de notre discussion nous (ma nouvelle pote et moi) avons décidé de nous caler sur l'agenda d'une journée de roulage type qui est divisée en 6 sessions de 20 minutes chacune. Si jamais la journée comporte une septième session on ne va pas se plaindre, ce sera du plus en plus. On s'est mis aussi d'accord sur le fait qu'elle viendra sur le circuit avec :
@@ -65,7 +65,7 @@ Allez, c'est parti, y a du boulot.
 ## 1. Reconnaissance de la piste
 
 <div align="center">
-<img src="./assets/image-21-1.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21-1.webp" alt="Plan du circuit de La Ferté-Gaucher avec ses virages nommés et la trajectoire tracée en rouge" width="450" loading="lazy"/>
 </div>
 
 
@@ -78,7 +78,7 @@ Deux choses à respecter cependant:
 
 
 <div align="center">
-<img src="./assets/Screenshot_20230622_182719_Instagram.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/Screenshot_20230622_182719_Instagram.webp" alt="Reel Instagram d'un pilote penché en courbe aux 24 heures de Spa, la plante des pieds sur les repose-pieds" width="225" loading="lazy"/>
 </div>
 
 
@@ -135,7 +135,7 @@ Peux-tu mettre des +1 et des -1 sur le plan ? Si tu ne sais pas ce n'est pas gra
 
 
 <div align="center">
-<img src="./assets/image-21-2.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21-2.webp" alt="Un pilote allongé sur une longue moto de dragster artisanale qui fait un burn dans un nuage de fumée" width="450" loading="lazy"/>
 </div>
 
 
@@ -227,7 +227,7 @@ Ajoute des +1 et des -1 sur ton plan du circuit.
 ## 3. Se coucher sur la moto
 
 <div align="center">
-<img src="./assets/image-21.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-21.webp" alt="Un pilote couché à plat sur une mobylette rouge pour aller plus vite, jambes tendues vers l'arrière" width="450" loading="lazy"/>
 </div>
 
 
@@ -238,7 +238,7 @@ Lors de cette session tu vas faire l'effort de te coucher sur le réservoir dans
 Typiquement, dans les 2 premières sessions tu avais une position type Gendarmerie Nationale (pas d'offense les gars, n'allez pas m'envoyer à Cayenne pour ça). Tu avais les bras tendus, le torse droit, la tête penchée en opposition, type promenade du dimanche. Tu ne vas pas pouvoir garder cette position dans les sessions à venir. Il faut donc t’entraîner à être dynamique et mobile sur la moto, à baisser la tête et à voir le circuit sous cet angle. Il faut te dire que tu ne roules plus mais que tu commences à piloter. C'est complètement autre chose.
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img01.webp" alt="Deux motards de la gendarmerie penchés dans un virage, assis bien droits sur leurs motos" width="450" loading="lazy"/>
 </div>
 
 
@@ -319,7 +319,7 @@ Lors de la prochaine session, quand tu auras sanglé ton casque, mets une main s
 ## 4. Point de corde et trajectoire
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img02.webp" alt="Un pilote couché derrière la bulle en virage au bord d'un vibreur rouge et blanc, le plan du circuit en incrustation" width="450" loading="lazy"/>
 </div>
 
 
@@ -354,7 +354,7 @@ Quand tu l'as fait une fois, tu recommences mais en essayant de sortir un peu pl
 On va utiliser le formidable schéma ci-dessous :
 
 <div align="center">
-<img src="./assets/image-20.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-20.webp" alt="Dessin à main levée d'un virage avec ses points clés PMSA, PV, PC et la trajectoire en bleu" width="450" loading="lazy"/>
 </div>
 
 
@@ -434,7 +434,7 @@ Il faut que les deux conditions soient réunies et c'est pour cela qu'il est plu
 On va utiliser la figure ci-dessous dans laquelle on arrive du bas. On est sorti d'un virage qui tournait à droite et qui était suivi d'un petit bout de ligne droite. Donc, à la sortie du premier virage on était tout à gauche de la piste et on doit négocier le prochain virage, qui lui, tourne à gauche. Ok, c'est plus clair avec cette superbe figure?
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img04.webp" alt="Dessin de l'entrée d'un virage : arriver au PMSA le long du bord donne un angle alpha vers le PC plus ouvert que beta" width="450" loading="lazy"/>
 </div>
 
 En fait, c'est un problème d'efficacité. Nous sommes lents, très lents lorsqu'on met la moto sur l'angle. On a donc tout intérêt à se faciliter la vie.
@@ -515,7 +515,7 @@ C'est parce que tu n'accélères pas assez fort. C'est l'accélération qui dép
 ## 5. Freinage
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Un cascadeur fait un stoppie, la moto en équilibre sur la roue avant sur une piste" width="450" loading="lazy"/>
 </div>
 
 
@@ -615,7 +615,7 @@ Il faut être **pro-gre-ssif** et y aller doucement pour ne pas brusquer la moto
 ## 6. Conduite du virage
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img03.webp" alt="Un jeune homme allongé, détendu, sur une moto café racer noire devant un bâtiment en briques" width="450" loading="lazy"/>
 </div>
 
 
@@ -780,7 +780,7 @@ Maintenant il y a deux cas de figure :
 Cela n'a rien à voir avec le circuit mais toi et la moto allez faire des trucs que tu ne penses pas possible, tu vas comprendre beaucoup de choses et surtout, tu vas prendre confiance, beaucoup de confiance.
 
 <div align="center">
-<img src="./assets/image-23.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/image-23.webp" alt="Photo de groupe d'une douzaine de motards souriants autour d'une moto sur une piste d'entraînement" width="450" loading="lazy"/>
 </div>
 
 Quand ça s'est fait, redonne-toi une chance sur circuit et/ou fais une journée de stage dédiée aux Novices (c'est le niveau avant Débutant). Le circuit de la Ferté Gaucher organise des journées de ce type mais je suis certains que cela existe aussi ailleurs. Là, c'est top car il y a encore moins de monde par session (moitié moins de monde que ce que l'on a en journée de roulage typique où on compte une moto par 100 m de circuit), tout le monde a le même niveau, c'est encadré, il y a des sessions en salle, des débriefings etc.
