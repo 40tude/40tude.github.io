@@ -96,7 +96,7 @@ Là c'est royal... Laissez l'instance courante de Visual Studio ouverte (on ne s
 Tout doit bien se passer. Pensez non seulement à lancer les applications depuis l'IDE Visual Studio mais aussi en double cliquant sur les noms des exécutables que vous voyez dans le gestionnaire de fichiers. Voilà ce que j'obtiens de mon côté :
 
 <div align="center">
-<img src="./assets/cinder.0.85.webp" alt="" loading="lazy"/>
+<img src="./assets/cinder.0.85.webp" alt="Exemple BasicApp de Cinder compilé avec MSVC : une ligne orange tracée à la souris sur fond sombre" loading="lazy"/>
 </div>
 
 
