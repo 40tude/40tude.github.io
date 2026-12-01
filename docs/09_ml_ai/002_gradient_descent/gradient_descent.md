@@ -8,9 +8,8 @@ image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-20 15:00:00 +0000
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-01 12:11:35
 # nav_order: 9
-# permalink: /machine_learning/
 ---
 
 

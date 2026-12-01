@@ -6,9 +6,8 @@ image: docs/09_ml_ai/001_roles/assets/img_01.webp
 parent: "ML & AI"
 # math: mathjax
 date:               2025-03-20 08:00:00 +0000
-last_modified_date: 2026-04-13 08:13:33
+last_modified_date: 2026-12-01 12:11:35
 # nav_order: 9
-# permalink: /machine_learning/
 ---
 
 ## Introduction
