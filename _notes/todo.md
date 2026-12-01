@@ -42,7 +42,6 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* Textes alternatifs vides : 2041 images ont alt="" et 23 n'ont pas d'attribut alt. Seules 368 ont un vrai texte. Cela pénalise Google Images et l'accessibilité. C'est un gros chantier, à commencer par les articles les plus lus.
 * Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
     * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
     * ZX6R sur circuit (« Kawette »)
@@ -55,6 +54,37 @@ Idées de billets, choses à faire, choses faites.
 * Performance : suite possible, voir « Pistes restantes » dans [exploitation.md](exploitation.md#pistes-restantes)
     * Façade YouTube
     * `defer` sur `lunr.min.js` et `just-the-docs.js`
+
+
+* SEO
+Ce qui reste, par priorité
+1. Les 30 images sans alt (rapide)
+Elles sont surtout dans 2 articles : git_survival_guide (14) et bayses (10). Le reste se compte à l'unité : traits_02 à 04, suspensions, why_rust_in_2025, bonus_31. Ce sont probablement les cas que l'agent a laissés volontairement : images décoratives, ou cas douteux qu'il a dû signaler dans son rapport. Je peux les passer en revue et trancher image par image.
+
+2. 42 articles sans image de partage (moyen)
+Ils n'ont aucune image utilisable. Il y a deux solutions :
+
+une image par défaut pour tout le site (le logo 40tude, par exemple), ce qui demande une ligne dans _config.yml, que je ne touche pas sans ton accord ;
+une vraie image par article, plus long.
+3. Le taux de clic (le vrai levier, après le 28/12)
+Au bilan du 28, si les 5 pages retitrées progressent, on applique la même méthode aux 10 pages suivantes qui ont le plus d'impressions et le moins de clics. C'est là qu'est le gros du potentiel : 112 000 impressions pour 686 clics sur 3 mois.
+
+4. Les pages coding interview non indexées (moyen)
+Google en juge une dizaine trop minces. Deux pistes :
+
+ajouter quelques lignes d'explication propres à chaque problème : complexité, piège classique, lien vers le problème voisin ;
+vérifier que la page d'index de la série renvoie bien vers chaque problème.
+5. Les anciennes URL WordPress (décision déjà prévue le 28/12)
+Quelques anciennes URL ont un équivalent sur le nouveau site, par exemple /a-tour-of-c/ et /how-to-use-vcpkg.../. Les rediriger récupérerait les liens externes qui pointent encore dessus. Ça passe soit par un plugin (Gemfile et _config.yml, à ton accord), soit par de petites pages de redirection, sans rien toucher à la config.
+
+6. Les liens entrants (hors code)
+Partager les articles Rust sur Reddit et users.rust-lang.org. Ça reste le levier le plus puissant, et les grandes cartes d'aperçu fonctionnent maintenant.
+
+À regarder un jour : le rapport Core Web Vitals de Search Console. On ne l'a pas ouvert hier, et le travail de performance de novembre devrait y apparaître.
+
+Je te propose de commencer par le 1, c'est vite fait. Le 2 dépend de ton choix sur l'image par défaut, et le 3 attend le 28.
+
+
 
 <!-- ###################################################################### -->
 ### Voir Claude/WIN/Lenteur clic droit Explorer Windows 11
@@ -124,6 +154,7 @@ Idées de billets, choses à faire, choses faites.
 
 <!-- ###################################################################### -->
 ## DONE
+* ~~Textes alternatifs vides : 2041 images ont alt="" et 23 n'ont pas d'attribut alt. Seules 368 ont un vrai texte. Cela pénalise Google Images et l'accessibilité. C'est un gros chantier, à commencer par les articles les plus lus.~~
 * ~~SEO~~
     * ~~Pas sûr de comprendre grand-chose au sujet~~
     * ~~En plus je suis pas intéressé par le sujet~~
