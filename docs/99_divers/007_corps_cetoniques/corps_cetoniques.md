@@ -106,7 +106,7 @@ Il faut sans doute rentrer dans les détails...Les deux phrases décrivent les �
 
 
 <div align="center">
-<img src="./assets/corps_cetoniques.webp" alt="" width="600" loading="lazy"/>
+<img src="./assets/corps_cetoniques.webp" alt="Schéma : les triglycérides donnent glycérol et acides gras, la bêta-oxydation donne de l'acétyl-CoA, vers le cycle de Krebs (ATP) ou les corps cétoniques pour le cerveau et les muscles" width="600" loading="lazy"/>
 </div>
 
 
