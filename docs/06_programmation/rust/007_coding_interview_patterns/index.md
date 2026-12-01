@@ -2,10 +2,12 @@
 layout: default
 lang: en-US
 title: "Coding Interview Patterns in Rust"
+description: "My Rust solutions to every problem of the book Coding Interview Patterns, bonus included: 19 chapters, from two pointers to dynamic programming."
+image: docs/06_programmation/rust/007_coding_interview_patterns/assets/book_cover.webp
 parent: "Rust"
 # math: mathjax
 date:               2025-06-22 15:00:00 +0000
-last_modified_date: 1964-02-25 15:00:00 +0000   # Ne tient pas compte de cette page dans les pages récemment mises à jour car la vignette ne s'affiche pas bien
+last_modified_date: 2026-12-01 10:32:17
 # last_modified_date: 2025-11-19 11:00:00 +0000
 nav_order: 900
 # permalink: /programmation/
@@ -15,6 +17,7 @@ nav_order: 900
 
 My solutions in **Rust** for all the problems in the book : ISBN-10: [1736049135](https://amzn.eu/d/e3MFYEf)
 * Including Bonus.pdf
+* Every chapter and every problem are listed at the bottom of this page: [All chapters and problems](#all-chapters-and-problems)
 
 <div align="center">
 <img src="./assets/book_cover.webp" alt="Cover of the book Coding Interview Patterns, Nail Your Next Coding Interview, by Alex Xu and Shaun Gunawardane, ByteByteGo" width="300" loading="lazy"/>
@@ -88,3 +91,21 @@ This how the beginning of a notebook may look like :
 This project is developed for personal and educational purposes. Feel free to explore and use it to enhance your own learning in Rust and algorithm.
 
 Given the nature of the project, external contributions are not actively sought nor encouraged. However, constructive feedback aimed at improving the project (in terms of speed, accuracy, comprehensiveness, etc.) is welcome. Please note that this project is being created as a hobby and is unlikely to be maintained once my initial goal has been achieved. -->
+
+
+## All chapters and problems
+
+Each chapter page sums up the pattern in a few lines and links to its problems. In the book, regular problems come first, then the bonus ones.
+
+{%- assign cip_here = page.dir -%}
+{%- assign cip_chapters = site.pages | where: "name", "index.md" | where_exp: "p", "p.dir contains cip_here" | where_exp: "p", "p.dir != cip_here" | sort: "dir" -%}
+{%- for ch in cip_chapters %}
+* **[{{ ch.title }}]({{ ch.url | relative_url }})**
+{%- assign cip_probs = site.pages | where: "dir", ch.dir | where_exp: "p", "p.name != 'index.md'" | sort: "title" -%}
+{%- for p in cip_probs -%}{%- unless p.title contains 'bonus' %}
+    * [{{ p.title }}]({{ p.url | relative_url }})
+{%- endunless -%}{%- endfor -%}
+{%- for p in cip_probs -%}{%- if p.title contains 'bonus' %}
+    * [{{ p.title }}]({{ p.url | relative_url }})
+{%- endif -%}{%- endfor -%}
+{%- endfor %}
