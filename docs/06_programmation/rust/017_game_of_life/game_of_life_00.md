@@ -45,7 +45,7 @@ A beginner-friendly guide to using the Pixels and Winit crates to create a graph
 * VSCode + Win11 (not tested elsewhere)
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A glowing human silhouette standing on a dark grid of lit blue cells with one orange glow, evoking the Game of Life" width="900" loading="lazy"/><br/>
 <span>Game of Life in Rust using Winit and Pixels crates.</span>
 </div>
 
@@ -81,17 +81,17 @@ This is how the application looks like at the end:
 * Zooming, panning, GPU support, full screen, 5000+ patterns available...
 
 <div align="center">
-<img src="./assets/img98.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img98.webp" alt="The final step_20 application: Game of Life patterns forming a large diamond-shaped ring on a black background" width="900" loading="lazy"/><br/>
 <span>Click to zoom in</span>
 </div>
 
 <div align="center">
-<img src="./assets/img99.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img99.webp" alt="The same window panned to the right and zoomed in on white glider and oscillator cells" width="900" loading="lazy"/><br/>
 <span>Same as above but I moved to the right and zoomed on the gliders</span>
 </div>
 
 <div align="center">
-<img src="./assets/img97.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img97.webp" alt="A larger pattern loaded and zoomed out so the borders of the universe show around the grid" width="900" loading="lazy"/><br/>
 <span>A larger pattern loaded. I zoomed out so that we see the boarders of our universe</span>
 </div>
 
@@ -141,14 +141,14 @@ Ok, this said:
     * Compare to the other packages (02, 03...) the name of this first package is long because it expresses the fact that it depends on Winit version 0.29.
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Step_00_winit_029 window titled First try, filled entirely with blue" width="450" loading="lazy"/><br/>
 <span>Blue Screen of Birth: a first window using Rust, Winit and Pixels</span>
 </div>
 
 Now, open the package named `step_00_winit_029`. It consists of a `Cargo.toml` and a `main.rs` files
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="VS Code with the 14_game_of_life workspace packages and main.rs of step_00_winit_029 using pixels and winit" width="450" loading="lazy"/><br/>
 <span>The first package in the Rust Workspace</span>
 </div>
 
@@ -168,14 +168,14 @@ winit = "0.29"
 The issue I have is that it seems `Pixels` requires `winit` 0.29 but this is not the latest version. See below what I see:
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="Cargo.toml in VS Code with the Dependi hints: pixels 0.15.0 is up to date, winit 0.29 is not, latest 0.30.12" width="450" loading="lazy"/><br/>
 <span><code>Dependi</code> VSCode extension helps to confirm if we use the latest version (or not)</span>
 </div>
 
 This is an issue because when you go to [the Winit GitHub page](https://github.com/rust-windowing/winit/tree/master) you must make sure you pick the version 0.29 **before** looking at the source code of the examples.
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="winit GitHub page with the branch selector open on the v0.29.x branch" width="450" loading="lazy"/><br/>
 <span>Make sure to pick the select the correct version of Winit</span>
 </div>
 
@@ -344,7 +344,7 @@ This said, we pass the `elwt` to the Winit `WindowBuilder::new()` factory functi
 I know, this seems over complicated especially if you want to display a blue window... So let's draw how it works:
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Diagram of the rendering pipeline: the 400 by 300 board and Pixels RGBA buffer on the CPU, the texture and window on the GPU, then the screen" width="900" loading="lazy"/><br/>
 <span>Pixels and winit rendering pipeline</span>
 </div>
 
@@ -381,7 +381,7 @@ match event {
 **Point 1**: If you hover `SurfaceTexture::new()` then you can see that it expects a static reference. See below:
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Hover on SurfaceTexture::new() showing it expects W = &'static Window" width="450" loading="lazy"/><br/>
 <span><code>SurfaceTexture::new()</code> expects a <code>&'static Window</code></span>
 </div>
 
@@ -393,14 +393,14 @@ This is where the `Box::leak()` comes into action. It converts a `Box<T>` into a
 **Point3**: In addition to all the levels of indirection between screen, buffer, universe... There is a last one. Indeed on high resolution screens (HiDPI) the logical size of the window may be 800x600 while the physical size is 1000x750. For example this is what happens on my system. On WIN11 you can right click on the screen and select `Display settings`. Here is what I can see on my system:
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Windows display settings: scale 125 percent and resolution 2560 x 1600" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
 Do you see the 125% scale factor. Now, when I run the sample code I read the following in the terminal:
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Terminal running step_00_winit_029 which prints Scale factor : 1.25" width="450" loading="lazy"/><br/>
 <span>HiDPI Scale Factor</span>
 </div>
 
@@ -429,7 +429,7 @@ Try this:
 No surprise. Same result:
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Step_00_winit_030 window titled First try, filled entirely with blue" width="450" loading="lazy"/><br/>
 <span>Blue Screen of Birth: A first window using Rust, Winit and Pixels</span>
 </div>
 
@@ -575,7 +575,7 @@ Try this:
 * `cargo run -p step_01_winit_029`
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="Step_01_winit_029 Animation window: a white square moving on a black background" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -711,7 +711,7 @@ fn main() -> Result<()> {
 In the terminal enter the command : `cargo run -p step_01_winit_030`
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="Step_01_winit_030 Animation window: the same white square on black" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -849,7 +849,7 @@ Try this:
 Press `F11` (or `f` key).
 
 <div align="center">
-<img src="./assets/img12.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img12.webp" alt="Step_02 window: a red and green gradient grid with black borders, the buffer keeping its size" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -997,7 +997,7 @@ Run the demo code and once the window is on screen, resize it:
 
 
 <div align="center">
-<img src="./assets/img13.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img13.webp" alt="cargo run -p step_02 logs: buffer 320x240 while the surface and window ratio change on resize, buffer ratio stays 1.333" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1044,7 +1044,7 @@ Try this:
 The dimensions of the cells are fixed (4x4 pixels for example, see `CELL_SIZE`). So when the window is large there are more cells on screen...
 
 <div align="center">
-<img src="./assets/img14.webp" alt=""  width="450" loading="lazy"/><br/>
+<img src="./assets/img14.webp" alt="Step_03 Resize me window filled with a diagonal pattern of white cells on black"  width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1052,7 +1052,7 @@ The dimensions of the cells are fixed (4x4 pixels for example, see `CELL_SIZE`).
 Than when the window is narrow.
 
 <div align="center">
-<img src="./assets/img15.webp" alt=""  width="450" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="A narrow Step_03 window showing only vertical white stripes"  width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1105,7 +1105,7 @@ impl App {
 One point of **attention** however. Run the code again, do not touch anything. Look the terminal. You should see:
 
 <div align="center">
-<img src="./assets/img16.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img16.webp" alt="cargo run -p step_03 logs: buffer resized to 200x150 cells, then 475x270, then back to 200x150" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1129,7 +1129,7 @@ Try this:
 
 
 <div align="center">
-<img src="./assets/img17.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img17.webp" alt="Step_04 Resize me II window, black with one white cell in each corner" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1144,7 +1144,7 @@ The code has been refactored. The `App` have `create_buffer()` and `handle_resiz
 Now we can better understand what's happen at start up. Initially the buffer is created once but the window is resized 3 times before we can see anything.
 
 <div align="center">
-<img src="./assets/img18.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img18.webp" alt="cargo run -p step_04 logs: buffer created at 50x37 cells, resized to 118x67, then back to 50x37" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1168,7 +1168,7 @@ Try this:
 However only one draw occurs when the universe starts.
 
 <div align="center">
-<img src="./assets/img19.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img19.webp" alt="cargo run -p step_05 logs a single Buffer resized: 50x37 cells (800x600 pixels)" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1278,7 +1278,7 @@ Try this:
 * `cargo run -p step_06`
 
 <div align="center">
-<img src="./assets/img20.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img20.webp" alt="Step_06 First live pattern window: a glider gun emitting gliders toward the bottom right" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1399,7 +1399,7 @@ Try this:
 Below you can see how, between step 06 and 08 the project organization has evolved.
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Explorer tree of packages 06, 07 and 08 showing the split into gol, app, config, error and lib modules" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1408,7 +1408,7 @@ If opening the different files in the `07` and `08` directories you do not under
 If you enter `cargo test -p step_08` you should the results below
 
 <div align="center">
-<img src="./assets/img22.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img22.webp" alt="cargo test -p step_08: the gol::utils::tests::test_glider test passes" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1464,13 +1464,13 @@ if matches!(logical_key.as_ref(), Key::Character(s) if s.eq_ignore_ascii_case("o
 
 
 <div align="center">
-<img src="./assets/img23.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img23.webp" alt="Windows open file dialog listing RLE pattern files of the rle folder, backrake3.rle selected" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
 
 <div align="center">
-<img src="./assets/img24.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img24.webp" alt="Step_08 Modularization++ and Load pattern window running a symmetric loaded pattern" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1601,7 +1601,7 @@ Try this:
 * `cargo run -p step_10 -- --version`
 
 <div align="center">
-<img src="./assets/img25.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img25.webp" alt="Step_10 window, an rle file passed as argument: three small spaceships on black" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1753,7 +1753,7 @@ Try this:
 * `cargo run -p step_12`
 
 <div align="center">
-<img src="./assets/img27.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img27.webp" alt="Step_12 GPU window running a large symmetric pattern" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1852,7 +1852,7 @@ Try this:
 * `$env:RUST_LOG='warn'; cargo run -p step_13; Remove-Item env:RUST_LOG`. Display only warning and above
 
 <div align="center">
-<img src="./assets/img28.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img28.webp" alt="cargo run -p step_13 with timestamped INFO logs: logger initialized, default pattern linepuffer.rle, centered, resized, terminated" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1987,7 +1987,7 @@ Try this:
 * `cargo run -p step_14`
 
 <div align="center">
-<img src="./assets/img29.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img29.webp" alt="Explorer tree with a logs folder holding step_14_r00001.log, step_14_r00002.log and step_14_rCURRENT.log" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2015,7 +2015,7 @@ winit = { version = "0.30", features = ["rwh_06"] }
 I keep the feature `async` here. It does'nt hurt but it does'nt work under Windows 11. One may want to give it a try if using Linux or other. See the code below.
 
 <div align="center">
-<img src="./assets/img29_2.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img29_2.webp" alt="VS Code Compare with Selected of step_13 and step_14 Cargo.toml: env_logger replaced by flexi_logger 0.31.7" width="450" loading="lazy"/><br/>
 <span>Display of "Compare with selected" in VSCode</span>
 </div>
 
@@ -2023,7 +2023,7 @@ I keep the feature `async` here. It does'nt hurt but it does'nt work under Windo
 Content of the console:
 
 <div align="center">
-<img src="./assets/img29_1.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img29_1.webp" alt="cargo run -p step_14 console: INFO, WARN and ERROR test messages, then wgpu Vulkan adapter info and app logs" width="225" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2095,7 +2095,7 @@ Try this:
 * `cargo test -p step_15`
 
 <div align="center">
-<img src="./assets/img30.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img30.webp" alt="cargo test -p step_15: the four gol::utils tests on place_pattern_centered and read_rle pass" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2119,7 +2119,7 @@ Try this:
 * `cargo run -p step_16`
 
 <div align="center">
-<img src="./assets/img31.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img31.webp" alt="cargo run -p step_16 console with TRACE to ERROR messages, then wgpu warnings about D3D12 debug interface and downlevel flags" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2190,7 +2190,7 @@ Try this:
 
 
 <div align="center">
-<img src="./assets/img32.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img32.webp" alt="step_17_winit_030 Performance Measurements window running 112P51_synth, with per-frame step and render timings in the terminal" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2460,7 +2460,7 @@ Try this:
 * `cargo run -p step_18`
 
 <div align="center">
-<img src="./assets/img33.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img33.webp" alt="step_18 Add icon window running a busy pattern, the custom 40tude icon visible in the Windows taskbar" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2472,7 +2472,7 @@ It took me more time than anticipated.
 You need a ressource compiler installed on your system. Go to this [page](https://visualstudio.microsoft.com/fr/downloads/). At the bottom of the page click "Tools for Visual Studio" then "Build Tools for Visual Studio 2022". Download and Install.
 
 <div align="center">
-<img src="./assets/img33_1.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img33_1.webp" alt="Visual Studio All Downloads page, Tools for Visual Studio, Build Tools for Visual Studio 2022 framed in red" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2587,7 +2587,7 @@ Try this:
 
 
 <div align="center">
-<img src="./assets/img34.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34.webp" alt="step_19 Add Zoom window: zoomed-in view with large white cells" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2647,7 +2647,7 @@ Board
 I know, the figure above is not at scale but you get the idea... -->
 
 <div align="center">
-<img src="./assets/img34_1.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34_1.webp" alt="Diagram of the 1280 by 800 board with a 320 by 200 viewport camera centered on it" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2678,7 +2678,7 @@ Board
 ``` -->
 
 <div align="center">
-<img src="./assets/img34_2.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34_2.webp" alt="Same diagram after zooming in to 2.0: the viewport camera shrinks to 160 by 100" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2711,7 +2711,7 @@ cells_visible_height =  800 / (4 * 0.5) = 400 cells
 ``` -->
 
 <div align="center">
-<img src="./assets/img34_3.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img34_3.webp" alt="Same diagram after zooming out to 0.5: the viewport camera grows to 640 by 400" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -2901,7 +2901,7 @@ Try this:
 
 
 <div align="center">
-<img src="./assets/img35.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img35.webp" alt="step_20 Add Panning window showing scattered oscillators and still lifes" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
