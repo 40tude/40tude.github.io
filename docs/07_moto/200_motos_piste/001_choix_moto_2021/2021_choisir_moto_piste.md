@@ -79,7 +79,7 @@ Là-dessus je pars en déplacement pro une semaine à l'étranger et quand je re
 Finalement, voilà le modèle que j'ai commandé le 23/12/2021 chez Paris Nord Moto 😉
 
 <div align="center">
-<img src="./assets/2021-12-23-17.16.26-scaled.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/2021-12-23-17.16.26-scaled.webp" alt="Une Aprilia RSV4 Factory gris et noir neuve dans le showroom de la concession" width="900" loading="lazy"/>
 </div>
 
 
