@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Implement a Queue Using Stacks
 
 <div align="center">
-<img src="../assets/chap_07.webp" alt="" width="300" loading="lazy"/>
+<img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300" loading="lazy"/>
 </div>
 
 * Implement a queue using the stack data structure. Include the following functions:
