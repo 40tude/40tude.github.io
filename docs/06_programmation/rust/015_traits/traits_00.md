@@ -59,7 +59,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 * This flexibility allows quick prototyping and gradual refinement
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
@@ -144,7 +144,7 @@ I'm not going to explain how to run the code every time, so stay with me and pay
 
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="VS Code Explorer, right-click on assets/00_static_dispatch with Open in Integrated Terminal highlighted" width="450" loading="lazy"/><br/>
 <span>Open in Integrated Terminal</span>
 </div>
 
@@ -159,7 +159,7 @@ I'm not going to explain how to run the code every time, so stay with me and pay
 
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="VS Code terminal in 00_static_dispatch: cargo run prints 25, 25, 77, 25 and 77" width="450" loading="lazy"/><br/>
 <span>Click the images to zoom in</span>
 </div>
 
@@ -174,7 +174,7 @@ I'm not going to explain how to run the code every time, so stay with me and pay
 Make sure the code compiles and runs otherwise this is less fun.
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="Rust Playground running the Measurable trait example with static dispatch, output 25, 25, 77, 25, 77" width="450" loading="lazy"/><br/>
 <span>Running code in Rust Playground</span>
 </div>
 
@@ -187,7 +187,7 @@ In this section, I suggest approaching the problem from the end user standpoint.
 Imagine... Imagine that we work in industry. We deploy monitoring and control systems at various sites around the world. Don't worry about it. Our task is simple: we install temperature sensors in the factory and we want to read them. Once we have the values, we can display them, store them...
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="Industrial plant room with blue motor pumps, white pressure tanks and colored pipes" width="450" loading="lazy"/><br/>
 <!-- <span>Temperature sensors in industry</span> -->
 </div>
 
@@ -413,7 +413,7 @@ fn main() {
 ```
 
 <div align="center">
-<img src="./assets/img27.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img27.webp" alt="Rust Playground: the TempSensor trait implemented for TempSensor01, main prints 25" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -601,7 +601,7 @@ Where the data types are discovered at runtime.
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Terminal in 01_dyn_dispatch: cargo run prints Reading: 1 and Reading: 77" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -802,7 +802,7 @@ When a data type cannot yet implement a method from the trait (interface)
 
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Terminal in 02_default_implementation: cargo run prints 100 and -273.15" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -814,7 +814,7 @@ When a data type cannot yet implement a method from the trait (interface)
 We arrive in Paris, but — as you can imagine — the team responsible for deploying and calibrating the sensors is still on strike (welcome to France 😁). We’re leaving tomorrow, the customer doesn’t want to cover extra hotel nights or flight changes, and we still need to prove that our software works end-to-end if we want to get paid.
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Black and white photo of workers sitting in front of a factory gate with a sign Usine occupée par les ouvriers, a nod to the strike" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
