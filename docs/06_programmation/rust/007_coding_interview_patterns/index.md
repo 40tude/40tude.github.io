@@ -5,9 +5,10 @@ title: "Coding Interview Patterns in Rust"
 description: "My Rust solutions to every problem of the book Coding Interview Patterns, bonus included: 19 chapters, from two pointers to dynamic programming."
 image: docs/06_programmation/rust/007_coding_interview_patterns/assets/book_cover.webp
 parent: "Rust"
+has_toc: false   # the Just the Docs auto list of children (127 flat links) duplicates "All chapters and problems"
 # math: mathjax
 date:               2025-06-22 15:00:00 +0000
-last_modified_date: 2026-12-01 10:32:17
+last_modified_date: 2026-12-01 10:41:24
 # last_modified_date: 2025-11-19 11:00:00 +0000
 nav_order: 900
 # permalink: /programmation/
