@@ -47,7 +47,7 @@ An introduction with a 1D model
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
 <span>Gradient Descent in 1D.</span>
 </div>
 
@@ -75,7 +75,7 @@ An introduction with a 1D model
 I just finish [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640):
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="Cover of If Anyone Builds It, Everyone Dies by Eliezer Yudkowsky and Nate Soares" width="225" loading="lazy"/><br/>
 <span>If Anyone Builds It, Everyone Dies.</span>
 </div>
 
@@ -112,7 +112,7 @@ Your friend standing behind the sheet can see both your laser dot and the target
 Your goal? Adjust the angle of your laser until it hits the target perfectly. No, you can’t change anything else yet—only the height of the dot.
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="Two people in a dark room in front of a white sheet with a target, one aiming a laser and the other giving feedback" width="450" loading="lazy"/><br/>
 <!-- <span>Gradient Descent.</span> -->
 </div>
 
@@ -135,7 +135,7 @@ Since you're holding the laser steady at chest height, $$b = 0$$, and you can on
 $$y = a × x$$
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="Diagram of the laser setup: the beam crosses the white sheet 3 cm above the target, the friend says 3cm too high" width="900" loading="lazy"/><br/>
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
@@ -246,7 +246,7 @@ In this 1-dimensional case (only moving up and down), the gradient is just the d
 Ok, you're right... Let's talk about the slope, our mathematical "Tilt-O-Meter".
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="A Tilt-O-Meter inclinometer showing degrees and percent grade, a ball on its curved scale" width="450" loading="lazy"/><br/>
 <span>Tilt-O-Meter</span>
 </div>
 
@@ -311,7 +311,7 @@ plt.show()
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Plot of the squared error cost function, a parabola with its minimum at the 100 cm target" width="900" loading="lazy"/><br/>
 <span>Drawing the cost function.</span>
 </div>
 
@@ -401,7 +401,7 @@ You talk about this one: $$y\_laser\_new = y\_laser\_old - \alpha \cdot \text{gr
 OK, let me simplify the notation and "redraw" the previous parabola. You were snowboarding on the left part of the curve so let me sketch the situation as below:
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Hand drawing of a descending curve with its tangent, moving from one point to a lower one" width="450" loading="lazy"/><br/>
 <!-- <span>Drawing the cost function.</span> -->
 </div>
 
@@ -411,7 +411,7 @@ Let's zoon in and it comes:
 
 
 <div align="center">
-<img src="./assets/img08.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="Hand drawing of a right triangle from y1 to y2 along the tangent, the step alpha between x1 and x2" width="450" loading="lazy"/><br/>
 <!-- <span>Drawing the cost function.</span> -->
 </div>
 
@@ -602,7 +602,7 @@ print(f"Number of steps to converge: {steps}")
 
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Three plots: gradient descent path on the cost parabola, laser position converging from 103 to 100 cm, error decreasing on a log scale" width="900" loading="lazy"/><br/>
 <span>Drawing the gradient descent.</span>
 </div>
 
@@ -666,7 +666,7 @@ print(f"Number of steps to converge: {steps}")
 In the mean time you can read [this book](https://www.amazon.fr/dp/1786494337). It mentions "stochastic gradient descent" in chapter one if I remember well.
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Cover of The Alignment Problem by Brian Christian, a woman and a robot sitting side by side at a table" width="225" loading="lazy"/><br/>
 <span>The Alignment Problem</span>
 </div>
 
