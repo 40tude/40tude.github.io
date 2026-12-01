@@ -56,7 +56,7 @@ Un dernier point : quoi qu'il arrive, durant la traversée en front, c'est toujo
 Quand vous faites des traversée frontside, c'est genoux pliés et orteils, orteils, orteils.
 
 <div align="center">
-<img src="./assets/traversee.webp" alt="" loading="lazy"/>
+<img src="./assets/traversee.webp" alt="Snowboarder en veste orange qui traverse la pente sur sa carre amont, bras écartés" loading="lazy"/>
 </div>
 
 ## Traversée en Back
