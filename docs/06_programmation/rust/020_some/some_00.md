@@ -92,7 +92,7 @@ A Code-First Guide with Runnable Examples
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="B-movie style poster Option T Attacks! with a green alien holding a T box and crowds holding Some or None? signs, When values return... or don't!" width="300" loading="lazy"/><br/>
 </div>
 
 
@@ -218,7 +218,7 @@ In the case of:
 Based on what I saw, it seems `ripgrep` is the project that cover most if not all the examples of this post. I strongly recommend you open it now in you favorite IDE. This said... Let's dive in!
 
 <div align="center">
-<img src="./assets/img01.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img01.webp" alt="A diver seen from above, standing on the end of a diving board over a blue swimming pool" width="600" loading="lazy"/><br/>
 </div>
 
 
@@ -304,7 +304,7 @@ In `main()`, the code says : "`get_selection()` returns an `Option<String>` whic
 * Make the test. Now! Open `edit` project in VSCode and search for `Some\(.+\)$` (`CTRL+SHIFT+F` then `Alt+R`).
 
 <div align="center">
-<img src="./assets/img02.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img02.webp" alt="VS Code searching the edit project with the regex Some\(.+\)$, 38 results in 13 files" width="900" loading="lazy"/><br/>
 </div>
 
 
@@ -633,7 +633,7 @@ fn main() {
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="Rust Playground with an Editor struct holding an Option of PathBuf and a save_file function matching Some(path) and None" width="600" loading="lazy"/><br/>
 </div>
 
 
