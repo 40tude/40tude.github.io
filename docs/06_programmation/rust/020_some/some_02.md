@@ -124,7 +124,7 @@ A Code-First Guide with Runnable Examples
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="B-movie style poster Option T Attacks! with a green alien holding a T box and crowds holding Some or None? signs, When values return... or don't!" width="300" loading="lazy"/><br/>
 </div>
 
 
@@ -575,7 +575,7 @@ fn main() {
 If you use VSCode, feel free to press CTRL+ALT to reveal the types and you should see:
 
 <div align="center">
-<img src="./assets/img05.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="12_2ex.rs with inlay hints showing the closure parameter types, opt as a reference to an Option of i32, in three filter variants" width="600" loading="lazy"/><br/>
 </div>
 
 All three versions above compile and produce identical results, but they differ in how they handle references in the closure parameters. Let me break down each one:
@@ -595,13 +595,13 @@ T = Option<i32>
 So at this point we know we will get a `core::slice::Iter<'_, T>` but what is precisely the returned type? We have to go on the [Rust documentation](https://doc.rust-lang.org/stable/std/index.html) and look for the **`struct`** `core::slice::Iter`
 
 <div align="center">
-<img src="./assets/img06.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Rust documentation search for core::slice::Iter, the Iter struct, immutable slice iterator, at the top" width="600" loading="lazy"/><br/>
 </div>
 
 Once on the page of the `Struct Iter`, in the section `Trait Implementations` we look, in alphabetical order, for the implementation of the **Iterator** trait:
 
 <div align="center">
-<img src="./assets/img07.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img07.webp" alt="Rust docs excerpt: impl Iterator for Iter, with type Item = &'a T, the type of the elements being iterated over" width="600" loading="lazy"/><br/>
 </div>
 
 This is where we learn that the implementation define an associated type Item: `type Item = &'a T`. This means that the iterator of a slice of elements of type `T` produces references (`&`) to these elements, with the same lifetime (`'a`) as the iterator itself. To make a long story short, the iterator produces `&Option<i32>`
