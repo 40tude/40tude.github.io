@@ -47,7 +47,7 @@ A gentle introduction to SOLID principles using Rust. The focus is on Dependency
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Top Gun style poster of a pilot in a leather jacket and a woman in front of a US flag, with the logo SOLID" width="450" loading="lazy"/><br/>
 <span>1986</span>
 </div>
 
@@ -647,7 +647,7 @@ mod tests {
 In Rust Playground, use the Test button on the left hand side.
 
 <div align="center">
-<img src="./assets/img09.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img09.webp" alt="Rust Playground with the DIP example: OrderService created with Email, Sms and Owl senders, Test button at the top" width="900" loading="lazy"/><br/>
 <span>Running tests in Rust Playground</span>
 </div>
 
@@ -1227,7 +1227,7 @@ This is why Hexagonal Architecture is so powerful in real-world applications: **
 In the [solid_test repository](https://github.com/40tude/solid_test) on GitHub the [dip_06](https://github.com/40tude/solid_test/tree/main/dip_06/src) workspace contains a modularized version of the previous sample code. Since we cannot have workspaces in workspace, in this version the different components are distributed among sub directories (adapters, application, domain, port). For example, adapters are split in two groups : in_memory and external.
 
 <div align="center">
-<img src="./assets/img10.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img10.webp" alt="VS Code with dip_06 split into adapters, application, domain and ports modules, main.rs declaring the modules" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1240,7 +1240,7 @@ A last version of the same code is available in the [hexagonal architecture](htt
 The output in the console are exactly the same. However, in this version, the components are organized by their type: `adapters-notification`, `adapters-payment`...
 
 <div align="center">
-<img src="./assets/img11.webp" alt="" width="900" loading="lazy"/><br/>
+<img src="./assets/img11.webp" alt="VS Code with the hexagonal workspace: separate crates for adapters, app, application and domain, app main.rs as composition root" width="900" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -1330,7 +1330,7 @@ Context: It is 8:05 AM. Double espresso. Thank God it’s Friday, but the week i
 ## Conclusion: SOLID in Rust Context
 
 <div align="center">
-<img src="./assets/img03.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img03.webp" alt="A battered old silver station wagon parked under trees, what we want to avoid building" width="450" loading="lazy"/><br/>
 <span>Let's avoid building this</span>
 </div>
 
@@ -1420,7 +1420,7 @@ Now let's write cleaner Rust! 🦀
 
 
 <div align="center">
-<img src="./assets/img04.webp" alt="" width="600" loading="lazy"/><br/>
+<img src="./assets/img04.webp" alt="A red shipping container turned into a coffee kiosk with the logo Solid Coffee Roasters" width="600" loading="lazy"/><br/>
 <!-- <span>1984</span> -->
 </div>
 
