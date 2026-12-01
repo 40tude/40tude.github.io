@@ -92,7 +92,7 @@ La mesure du tour de taille n'est vraiment pas facile à faire ni à reproduire 
 * Je trouve intéressant de tracer les évolutions du poids des jeûnes de février et juin. À peu de chose près on a la même pente. Au bout de 6 jours on retrouve naturellement la perte de 4 kg.
 
 <div align="center">
-<img src="./assets/image-22.webp" alt="" loading="lazy"/>
+<img src="./assets/image-22.webp" alt="Graphique Jeûnes 2023 : poids en kg selon le jour, de 73 à 68,6 kg en février et de 66,7 à 62,6 kg en juin" loading="lazy"/>
 </div>
 
 ## Conclusion
