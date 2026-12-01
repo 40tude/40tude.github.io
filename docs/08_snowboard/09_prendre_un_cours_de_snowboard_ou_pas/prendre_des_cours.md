@@ -14,7 +14,7 @@ last_modified_date: 2020-05-02 23:52:33
 C'est la suite de cet [article]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Moniteur de l'ESF en tenue rouge qui guide deux élèves snowboarders sur une piste ensoleillée" width="450" loading="lazy"/>
 </div>
 
 Aujourd'hui nous devrions être mercredi. En l'état actuel des choses, vous êtes capable de chausser rapidement et de patiner avec grâce. De plus, vous virez à plat en front et en back et vous prenez le tire fesse de la piste Pitchoun avec facilité (hein, vous confirmez...).
@@ -30,7 +30,7 @@ Y a pas, faut passer par un cours. Voyons ensemble les options qui s'offrent à 
 ## Cours perso
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="Snowboardeuse en bleu en virage, suivie par un autre snowboarder" width="450" loading="lazy"/>
 </div>
 
 C'est de loin ce qu'il y a de mieux pour apprendre vite et bien. C'est cher (très cher même), mais bon, je suis intimement persuadé que le jeu en vaut vraiment la chandelle (surtout au début). De plus, soyez-en persuadés, vous avez des atouts dans votre poche. Oui, en effet, compte tenu de ce que vous savez déjà faire, votre moniteur ne va pas passer son temps (votre argent) à vous regarder chausser ou à attendre que vous vous releviez. Encore une fois, compte tenu de ce que vous savez déjà faire, vous allez pleinement rentabiliser les heures que vous allez passer avec lui.
@@ -42,7 +42,7 @@ Si vous êtes seul vous pourriez peut-être prendre une heure (ou 1H30) de cours
 ## Cours collectif
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="Groupe d'élèves snowboarders autour d'un moniteur ESF en rouge, en haut d'une piste" width="450" loading="lazy"/>
 </div>
 
 Bon, il ne faut pas se leurrer... Malgré toute son expérience, son enthousiasme et la durée du cours (3H en collectif), le moniteur ne pourra pas, dans un cours collectif, vous prêter autant d'attention que dans un cours perso. Par exemple, si vous vous trouvez en queue de peloton, que la file s'allonge un tantinet, vos défauts auront moins de chance d'être détectés et corrigés. Dans tous les cas, il sera difficile pour le moniteur de délaisser tous les autres afin de passer avec vous les 5 ou 10 min. dont vous avez besoin.
