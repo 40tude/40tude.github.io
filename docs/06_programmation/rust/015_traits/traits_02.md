@@ -42,7 +42,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
@@ -82,7 +82,7 @@ Where we force a data type to implement a trait.
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img15.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img15.webp" alt="Terminal in 05_trait_bounds_inheritance: cargo run prints 25.00 °C, 77.00 °F and 42.00 °C" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -96,7 +96,7 @@ In most of the sample code so far, we have implemented the trait `Display` becau
 This could be helpful because if one day we forget, then the compiler will gently remind us. Oh...Calm down! I said gently. Ok?. Ok.
 
 <div align="center">
-<img src="./assets/img20.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img20.webp" alt="Taz, the Tasmanian Devil cartoon character, tongue out and arms raised" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -216,7 +216,7 @@ impl Display for TempSensor01 {
 In the rest of the code the same apply for `TempSensor02`. And now... Tadaaa!
 
 <div align="center">
-<img src="./assets/img16.webp" alt="" width="225" loading="lazy"/><br/>
+<img src="./assets/img16.webp" alt="A cheering Minion in blue overalls, both arms raised, with the word TADA" width="225" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -250,7 +250,7 @@ Just to make sure... In the `main()` function, the code below works like a charm
 So... There is no function call, no method invoked. Just `println!`. Smoking!
 
 <div align="center">
-<img src="./assets/img18_1.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img18_1.webp" alt="Jim Carrey as the green-faced Mask, in a pinstripe suit and fedora, holding a cigar" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -339,7 +339,7 @@ Where the compiler generates the implementation code of the traits from which we
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img17.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img17.webp" alt="Terminal in 06_extension_trait: cargo run prints Sensor 1: TempSensor01 - Zoubida 25.00 and Sensor 2: TempSensor02 - Roberta 77.00" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -520,7 +520,7 @@ fn main() {
 ```
 
 <div align="center">
-<img src="./assets/img37.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img37.webp" alt="Yoda from Star Wars, hands crossed on his cane, looking calm" width="450" loading="lazy"/><br/>
 <span>Know the answer, you do, young Padawan.</span>
 </div>
 
@@ -548,7 +548,7 @@ Where we implement `Display` on a `Vec<T>` and not `T` as before.
 * `cargo run`
 
 <div align="center">
-<img src="./assets/img19.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img19.webp" alt="Terminal in 06_traits_and_dyn_dispatch: cargo run prints 25.00 °C, 77.00 °F and 42.00 °C" width="450" loading="lazy"/><br/>
 <!-- <span>Running code in Rust Playground</span> -->
 </div>
 
@@ -700,7 +700,7 @@ Where the type subsystem allow us to have type placeholder associated with a tra
 * `cargo run --example ex01`
 
 <div align="center">
-<img src="./assets/img21.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img21.webp" alt="Terminal in 07_associated_type: examples ex00 and ex01 print random temperature readings" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -819,7 +819,7 @@ where
 It's not the Addams Family house, but it sure looks like it.
 
 <div align="center">
-<img src="./assets/img22.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img22.webp" alt="Drawing of the gloomy Addams family mansion behind a wrought iron gate marked Addams" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -1018,7 +1018,7 @@ Where we expand traits capabilities with inner constants and static functions de
 * `cargo run --example ex01`
 
 <div align="center">
-<img src="./assets/img23.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img23.webp" alt="Terminal in 08_associated_functions_constants: ex00 prints 25 °C and 77 °F, ex01 prints factory sensors at 0 °C and 32 °F" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -1094,7 +1094,7 @@ trait TempSensor {
 Think about it this way. After the compilation, the compiler knows the "blocks of of UTF-8 encoded bytes". I don't want to say strings here, but you can think about chars if this help. They are used in the code to describe this `UNIT` of temperatures or this other one. These blocks of chars will be embedded in the final executable. If you open the executable file with a text editor you can find them with others like : "This program cannot be run in DOS mode".
 
 <div align="center">
-<img src="./assets/img28.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img28.webp" alt="ex00.exe opened as text in VS Code: binary noise with a °F string framed in yellow next to a panic message" width="450" loading="lazy"/><br/>
 <span>Open ex00.exe with VScode and search for "°F"</span>
 </div>
 
