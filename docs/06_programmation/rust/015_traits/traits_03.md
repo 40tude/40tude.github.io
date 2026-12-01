@@ -41,7 +41,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
@@ -84,7 +84,7 @@ Where we organize the project around crates and a new directory hierarchy
 * `cargo run --example ex00`
 
 <div align="center">
-<img src="./assets/img24.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img24.webp" alt="Terminal in 09_modules_crates: cargo run prints 142, cargo run --example ex00 prints 242" width="450" loading="lazy"/><br/>
 <span>Comment about the picture above</span>
 </div>
 
@@ -364,7 +364,7 @@ Where we dynamically create and use sensors in the new architecture.
 
 
 <div align="center">
-<img src="./assets/img26.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img26.webp" alt="Terminal in 10_make_sensors: cargo run prints 242, 142, 242 and the ex00 example prints 242 and 142" width="450" loading="lazy"/><br/>
 <span>Comment about the picture above</span>
 </div>
 
@@ -530,7 +530,7 @@ The latest version of `make_sensor()` is almost a copy/paste of the previous one
 That's all for the modifications. What has been done is a *mix* between the previous version (the one with the source code reorganized within subdirectories) and the code from the Dynamic Dispatch section of [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}). A quick win...
 
 <div align="center">
-<img src="./assets/img31.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img31.webp" alt="Sony CHF60 audio cassette labeled 1983 in the mix" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
@@ -544,7 +544,7 @@ That's all for the modifications. What has been done is a *mix* between the prev
 This is a 1 million dollars question.
 
 <div align="center">
-<img src="./assets/img29.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img29.webp" alt="A novelty one million dollar bill with the Statue of Liberty in the center" width="450" loading="lazy"/><br/>
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
