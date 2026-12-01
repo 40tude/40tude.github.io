@@ -32,7 +32,7 @@ last_modified_date : 2025-10-02 10:45:00
 
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="Psychedelic poster titled From Folders to Crates, A Practical Guide to Modern Rust Module Trees (No mod.rs, No Tears), with a folder and a crate" width="450" loading="lazy"/>
 </div>
 
 
@@ -43,7 +43,7 @@ last_modified_date : 2025-10-02 10:45:00
     * Surprisingly I just `git clone` [Microsoft Edit](https://github.com/microsoft/edit) and it seems they use `mod.rs` everywhere...
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="225" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Fashion week de Paris VS Milan poster with a black stiletto and a pale pink shoe, a nod to being a fashion victim" width="225" loading="lazy"/>
 </div>
 
 * More seriously, this side project is the first step of a larger one. Here, once and for all, I want to figure out how to properly build my module tree (at least in a way that works and that I can clearly understand).
@@ -307,7 +307,7 @@ crate (lib.rs)
 * `cargo-modules structure --lib`
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="450" loading="lazy"/><br/>
+<img src="./assets/img_04.webp" alt="cargo-modules structure --lib output: the module tree of traits_for_plugins down to TempSensor01 and TempSensor02" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -322,7 +322,7 @@ You can also try this:
 
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="Graphviz rendering of the traits_for_plugins module graph, green module boxes and red function boxes linked by owns and uses arrows" width="900" loading="lazy"/>
 </div>
 
 **What does it show?**
