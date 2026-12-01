@@ -23,7 +23,7 @@ last_modified_date : 2025-08-02 16:00:00
 
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="Retro sunburst poster with the Rust logo and the words Rust, API, Automate Test and Deploy, Heroku" width="450" loading="lazy"/>
 </div>
 
 
@@ -82,7 +82,7 @@ curl -X POST http://localhost:8080/bmi  -H "Content-Type: application/json" -d '
 ```
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="curl POST to localhost:8080/bmi with height 1.69 and weight 71.0 returns bmi 24.86" width="900" loading="lazy"/>
 </div>
 
 
@@ -115,7 +115,7 @@ git push heroku main
 ```
 
 <div align="center">
-<img src="./assets/img_02.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_02.webp" alt="git push heroku main: the app is released and deployed to rust-bmi-api-2 on herokuapp.com" width="900" loading="lazy"/>
 </div>
 
 
@@ -135,7 +135,7 @@ cargo run --example client
 ```
 
 <div align="center">
-<img src="./assets/img_03.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_03.webp" alt="cargo run --example client against the deployed API prints BMI = 24.16" width="900" loading="lazy"/>
 </div>
 
 
@@ -427,7 +427,7 @@ cargo run
 ```
 
 <div align="center">
-<img src="./assets/img_04.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_04.webp" alt="cargo run compiles bmi_api_2 and the server is listening on 0.0.0.0:8080" width="900" loading="lazy"/>
 </div>
 
 
@@ -437,7 +437,7 @@ curl -X POST http://localhost:8080/bmi  -H "Content-Type: application/json" -d '
 ```
 
 <div align="center">
-<img src="./assets/img_05.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_05.webp" alt="curl POST to the local /bmi endpoint returns bmi 24.86" width="900" loading="lazy"/>
 </div>
 
 
@@ -450,7 +450,7 @@ cargo test
 
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="cargo test output: the two integration tests test_zero_weight_should_fail and test_valid_bmi_should_succeed pass" width="900" loading="lazy"/>
 </div>
 
 
@@ -523,7 +523,7 @@ HRKU-AAYLneWaZt-hqJ7cqwH3Ou_...
 
 
 <div align="center">
-<img src="./assets/img_07.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_07.webp" alt="GitHub repository settings, Actions secrets, New secret named HEROKU_API_KEY being added" width="900" loading="lazy"/>
 </div>
 
 
@@ -542,7 +542,7 @@ Commit on GitHub and check `Actions` in the repo
 
 
 <div align="center">
-<img src="./assets/img_08.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_08.webp" alt="GitHub Actions run Fix a typo in test n deploy yml #6: the test-and-deploy job succeeded in 1m 57s" width="900" loading="lazy"/>
 </div>
 
 At the end, let's double check what is available on Heroku
@@ -552,7 +552,7 @@ heroku run bash
 ```
 
 <div align="center">
-<img src="./assets/img_09.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_09.webp" alt="heroku run bash: ls -al target/release shows both bmi_api and the newer bmi_api_2 binaries" width="900" loading="lazy"/>
 </div>
 
 Above the `date` command helps to confirms that bmi_api_2 was created 4 minutes ago.
@@ -637,7 +637,7 @@ This requires at least one “release” created in GitHub, via the repo's “Re
 
 Now on GitHub the `README.md` should be displayed as below
 <div align="center">
-<img src="./assets/img_10.webp" alt="" width="900" loading="lazy"/>
+<img src="./assets/img_10.webp" alt="README on GitHub with Test and Deploy passing, License MIT, rust 1.88+ and heroku live badges" width="900" loading="lazy"/>
 </div>
 
 
