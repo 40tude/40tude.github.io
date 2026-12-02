@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 503
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-04-11 09:59:55
+last_modified_date: 2026-12-03 00:42:02
 ---
 
 
@@ -36,11 +36,11 @@ A gentle introduction to SOLID principles using Rust. The focus is on Interface 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-### This is Episode 03
-{: .no_toc }
+## This is Episode 03
+{: .no_toc .fs-5 }
 
-#### The Posts Of The Saga
-{: .no_toc }
+### The Posts Of The Saga
+{: .no_toc .text-delta }
 * [Episode 00]({%link docs/06_programmation/rust/022_solid/solid_00.md%}): Introduction + Single Responsibility Principle
 * [Episode 01]({%link docs/06_programmation/rust/022_solid/solid_01.md%}): Open-Closed Principle
 * [Episode 02]({%link docs/06_programmation/rust/022_solid/solid_02.md%}): Liskov Substitution Principle
