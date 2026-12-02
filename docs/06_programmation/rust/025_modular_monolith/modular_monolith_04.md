@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 544
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-02-03 08:00:00
+last_modified_date: 2026-12-03 00:42:05
 ---
 
 
@@ -51,14 +51,14 @@ Learn Rust modular monolith: 7-step tutorial from Hello World to I/O-agnostic ap
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-### This is Episode 04
-{: .no_toc }
+## This is Episode 04
+{: .no_toc .fs-5 }
 
 All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHub
 
 
-#### The Posts Of The Saga
-{: .no_toc }
+### The Posts Of The Saga
+{: .no_toc .text-delta }
 * [Episode 00]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_00.md%}): 🟢 Introduction + Step 00 - First prototype working
 * [Episode 01]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_01.md%}): 🟢 Step 01 - Split the source code in multiple files
 * [Episode 02]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_02.md%}): 🟢 Step 02 - Add a test folder
