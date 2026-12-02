@@ -12,7 +12,8 @@ Push to `master` = publish. Never commit or push unless asked.
 - Details and examples: `_notes/exploitation.md`, section Git-Commit.
 Author's notes (French), in `_notes/` (not published, Jekyll skips `_` folders):
 - `_notes/edition.md`: editing cheat sheet. Read the relevant section before unusual edits.
-- `_notes/exploitation.md`: site operations (Dependabot, GitHub Actions warnings, SEO).
+- `_notes/exploitation.md`: site operations (GitHub Actions warnings, local build, perf, SEO).
+- `_notes/securite.md`: security, Dependabot alerts and PRs, `npm audit` / `bundle-audit` checks.
 - `_notes/todo.md`: post ideas, TODO, DONE.
 
 ## Language
