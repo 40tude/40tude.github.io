@@ -6,7 +6,7 @@ image: docs/99_divers/002_jeune_6_jours_juin_2023/assets/image-22.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-06-16 10:46:03
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-02 22:52:33
 ---
 
 # Jeûne de 6 jours - Juin 2023
@@ -19,7 +19,7 @@ On est le 16 juin et je commence la rédaction ainsi que la publication de ce bi
 
 Je veux :
 
-* Passer en mode [autophagie](https://youtu.be/96dv7Xrgksw) (rapport G/K entre 0.7 et 1.5) pour faire un bon gros nettoyage interne
+* Passer en mode autophagie (rapport G/K entre 0.7 et 1.5) pour faire un bon gros nettoyage interne
 
 * Perdre un peu de poids pour me stabiliser vers les 64 kg (62 kg étant la limite basse absolue que je me fixe)
 
