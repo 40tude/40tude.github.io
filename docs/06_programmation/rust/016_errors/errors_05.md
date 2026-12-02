@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 325
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-01-27 11:30:00
+last_modified_date : 2026-12-03 00:41:57
 ---
 
 
@@ -29,8 +29,8 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 
-### This is Episode 05
-{: .no_toc }
+## This is Episode 05
+{: .no_toc .fs-5 }
 
 
 
@@ -43,8 +43,8 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 
-#### Posts
-{: .no_toc }
+### Posts
+{: .no_toc .text-delta }
 * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
 * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
 * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
@@ -718,8 +718,8 @@ In Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for 
 
 
 
-#### Posts
-{: .no_toc }
+### Posts
+{: .no_toc .text-delta }
 
 * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
 * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
