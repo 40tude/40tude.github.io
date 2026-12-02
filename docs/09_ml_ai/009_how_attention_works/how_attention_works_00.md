@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 09:43:48
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:33:05
+last_modified_date: 2026-12-02 21:51:32
 ---
 
 
@@ -734,6 +734,7 @@ What they have at the end of the episode is a `seq_len x emb_dim` matrix where e
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
+    loading="lazy"
     src="https://www.youtube.com/embed/eMlx5fFNoYc?start=0"
     title="Attention in transformers, step-by-step | Deep Learning Chapter 6 - 3Blue1Brown"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -750,6 +751,7 @@ What they have at the end of the episode is a `seq_len x emb_dim` matrix where e
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
+    loading="lazy"
     src="https://www.youtube.com/embed/PSs6nxngL6k?start=0"
     title="Attention for Neural Networks, Clearly Explained"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

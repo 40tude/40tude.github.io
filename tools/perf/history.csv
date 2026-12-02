@@ -31,3 +31,7 @@ timestamp,label,target,commit,machine,lighthouse,page,profile,runs,perf,a11y,bes
 2026-11-25T23:25:01+01:00,après point 3.3,live,4dadca51+dirty,5PRO,13.6.0,home,desktop,3,100,100,100,100,332,332,0,0,332,332,390,20,0,results/2026-11-25_232501/home_desktop.html
 2026-11-25T23:25:01+01:00,après point 3.3,live,4dadca51+dirty,5PRO,13.6.0,article,mobile,3,92,96,96,100,2336,2336,192,0,3007,11353,2293,31,0,results/2026-11-25_232501/article_mobile.html
 2026-11-25T23:25:01+01:00,après point 3.3,live,4dadca51+dirty,5PRO,13.6.0,article,desktop,3,99,97,96,100,776,776,0,0,927,776,2293,31,0,results/2026-11-25_232501/article_desktop.html
+2026-12-02T21:34:12+01:00,baseline,live,cfb174f1,5PRO,13.6.0,home,mobile,3,100,96,100,100,1118,1118,39,0.019,1315,3144,411,25,0,results/2026-12-02_213412/home_mobile.html
+2026-12-02T21:34:12+01:00,baseline,live,cfb174f1,5PRO,13.6.0,home,desktop,3,100,96,100,100,285,285,0,0.002,285,285,415,25,0,results/2026-12-02_213412/home_desktop.html
+2026-12-02T21:34:12+01:00,baseline,live,cfb174f1,5PRO,13.6.0,article,mobile,3,70,95,96,100,4522,4522,179,0,4522,11054,2290,46,0,results/2026-12-02_213412/article_mobile.html
+2026-12-02T21:34:12+01:00,baseline,live,cfb174f1,5PRO,13.6.0,article,desktop,3,100,95,96,100,604,604,12,0,855,2096,2419,48,0,results/2026-12-02_213412/article_desktop.html
