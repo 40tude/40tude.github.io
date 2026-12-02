@@ -53,7 +53,6 @@ last_modified_date: 2026-11-30 22:12:57
     src="./assets/img00.webp"
     alt="TODO: Add a description"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>TODO: Add a legend</figcaption>
 </figure>
@@ -103,6 +102,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
     src="https://www.youtube.com/embed/MIeYz6aMBbk"
+    loading="lazy"
     title="Add a title"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
