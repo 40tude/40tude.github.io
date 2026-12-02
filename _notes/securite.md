@@ -20,7 +20,7 @@ En bref :
   - [B. Alerte vue sur le site GitHub](#b-alerte-vue-sur-le-site-github)
   - [C. Après la fusion : mettre à jour le PC](#c-après-la-fusion--mettre-à-jour-le-pc)
   - [D. Une alerte qui ne se ferme pas](#d-une-alerte-qui-ne-se-ferme-pas)
-  - [E. PR Dependabot devenues inutiles](#e-pr-dependabot-devenues-inutiles)
+  - [E. Trier les PR Dependabot en attente](#e-trier-les-pr-dependabot-en-attente)
   - [F. PR Dependabot npm (tools/perf)](#f-pr-dependabot-npm-toolsperf)
 - [Vérifier soi-même](#vérifier-soi-même)
 - [Historique](#historique)
@@ -125,13 +125,36 @@ git diff Gemfile.lock
 
 5. Dernier recours, et seulement si la faille ne me concerne pas : *Dismiss alert*, avec un motif (*Vulnerable code is not actually used*, *Risk is tolerable*...). Écrire pourquoi dans le commentaire.
 
-### E. PR Dependabot devenues inutiles
+### E. Trier les PR Dependabot en attente
 
-Cas typique : plusieurs PR npm ouvertes pour `tools/perf`, puis j'ai fait la mise à jour moi-même (ou une autre PR l'a faite). Elles restent ouvertes, en conflit, et ne servent plus à rien.
+Ça arrive à tout le monde : Dependabot ouvre des PR, je ne regarde pas l'onglet *Pull requests* pendant une semaine, et j'en retrouve dix. Pas de panique, la plupart sont **déjà inutiles**.
 
-1. Ouvrir la PR, onglet *Files changed* : comparer avec ce qu'il y a déjà dans `master`.
-2. Si `master` contient déjà la même version (ou plus récente) : écrire en commentaire `@dependabot close` (Dependabot la ferme et ne la rouvre pas), ou cliquer *Close pull request*.
-3. Si la PR est juste en retard sur `master` mais encore utile : commentaire `@dependabot rebase`.
+Routine, une fois par semaine (ou dès qu'un mail Dependabot arrive) :
+
+1. Lister les PR ouvertes :
+
+```powershell
+gh pr list --author "app/dependabot"
+```
+
+2. Pour chacune, une seule question : **`master` contient-il déjà la version proposée (ou plus récente) ?** Onglet *Files changed* de la PR, comparer avec le même fichier dans `master`.
+   * Oui : la PR est **obsolète**. La fermer.
+   * Non, et le fichier est `Gemfile.lock` : **fusionner** (site publié), puis [C](#c-après-la-fusion--mettre-à-jour-le-pc).
+   * Non, et le fichier est sous `tools/` : fusionner quand c'est pratique (voir [F](#f-pr-dependabot-npm-toolsperf)).
+   * PR en conflit mais encore utile : commentaire `@dependabot rebase`.
+3. Plusieurs PR qui touchent le même `package.json` avec la même montée de version (par exemple dix PR « Bump X and lighthouse », toutes en `lighthouse 12.8.2 -> 13.6.0`) : une seule suffit, ou aucune si `master` l'a déjà.
+
+Fermer toutes les PR Dependabot de `tools/perf` d'un coup, une fois vérifié qu'elles sont obsolètes :
+
+```powershell
+# Close every open Dependabot PR that targets tools/perf
+gh pr list --author "app/dependabot" --state open --json number,title --jq '.[] | select(.title | test("/tools/perf")) | .number' |
+    ForEach-Object { gh pr close $_ --comment "Obsolete: master already has this update." }
+```
+
+Ensuite : `npm audit --prefix tools/perf` doit afficher `found 0 vulnerabilities`.
+
+Pourquoi ça arrive : avant le regroupement dans `.github/dependabot.yml` (nov. 2026), Dependabot ouvrait **une PR par alerte**. Une montée de Lighthouse corrigeait tout d'un coup, mais les dix PR restaient ouvertes. Depuis, `open-pull-requests-limit: 1` et les `groups` évitent la rafale.
 
 ### F. PR Dependabot npm (tools/perf)
 
@@ -175,4 +198,4 @@ Rien affiché par `gh api` = aucune alerte ouverte.
 * L'après-midi, sur la page de l'alerte : d'abord *Creating a security update*, puis *No security update is needed as addressable is no longer vulnerable*. Normal : la PR existait déjà, puis a été fusionnée.
 * 17:18 UTC : PR #40 fusionnée. Les alertes se ferment au scan suivant.
 * Rien de cassé : aucun changement de version de Ruby, `Gemfile` intact.
-* Au passage : PR #26, #27, #28 (npm `tools/perf`, Lighthouse 12.8.2 -> 13.6.0) encore ouvertes depuis le 2026-11-25, alors que la PR #30 avait déjà monté Lighthouse en 13.6.0. `npm audit` sur `master` : 0 vulnérabilité. À fermer, voir [E](#e-pr-dependabot-devenues-inutiles).
+* Au passage : 10 PR npm `tools/perf` (#19 à #28, toutes Lighthouse 12.8.2 -> 13.6.0) encore ouvertes depuis le 2026-11-25, alors que la PR #30 avait déjà monté Lighthouse en 13.6.0. `npm audit` sur `master` : 0 vulnérabilité. Toutes fermées le 2026-12-02, voir [E](#e-trier-les-pr-dependabot-en-attente).
