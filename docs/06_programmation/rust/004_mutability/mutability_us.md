@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 100
 date               : 2025-05-15 11:00:00
-last_modified_date : 2025-06-30 11:00:00
+last_modified_date : 2026-12-02 16:56:51
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -37,7 +37,7 @@ To keep in mind:
 * ``blah_blah_blah`` is a mutable/immutable binding that binds the name to the **state** of a concrete instance of a type ``<T>``.
 * **Ownership rule** : Each concrete instance has a single owner at any given time and is automatically dropped when that owner goes out of scope.
 * **Reference rule** : At any given time you can have **either** one mutable reference (writer) or multiple immutable references (readers).
-Compilers make sure the good things happen — the logical errors are on you.
+* Compilers make sure the good things happen — the logical errors are on you.
 
 
 
@@ -182,7 +182,7 @@ We are interested in the first line of code
 let vec0 = vec![22, 44, 66];
 ```
 
-Here ``vec0`` is a immutable binding that binds the name ``vec0`` to the full state of a concrete instance of type ``Vec<i32>``
+Here ``vec0`` is an immutable binding that binds the name ``vec0`` to the full state of a concrete instance of type ``Vec<i32>``
 
 ***Hey, hey, hey. Can you start again? You've lost me... I see what a vector of ``i32`` is. It's an array whose size can vary and which contains 32-bit integers. On the other hand, binding... Why don't you just say that we declare a variable ``vec0``?***
 
@@ -262,7 +262,7 @@ Now that we've talked about binding and immutability by default, if I go back to
 let vec0 = vec![22, 44, 66];
 ```
 
-``vec0`` is indeed a immutable binding on a ``Vec<i32>``.
+``vec0`` is indeed an immutable binding on a ``Vec<i32>``.
 
 ***Um... Wait... Is it the binding that's immutable? Isn't it the contents of the vector? Are you sure about that?***
 
@@ -509,7 +509,7 @@ And if I simplify further, here is what we need to remember:
 <img src="./assets/virtual_memory_space.webp" alt="Rust stack heap" width="900" loading="lazy"/>
 </div>
 
-* The executable program (the process) believes that it is alone
+* The executable program (the process) believes that it is "Cast Away", alone in the world (say hi to Wilson)
 * This idiot thinks he has access to a 64-bit memory space with addresses from 0x00.. to 0xFF.. In fact, it's the OS that makes him believe that, but no, of course, he's in a virtualized memory space.
 * The code that is executed is located in the “Code Segment" section.
 * Then there are 2 areas which contain the initialized and uninitialized global variables respectively.
@@ -585,9 +585,9 @@ What guarantees that the correct read and write operations are performed on the 
 
 It's like in C++. If I declare a variable ``const``, whether it's on the heap or in the stack, if I modify it I get hit on the fingers with a ruler (and the ruler is made of metal, not rotten plastic).
 
-At our level, we can imagine that during compilation, there is a table which takes inventory of all the bindings, of all the memory zones and that if at some point, a piece of code tries to modify a immutable binding, the compiler screams.
+At our level, we can imagine that during compilation, there is a table which takes inventory of all the bindings, of all the memory zones and that if at some point, a piece of code tries to modify an immutable binding, the compiler screams.
 
-The thing is, this heavy, long, and tedious analysis only takes place during compilation. The goal is that at the end of the latter, we know for sure that at the time of execution everything will go well and that we will not try to modify a immutable binding for example.
+The thing is, this heavy, long, and tedious analysis only takes place during compilation. The goal is that at the end of the latter, we know for sure that at the time of execution everything will go well and that we will not try to modify an immutable binding for example.
 
 Finally, when everything is proven, when the code is compiled, we go for it. At runtime there are no more tables or anything else. Everything happens as if the day before the MotoGP tests you take your bike and go for a lap of the track. You go slowly, you note everything. The little bump here, the dip there, right at the apex, the spot to use as a braking point... You go slowly and if necessary you retrace your steps. When it's clear, when everything is checked, the next day you don't ask yourself any more questions... Full throttle!
 
@@ -638,7 +638,7 @@ One last note before moving on. For now, we've only seen the "mutability" proper
 In fact, considering the code test we did and the 2 (long) detours we took, it is clear that:
 * Data, whether on the heap or in the stack, it doesn't matter, is always modifiable.
 * The compiler knows the mutability properties of different bindings
-* During static analysis the compiler detects if the code tries to do something forbidden (modify a immutable binding for example)
+* During static analysis the compiler detects if the code tries to do something forbidden (modify an immutable binding for example)
 * What is allowed or forbidden is what is written as property in the binding
 
 So yes, I confirm mutability is a property of binding
@@ -656,7 +656,7 @@ We're still on the first line of code (at this rate we're not out of the woods y
 let vec0 = vec![22, 44, 66];
 ```
 
-On the other hand, big progress... From now on we understand the sentence: ``vec0`` is a immutable binding which links the name ``vec0`` to the complete state of a concrete instance of ``Vec<i32>``.
+On the other hand, big progress... From now on we understand the sentence: ``vec0`` is an immutable binding which links the name ``vec0`` to the complete state of a concrete instance of ``Vec<i32>``.
 
 ***Um... Sorry... I understand 80% of the sentence but I don't understand why you're talking about "the complete state of a concrete instance"***. In fact, it took me a long time to get to this sentence. Let me explain, and for that, we start from the line of code:
 
@@ -666,7 +666,7 @@ let vec0 = vec![22, 44, 66];
 
 What you'll read here and there is usually stuff like "a binding links a name to a value".
 
-In the specific case of the line of code you might read things like: "``vec0`` is a immutable binding that binds the name ``vec0`` to the value ``Vec<i32>``"
+In the specific case of the line of code you might read things like: "``vec0`` is an immutable binding that binds the name ``vec0`` to the value ``Vec<i32>``"
 
 OK... Great, but what is the value? The PLC part of the vector? The values ​​in the table? Actually, it's all of these things at once. Since I had a lot of trouble with the word “value" in the case of a vector, my first idea was to tell myself that the “value" of a vector (or any other non-trivial data structure) is the hash code of the instance.
 
@@ -694,15 +694,15 @@ fn main() {
 ```
 
 
-It was becoming clearer to me and I could say to myself: ``vec0`` is a immutable binding that links the name ``vec0`` to the hash code of the vector instance. And there "[Bingo, here is DNA dyno...](https://www.youtube.com/watch?v=uGKRYYgCPjY)". No, not quite but "Bingo, now I understand that if I modify one of the PLC values ​​or one of the table values ​​I will take one because that will modify the hash code value."
+It was becoming clearer to me and I could say to myself: ``vec0`` is an immutable binding that links the name ``vec0`` to the hash code of the vector instance. And there "[Bingo, here is DNA dyno...](https://www.youtube.com/watch?v=uGKRYYgCPjY)". No, not quite but "Bingo, now I understand that if I modify one of the PLC values ​​or one of the table values ​​I will take one because that will modify the hash code value."
 
 But if you think about it, the hash code captures and synthesizes, in a single value, the state at a given time ``t`` of the instance I have in my hands. In other words, if I now talk about **state** rather than hash code, it amounts to the same thing.
 
 The description of the first line of code evolves and becomes:
 
-1. ``vec0`` is a immutable binding that binds the name ``vec0`` to the state of a Vec<i32>.
-1. ``vec0`` is a immutable binding that binds the name ``vec0`` to the full state of a Vec<i32>. This is to say that in a vector it concerns the data and the control structure.
-1. ``vec0`` is a immutable binding that binds the name ``vec0`` to the full state of an instance of ``Vec<i32>``. Yes because in the code I manipulate instances rather than types.
+1. ``vec0`` is an immutable binding that binds the name ``vec0`` to the state of a Vec<i32>.
+1. ``vec0`` is an immutable binding that binds the name ``vec0`` to the full state of a Vec<i32>. This is to say that in a vector it concerns the data and the control structure.
+1. ``vec0`` is an immutable binding that binds the name ``vec0`` to the full state of an instance of ``Vec<i32>``. Yes because in the code I manipulate instances rather than types.
 1. ``vec0`` is an immutable binding that binds the name ``vec0`` to the full state of a concrete instance of a type ``Vec<i32>``. Probably too much. It's just to emphasize that the instance in question is something like ``Vec`` or ``String`` and not really an abstract type (Trait).
 
 Finally, what I keep in mind is: ``blah blah blah`` is a (im)mutable **binding** that binds the name ``blah blah blah`` to the **state** of a concrete instance of a type ``<T>``.
@@ -1019,7 +1019,7 @@ Well, of course, no one reads it and everyone complains... Let's make the effort
 
 The compiler clearly indicates what is causing the problem: ``^^^ cannot borrow as mutable`` and it tells us that it is ``vec`` the one responsible. The icing on the cake is that it even gives us the solution. It says ``consider changing this to be mutable``. And as if that wasn't enough, it finally gives the solution ``fn fill_vec(mut vec: Vec<i32>) -> Vec<i32> {`` with little ones ``+++`` like in a diff to tell us what to add. Isn't that cute?
 
-Seriously, we're almost reaching Nirvana. Apart from the word ``borrow``, he's got it all right. Basically what he's saying is that ``vec`` being a immutable binding, it doesn't allow the method to be invoked ``.push()`` on it. In fact, the latter attempts to modify the state of the concrete instance by adding the value 88 to it.
+Seriously, we're almost reaching Nirvana. Apart from the word ``borrow``, he's got it all right. Basically what he's saying is that ``vec`` being an immutable binding, it doesn't allow the method to be invoked ``.push()`` on it. In fact, the latter attempts to modify the state of the concrete instance by adding the value 88 to it.
 
 ***So what do we do then?*** Read, I tell you... The compiler gave us the solution. We need to re-qualify the binding ``vec``. Remember, by default everything is immutable. So in the signature:
 
@@ -1072,7 +1072,7 @@ fn fill_vec(mut vec_in: Vec<i32>) -> Vec<i32> {
 }
 
 // fn main() {
-    // vec0 is a immutable binding
+    // vec0 is an immutable binding
     // A binding associates a name to a value + rules of ownership & borrowing
     // mutability is a property of the binding NOT a property of the value (nor the name)
     // The term binding in Rust represents a strong contract with the compiler, not just a “classic" variable.
@@ -1226,7 +1226,7 @@ In plain English, this means that during the static analysis of code, we will fo
 * for a mutable reference you will see ``my_function(&mut bob)`` with a space
     * ``&mut`` is a compound operator in Rust
     * ``&mut`` is a single “logical keyword", which reads “mutable reference to"
-* for a immutable reference you will see especially ``my_function(&bob)`` without a space whereas ``shift_zeros_to_the_end(& vec0)`` is just as legal but not or very little used (I don't know why, it must be historical)
+* for an immutable reference you will see especially ``my_function(&bob)`` without a space whereas ``shift_zeros_to_the_end(& vec0)`` is just as legal but not or very little used (I don't know why, it must be historical)
 
 
 
@@ -1237,7 +1237,7 @@ In plain English, this means that during the static analysis of code, we will fo
 ### About ``fn shift_zeros_to_the_end(nums_in: &mut Vec<i32>)``
 It's going to be fast. Very fast. Because from now on, we are strong, very strong...
 
-The function has a single parameter which is a immutable binding that binds the name ``nums_in`` to the state of a concrete instance of type ``&mut Vec<i32>``. It is very important to see here that the binding is immutable but that the concrete instance to which the name ``num_in`` is bound is, itself, mutable.
+The function has a single parameter which is an immutable binding that binds the name ``nums_in`` to the state of a concrete instance of type ``&mut Vec<i32>``. It is very important to see here that the binding is immutable but that the concrete instance to which the name ``num_in`` is bound is, itself, mutable.
 
 ***What, what, what... I didn’t understand anything***. In the first part we had
 
@@ -1247,7 +1247,7 @@ fn fill_vec(mut vec_in: Vec<i32>) -> Vec<i32>{...}
 
 And we said in the comments: ``vec0`` is a mutable binding that links the name ``vec0`` to the complete state of a concrete instance of type ``Vec<i32>``.
 
-Here, there is no ``mut`` in front of ``nums_in`` so ``nums_in`` it is a immutable binding. Then the binding associates the name ``nums_in`` with what? To the state of a concrete instance of the type ``&mut Vec<i32>``. In the case of a reference type (mutable or not) on a thing, a concrete instance is the reference itself. So, I repeat: ``nums_in`` is a immutable binding that connects the name ``nums_in`` to a concrete instance of type ``&mut Vec<i32>``.
+Here, there is no ``mut`` in front of ``nums_in`` so ``nums_in`` it is an immutable binding. Then the binding associates the name ``nums_in`` with what? To the state of a concrete instance of the type ``&mut Vec<i32>``. In the case of a reference type (mutable or not) on a thing, a concrete instance is the reference itself. So, I repeat: ``nums_in`` is an immutable binding that connects the name ``nums_in`` to a concrete instance of type ``&mut Vec<i32>``.
 
 The binding is not mutable but the state of ``Vec<i32>`` is mutable through the reference.
 
@@ -1258,7 +1258,7 @@ The binding is not mutable but the state of ``Vec<i32>`` is mutable through the 
 ### The solution with associated comments
 ```rust
 
-// the function use a immutable binding that links the name nums_in to the state of an instance of type ``&mut Vect<i32>``
+// the function use an immutable binding that links the name nums_in to the state of an instance of type ``&mut Vect<i32>``
 // The binding nums_in is immutable, but it holds a mutable reference
 // This means we can mutate the Vec it points to, but we cannot reassign nums_in itself
 // nums_in cannot be reassigned to point to another Vec
@@ -1301,7 +1301,7 @@ fn main(){
 
 Yes, well done... It doesn't compile...
 
-Yes, but why? Yes, well done again! We create a immutable binding ``vec0`` that we then pass as a mutable reference to the function ``shift_zeros_to_the_end()``. The compiler rightly points out to us that we shouldn't take it for an fool, that it has seen our shenanigans and that consequently it stops the compilation. Not one to hold a grudge, it indicates a solution which consists of adding a ``mut`` in front of ``vec0``.
+Yes, but why? Yes, well done again! We create an immutable binding ``vec0`` that we then pass as a mutable reference to the function ``shift_zeros_to_the_end()``. The compiler rightly points out to us that we shouldn't take it for an fool, that it has seen our shenanigans and that consequently it stops the compilation. Not one to hold a grudge, it indicates a solution which consists of adding a ``mut`` in front of ``vec0``.
 
 
 
@@ -1544,10 +1544,10 @@ fn main() {
 
 There are no traps or complicated things that we haven't seen.
 
-* ``s1`` is a immutable binding that binds the name ``s1`` to the state of a concrete instance of type String.
-* We start by creating a immutable binding that links the name ``result`` to the state of a concrete instance of the type “I don’t know yet, we’ll see later"
+* ``s1`` is an immutable binding that binds the name ``s1`` to the state of a concrete instance of type String.
+* We start by creating an immutable binding that links the name ``result`` to the state of a concrete instance of the type “I don’t know yet, we’ll see later"
 * We create an artificial scope with two curly braces. This will be especially useful in the last example. Here, it's just so the codes in the examples are very similar.
-* ``s2`` is a immutable binding that binds the name ``s2`` to the state of a concrete instance of type String.
+* ``s2`` is an immutable binding that binds the name ``s2`` to the state of a concrete instance of type String.
 * We call a function ``longest`` to which we pass the 2 bindings
 * The return binding of the function ``longest`` is moved in ``result`` (this is when the compiler deduces that ``result`` will be a binding to the state of an instance of a String type)
 * We display
