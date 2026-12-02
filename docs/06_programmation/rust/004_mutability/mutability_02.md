@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 105
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 22:40:56
+last_modified_date : 2026-12-02 22:52:30
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -86,7 +86,7 @@ Alors? Comment on fait? Je te propose de mettre la valeur dans un classeur, de d
 
 ***Cool, ça marche toujours.*** Imaginons maintenant que je veux passer un tableau de pixels (une image) dont la taille est connue à la compilation (640x480 pixels tous codés sur un octet chacun). Là, c'est plus long mais je vais utiliser 640x480 pages et mettre sur chacune une valeur entre 0 et 255. À l'arrivée la fonction va lire toutes les pages du classeur et être capable de reconstituer l'image localement.
 
-***Bon ben voilà on a terminé!*** Mouai... Presque... Qu'est ce qui se passe maintenant si je veux passer un tableau de nombres dont je ne connais pas, au moment de la compilation, la longueur. Pense aussi aux cas où je souhaite passer un tableau dont la longueur est susceptible de varier pendant l'exécution du programme. C'est que l'on appelle un [vecteur](https://youtu.be/KcPLUn91md0?si=6jIkvDKofiS-_Nvx).
+***Bon ben voilà on a terminé!*** Mouai... Presque... Qu'est ce qui se passe maintenant si je veux passer un tableau de nombres dont je ne connais pas, au moment de la compilation, la longueur. Pense aussi aux cas où je souhaite passer un tableau dont la longueur est susceptible de varier pendant l'exécution du programme. C'est que l'on appelle un vecteur.
 
 <div align="center">
 <img src="./assets/vector.webp" alt="vecteur" width="900" loading="lazy"/>
