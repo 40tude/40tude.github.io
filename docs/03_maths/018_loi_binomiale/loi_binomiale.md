@@ -7,7 +7,7 @@ parent: Maths
 #nav_order: 100
 math: mathjax
 date:               2023-09-23 09:00:00
-last_modified_date: 2026-12-01 13:29:04
+last_modified_date: 2026-12-03 00:42:17
 ---
 
 # Loi binomiale
@@ -21,18 +21,23 @@ Un peu indigeste vue comme ça, non? De plus, dans quels cas l'utiliser? Comment
 
 La loi binomiale modélise le nombre de **succès** obtenus lors de la **répétition indépendante** de plusieurs **expériences aléatoires identiques**. Attention tous les mots sont importants...
 
+
+
+
 ### Succès
 On parle de succès car l'expérience ne peut avoir que deux issues. Succès ou échec.
 
-#### **Exemples :**
+#### **Exemples**
 1. Je suis plus grand ou plus petit que la toise qui permet d’accéder à Star Tours.
 2. La boule tirée de l'urne est verte ou elle n'est pas verte.
 3. L’élève est une fille ou n'est pas une fille (ça peut être un Troll, un Nain, un Gobelin... mais en tout cas c'est pas une fille)
 
+
+
 ### Répétitions indépendantes
 Cela signifie qu'une expérience n'influe pas sur les autres expériences.
 
-#### **Exemples :**
+#### **Exemples**
 1. Je tire une boule d'une urne qui contient 20 boules (rouge et bleue). Si elle est rouge c'est un succès. Après avoir vérifié sa couleur je ne la remets **pas** dans l'urne. Dans ce cas, on ne peut pas appliquer la loi binomiale car si on ne remet pas la boule rouge alors la probabilité de tirer une seconde boule rouge varie. En effet, si au départ il y a 10 rouges et 10 bleues alors la probabilité de tirer une rouge est de 50%. Je tire une rouge et je ne la remets pas. Maintenant la probabilité de tirer seconde boule rouge est $$\frac{9}{19}$$. En effet, il ne reste plus que 9 boules rouges et un total de 19 boules. Il faut aussi noter que si la probabilité de tirer une boule bleue était au départ de 50% au premier tirage, au second elle vaut $$\frac{10}{19}$$ car une boule rouge a été retirée de l'urne suite au premier tirage. Bref, le fait de ne **pas** remettre la boule influence les tirages suivants. On ne peut donc **pas** utiliser la loi binomiale dans ce cas.
 
 2. Je suis comme toi, j'aime pas trop ces histoires d'urne et de boules alors on va prendre le même exemple dans un contexte différent. Il est idiot mais il est surtout là pour fixer les idées. Je suis dehors, à la porte d'un amphi bondé ou à la porte d'une boîte de nuit (si, s'il en reste encore quelques-unes). Quand une personne veut sortir je lui demande si c'est un garçon ou une fille. Je ne le laisse pas sortir et j'attends le suivant pour lui reposer la question. Je réitère l'opération 5 fois. Oui, je sais l'exemple est "débile" MAIS pas plus que celui à base d'urne et de boules.
@@ -45,12 +50,23 @@ Cela signifie qu'une expérience n'influe pas sur les autres expériences.
 
 4. Toujours et encore avec une urne... Il y a 20 billes, 10 bleues et 10 rouges. Je tire une boule, je regarde sa couleur et je la remets dans l'urne. Là, comme la probabilité de tirer une rouge est toujours la même quelque soit l'indice du tirage (premier tirage, second tirage ...) on est vraiment dans un cas d'expériences indépendantes les unes des autres. On peut, sans crainte, utiliser la loi binomiale.
 
+
+
+
 ### Expériences aléatoires identiques
 Là, ça ne casse pas trois pattes à un canard... Cela veut tout simplement dire qu'on fait à chaque fois la même chose. Sinon on peut ajouter que chaque expérience est appelée "épreuve de Bernoulli". Ca claque quand on le dit en société mais bon... Ça fait pas vraiment avancer notre problème...
 
-#### **Exemples :**
+#### **Exemples**
 1. On tire toujours une bille à la fois
 2. On ne s'amuse pas à tirer une boule, puis 3 boules le coup d'après etc.
+
+
+
+
+
+
+
+
 
 ## Un exemple typique
 En bout de chaîne de production de l'usine où je travaille, dans un lot de 1000 processeurs, j'en prends 5 et je les teste. En fonction de leur performance ils peuvent fonctionner (ou pas) au-delà de 5 GHz. Sachant qu'en général 20 % des processeurs fonctionnent au-delà de 5 GHz quelle est la probabilité d'avoir 3 processeurs qui fonctionnent au-delà de 5 GHz parmi les 5 que je viens de tirer ?
@@ -59,12 +75,14 @@ En bout de chaîne de production de l'usine où je travaille, dans un lot de 100
 <img src="./assets/img07.webp" alt="Processeur Intel Core i7 vu de trois quarts, pour l'exemple des processeurs testés au-delà de 5 GHz en sortie de chaîne" width="450" loading="lazy"/>
 </div>
 
-#### **Remarque :**
+
+
+### Remarque
 La question, posée de cette façon n'a aucun intérêt. On s'en fout. On sait qu'en général on a 20% des processeurs qui passent la barre des 5 GHz.
 
 Quid maintenant du scénario suivant... Un stagiaire chevelu et boutonneux à souhait viens de faire des tests. Il entre en trombe dans mon bureau et m'annonce tout essoufflé : *Formidable, 60% de la production est dorénavant au-delà de la barre des 5 Ghz. Compte tenu du fait qu'on vend beaucoup plus cher ce type de processeur on va faire exploser la marge cette année !*
 
-C'est exactement les mêmes chiffres. Rien n'a changé... Alors, qu'est-ce que je fais? Je vais m'acheter une Testarossa ou je lui demande de me payer un café pour qu'on prenne le temps de parler statistiques...
+C'est exactement les mêmes chiffres. Rien n'a changé... Alors, qu'est-ce que je fais ? Je vais m'acheter une Testarossa ou je lui demande de me payer un café pour qu'on prenne le temps de parler statistiques...
 
 Je vous laisse réfléchir là dessus, on en reparlera à la fin de la page.
 
@@ -116,7 +134,9 @@ Avançons d'un cran. On nous a dit qu'en général seuls 20 % des processeurs pa
 La probabilité d'obtenir une configuration dans laquelle 3 processeurs passent le test et 2 ne le passent pas est donc :
 $$ 0.2^3 * 0.8^2$$
 
-#### **Attention :**
+
+
+### Attention
 Tout cela est juste mais cette configuration est une configuration particulière. En effet, il existe différentes façons d'avoir 3 processeurs qui, parmi 5, passent le test. Si besoin, il suffit de se reporter à l'image de l'arbre précédente pour constater qu'il y a par exemple 3 façons d'obtenir un tirage de 3 processeurs dont deux passent le test (voir les astérisques).
 
 Dans le cas précédent on a dit que c'étaient les processeurs tirés en premier, second et troisième qui passaient le test.
@@ -143,7 +163,9 @@ Faut juste noter qu'on a multiplié en haut et en bas par $$2 * 1$$. C'est vraim
 
 $$ \text{Nombre tirages possibles} = \frac{5!}{(5-3)!} $$
 
-#### **Re attention :**
+
+
+### Re attention
 Pas si vite mon ami... Les processeurs sont tous identiques. Autrement dit si je suis dans la configuration où les 3 premiers processeurs passent le test et où les 2 derniers ne le passent pas, je peux schématiser la chose de la manière suivante :
 
 $$ \text{+ + + - -} $$
@@ -194,7 +216,10 @@ Bon... Mon petit Padawan, on va commencer par retrouver les éléments dont on a
 2. p la probabilité du succès (20% des processeurs passent le test à 5 Ghz)
 2. k le nombre d'éléments qui, parmi les n éléments tirés, passent le test (3 dans l'exemple précédent)
 
-#### **Attention :**
+
+
+
+### Attention
 Dans un énoncé si on dit que 75 % des étudiants échouent au test cela veut dire que 25% le passent avec succès. De même si c'est pas une fille c'est un garçon... Enfin bref, il faut bien lire et bien comprendre les subtilités de certains énoncés.
 
 Maintenant voilà, à "voix haute", la façon dont j'écris la formule.
@@ -223,6 +248,9 @@ $$P(X=k) = \frac{n!}{k! * (n-k)!} p^k (1-p)^{n-k}$$
 <img src="./assets/img05.webp" alt="Tasse de café au lait avec un cœur dessiné dans la mousse, une pause après la formule de la loi binomiale" width="450" loading="lazy"/>
 </div>
 
+
+
+
 ## Testarossa ou café?
 Faisons le calcul. Il faut évaluer $$\binom{5}{3} 0.2^3 * 0.8^2$$. Le bout de code Python ci-dessous répond à la question.
 
@@ -247,6 +275,10 @@ Il y a donc 5% de chance pour que cette configuration se présente. De là à di
 <div align="center">
 <img src="./assets/img06.webp" alt="Tasse d'expresso sur sa soucoupe : finalement ce sera un café avec le stagiaire plutôt qu'une Testarossa" width="450" loading="lazy"/>
 </div>
+
+
+
+
 
 ## Amusons nous deux minutes
 On vient de calculer la probabilité pour que dans un lot de 5 processeurs, 3 d'entre eux passent la barre des 5 GHz alors que normalement c'est 20%. On peut se demander quelle est la probabilité pour que dans le même lot 2 d'entre eux passent le test. Idem pour 1 seul processeur, etc.
