@@ -14,21 +14,21 @@
 // are kept in it.
 // -----------------------------------------------------------------------------
 
-/* 
-font-weight : les valeurs disponibles vont de 100 (très fin) à 900 (très gras). 
-font-weight: bold; correspond souvent à 700. 
+/*
+font-weight : les valeurs disponibles vont de 100 (très fin) à 900 (très gras).
+font-weight: bold; correspond souvent à 700.
 */
 main a {
-    /* au lieu de bold */
-    font-weight: 600;
+  /* au lieu de bold */
+  font-weight: 600;
 }
 
 /* Tighten line height for code blocks */
 .highlight pre,
 pre.highlight,
 pre code {
-    /* try 1.15–1.30 to taste */
-    line-height: 1.1;
+  /* try 1.15–1.30 to taste */
+  line-height: 1.1;
 }
 
 /* Reset inside numbered code blocks produced by Rouge (rouge-table) */
@@ -43,82 +43,250 @@ pre code {
 // Tinted background for callouts. Just the Docs 0.12 draws borders only (no
 // background, whatever callouts_level). The $<color>-000 variables come from the
 // theme. Raise the alpha (0.15, 0.2) for a stronger tint.
-p.note,      blockquote.note,      blockquote.note-title      { background: rgba($purple-000, 0.12); }
-p.warning,   blockquote.warning,   blockquote.warning-title   { background: rgba($red-000, 0.12); }
-p.important, blockquote.important, blockquote.important-title { background: rgba($blue-000, 0.12); }
-p.new,       blockquote.new,       blockquote.new-title       { background: rgba($green-000, 0.12); }
-p.highlight, blockquote.highlight, blockquote.highlight-title { background: rgba($yellow-000, 0.12); }
-p.fortytude, blockquote.fortytude, blockquote.fortytude-title { background: rgba($orange-000, 0.12); }
+p.note,
+blockquote.note,
+blockquote.note-title {
+  background: rgba($purple-000, 0.12);
+}
+
+p.warning,
+blockquote.warning,
+blockquote.warning-title {
+  background: rgba($red-000, 0.12);
+}
+
+p.important,
+blockquote.important,
+blockquote.important-title {
+  background: rgba($blue-000, 0.12);
+}
+
+p.new,
+blockquote.new,
+blockquote.new-title {
+  background: rgba($green-000, 0.12);
+}
+
+p.highlight,
+blockquote.highlight,
+blockquote.highlight-title {
+  background: rgba($yellow-000, 0.12);
+}
+
+p.fortytude,
+blockquote.fortytude,
+blockquote.fortytude-title {
+  background: rgba($orange-000, 0.12);
+}
 
 // -----------------------------------------------------------------------------
 // Home page (index.md, cards from _includes/home/article_card.html and
 // assets/js/home.js). All classes start with "home-" so nothing leaks elsewhere.
 // -----------------------------------------------------------------------------
 .home-hero {
-    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
-    h1 span { color: $orange-000; }
-    p { margin: 0 0 0.75rem; color: $grey-dk-100; font-size: 1.125rem; }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 0.5rem;
+  }
+
+  h1 span {
+    color: $orange-300;
+  }
+
+  p {
+    margin: 0 0 0.75rem;
+    color: $grey-dk-100;
+    font-size: 1.125rem;
+  }
 }
+
 .home-stats {
-    display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem;
-    font-size: 0.875rem; color: $grey-dk-100;
-    b { color: $body-text-color; }
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  color: $grey-dk-100;
+
+  b {
+    color: $body-text-color;
+  }
 }
 
-.home-section { margin-top: 2.5rem; }
+.home-section {
+  margin-top: 2.5rem;
+}
+
 .home-section-head {
-    display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem;
-    border-bottom: 2px solid $border-color; padding-bottom: 0.375rem; margin-bottom: 0.75rem;
-    h2 { font-size: 1.25rem !important; margin: 0 !important; }
-}
-.home-reroll {
-    // Orange like the ".fr" of the site title: bright logo orange for the icon,
-    // dark orange for the text (logo orange is too pale for text on white).
-    font: inherit; font-size: 0.875rem; font-weight: 500; color: $orange-300; cursor: pointer;
-    background: rgba($orange-000, 0.12); border: 1px solid transparent; border-radius: 999px;
-    padding: 0.25rem 0.875rem;
-    display: inline-flex; align-items: center; gap: 0.375rem;
-    transition: background-color 0.15s, border-color 0.15s;
-    &:hover { background: rgba($orange-000, 0.22); border-color: rgba($orange-000, 0.5); }
-    &:focus-visible { outline: 2px solid $orange-000; outline-offset: 2px; }
-    &[hidden] { display: none; }
-    svg { width: 15px; height: 15px; color: $orange-000; }
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 2px solid $border-color;
+  padding-bottom: 0.375rem;
+  margin-bottom: 0.75rem;
+
+  h2 {
+    font-size: 1.25rem !important;
+    margin: 0 !important;
+  }
 }
 
-ul.home-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
-ul.home-cards > li.home-card::before { content: none; } // Just the Docs draws a bullet with ::before
+.home-reroll {
+  // Orange like the ".fr" of the site title: bright logo orange for the icon,
+  // dark orange for the text (logo orange is too pale for text on white).
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: $orange-300;
+  cursor: pointer;
+  background: rgba($orange-000, 0.12);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.25rem 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  transition: background-color 0.15s, border-color 0.15s;
+
+  &:hover {
+    background: rgba($orange-000, 0.22);
+    border-color: rgba($orange-000, 0.5);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $orange-000;
+    outline-offset: 2px;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+
+  svg {
+    width: 15px;
+    height: 15px;
+    color: $orange-000;
+  }
+}
+
+ul.home-cards {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+ul.home-cards>li.home-card::before {
+  content: none;
+}
+
+// Just the Docs draws a bullet with ::before
 li.home-card {
-    position: relative; margin: 0;
-    display: grid; grid-template-columns: 112px 1fr; gap: 1rem;
-    padding: 0.75rem; border-radius: 8px; transition: background 0.15s;
-    &:hover { background: $grey-lt-000; }
-    img { width: 112px; height: 80px; object-fit: cover; border-radius: 6px; background: $grey-lt-000; display: block; }
-    h3 { margin: 0 0 0.125rem !important; font-size: 1.0625rem !important; line-height: 1.3; }
-    h3 a { color: $body-text-color; text-decoration: none; }
-    h3 a::after { content: ""; position: absolute; inset: 0; } // whole card clickable
-    &:hover h3 a { color: $link-color; }
+  position: relative;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 1rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  transition: background 0.15s;
+
+  &:hover {
+    background: $grey-lt-000;
+  }
+
+  img {
+    width: 112px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    background: $grey-lt-000;
+    display: block;
+  }
+
+  h3 {
+    margin: 0 0 0.125rem !important;
+    font-size: 1.0625rem !important;
+    line-height: 1.3;
+  }
+
+  h3 a {
+    color: $body-text-color;
+    text-decoration: none;
+  }
+
+  h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  // whole card clickable
+  &:hover h3 a {
+    color: $link-color;
+  }
 }
+
 .home-meta {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.625rem;
-    font-size: 0.8125rem; color: $grey-dk-100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.625rem;
+  font-size: 0.8125rem;
+  color: $grey-dk-100;
 }
+
 .home-crumbs {
-    position: relative; z-index: 1; // above the card-wide title link
-    a { color: $orange-300; font-weight: 400; }
+  position: relative;
+  z-index: 1; // above the card-wide title link
+
+  a {
+    color: $orange-300;
+    font-weight: 400;
+  }
 }
-.home-sep { margin: 0 0.25rem; color: $grey-dk-000; }
+
+.home-sep {
+  margin: 0 0.25rem;
+  color: $grey-dk-000;
+}
+
 .home-lang {
-    font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em;
-    border: 1px solid $border-color; border-radius: 4px; padding: 0 0.3125rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  padding: 0 0.3125rem;
 }
+
 .home-desc {
-    margin: 0.25rem 0 0 !important; font-size: 0.875rem !important; color: $grey-dk-100;
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  margin: 0.25rem 0 0 !important;
+  font-size: 0.875rem !important;
+  color: $grey-dk-100;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
+
 @media (max-width: 500px) {
-    li.home-card { grid-template-columns: 80px 1fr; gap: 0.75rem; padding: 0.625rem 0.25rem; }
-    li.home-card img { width: 80px; height: 60px; }
-    .home-desc { display: none !important; }
+  li.home-card {
+    grid-template-columns: 80px 1fr;
+    gap: 0.75rem;
+    padding: 0.625rem 0.25rem;
+  }
+
+  li.home-card img {
+    width: 80px;
+    height: 60px;
+  }
+
+  .home-desc {
+    display: none !important;
+  }
 }
 
 // -----------------------------------------------------------------------------
@@ -126,6 +294,14 @@ li.home-card {
 // moves the nav footer into .main-content, where every ul > li gets a grey bullet
 // through ::before. Remove it, and the underline of the whitespace around the SVGs.
 // -----------------------------------------------------------------------------
-ul.social-links > li::before { content: none; }
-ul.social-links > li { margin: 0; }
-ul.social-links a { text-decoration: none; }
+ul.social-links>li::before {
+  content: none;
+}
+
+ul.social-links>li {
+  margin: 0;
+}
+
+ul.social-links a {
+  text-decoration: none;
+}
