@@ -7,7 +7,7 @@ parent: "Divers"
 nav_order: 4
 #math: mathjax
 date: 2022-08-30 13:55:09
-last_modified_date: 2023-04-19 11:03:05
+last_modified_date: 2026-12-02 22:52:34
 ---
 
 # Mon régime Keto
@@ -32,15 +32,15 @@ Le deuxième truc à garder en tête c'est que, régime ou pas, cétogène ou pa
 
 ## Comment calculer ?
 
-Je connais mon âge, ma taille, ma morphologie, mon genre etc. Je peux donc déterminer assez rapidement mon poids cible. 
+Je connais mon âge, ma taille, ma morphologie, mon genre etc. Je peux donc déterminer assez rapidement mon poids cible.
 
-On peut aussi raisonner en pourcentage et dire qu'on souhaite perdre 10% de son poids actuel. Attention, l'[IMC](https://www.caloris.fr/obesite-de-ladulte/adulte-calculer-votre-imc/) (poids/taille², doit être inférieur à 25) c'est surtout un indice statistique valable pour des populations et pas si utile que ça pour un individu. Cela peut toutefois donner une idée mais pour confirmer à titre individuel si on doit (ou pas) perdre du poids mais bon, il est préférable de mesurer son **tour de taille**. 
+On peut aussi raisonner en pourcentage et dire qu'on souhaite perdre 10% de son poids actuel. Attention, l'[IMC](https://www.caloris.fr/obesite-de-ladulte/adulte-calculer-votre-imc/) (poids/taille², doit être inférieur à 25) c'est surtout un indice statistique valable pour des populations et pas si utile que ça pour un individu. Cela peut toutefois donner une idée mais pour confirmer à titre individuel si on doit (ou pas) perdre du poids mais bon, il est préférable de mesurer son **tour de taille**.
 
-Ce dernier doit être inférieur à 1/2 de notre taille (j'en parle [dans cette page]({%link docs/99_divers/003_jeune_6_jours_fevrier_2023/jeune_6_jours_fevrier_2023.md%})). 
+Ce dernier doit être inférieur à 1/2 de notre taille (j'en parle [dans cette page]({%link docs/99_divers/003_jeune_6_jours_fevrier_2023/jeune_6_jours_fevrier_2023.md%})).
 
 Bon bref, pour l'exemple, et dans la suite de ce billet, on va dire que je souhaite, en régime stabilisé, être à 69 kg.
 
-Cela dit, une fois qu'on a son poids cible en mains, je trouve qu'il est très difficile de déterminer le nombre de calories dont on a besoin. 
+Cela dit, une fois qu'on a son poids cible en mains, je trouve qu'il est très difficile de déterminer le nombre de calories dont on a besoin.
 
 On dit 2 000 kcal pour un homme. Moi, perso, je n'y arrive pas, c'est trop. De plus, j'imagine que deux femmes qui ont le même poids cible mais des morphologies différentes auront des besoins en calories différents. Bref, ci-dessous je propose une base de départ qu'il faudra ajuster.
 
@@ -49,10 +49,10 @@ On dit 2 000 kcal pour un homme. Moi, perso, je n'y arrive pas, c'est trop. De p
 * Les lipides = protéines - glucides = 138 - 20 = 118 gr
 * La quantité de lipides minimum = 69 x 1.2 = 83 gr
 
-C'est donc relativement simple et on peut presque le faire de tête. 
+C'est donc relativement simple et on peut presque le faire de tête.
 * 20 gr de glucides
 * Deux fois le poids du corps pour les protéines
-* Lipides = la différence entre protéines et glucides 
+* Lipides = la différence entre protéines et glucides
 
 
 
@@ -89,10 +89,10 @@ Avec un 2x du poids du corps pour les protéines, il y en a plus que dans d'autr
 
 **MàJ d'Avril 2023**
 
-Finalement, je suis dorénavant sur une répartition 
+Finalement, je suis dorénavant sur une répartition
 * 5% glucide
 * 20% proteines
-* 75% lipides 
+* 75% lipides
 * un nombre de kcal légèrement supérieur à la la limite basse précédente 1 350 kcal
 
 <div align="center">
@@ -100,11 +100,6 @@ Finalement, je suis dorénavant sur une répartition
 <img src="./assets/image-1.webp" alt="Conférencier devant un écran Keto/LCHF Macros sur 2000 calories : répartitions 10/20/70, 5/20/75 et 5/15/80 en grammes" width="600" loading="lazy"/>
 &nbsp;
 </div>
-
-Je trouve que Eckberg est plutôt sensé et raisonnable dans ses vidéos.
-
-<https://youtu.be/NW0-m0x1sZ8>
-
 
 Sinon, si vous souhaitez directement partir du nombre de calories dont vous avez besoin par jour, puis appliquer des pourcentages, vous pouvez essayer ce type de [calculateur en ligne](https://sagessesante.fr/calories-par-jour/). Dans le poids, pensez à mettre le poids cible et pas votre poids actuel. En ce qui me concerne j'ai une différence de 4% entre les 2 valeurs (1690 vs 1622 kcal).
 
@@ -124,11 +119,11 @@ Avec les chiffres précédents, dans l'application [MyFitnessPal](https://www.my
 * Glucides 5% (c'est un max, 20 gr, 80 kcal)
 * Lipides 60% (45% minimum, 118 gr maximum, 1062 kcal max)
 
-Dans MyFitnessPal la résolution n'est que de 5% donc il ne faut pas essayer d'être au % près. 
+Dans MyFitnessPal la résolution n'est que de 5% donc il ne faut pas essayer d'être au % près.
 
-De plus, il ne faut pas hésiter à ajuster lipides et protéines en augmentant les lipides si on n'arrive pas à atteindre le niveau de protéines. 
+De plus, il ne faut pas hésiter à ajuster lipides et protéines en augmentant les lipides si on n'arrive pas à atteindre le niveau de protéines.
 
-Pour info on considère que 2 fois le poids du corps pour les protéines c'est plutôt pour ceux qui font de la musculation etc. Sinon j'ai lu assez souvent des valeurs de l'ordre de [1.2 à 1.7](https://sportchezsoi.com/combien-de-proteine-par-jour-muscler-mincir/). 
+Pour info on considère que 2 fois le poids du corps pour les protéines c'est plutôt pour ceux qui font de la musculation etc. Sinon j'ai lu assez souvent des valeurs de l'ordre de [1.2 à 1.7](https://sportchezsoi.com/combien-de-proteine-par-jour-muscler-mincir/).
 
 De toute façon vous avez maintenant la méthode mais bon 1.7 c'est moins facile à utiliser que 2. Ou alors… On peut faire -5% en protéines et +5% en lipides en faisant attention à ne pas aller trop haut en lipides. Généralement je trouve assez facile d'atteindre le niveau de lipide (un peu plus de vinaigrette, un peu plus de beurre…).
 
@@ -141,7 +136,7 @@ De toute façon vous avez maintenant la méthode mais bon 1.7 c'est moins facile
 * Oui, je rentre du mieux que je peux, les informations nutritionnelles de ce que je mange dans MyFitnessPal. Pas toujours facile surtout en déplacement ou le week-end en famille. Là, je ne rentre généralement rien et je regarde la balance quand je rentre ou après le week-end.
 * De plus, quand je compare les valeurs de certains aliments avec les données de l'[ANSES](https://ciqual.anses.fr/) je suis très dubitatif. Du coup, j'ai créé mes propres aliments avec des valeurs vérifiées deux ou trois fois sur différentes sources. C'est un peu lourdingue au début mais je pense que cela vaut vraiment le coup sur le long terme car on mange un peu toujours pareil.
 * Je suis régulièrement en mode régime intermittent (pas de petit déjeuner par exemple) ou OMAD (one meal a day, pas de petit déjeuner ni de déjeuner). Il m'arrive de [jeûner quelques jours par an]({%link docs/99_divers/003_jeune_6_jours_fevrier_2023/jeune_6_jours_fevrier_2023.md%}) mais il faut alors le "visualiser", le voir et un peu de support à la maison pour que cela se passe bien.
-  
+
 Le but du jeu dans les 3 cas précédents est d'espacer les moments où on mange et où le niveau d'insuline remonte.
 
 L'insuline c'est l'hormone qui signale qu'il faut faire diminuer le taux de glucose dans le sang. Ce dernier est alors stocké dans le foie et les muscles squelettiques. Si cela ne suffit pas, le reste du glucose est alors transformé (en triglycéride) et stocké dans les cellules adipeuses. C'est pour ça qu'on dit parfois que l'insuline c'est l'hormone du stockage.
@@ -167,7 +162,7 @@ Je ne vais pas faire ici une page sur le jeûne mais… Le jeûne c'est complèt
 
 ## Ajustements en fin de journée
 
-Généralement je ne le fais pas. J'essaie de m'améliorer le jour d'après. 
+Généralement je ne le fais pas. J'essaie de m'améliorer le jour d'après.
 
 Cela dit, prenons un exemple pour fixer les idées et disons qu'en fin de journée, dans MyFitnessPal, la situation est la suivante :
 
@@ -200,7 +195,7 @@ Cela dit, prenons un exemple pour fixer les idées et disons qu'en fin de journ�
 
 * Je suis à 87 gr de protéines.
 * Il me manque 138 - 87 = 51 gr de protéines
-* Ça va être chaud à trouver à moins de s'enfiler de la whey en intra-veineuse 😁 mais bon, je ne suis pas un grand fan. 
+* Ça va être chaud à trouver à moins de s'enfiler de la whey en intra-veineuse 😁 mais bon, je ne suis pas un grand fan.
 
 ### Ma recommandation
 Ne pas se prendre la tête en fin de journée **mais** se peser le lendemain matin
