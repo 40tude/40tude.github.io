@@ -7,7 +7,7 @@ parent: "Trajectoires de quelques circuits"
 nav_order: 2
 #math: mathjax
 date: 2023-05-15 19:09:23
-last_modified_date: 2026-04-24 12:06:37
+last_modified_date: 2026-12-03 00:42:27
 ---
 
 
@@ -152,9 +152,14 @@ J'anticipe aussi, très en avance de phase, le premier point de corde à venir. 
 
 Quand j'arrive sur le PMSA en longeant la ligne blanche, j'ai un peu tendance à être obnubilé par la pointe que présente le vibreur à droite. Je pense que c'est une erreur et qu'il faudrait aller vers le PMSA, rester large (à gauche des traces de pneus par exemple) et ne toucher le vibreur qu'au niveau du PC.
 
-### Note
 
-Si un expert peut apporter une confirmation/infirmation à propos de la "pointe" du vibreur dans les [commentaires](https://github.com/40tude/40tude.github.io/discussions) je suis preneur.
+
+{: .fortytude-title }
+> Note
+>
+> Si un expert peut apporter une confirmation/infirmation à propos de la "pointe" du vibreur dans les [commentaires](https://github.com/40tude/40tude.github.io/discussions) je suis preneur.
+
+
 
 <div align="center">
 <img src="./assets/20230514_131446.webp" alt="Virage à droite avec la pointe du vibreur, une flèche jaune sur le point de corde loin derrière" width="900" loading="lazy"/>
