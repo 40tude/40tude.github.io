@@ -22,7 +22,8 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   # blanked in the removed and in the added lines; if both lists are then equal,
   # nothing else changed.
   # Same for loading="..." (lazy-loading of iframes and images): a performance
-  # hint, not content. The attribute is removed from both lists, and a line
+  # hint, not content. The attribute is removed from both lists (also the
+  # kramdown form ![...](...){: loading="lazy"}), and a line
   # holding nothing but that attribute (multi-line tag) is ignored.
   # Category and series index pages carry a fake 1964 date on purpose (keeps
   # them out of "recently updated" and out of the sitemap lastmod): never
@@ -37,7 +38,7 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
       | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' \
       | grep -vE '^[-+](description|lang|image)[[:space:]]*:' \
       | grep -vE '^[-+][[:space:]]*loading="[^"]*"[[:space:]]*'$'\r''?$')
-    normalize='s/alt="[^"]*"/alt=""/g; s/[[:space:]]+loading="[^"]*"//g'
+    normalize='s/alt="[^"]*"/alt=""/g; s/\{:[[:space:]]*loading="[^"]*"[[:space:]]*\}//g; s/[[:space:]]+loading="[^"]*"//g'
     removed=$(printf '%s\n' "$other" | grep '^-' | cut -c2- | sed -E "$normalize" | sort)
     added=$(printf '%s\n' "$other" | grep '^+' | cut -c2- | sed -E "$normalize" | sort)
     if [ -z "$other" ] || [ "$removed" = "$added" ]; then
