@@ -28,7 +28,7 @@ From the repository root:
 
 ```powershell
 # Measure the live site (home + article, mobile + desktop, 3 runs each)
-./tools/perf/Measure-Perf.ps1 -Label "baseline"
+./tools/perf/Measure-Perf.ps1 -Label "meaningful title"
 
 # Build the working copy with Jekyll and measure it locally, before pushing
 ./tools/perf/Measure-Perf.ps1 -Local -Label "lazy search"
