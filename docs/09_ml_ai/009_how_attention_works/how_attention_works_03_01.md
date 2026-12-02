@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 23:41:58
+last_modified_date: 2026-12-03 00:42:11
 ---
 
 
@@ -35,8 +35,8 @@ last_modified_date: 2026-11-29 23:41:58
 
 
 
-### This is Episode 03, Part 01
-{: .no_toc }
+## This is Episode 03, Part 01
+{: .no_toc .fs-5 }
 
 {: .note }
 > This post is a series in **4 episodes**, some of them in two or three parts. Alice and Bob need two evenings to rebuild the slide, one box at a time.

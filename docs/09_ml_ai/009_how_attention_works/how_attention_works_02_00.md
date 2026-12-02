@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 12:30:28
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-11-29 15:33:05
+last_modified_date: 2026-12-03 00:42:11
 ---
 
 
@@ -35,8 +35,8 @@ last_modified_date: 2026-11-29 15:33:05
 
 
 
-### This is Episode 02, Part 00
-{: .no_toc }
+## This is Episode 02, Part 00
+{: .no_toc .fs-5 }
 
 
 
