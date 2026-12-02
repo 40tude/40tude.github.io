@@ -7,14 +7,14 @@ parent: "Simple OS"
 nav_order: 2
 #math: mathjax
 date:               2025-02-12 00:22:00
-last_modified_date: 2025-06-24 00:22:00
+last_modified_date: 2026-12-03 00:42:16
 ---
 
 # Simple OS
 
 ## Les épisodes de la série
 
-* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) 
+* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %})
 * [Episode 1]({% link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md %})
 * [Episode 2]({% link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md %})
 * [Episode 3]({% link docs/02_simple_os/003_sos_2_le_retour_20_ans_apres_episode_3/sos_2_le_retour_20_ans_apres_episode_3.md %})
@@ -257,13 +257,13 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
 ```
 ### LINUX
 
-Déplace-toi dans le répertoire dans lequel tu veux créer le sous-répertoire `sos2` qui contiendra le projet SOS2  
+Déplace-toi dans le répertoire dans lequel tu veux créer le sous-répertoire `sos2` qui contiendra le projet SOS2
 **Exemple** : `/home/philippe/temp`
 
-Copie colle le code ci-dessous dans un script `sos2.sh` dans le répertoire en question  
+Copie colle le code ci-dessous dans un script `sos2.sh` dans le répertoire en question
 **Exemple** : `/home/philippe/temp/sos2.sh`
 
-Rends le script exécutable 
+Rends le script exécutable
 * `chmod u+x ./sos2.sh`
 
 ```bash
@@ -365,7 +365,7 @@ Voilà ce que je vois :
 <img src="./assets/image-9.webp" alt="VSCode avec le Dockerfile basé sur gcc qui installe nasm, xorriso et grub, et dans le terminal la commande docker build buildenv -t sos2-buildenv réussie" width="900" loading="lazy"/>
 </div>
 
-#### Séquence explications :
+**Séquence explications:**
 
 Docker permet de faire tourner des **images** qui, comme les vraies photos sont des instantanés. Autrement dit, dans le monde Docker, une image c'est un groupe de logiciels qu'on a mis ensemble. Un peu comme les invités sur une photo de mariage. Ceci dit, la configuration est figée. Les invités auront toujours le même âge sur la photo de même que les logiciels auront toujours les mêmes versions dans l'image Docker.
 
@@ -399,7 +399,7 @@ Attention aux '(' et ')' autour de `pwd`
 ```bash
 docker run --rm -it -v $(pwd):/root/env sos2-buildenv
 ```
-#### Séquence explications
+**Séquence explications:**
 
 La ligne dit :
 
@@ -515,7 +515,7 @@ start:
 	hlt											; We should never, ever come here
 
 ```
-#### Séquence explications
+**Séquence explications:**
 
 * Il faut relire la section 4.2.2 de l'article 1
 * Initialement SOS était chargé par Grub 1 et était conforme aux spécifications multiboot 1. Dorénavant il est chargé par Grub 2 et est conforme aux [spécifications multiboot 2](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html#kernel_002ec).
@@ -984,7 +984,7 @@ menuentry "sos2" {
 	boot
 }
 ```
-#### Séquence explications
+**Séquence explications:**
 
 C'est assez classique, c'est le fichier qui explique à Grub 2 comment il doit se comporter et présenter les choses à l'écran. Par exemple, on lui dit de présenter son menu 5 secondes. On précise aussi que si rien n'est sélectionné il doit choisir l'option 0 (l'unique option du fichier en fait). Enfin on décrit l'entrée du menu. Elle s'appellera `sos2`, elle est conforme multiboot 2 et rattachée au fichier `/boot/sos2.bin`. C'est ce que l'on va retrouver un peu plus loin. Patience petit padawan...
 
@@ -1011,9 +1011,9 @@ SECTIONS {
 }
 ```
 
-#### Séquence explications
+**Séquence explications:**
 
-Commence par relire lannexe A.2 de l'article original. En tout cas, le fichier ci-dessus c'est l'équivalent du fichier `download\sos-code-article1\support\sos.lds` du projet SOS. Mouai... Et ? En fait on l'a dit un peu plus haut, il faut que le contenu de `multiboot_header.asm` soit dans les premiers 32 kB de l'image. Le fichier `sos2.ld` va expliquer à l'éditeur de liens (linker, LD pour les intimes) comment il doit organiser les choses. 
+Commence par relire lannexe A.2 de l'article original. En tout cas, le fichier ci-dessus c'est l'équivalent du fichier `download\sos-code-article1\support\sos.lds` du projet SOS. Mouai... Et ? En fait on l'a dit un peu plus haut, il faut que le contenu de `multiboot_header.asm` soit dans les premiers 32 kB de l'image. Le fichier `sos2.ld` va expliquer à l'éditeur de liens (linker, LD pour les intimes) comment il doit organiser les choses.
 
 En gros on lui dit quelque chose du style :
 * De tous les symboles (start, sos-main...) que tu vas rencontrer, le point d'entrée, le début du début c'est le code qui se trouve au niveau de l'étiquette `start`.
@@ -1028,6 +1028,14 @@ Voilà pour finir ce à quoi ressemble la partie `target` de l'arborescence de f
 <div align="center">
 <img src="./assets/image-15.webp" alt="Arborescence du dossier target avec iso/boot/grub/grub.cfg et le script de liens sos2.ld" loading="lazy"/>
 </div>
+
+
+
+
+
+
+
+
 
 ### Création d'un fichier Makefile
 
@@ -1097,7 +1105,7 @@ clean:
 	$(RM) build/*.o build/*~
 ```
 
-#### Séquence explications
+**Séquence explications**
 
 Un fichier `makefile` c'est la recette qu'il faut suivre si on veut réussir son plat. Oublie les lignes qui sont après `.PHONY` et oublie aussi les premières lignes. Va directement à la ligne qui dit :
 
@@ -1131,6 +1139,12 @@ ASM_OBJECT_FILES := $(patsubst bootstrap/%.asm, build/%.o, $(ASM_SOURCE_FILES))
 Pour finir on a une autre recette (`clean`) qui n'a pas de dépendance mais qui est une suite de commandes à dérouler.
 
 Avec tout ça normalement tu dois pouvoir comprendre comment le `makefile` est organisé. On voit aussi que si demain on a d'autres répertoires, d'autres fichiers à construire etc. nous n'aurons qu'à modifier le contenu du makefile.
+
+
+
+
+
+
 
 ## 4 - Création de l'image
 
@@ -1354,7 +1368,7 @@ Voilà ce que je vois :
 
 La machine virtuelle a dorénavant 512 MB de RAM et cette information est passée à SOS2 par l'intermédiaire de la multiboot info data structure (`multiboot_tag` dans le code de `sos_main.c`)
 
-#### Séquence explications
+**Séquence explications:**
 
 Comme on peut le voir dans les [specs multiboot 2](https://www.gnu.org/software/grub/manual/multiboot2/multiboot.html), la multiboot info data structure peut être parcourue comme une liste chainée dont chaque maillon possède un tag, une taille et des informations spécifiques au tag en question.
 
