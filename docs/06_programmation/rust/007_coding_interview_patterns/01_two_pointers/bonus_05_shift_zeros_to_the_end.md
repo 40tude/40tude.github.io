@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-02 17:26:52
 ---
 
 # Shift zeros to the end
@@ -43,7 +43,7 @@ last_modified_date : 2025-06-22 09:00:00
 
 
 **About Rust :**
-* Pay attention to the mutability of the reference vs mutability of the binding. [Read this page](https://www.40tude.fr/docs/06_programmation/rust/004_mutability/mutability_us.html) if unsure.
+* Pay attention to the mutability of the reference vs mutability of the binding. [Read this page](https://www.40tude.fr/docs/06_programmation/rust/004_mutability/mutability_04_us.html) if unsure.
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 
