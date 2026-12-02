@@ -86,7 +86,7 @@ Que ce soit sur route ou sur circuit, on s'est tous, au moins une fois, trouvé 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/O1l1DBqYUfc?start=17"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -194,7 +194,7 @@ Bien être calé grâce aux genoux et aux pieds
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/rsCzhVyCFNg?start=787"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -256,7 +256,7 @@ La vidéo ci-dessous revient sur les forces en action dans un virage et justifie
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/PgUOOwnZcDU?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -290,7 +290,7 @@ Le lien sur la vidéo précédente dont est extraite l'image
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/VFZoZLMZGqQ?start=187"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -309,7 +309,7 @@ Une autre vidéo sur le même sujet sans toutefois parler de Hook Turn
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/MLrjm84_BOU?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -340,7 +340,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

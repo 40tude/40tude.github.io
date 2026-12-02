@@ -75,12 +75,12 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## Path to Production - Step_00
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LUapZhcsdx8?si=cxsAd5AjKMZfTm1x&amp;start=12" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/LUapZhcsdx8?si=cxsAd5AjKMZfTm1x&amp;start=12" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/LUapZhcsdx8"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -787,12 +787,12 @@ thiserror = "2.0.17"
 Now, run the application (`cargo run -p step_03`) and "tell me why" you get this output.
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/H3LbzjFJdSA?si=swM00wplNuHeLbL9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/H3LbzjFJdSA?si=swM00wplNuHeLbL9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/H3LbzjFJdSA"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -881,12 +881,12 @@ fn main() -> Result<()> {
 The `non_existent_folder` is "back in town"
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hQo1HIcSVtg?si=tSkFmxpGfVozzhFQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/hQo1HIcSVtg?si=tSkFmxpGfVozzhFQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/hQo1HIcSVtg"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1352,12 +1352,12 @@ Here is what you should see after: `cargo test -p step_06`
 ## Conclusion
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/v22YbORzDD0?si=coC-2aQAbL0PTIwa&amp;start=18" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/v22YbORzDD0?si=coC-2aQAbL0PTIwa&amp;start=18" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/v22YbORzDD0"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1400,12 +1400,12 @@ Enjoy!
 
 * You're probably misusing unwrap in Rust
     <!-- <div align="center">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/k10xtq02nqY?si=htUcBirLf5X7miuX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/k10xtq02nqY?si=htUcBirLf5X7miuX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div> -->
 
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe
+        <iframe loading="lazy"
         src="https://www.youtube.com/embed/k10xtq02nqY"
         title=""
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1419,11 +1419,11 @@ Enjoy!
 
 * Custom Errors
     <!-- <div align="center">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/KrZ0nmpNVOw?si=4XTRH4Ek-dDyqDfv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/KrZ0nmpNVOw?si=4XTRH4Ek-dDyqDfv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div> -->
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe
+        <iframe loading="lazy"
         src="https://www.youtube.com/embed/KrZ0nmpNVOw"
         title=""
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1436,11 +1436,11 @@ Enjoy!
 
 * Error Best Practices
     <!-- <div align="center">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/j-VQCYP7wyw?si=GUo1WT26ECX8erGW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/j-VQCYP7wyw?si=GUo1WT26ECX8erGW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div> -->
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe
+        <iframe loading="lazy"
         src="https://www.youtube.com/embed/j-VQCYP7wyw"
         title=""
         style="position: absolute; inset: 0; width: 100%; height: 100%;"

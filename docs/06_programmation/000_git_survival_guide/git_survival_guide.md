@@ -67,7 +67,7 @@ Je suis d'accord mon lapin, tout ça c'est des conneries, "master en servant" c'
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/IsvfofcIE1Q"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

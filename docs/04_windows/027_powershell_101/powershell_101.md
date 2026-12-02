@@ -430,7 +430,7 @@ You can also:
 
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=b0P_Wpe5JMUg-FmA&amp;list=PLyJiOytEPs4etH7Ujq7PU7jlOlHL-9RmV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=b0P_Wpe5JMUg-FmA&amp;list=PLyJiOytEPs4etH7Ujq7PU7jlOlHL-9RmV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 

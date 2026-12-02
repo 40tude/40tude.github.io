@@ -158,7 +158,7 @@ Depuis **1975, le budget de l’État est chaque année déficitaire** en France
 Je trouve que ce titre a un petit côté ou "Cent Mille Dollars au soleil" ou "Mélodie en sous-sol"
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ja2b9vvQLhQ?si=wcleRJO4pgCqjfD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ja2b9vvQLhQ?si=wcleRJO4pgCqjfD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 

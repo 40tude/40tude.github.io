@@ -98,7 +98,7 @@ Autrement dit :
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/60mpzDGCWVI?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -114,7 +114,7 @@ Autrement dit :
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/VEJh4lLCzRc?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -131,7 +131,7 @@ Autrement dit :
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/aZlOkt1oU2k?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -146,7 +146,7 @@ Autrement dit :
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/N8qBdOs0s1E?start=209"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -244,7 +244,7 @@ Dans la vidéo ci-dessous pensez à mettre les sous-titres en Anglais et la vite
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/Ox3_unEQx5s?start=175"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -262,7 +262,7 @@ Dans la vidéo suivante Simon Crafar revient en détail sur sa préférence de c
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ps12mz_i3-0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -400,7 +400,7 @@ La vidéo associée (où Alberto parle aussi de Grip-Shifting etc.)
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/jX1VhUhMrtg?start=58"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -469,7 +469,7 @@ La seconde partie de la vidéo ci-dessous peut donner des idées. Entre autres, 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/VFZoZLMZGqQ?start=376"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -547,7 +547,7 @@ La vidéo suivante traite spécifiquement du sujet.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/vIgiE2IAIUA?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -602,7 +602,7 @@ Voir la vidéo ci-dessous :
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/I1GDuD8JuWQ?start=41"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -753,7 +753,7 @@ Voir la vidéo ci-dessous à partir de 27'30''
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/XcMp7wuVKhY?start=1650"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -861,7 +861,7 @@ C'est moins sexy mais, finalement, c'est plus efficace
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/NqmSB5RJNRg?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -948,7 +948,7 @@ Dans la vidéo ci-dessous c'est instructif de voir, au ralenti, ce qui se passe 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/h24XjzybrA0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -981,7 +981,7 @@ En tout cas c'est bien d'avoir un avis complémentaire sur la conduite de virage
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/5N1KZRcEUzE?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1006,7 +1006,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

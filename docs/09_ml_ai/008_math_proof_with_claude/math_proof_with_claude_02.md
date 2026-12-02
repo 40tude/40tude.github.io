@@ -496,7 +496,7 @@ OK, I'll stop here. I hope you will get hooked and keep playing with the Sandbox
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/sD0NjbwqlYw?start=0"
     title="
 But what is the Riemann hypothesis? Visualizing analytic continuation - 3Blue1Brown"
@@ -517,7 +517,7 @@ But what is the Riemann hypothesis? Visualizing analytic continuation - 3Blue1Br
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/KvculWl-jhE?start=0"
     title="The Riemann Hypothesis -- Science étonnante #62"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

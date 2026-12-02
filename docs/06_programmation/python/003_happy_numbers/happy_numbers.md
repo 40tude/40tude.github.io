@@ -46,12 +46,12 @@ This simple definition makes Happy Numbers a great playground to:
 * Measure real performance instead of guessing
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZbZSe6N_BXs?start=31" frameborder="0" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ZbZSe6N_BXs?start=31" frameborder="0" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ZbZSe6N_BXs"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

@@ -359,7 +359,7 @@ Alors là, **attention**. Idéalement, dans la photo ci-dessous, il manque une f
 <!-- https://youtu.be/LTlxxHEEzPQ?t=243 -->
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LTlxxHEEzPQ?si=Ro3DvJST6K3mfJIJ&amp;start=243" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/LTlxxHEEzPQ?si=Ro3DvJST6K3mfJIJ&amp;start=243" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Surtout, cela doit nous permettre de mettre un vrai coup d'accélérateur entre le PC du paf (1ere flèche) et le PMSA du prochain virage (2nde flèche). Trop souvent il n'y a pas de "wouaap effect" ici et on peut facilement en doubler par l'intérieur, au freinage du PMSA. C'est dommage de ne pas accélérer car il faut de la vitesse pour le prochain gauche qui, pour le coup, conditionne un vrai bout de ligne droite.
@@ -624,7 +624,7 @@ Une vidéo que j'aime bien pour ses commentaires instructifs.
 <!-- https://youtu.be/AzCQJLa7HDo -->
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AzCQJLa7HDo?si=IGSavHcnHuKzCrXj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/AzCQJLa7HDo?si=IGSavHcnHuKzCrXj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 
@@ -633,6 +633,6 @@ Bon, allez, la suite au prochain numéro et d’ici-là relisez les [notes de p
 <!-- https://youtu.be/TIhtpItTuxc -->
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TIhtpItTuxc?si=qL84DxP-ejd_Yi4-&amp;start=53" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/TIhtpItTuxc?si=qL84DxP-ejd_Yi4-&amp;start=53" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 

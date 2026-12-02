@@ -292,7 +292,7 @@ Voir la vidéo associée. On est d'accord, "Body over the paint" ça veut bien d
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/kfZlxpH2cZ0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -432,7 +432,7 @@ Dans la vidéo suivante il ne faut pas hésiter à mettre la vitesse de lecture 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/Ym4SRjSKmoI?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -527,7 +527,7 @@ La vidéo complète est ci-dessous.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/0LA2pNlNNw0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -623,7 +623,7 @@ La vidéo dont sont issues les images précédentes
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/t-QLEVNM7Ss?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -642,7 +642,7 @@ Allez, une autre vidéo sur le sujet. J'aime bien la démo à **1:11** ainsi que
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/gCgvm5oVPWk?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -726,7 +726,7 @@ La vidéo ci-dessous rentre plus dans les détails.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/xJqnsOYD8T0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -751,7 +751,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

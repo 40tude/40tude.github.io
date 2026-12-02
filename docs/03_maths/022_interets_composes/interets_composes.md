@@ -1779,7 +1779,7 @@ Et si un jour quelqu'un te vend un placement "sans risque" à 8 % par an, avec 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/zYY7hyGGsaE?start=0"
     title="Une façon de dériver a^x"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

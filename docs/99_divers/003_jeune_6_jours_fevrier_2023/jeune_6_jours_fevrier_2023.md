@@ -281,7 +281,7 @@ Avec le même calcul on voit que le mercredi (G=67 mg/dl et K=3 mmol/l) le ratio
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/96dv7Xrgksw"
     title="Autophagy & Fasting: How Long To Biohack Your Body For Maximum Health? (GKI)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -299,7 +299,7 @@ Pour finir, une vidéo d'une personne que je ne trouve pas trop mal et que je su
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/Wzmacu2TgFg"
     title="What Happens If You Don't Eat For 5 Days?"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

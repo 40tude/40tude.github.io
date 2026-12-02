@@ -60,7 +60,7 @@ Tu as dormi peu la nuit dernière... Endormis tard, tu t'es levé à 5H30. Dans 
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
       src="https://www.youtube.com/embed/Un9VmqE5BF4?list=PLOmfq6wDOTY7St0LApT2rQh3fsZKbvYUS"
       title="Playlist sur le pilotage moto sur circuit"
       style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
@@ -81,7 +81,7 @@ Tu as dormi peu la nuit dernière... Endormis tard, tu t'es levé à 5H30. Dans 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ifJmAPjkvX0?start=0"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -353,7 +353,7 @@ Dans un même ordre d'idée, en ligne droite je dois être capable de tenir l'ac
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/h24XjzybrA0?start=0"
     title="Tenir la poignée de gaz avec 3 doigts"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -447,7 +447,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

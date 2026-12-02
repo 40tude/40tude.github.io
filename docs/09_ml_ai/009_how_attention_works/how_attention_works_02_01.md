@@ -503,7 +503,7 @@ The attention box is done: from the book and the memory, the decoder has its new
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/eMlx5fFNoYc?start=0"
     title="Attention in transformers, step-by-step - 3Blue1Brown"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

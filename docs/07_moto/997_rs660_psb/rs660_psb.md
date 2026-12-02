@@ -88,7 +88,7 @@ last_modified_date: 2026-06-12 09:56:58
 <!-- Link to a video -->
 <!-- <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/MIeYz6aMBbk"
     title="Add a title"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -341,7 +341,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là vous pouvez préparer votr
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

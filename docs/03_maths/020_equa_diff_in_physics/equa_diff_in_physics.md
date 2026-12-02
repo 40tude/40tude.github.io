@@ -2255,7 +2255,7 @@ Let’s start from something we definitely "should" know: $$\frac{d}{dt}(uv) = u
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/owfbV6-euBE"
     title="Dérivée de la somme et du produit de fonctions "
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -4469,7 +4469,7 @@ Your favorite browser should be able to translate if needed.
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
       src="https://www.youtube.com/embed/MIeYz6aMBbk"
       title="Le principe de moindre action - Passe-science #6"
       style="position: absolute; inset: 0; width: 100%; height: 100%;"

@@ -125,7 +125,7 @@ Plus d'informations dans les 2 vidéos ci-dessous
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/t3dA1x8c0F4?start=694"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -142,7 +142,7 @@ Plus d'informations dans les 2 vidéos ci-dessous
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/_UWI-hvQ-6U?start=132"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -202,7 +202,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

@@ -141,7 +141,7 @@ Il y en a dans toutes les langues : Français, Italien, Anglais, Espagnol... Si 
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
       src="https://www.youtube.com/embed/Un9VmqE5BF4?list=PLOmfq6wDOTY7St0LApT2rQh3fsZKbvYUS"
       title="Playlist sur le pilotage moto sur circuit"
       style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
@@ -167,13 +167,13 @@ Il y en a dans toutes les langues : Français, Italien, Anglais, Espagnol... Si 
 Une série de podcasts disponibles sur YouTube qui est pas mal si vous parlez Anglais. En ce qui me concerne je les écoute sur téléphone avec l'application Podcast Addict. Je vous conseille de les suivre dans l'ordre de publication (du plus vieux au plus récent).
 
 <!-- <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=fq-aZtF8T0Rqstxw&amp;list=PLNOc2dc5lwq9CVw_j3IhX6vY4YXYAUrAx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=fq-aZtF8T0Rqstxw&amp;list=PLNOc2dc5lwq9CVw_j3IhX6vY4YXYAUrAx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
       src="https://www.youtube.com/embed/videoseries?list=PLNOc2dc5lwq9CVw_j3IhX6vY4YXYAUrAx"
       title="I'm a legend"
       style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
@@ -240,7 +240,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

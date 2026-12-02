@@ -1618,7 +1618,7 @@ From Kleiber's metabolic measurements in the 1930s to the scaling laws now used 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/MrsjMiL9W9o"
     title="Krachs Boursiers & Tremblements De Terre"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -1631,7 +1631,7 @@ From Kleiber's metabolic measurements in the 1930s to the scaling laws now used 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/HBluLfX2F_k?start=0"
     title="What is a power law?"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

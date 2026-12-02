@@ -26,13 +26,13 @@ Cela fait 3 ans que je tourne avec Kawette sur circuit. Elle est vraiment top et
 Ensuite, afin de faire un point sur l'état de l'art et confirmer le choix de la R1, je commence à faire quelques vérification sur YouTube. Par exemple j'ai regardé ça :
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9HHMCcGkFvI?si=JuxHDJpGU59iRXIO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/9HHMCcGkFvI?si=JuxHDJpGU59iRXIO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Puis encore ça
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yJSKmn4ooNg?si=YkzzlE5oU3bEeQbF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/yJSKmn4ooNg?si=YkzzlE5oU3bEeQbF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Bon, après, y a 2 millions de vidéos de ce type alors j'ai pu passer quelques nuits sur le sujet. Quoiqu'il en soit, fin 2021, voilà ce que j'ai retenu :
@@ -48,12 +48,12 @@ Après, c'est simple, Ducati et BMW je n'ai pas les moyens d'acheter ni d'entret
 Du coup j'ai regardé ça
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SztLUUON0Pc?si=61njhlSQ4WickPyn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/SztLUUON0Pc?si=61njhlSQ4WickPyn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Et puis encore ça.
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wDjGAwqDUy4?si=i5M0FT8z82h4D4DW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/wDjGAwqDUy4?si=i5M0FT8z82h4D4DW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Dans la seconde vidéo, j'ai, entre autres, apporté une attention particulière aux remarques de la toute fin de vidéo où il parle des suspensions numériques comparées aux suspensions analogiques sur circuit et où il indique dans quoi il investirait son propre argent. J'avais entendu une remarque similaire des mecs de HighSide à propos de la R1M et de la R1 et où pour la différence de prix ils préféraient acheter une R1 et lui coller des Ohlins de haut vol.
@@ -111,7 +111,7 @@ Encore une fois... Quand je vois mon niveau et ce qu'arrivent à faire les instr
 La vidéo ci-dessous me parait emblématique de ce que j'essaie de faire passer. Même s'il y a déjà eu quelques modifications sur la moto, il faut juste regarder la difference de vitesse de passage par rapport aux autres pilotes (nous). C'est édifiant. Par exemple à **1:43** on voit bien que le gars essaie de rattraper son retard au freinage mais... Il se loupe complètement à la sortie. On l'a tous fait... Moi le premier...Bref  vaut mieux que j'investisse dans la formation du bonhomme que dans les accessoires de la miss.
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Lvf-J-2HWTU?si=5Nab7fZXb7JH57Yp&amp;start=77" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Lvf-J-2HWTU?si=5Nab7fZXb7JH57Yp&amp;start=77" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Bref, en cette fin 2021, je me dis que tant que les trajectoires ne sont pas au top je vais éviter d'investir dans des trucs qui ne font pas baisser le chrono de manière **significative**.

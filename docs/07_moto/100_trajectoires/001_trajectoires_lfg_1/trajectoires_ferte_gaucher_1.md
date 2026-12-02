@@ -243,7 +243,7 @@ C'est pour ça aussi qu'on peut avoir de mauvaises surprises ici. Je m'explique.
 
 <!-- https://youtu.be/TAQnOzY7QXE -->
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TAQnOzY7QXE?si=gnSm_zT7x-XU--2Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/TAQnOzY7QXE?si=gnSm_zT7x-XU--2Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 OK, je sais que vais passer par le point de corde. Je lève donc les yeux et le menton pour aller chercher le prochain PMSA (bleu sous la flèche ci-dessous). Il est très à l'extérieur. Plus la cylindrée augmente et plus on devra s'en rapprocher. Avec un 1000 typiquement c'est là-bas qu'on fait pivoter la moto. Avec un R3 la courbe en V sera beaucoup moins prononcée.
@@ -396,20 +396,20 @@ Sinon j'aime bien cette vidéo. Le mec est super propre sur les trajectoires et 
 
 <!-- https://youtu.be/1uPDnXCMEJg -->
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1uPDnXCMEJg?si=83SYHdhaBjMk-zsx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/1uPDnXCMEJg?si=83SYHdhaBjMk-zsx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 Il y a aussi celle-ci. Dans la parabolique on voit bien qu'il est en 4, là où il rentre la 3 (avant le 50 m) et la façon de lier entre eux la fin de la parabolique et le pif (on va en parler dans le second épisode). Y a d'autres trucs à prendre dans le reste du circuit...
 
 <!-- https://youtu.be/ATbZfWwVQiA -->
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ATbZfWwVQiA?si=3S-eW6VRI_wHGSdX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ATbZfWwVQiA?si=3S-eW6VRI_wHGSdX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}) ou faites des squats afin de préparer les prochains roulages
 
 
 <div align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TIhtpItTuxc?si=qL84DxP-ejd_Yi4-&amp;start=53" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/TIhtpItTuxc?si=qL84DxP-ejd_Yi4-&amp;start=53" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 

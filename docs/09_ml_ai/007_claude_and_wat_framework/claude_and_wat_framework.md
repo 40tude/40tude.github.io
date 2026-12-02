@@ -790,7 +790,7 @@ That's the leverage: a stable operating framework applied to an infinite surface
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/saggDHHnmtQ"
     title="Master 95% of Claude Code in 36 Mins (as a beginner)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

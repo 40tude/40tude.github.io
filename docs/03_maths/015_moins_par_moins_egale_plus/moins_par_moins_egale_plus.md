@@ -132,7 +132,7 @@ Sinon, Ford Coppola a réalisé un excellent film sur le sujet. Vous allez voir,
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/AmiVCEzfyTE?start=0"
     title="Moins par moins égale plus, le film"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

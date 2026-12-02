@@ -31,7 +31,7 @@ En deux mots, tous les jours (sauf le dimanche) je cours lentement 1H20. Si beso
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Comment faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -50,7 +50,7 @@ Ensuite je repars en courant pour 40 min et une fois à la maison je fais 5 min.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ynUw0YsrmSg"
     title="Faire des planches"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -95,7 +95,7 @@ Je ne l'ai pas fait et on va voir que cela a eu un impact.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ElbKMVo4Bt0?start=22"
     title="Comment piloter une moto ? Virage, trajectoire, regard, position"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -193,7 +193,7 @@ Un Duo Run c'est 20 minutes pendant lesquelles un des instructeurs vous suit, vo
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/eAQ1V8_T3Yc"
     title="Duo Run Stage DRRS La Ferté Gaucher 29-30 avril 2013"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -357,7 +357,7 @@ J'ai gagné un bouquin et un bonnet lors de la remise des diplômes. Il faut que
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/8gONIGOLp2A"
     title="1ère sortie piste : Duo Run DRRS LFG"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -399,7 +399,7 @@ Il y a un peu de tout et dans toutes les langues, Français, Anglais, Italien, E
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
       src="https://www.youtube.com/embed/Un9VmqE5BF4?list=PLOmfq6wDOTY7St0LApT2rQh3fsZKbvYUS"
       title="Playlist sur le pilotage moto sur circuit"
       style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"

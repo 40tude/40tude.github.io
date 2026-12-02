@@ -530,7 +530,7 @@ Pour finir en beauté, une super vidéo très claire et qui refait avec d'autres
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/if_cCUqhrwA?start=8"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -550,7 +550,7 @@ J'aime bien la vidéo ci-dessous car on voit les rapports utilisés ainsi que le
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/eMrPhVVLpGc?start=8"
     title="Bien voir les rapports utilisés"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -574,7 +574,7 @@ Deux dernières vidéos pour faire bonne mesure avec les conseils d'un coach de 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/ifJmAPjkvX0"
     title="Conseil de coach DDRS"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -596,7 +596,7 @@ Deux dernières vidéos pour faire bonne mesure avec les conseils d'un coach de 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/KvqUdB5vUOw"
     title="Roule plus vite grâce aux conseils de Gregg Black"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -614,7 +614,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Comment faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

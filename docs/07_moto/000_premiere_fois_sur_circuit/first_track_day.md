@@ -54,7 +54,7 @@ As for the rest, there will be a safety briefing in the morning, but if you real
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/sGD8_uOHpKw"
     title="First time on track"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -270,7 +270,7 @@ Oh... This might sound like a small thing—but it actually makes a big differen
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/_qEe6Krz5JI"
     title="You doing OK? Still alive?"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -733,7 +733,7 @@ Alright, to be continued in the next installment, and in the meantime re-read th
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/xqvCmoLULNY"
     title="Exercise Tutorial - Squat"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

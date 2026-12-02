@@ -743,7 +743,7 @@ En Anglais US, une bonne vidéo sur le réglage des suspensions. Attention la vi
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/0BP8qKMa3UQ"
     title="RS 660 | How to Setup Your Suspension"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -760,7 +760,7 @@ J'aime bien les vidéos de Obsession Engineering, donc toujours à propos des r�
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/8lzBHYxa_A0?start=872"
     title="Suspension Setup"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -790,7 +790,7 @@ Sinon en Français, il y a 2 vidéos dédiées respectivement aux amortisseurs e
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/0mGDdnFGyZ0?start=13"
     title="I'm a legend"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -812,7 +812,7 @@ Pour une introduction rapide en anglais sur le réglage des suspensions et sur c
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/lo0kv_6hG-0?start=22"
     title="Les explications de MotoJitsu à propos des suspensions"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -829,7 +829,7 @@ Finalement, il y a aussi cette vidéo de l'excellente chaîne anglaise [Life at 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/Cqq5dEiADJY?start=0"
     title="Les explications de Dan Netting à propos de la lecture des pneus sur piste"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -925,7 +925,7 @@ Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pil
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
     title="Faut faire des squats"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

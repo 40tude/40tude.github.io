@@ -1277,7 +1277,7 @@ And perhaps that is the most interesting takeaway: the future of programming is 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
+    <iframe loading="lazy"
     src="https://www.youtube.com/embed/nnUMJX9013Y"
     title="The new spec-driven workflow is a mess..."
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
