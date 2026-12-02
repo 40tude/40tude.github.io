@@ -8,7 +8,7 @@ image: docs/09_ml_ai/003_confusion_matrix/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-03 00:42:09
 ---
 
 
@@ -28,11 +28,11 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 
 <!-- ###################################################################### -->
-### This is Episode 01
-{: .no_toc }
+## This is Episode 01
+{: .no_toc .fs-5 }
 
-#### The Posts Of The Saga
-{: .no_toc }
+### The Posts Of The Saga
+{: .no_toc .text-delta }
 * [Episode 00]({%link docs/09_ml_ai/003_confusion_matrix/confusion_matrix.md%})
 * [Episode 01]({%link docs/09_ml_ai/003_confusion_matrix/confusion_matrix_01.md%})
 * [Episode 02]({%link docs/09_ml_ai/003_confusion_matrix/confusion_matrix_02.md%})
