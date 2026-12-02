@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 101
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 22:40:56
+last_modified_date : 2026-12-02 22:55:38
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -86,7 +86,7 @@ So? How do we do it? I suggest we put the value in a workbook, give this workboo
 
 ***Cool, it continue to work.*** Now let's imagine that I want to pass an array of pixels (an image) whose size is known at compile time (640x480 pixels all coded on one byte each). Here, it's longer but I'm going to use 640x480 pages and put on each one a value between 0 and 255. At the end the function will read all the pages of the workbook and be able to reconstruct the image locally.
 
-***Well, that's it, we're done!*** Yeah... Almost... What happens now if I want to pass an array of numbers whose length I don't know at compile time? Also think about cases where I want to pass an array whose length is likely to vary during program execution. This is called a [vector](https://youtu.be/KcPLUn91md0?si=6jIkvDKofiS-_Nvx) .
+***Well, that's it, we're done!*** Yeah... Almost... What happens now if I want to pass an array of numbers whose length I don't know at compile time? Also think about cases where I want to pass an array whose length is likely to vary during program execution. This is called a vector.
 
 <div align="center">
 <img src="./assets/vector.webp" alt="vecteur" width="900" loading="lazy"/>
