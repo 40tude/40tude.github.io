@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-11-30 17:23:11
+last_modified_date: 2026-12-03 00:42:18
 ---
 
 
@@ -1300,11 +1300,10 @@ Pas mal. Y a un financier (John Bogle, le fondateur de Vanguard) qui a dit un tr
 
 Mais bon, on va garder ta phrase.
 
-<!-- ---------------------------------------------------------------------  -->
-#### Note
-{: .no_toc }
-
-Le livre de John C. BOGLE sur [Amazon](https://amzn.eu/d/0iV9ZL8S). Il existe en version audio, en français…
+{: .fortytude-title }
+> Note
+>
+>Le livre de John C. BOGLE sur [Amazon](https://amzn.eu/d/0iV9ZL8S). Il existe en version audio, en français…
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img src="./assets/img11.webp"
@@ -1409,11 +1408,13 @@ Bon allez, maintenant que tu sais de quoi on parle, on va parler de ton PEA, tu 
 <!-- ###################################################################### -->
 ## Mise en application, le PEA Jeune de Marty
 
-<!-- ---------------------------------------------------------------------  -->
-#### Note
-{: .no_toc }
+{: .fortytude-title }
+> Note
+>
+> *Le contenu suivant est fourni uniquement à titre informatif et éducatif. Il ne constitue en aucun cas un conseil en investissement, une recommandation financière ou une incitation à acheter ou vendre des produits financiers. Investir en bourse, notamment dans des ETF, comporte un risque de perte en capital. Les performances passées ne préjugent pas des performances futures. Faites toujours vos propres recherches ou consultez un conseiller financier agréé avant toute décision.*
 
-*Le contenu suivant est fourni uniquement à titre informatif et éducatif. Il ne constitue en aucun cas un conseil en investissement, une recommandation financière ou une incitation à acheter ou vendre des produits financiers. Investir en bourse, notamment dans des ETF, comporte un risque de perte en capital. Les performances passées ne préjugent pas des performances futures. Faites toujours vos propres recherches ou consultez un conseiller financier agréé avant toute décision.*
+
+
 
 
 Je te l'ai dit, j'ai demandé à ton père de t'ouvrir un **PEA Jeune** dans une banque en ligne.
