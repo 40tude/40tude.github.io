@@ -18,7 +18,7 @@ Pour une fois je vais commencer par la fin et montrer ce que cela donne une fois
 Le gros plus, c'est que dorénavant, une fois que la roue AV est dans le bloque roue, je peux tout lâcher et la moto tient toute seule. Magique ! C'est un vrai plus au moment où il faut installer les sangles.
 
 <div align="center">
-<img src="./assets/2020-06-14-12.34.06-scaled.webp" alt="Kawasaki ZX-6R Ninja verte tenue seule dans le bloque roue AceBikes monté sur la remorque orange" width="900" loading="lazy"/>
+<img src="./assets/2020-06-14-12.34.06-scaled.webp" alt="Kawasaki ZX-6R Ninja verte tenue seule dans le bloque roue AceBikes monté sur la remorque orange" width="900"/>
 </div>
 
 

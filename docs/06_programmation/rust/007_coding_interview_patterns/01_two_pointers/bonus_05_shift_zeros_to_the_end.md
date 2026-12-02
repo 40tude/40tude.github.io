@@ -14,7 +14,7 @@ last_modified_date : 2026-12-02 17:26:52
 # Shift zeros to the end
 
 <div align="center">
-<img src="../assets/chap_01.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 01 label, the chapter on two pointers" width="300" loading="lazy"/>
+<img src="../assets/chap_01.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 01 label, the chapter on two pointers" width="300"/>
 </div>
 
 * Given an array of integers, modify the array in place to move all zeros to the end while maintaining the relative order of non-zero elements.

@@ -17,7 +17,6 @@ last_modified_date: 2020-05-02 23:25:41
     src="./assets/img00.webp"
     alt="Couverture du livre A Tour of C++ de Bjarne Stroustrup"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>A Tour of C++, Bjarne Stroustrup</figcaption>
 </figure>
@@ -67,7 +66,7 @@ The program '[10516] p017.exe' has exited with code 0 (0x0).
 
 Si jamais vous copiez/collez le code ci-dessous dans Ideone.com pensez bien à faire la saisie des entiers dans l'onglet "stdin" **AVANT** de lancer le code.
 Par exemple si vous saisissez "1 5 9" voilà ce que cela donne de mon côté :
-[![p017](https://www.40tude.fr/wp-content/uploads/2014/11/p017.png)](https://www.40tude.fr/wp-content/uploads/2014/11/p017.png)
+[![p017](https://www.40tude.fr/wp-content/uploads/2014/11/p017.png){: loading="lazy"}](https://www.40tude.fr/wp-content/uploads/2014/11/p017.png)
 A l'exécution, Ideone ne détecte pas la fuite mémoire mais bon c'est pas très grave.
 
 

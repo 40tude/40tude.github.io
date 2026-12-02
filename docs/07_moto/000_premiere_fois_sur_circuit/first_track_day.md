@@ -31,7 +31,6 @@ last_modified_date: 2026-06-09 09:00:35
 <img src="./assets/image-25.webp"
     alt="My first track day with the MT07"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>My first track day with the MT07</figcaption>
 </figure>

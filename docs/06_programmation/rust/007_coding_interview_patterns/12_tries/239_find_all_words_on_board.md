@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Find All Words on a Board
 
 <div align="center">
-<img src="../assets/chap_12.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 12 label, the chapter on tries" width="300" loading="lazy"/>
+<img src="../assets/chap_12.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 12 label, the chapter on tries" width="300"/>
 </div>
 
 * Given a 2D board of chars and an array of words

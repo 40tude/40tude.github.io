@@ -15,7 +15,7 @@ last_modified_date: 2026-01-21 21:00:00
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="Art Deco style poster titled My Computer Science Vocabulary Page, with an open book and a sphinx-like figure"  width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="Art Deco style poster titled My Computer Science Vocabulary Page, with an open book and a sphinx-like figure"  width="450"/>
 <p>Boogie Wonderland...</p>
 </div>
 

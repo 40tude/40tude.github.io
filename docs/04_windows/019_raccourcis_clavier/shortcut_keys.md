@@ -29,7 +29,6 @@ last_modified_date: 2026-11-19 11:23:00
 <img src="./assets/img00.webp"
     alt="Doigt appuyant sur la touche Windows d'un clavier rétroéclairé, à côté de la touche fn"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <!-- <figcaption>TODO: Add a legend</figcaption> -->
 </figure>

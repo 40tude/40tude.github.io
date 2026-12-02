@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Maximums of Sliding Window
 
 <div align="center">
-<img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300" loading="lazy"/>
+<img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300"/>
 </div>
 
 * A sliding window of size ``k`` slides through an integer array from left to right. 

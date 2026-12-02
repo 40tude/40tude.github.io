@@ -19,7 +19,7 @@ Compare Happy Numbers implementations across Python, C++, and Rust with real ben
 
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="Happy number algorithm visualization showing the iterative process of summing squared digits" width="600" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="Happy number algorithm visualization showing the iterative process of summing squared digits" width="600"/>
 </div>
 
 Image from [Wikipedia](https://en.wikipedia.org/wiki/Happy_number)

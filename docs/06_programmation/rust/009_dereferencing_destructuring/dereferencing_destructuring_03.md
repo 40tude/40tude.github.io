@@ -17,7 +17,7 @@ last_modified_date : 2026-12-02 17:50:15
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450" loading="lazy"/>
+<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450"/>
 <!-- <p>Thanks Chat GPT</p> -->
 </div>
 
@@ -726,7 +726,7 @@ match role {
 ```
 Indeed, in the for loop `role` is of type `&Role` so the match can be done with values of type `&Role`.
 
-However, behind the scene, Rust compiler will do an implicit dereferencing of the pattern (see this [page](https://doc.rust-lang.org/reference/patterns.html#r-patterns.ident.binding.auto-deref)).
+However, behind the scene, Rust compiler will do an implicit dereferencing of the pattern (see this [page](https://doc.rust-lang.org/reference/patterns.html#r-patterns.ident.binding.auto-deref){: loading="lazy"}).
 
 In plain English :
 1. The compiler detects `&Role` on the `match` side and `Role` on the variant side

@@ -15,7 +15,7 @@ last_modified_date: 2022-11-24 06:06:19
 Je suis tombé là-dessus par hasard dans le bouquin de maths de ma fille. On demandait de déterminer le surface limite du flocon de Koch. Je me suis pris au jeu et je mets noir sur blanc mon raisonnement.
 
 <div align="center">
-<img src="./assets/koch.webp" alt="Quatre premières itérations du flocon de Koch en rouge, de l'étoile à six branches à un contour de plus en plus découpé" loading="lazy"/>
+<img src="./assets/koch.webp" alt="Quatre premières itérations du flocon de Koch en rouge, de l'étoile à six branches à un contour de plus en plus découpé"/>
 </div>
 
 

@@ -23,7 +23,7 @@ last_modified_date: 2026-04-24 12:06:37
 C’est le troisième et dernier opus de cette trilogie qui rivalise avec les 3 premiers épisodes historiques de Star Wars. Il va nous mener du freinage du Trop Tard à la ligne d'arrivée (section 3 sur le plan ci-dessous)
 
 <div align="center">
-<img src="./assets/Trajectoires-Vigeant-4-scaled.webp" alt="Plan du circuit du Vigeant découpé en trois zones numérotées 1, 2 et 3, repères de trajectoire en rouge" width="900" loading="lazy"/>
+<img src="./assets/Trajectoires-Vigeant-4-scaled.webp" alt="Plan du circuit du Vigeant découpé en trois zones numérotées 1, 2 et 3, repères de trajectoire en rouge" width="900"/>
 </div>
 
 

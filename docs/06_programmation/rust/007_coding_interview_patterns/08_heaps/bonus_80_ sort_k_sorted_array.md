@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Sort K-Sorted Array
 
 <div align="center">
-<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300" loading="lazy"/>
+<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300"/>
 </div>
 
 * Given an i32 array where each element is at most ``k`` positions away from its sorted position, sort the array in a non-decreasing order.

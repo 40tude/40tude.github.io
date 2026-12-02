@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Palindromic Linked List
 
 <div align="center">
-<img src="../assets/chap_03.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 03 label, the chapter on linked lists" width="300" loading="lazy"/>
+<img src="../assets/chap_03.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 03 label, the chapter on linked lists" width="300"/>
 </div>
 
 * Given the head of a singly linked list, determine if it is a palindrome.

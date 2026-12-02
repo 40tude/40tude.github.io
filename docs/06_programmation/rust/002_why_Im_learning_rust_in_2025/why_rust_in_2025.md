@@ -13,7 +13,7 @@ last_modified_date : 2025-03-30 11:00:00
 # Why I’m Learning Rust in 2025
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="" width="450"/>
 </div>
 
 ## Introduction

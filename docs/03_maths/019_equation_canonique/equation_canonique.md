@@ -14,7 +14,7 @@ last_modified_date: 2026-11-30 22:13:35
 # La forme canonique
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Ancien canon en fonte sur son affût en bois rouge dans un musée, clin d'œil au mot canonique"  loading="lazy"/>
+<img src="./assets/img00.webp" alt="Ancien canon en fonte sur son affût en bois rouge dans un musée, clin d'œil au mot canonique"/>
 </div>
 
 

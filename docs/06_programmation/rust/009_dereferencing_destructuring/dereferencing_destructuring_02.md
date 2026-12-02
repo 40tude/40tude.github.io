@@ -17,7 +17,7 @@ last_modified_date : 2026-12-02 17:50:15
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450" loading="lazy"/>
+<img src="./assets/cover.webp" alt="Cartoon of a boy opening a box labeled Dereferencing and a girl pulling a green block out of a box labeled Destructurung" width="450"/>
 <!-- <p>Thanks Chat GPT</p> -->
 </div>
 

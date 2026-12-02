@@ -17,7 +17,6 @@ last_modified_date: 2026-12-02 22:40:56
 <img src="./assets/img00.webp"
     alt="Arrivée de ma 1ere moto de piste à la maison"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Arrivée de ma 1ere moto de piste à la maison</figcaption>
 </figure>

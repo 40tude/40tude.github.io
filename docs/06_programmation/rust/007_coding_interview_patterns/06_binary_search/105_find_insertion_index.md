@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Find insertion index
 
 <div align="center">
-<img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300" loading="lazy"/>
+<img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300"/>
 </div>
 
 * Given a sorted array with unique values.

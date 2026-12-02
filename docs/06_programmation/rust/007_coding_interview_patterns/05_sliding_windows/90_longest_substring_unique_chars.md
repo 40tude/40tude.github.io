@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Longest Substring With Unique Characters
 
 <div align="center">
-<img src="../assets/chap_05.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 05 label, the chapter on sliding windows" width="300" loading="lazy"/>
+<img src="../assets/chap_05.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 05 label, the chapter on sliding windows" width="300"/>
 </div>
 
 * Given a string determine the lenght of its longest substring of unique char

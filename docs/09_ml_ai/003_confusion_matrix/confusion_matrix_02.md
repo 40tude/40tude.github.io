@@ -44,7 +44,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300"/><br/>
 <span>Click the images to zoom in.</span>
 </div>
 

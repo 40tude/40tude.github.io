@@ -49,7 +49,6 @@ Full AI autonomy inside a container, zero risk to the host, and a fix for OneDri
     src="./assets/img00.webp"
     alt="An explosion of fire safely contained inside a glass cube in a sci-fi server room, symbolizing isolated and controlled execution"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Claude YOLO mode, safely contained. Really?</figcaption>
 </figure>

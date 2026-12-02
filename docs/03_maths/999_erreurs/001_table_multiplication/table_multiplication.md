@@ -14,7 +14,7 @@ last_modified_date: 2020-05-02 11:19:43
 # La table de multiplication
 
 <div align="center">
-<img src="./assets/TableDeMult.webp" width="450" alt="Ancienne table de multiplication rose de dos de cahier, de 2 à 13 fois 1 à 10, avec signes d'arithmétique et chiffres romains" loading="lazy"/>
+<img src="./assets/TableDeMult.webp" width="450" alt="Ancienne table de multiplication rose de dos de cahier, de 2 à 13 fois 1 à 10, avec signes d'arithmétique et chiffres romains"/>
 </div>
 
 ## Introduction

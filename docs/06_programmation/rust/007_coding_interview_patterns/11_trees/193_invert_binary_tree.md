@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Invert Binary Tree
 
 <div align="center">
-<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300" loading="lazy"/>
+<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300"/>
 </div>
 
 * Invert a binary tree and returns its root

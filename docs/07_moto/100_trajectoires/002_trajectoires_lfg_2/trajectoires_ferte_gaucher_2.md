@@ -25,7 +25,7 @@ Si besoin, la [première partie]({%link docs/07_moto/100_trajectoires/001_trajec
 Dans ce billet on va parler de la partie Technique, le 1.6 km qui est au nord (en haut dans le plan ci-dessous)
 
 <div align="center">
-<img src="./assets/Trajectoires-LFG-scaled.webp" alt="Plan du circuit de La Ferté-Gaucher avec les repères de trajectoire marqués en rouge et orange" width="900" loading="lazy"/>
+<img src="./assets/Trajectoires-LFG-scaled.webp" alt="Plan du circuit de La Ferté-Gaucher avec les repères de trajectoire marqués en rouge et orange" width="900"/>
 </div>
 
 

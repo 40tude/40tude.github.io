@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Bipartite Graph Validation
 
 <div align="center">
-<img src="../assets/chap_13.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 13 label, the chapter on graphs" width="300" loading="lazy"/>
+<img src="../assets/chap_13.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 13 label, the chapter on graphs" width="300"/>
 </div>
 
 * Given an undirected graph

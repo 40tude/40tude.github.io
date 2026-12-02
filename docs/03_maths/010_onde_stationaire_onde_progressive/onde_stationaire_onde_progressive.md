@@ -16,7 +16,6 @@ last_modified_date: 2026-11-30 22:13:35
 <img src="./assets/img00.webp"
     alt="Laboratoire futuriste où une onde stationnaire lumineuse bleue présente plusieurs nœuds et ventres entre deux dispositifs métalliques, avec un tableau affichant l'équation y = A cos(kx) et la relation k = 2π/λ."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>L'onde stationnaire ne bouge pas... mais elle n'en est pas moins spectaculaire</figcaption>
 </figure>

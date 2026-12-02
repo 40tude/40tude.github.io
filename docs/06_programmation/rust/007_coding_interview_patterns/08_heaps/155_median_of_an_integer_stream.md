@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Median of an Integer Stream
 
 <div align="center">
-<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300" loading="lazy"/>
+<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300"/>
 </div>
 
 * Design a structure where we can add i32 from a data stream and get the median

@@ -34,7 +34,7 @@ Je met noir sur blanc, une fois pour toute, deux ou trois trucs qui me mettent t
 
 
 <div align="center">
-<img src="./assets/img00_bis.webp" alt="drawing" width="450"/>
+<img loading="lazy" src="./assets/img00_bis.webp" alt="drawing" width="450"/>
 <p>Do you remember...🎵</p>
 </div>
 
@@ -302,12 +302,12 @@ On se met dans le cas où
 **PANIQUE!** 😡
 
 <div align="center">
-<img src="./assets/img01.png" alt="drawing" width="600"/>
+<img loading="lazy" src="./assets/img01.png" alt="drawing" width="600"/>
 </div>
 
 
 <div align="center">
-<img src="./assets/img02.png" alt="drawing" width="600"/>
+<img loading="lazy" src="./assets/img02.png" alt="drawing" width="600"/>
 </div>
 
 * Il semble qu'il n'a rien poussé
@@ -327,7 +327,7 @@ Cela nous ramène à 2 commits en arrière dans le ``staging area``. Je fais -2 
 Le gros fichier n'est plus suivi
 
 <div align="center">
-<img src="./assets/img03.png" alt="drawing" width="600"/>
+<img loading="lazy" src="./assets/img03.png" alt="drawing" width="600"/>
 </div>
 
 Éditer ``.gitignore``
@@ -619,7 +619,7 @@ Clairement je n'ai pas encore le réflexe... Je promets, je vais faire un effort
 * Je choisis Branch/Merge/b1
 
 <div align="center">
-<img src="./assets/img04.png" alt="drawing" width="400"/>
+<img loading="lazy" src="./assets/img04.png" alt="drawing" width="400"/>
 </div>
 
 Quand le merge est fait, je commit `main`
@@ -631,7 +631,7 @@ Je peux alors supprimer la branche ``b1``
 {: .no_toc }
 
 <div align="center">
-<img src="./assets/img05.png" alt="drawing" width="400"/>
+<img loading="lazy" src="./assets/img05.png" alt="drawing" width="400"/>
 </div>
 
 
@@ -639,7 +639,7 @@ Ensuite on fait un commit de ``main``
 Voir le graphe en bas à gauche
 
 <div align="center">
-<img src="./assets/img06.png" alt="drawing" width="400"/>
+<img loading="lazy" src="./assets/img06.png" alt="drawing" width="400"/>
 </div>
 
 

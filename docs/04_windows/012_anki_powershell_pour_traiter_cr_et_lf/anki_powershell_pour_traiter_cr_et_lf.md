@@ -12,7 +12,7 @@ last_modified_date: 2023-03-02 09:31:04
 # Anki - PowerShell pour traiter CR et LF
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise"/>
 </div>
 
 

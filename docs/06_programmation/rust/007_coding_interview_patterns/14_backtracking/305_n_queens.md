@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # N Queens
 
 <div align="center">
-<img src="../assets/chap_14.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 14 label, the chapter on backtracking" width="300" loading="lazy"/>
+<img src="../assets/chap_14.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 14 label, the chapter on backtracking" width="300"/>
 </div>
 
 * There is a chessboard of size `nxn`

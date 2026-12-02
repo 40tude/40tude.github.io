@@ -51,7 +51,6 @@ last_modified_date: 2026-05-06 09:27:46
 <img src="./assets/img00.webp"
     alt="Under Windows 11, use Ollama to install and run LLM locally"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Under Windows 11, use Ollama to install and run LLM locally</figcaption>
 </figure>

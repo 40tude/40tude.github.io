@@ -10,7 +10,7 @@ last_modified_date: 2023-02-03 15:42:14
 ---
 
 <div align="center">
-<img src="./assets/image-81.webp" alt="Logo de PowerShell, un chevron blanc et un trait de soulignement sur un parallélogramme bleu" loading="lazy"/>
+<img src="./assets/image-81.webp" alt="Logo de PowerShell, un chevron blanc et un trait de soulignement sur un parallélogramme bleu"/>
 </div>
 
 # Configurer Remote PowerShell (WinRM) dans un WORKGROUP

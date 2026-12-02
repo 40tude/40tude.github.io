@@ -14,7 +14,7 @@ last_modified_date : 2026-12-01 09:18:21
 # Flatten a Multi-Level Linked List
 
 <div align="center">
-<img src="../assets/chap_03.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 03 label, the chapter on linked lists" width="300" loading="lazy"/>
+<img src="../assets/chap_03.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 03 label, the chapter on linked lists" width="300"/>
 </div>
 
 * Flatten the multi-level linked list into a single-level linked list by linking the end of each level to the start of the next one.

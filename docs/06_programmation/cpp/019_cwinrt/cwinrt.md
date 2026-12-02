@@ -26,7 +26,7 @@ Cela dit, après avoir exécuté les exemples, lu la doc et fouiné un peu sur l
 Attention, les préliminaires et pré-requis ci-dessous ne sont pas innocents. Je suis sous Windows Anniversary avec toutes les mises à jour qui vont bien. Voilà ce que cela donne pour Windows. Attention, le N° 14393.576 est important (plus d'infos un peu plus bas).
 
 <div align="center">
-<img src="./assets/ConfigWin.webp" alt="Informations système : Windows 10 Professionnel version 1607, build 14393.576" loading="lazy"/>
+<img src="./assets/ConfigWin.webp" alt="Informations système : Windows 10 Professionnel version 1607, build 14393.576"/>
 </div>
 
 

@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Merge Overlapping Intervals
 
 <div align="center">
-<img src="../assets/chap_09.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 09 label, the chapter on intervals" width="300" loading="lazy"/>
+<img src="../assets/chap_09.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 09 label, the chapter on intervals" width="300"/>
 </div>
 
 * Merge an array of intervals so there are no overlapping intervals

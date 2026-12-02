@@ -19,7 +19,7 @@ Les dernières versions de mes solutions, qu'elles soient documentées ou non su
 
 
 <div align="center">
-<img src="./assets/img_01.webp" alt="VS Code sur le dépôt codingame_py, main.py du puzzle 23_1x1x1_rubik en débogage avec sa table LUT des rotations" width="560" loading="lazy"/>
+<img src="./assets/img_01.webp" alt="VS Code sur le dépôt codingame_py, main.py du puzzle 23_1x1x1_rubik en débogage avec sa table LUT des rotations" width="560"/>
 </div>
 
 

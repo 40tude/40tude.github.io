@@ -15,7 +15,7 @@ last_modified_date : 2026-12-02 17:50:16
 # Who Owns What in Rust Loops? (And Why It Matters)
 
 <div align="center">
-<img src="./assets/cover.webp" alt="Illustration of a for loop conveyor belt carrying name tags Ye, Paul Atreides and Naomi Nagata under signs Copy, Move and Reference" width="450" loading="lazy"/>
+<img src="./assets/cover.webp" alt="Illustration of a for loop conveyor belt carrying name tags Ye, Paul Atreides and Naomi Nagata under signs Copy, Move and Reference" width="450"/>
 </div>
 
 

@@ -80,7 +80,7 @@ int main(){
 Voilà ce que j'obtiens en sortie :
 
 <div align="center">
-<img src="./assets/accents1.webp" alt="Console TestSTL dont les accents sont mal affichés, avec les éléments du vecteur avant et après le tri" loading="lazy"/>
+<img src="./assets/accents1.webp" alt="Console TestSTL dont les accents sont mal affichés, avec les éléments du vecteur avant et après le tri"/>
 </div>
 
 

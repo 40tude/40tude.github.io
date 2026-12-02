@@ -30,7 +30,7 @@ Un voyage depuis les intérêts composés jusqu'aux ressources finies de la plan
 
 
 <div align="center">
-<img src="./assets/image-45.webp" alt="Cubes en bois marqués du symbole pourcent empilés en escalier, avec une flèche blanche qui monte en courbe exponentielle" loading="lazy"/>
+<img src="./assets/image-45.webp" alt="Cubes en bois marqués du symbole pourcent empilés en escalier, avec une flèche blanche qui monte en courbe exponentielle"/>
 </div>
 
 

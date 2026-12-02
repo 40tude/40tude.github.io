@@ -74,7 +74,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img06.webp" alt="Floating mountains covered with jungle in the mist, like the landscapes of the film Avatar" width="450" loading="lazy"/><br/>
+<img src="./assets/img06.webp" alt="Floating mountains covered with jungle in the mist, like the landscapes of the film Avatar" width="450"/><br/>
 <span></span>
 </div>
 

@@ -15,7 +15,7 @@ last_modified_date : 2025-06-24 12:00:00
 # Multithreaded Mandelbrot Sets in Rust
 
 <div align="center">
-<img src="./assets/image_rgb_11.webp" alt="Multithreaded Mandelbrot Sets in Rust" width="640" loading="lazy"/>
+<img src="./assets/image_rgb_11.webp" alt="Multithreaded Mandelbrot Sets in Rust" width="640"/>
 </div>
 
 

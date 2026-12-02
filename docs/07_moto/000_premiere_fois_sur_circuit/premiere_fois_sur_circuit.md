@@ -24,7 +24,6 @@ last_modified_date: 2026-06-17 16:05:44
 <img src="./assets/image-25.webp"
     alt="Première journée sur circuit avec le MT07"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Première journée sur circuit avec le MT07</figcaption>
 </figure>

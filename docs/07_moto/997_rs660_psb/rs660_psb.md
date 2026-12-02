@@ -52,7 +52,6 @@ last_modified_date: 2026-06-12 09:56:58
 <img src="./assets/img00.webp"
     alt="Premier roulage avec la RS 660"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Premier roulage avec la RS 660</figcaption>
 </figure>

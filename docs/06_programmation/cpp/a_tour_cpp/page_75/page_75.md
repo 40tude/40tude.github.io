@@ -17,7 +17,6 @@ last_modified_date: 2020-05-02 23:19:33
     src="./assets/img00.webp"
     alt="Couverture du livre A Tour of C++ de Bjarne Stroustrup"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>A Tour of C++, Bjarne Stroustrup</figcaption>
 </figure>

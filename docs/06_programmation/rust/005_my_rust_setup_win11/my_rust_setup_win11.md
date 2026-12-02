@@ -14,7 +14,7 @@ last_modified_date : 2026-01-09 19:00:00
 # Rust on Windows 11, My Complete Setup Guide
 
 <div align="center">
-<img src="./assets/rust_analyzer.webp" alt="The rust-analyzer logo, a black r and dot above a white a on a dark square" width="225" loading="lazy"/>
+<img src="./assets/rust_analyzer.webp" alt="The rust-analyzer logo, a black r and dot above a white a on a dark square" width="225"/>
 </div>
 
 ## Install Rust

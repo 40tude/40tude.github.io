@@ -25,7 +25,6 @@ last_modified_date: 2026-06-11 11:00:15
 <img src="./assets/LFG2.webp"
     alt="Describe the image here"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>I'm a legend</figcaption>
 </figure>

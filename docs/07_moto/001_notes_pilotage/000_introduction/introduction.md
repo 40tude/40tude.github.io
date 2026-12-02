@@ -23,7 +23,6 @@ last_modified_date: 2026-06-12 08:07:56
 <img src="./assets/img01.webp"
     alt="Tout premier roulage avec le MT 07"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Tout premier roulage avec le MT 07</figcaption>
 </figure>

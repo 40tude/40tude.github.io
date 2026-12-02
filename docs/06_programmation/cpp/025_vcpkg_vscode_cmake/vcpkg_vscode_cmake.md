@@ -15,7 +15,7 @@ last_modified_date: 2023-01-12 00:12:49
 
 
 <div align="center">
-<img src="./assets/image-14.webp" alt="The vcpkg word over the VS Code and CMake logos" width="450" loading="lazy"/>
+<img src="./assets/image-14.webp" alt="The vcpkg word over the VS Code and CMake logos" width="450"/>
 </div>
 
 

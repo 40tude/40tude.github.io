@@ -68,7 +68,7 @@ code .
 * Click the 'Build Latex project' option
 
 <div align="center">
-<img src="./assets/image-85.webp" alt="VSCode with test.tex open and the LaTeX Workshop TEX panel listing Build LaTeX project and View LaTeX PDF" width="900" loading="lazy"/>
+<img src="./assets/image-85.webp" alt="VSCode with test.tex open and the LaTeX Workshop TEX panel listing Build LaTeX project and View LaTeX PDF" width="900"/>
 </div>
 
 

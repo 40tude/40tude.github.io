@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Largest Square in a Matrix
 
 <div align="center">
-<img src="../assets/chap_15.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 15 label, the chapter on dynamic programming" width="300" loading="lazy"/>
+<img src="../assets/chap_15.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 15 label, the chapter on dynamic programming" width="300"/>
 </div>
 
 * Determine the area of the largest square of 1's in a binary matrix.

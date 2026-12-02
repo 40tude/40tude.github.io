@@ -17,7 +17,7 @@ Je suis sous Windows 11 22H2. Cette fonction de sauvegarde sur disque externe ex
 C'est parti oui mais bon, pour l'instant, alors qu'un disque USB SSD est pourtant branché sur la LiveBox, côté le PC, je ne vois cette dernière que dans l'infrastructure réseau et impossible d'atteindre le disque.
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="Section Infrastructure réseau de l'explorateur où l'Orange Livebox apparaît seule, sans accès au disque" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="Section Infrastructure réseau de l'explorateur où l'Orange Livebox apparaît seule, sans accès au disque"/>
 </div>
 
 

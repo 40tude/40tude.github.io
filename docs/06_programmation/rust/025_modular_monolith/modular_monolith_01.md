@@ -71,7 +71,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img08.webp" alt="A large standing stone in a field with Stonehenge in the background" width="450" loading="lazy"/><br/>
+<img src="./assets/img08.webp" alt="A large standing stone in a field with Stonehenge in the background" width="450"/><br/>
 <span></span>
 </div>
 

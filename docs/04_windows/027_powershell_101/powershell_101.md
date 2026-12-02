@@ -12,7 +12,7 @@ last_modified_date : 2025-10-29 13:00:00
 ---
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Blue illustration of a terminal window with the Windows PowerShell and PowerShell logos and a gear" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Blue illustration of a terminal window with the Windows PowerShell and PowerShell logos and a gear" width="450"/><br/>
 <span>PowerShell and Windows PowerShell</span>
 </div>
 

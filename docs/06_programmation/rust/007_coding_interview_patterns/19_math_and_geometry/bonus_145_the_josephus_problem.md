@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # The Josephus Problem
 
 <div align="center">
-<img src="../assets/chap_19.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 19 label, the chapter on math and geometry" width="300" loading="lazy"/>
+<img src="../assets/chap_19.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 19 label, the chapter on math and geometry" width="300"/>
 </div>
 
 * There are n people standing in a circle, numbered from 0 to `n - 1`. 

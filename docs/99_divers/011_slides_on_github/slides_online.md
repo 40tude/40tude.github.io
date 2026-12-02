@@ -13,7 +13,7 @@ last_modified_date: 2025-03-27 19:00:00
 # Publish Slides On GitHub with revealjs
 
 <div align="center">
-<img src="./assets/img_99.webp" alt="The reveal.js logo, a yellow and pink slide shape next to the words reveal js" width="900" loading="lazy"/>
+<img src="./assets/img_99.webp" alt="The reveal.js logo, a yellow and pink slide shape next to the words reveal js" width="900"/>
 </div>
 
 

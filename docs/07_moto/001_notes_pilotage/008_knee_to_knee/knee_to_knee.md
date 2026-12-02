@@ -26,7 +26,6 @@ last_modified_date: 2026-04-25 09:17:00
 <img src="./assets/image-52.webp"
     alt="Describe the image here"
     style="width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>I'm a legend</figcaption>
 </figure>

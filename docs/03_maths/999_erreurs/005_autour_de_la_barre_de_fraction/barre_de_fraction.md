@@ -26,7 +26,7 @@ Prenons une analogie "débile" afin de bien marquer les esprits.
 Dans un cas très simple (oui, oui je connais mes tables de multiplication et je sais que 18 divisé par 9 ça fait 2) voilà, en toute rigueur, ce que nous devrions écrire :
 
 <div align="center">
-<img src="./assets/Division0.webp" alt="18/9 écrit en toute rigueur comme 9x2/9 en divisant haut et bas par 9, puis la version rapide où l'on raye les 9 en rouge, résultat 2" width="900" loading="lazy"/>
+<img src="./assets/Division0.webp" alt="18/9 écrit en toute rigueur comme 9x2/9 en divisant haut et bas par 9, puis la version rapide où l'on raye les 9 en rouge, résultat 2" width="900"/>
 </div>
 
 

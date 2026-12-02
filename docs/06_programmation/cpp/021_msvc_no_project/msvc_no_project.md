@@ -41,7 +41,7 @@ add_executable (TestNoProject main.cpp)
 * À partir de là, Visual Studio utilise les infos du fichier ``CMakeLists.txt`` pour générer les cibles nécessaires. Comme il est gentil il nous dit ce qu'il fait dans la console de sortie.
 
 <div align="center">
-<img src="./assets/noproject1.webp" alt="Fenêtre Sortie de Visual Studio : CMake génère le cache et extrait les informations des cibles du dossier" width="900" loading="lazy"/>
+<img src="./assets/noproject1.webp" alt="Fenêtre Sortie de Visual Studio : CMake génère le cache et extrait les informations des cibles du dossier" width="900"/>
 </div>
 
 

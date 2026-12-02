@@ -28,7 +28,7 @@ Peut être mais nous, pour l'instant, on va faire simple, on va s'en tenir aux d
 Un premier exemple très simple pour commencer où on cherche à déterminer la valeur de x
 
 <div align="center">
-<img src="./assets/egalite2.webp" alt="Résolution manuscrite de x+8=12 : on retranche 8 des deux côtés en rouge, les 8 se rayent en bleu, et x=4" width="900" loading="lazy"/>
+<img src="./assets/egalite2.webp" alt="Résolution manuscrite de x+8=12 : on retranche 8 des deux côtés en rouge, les 8 se rayent en bleu, et x=4" width="900"/>
 </div>
 
 Heu... Déjà, il faut prendre ça comme un jeu, une intrigue, une enquête. C'est surtout pas une punition. Dis toi qu'on a une situation, un meurtre dans la cuisine, t'arrives, tu inspecte les lieux, tu cherches des indices, tu utilise ton flaire... Et tu découvre l'assassin. Ben ici c'est pareil. T'arrives, je te donne les faits, à toi de cherche la valeur de x qui répond à la situation.

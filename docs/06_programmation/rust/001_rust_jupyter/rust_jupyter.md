@@ -14,7 +14,7 @@ last_modified_date: 2025-06-23 22:00:00
 # Using Rust in Jupyter Notebooks on Windows
 
 <div align="center">
-<img src="./assets/img_00.webp" alt="The Rust logo, a black R inside a cog wheel" width="450" loading="lazy"/>
+<img src="./assets/img_00.webp" alt="The Rust logo, a black R inside a cog wheel" width="450"/>
 </div>
 
 I highly recommend you to read this [checklist]({%link docs/06_programmation/cpp/026_cpp_jupyter/cpp_jupyter.md%}) where I explain, in 6 easy steps, how to install Jupyter Lab (Jupyter Server + Jupyter Lab UI) and xeus-cling (C++ kernel).

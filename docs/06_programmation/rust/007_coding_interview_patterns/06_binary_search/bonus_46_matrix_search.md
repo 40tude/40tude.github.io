@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Matrix Search
 
 <div align="center">
-<img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300" loading="lazy"/>
+<img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300"/>
 </div>
 
 * Determine if a target value exists in a matrix. 
@@ -114,7 +114,7 @@ fn matrix_search(matrix: &[Vec<i32>], target: i32) -> bool {
 **About Rust :**
 * This code panic with empty matrix
 * No need for `&vec![...`, ``&[`` is enough
-* **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
+* **YES** : tested on the [Rust Playground](https://play.rust-lang.org/){: loading="lazy"}
 
 
 ```rust

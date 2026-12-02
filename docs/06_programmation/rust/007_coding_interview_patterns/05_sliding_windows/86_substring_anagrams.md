@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Substring Anagrams
 
 <div align="center">
-<img src="../assets/chap_05.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 05 label, the chapter on sliding windows" width="300" loading="lazy"/>
+<img src="../assets/chap_05.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 05 label, the chapter on sliding windows" width="300"/>
 </div>
 
 * Given 2 strings of lowercase English letters `s` and `t`, return the number of substrings in s that are anagrams of t

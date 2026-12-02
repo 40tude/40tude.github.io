@@ -39,7 +39,7 @@ Pour fixer les idées. Si on imagine qu'on est sur la piste de 14H à 17H je pen
 Ah, au fait, bien sûr, si vous avez un collègue qui débute aussi, emmenez-le avec vous. Vous vous sentirez moins seul dans l'adversité et vous pourrez toujours comparer vos sensations.
 
 <div align="center">
-<img src="./assets/fautyaller.webp" alt="Deux jeunes snowboarders en combinaison jaune posent avec leur planche, prêts à y aller" loading="lazy"/>
+<img src="./assets/fautyaller.webp" alt="Deux jeunes snowboarders en combinaison jaune posent avec leur planche, prêts à y aller"/>
 </div>
 
 

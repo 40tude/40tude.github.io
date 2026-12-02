@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Binary Tree Symetry
 
 <div align="center">
-<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300" loading="lazy"/>
+<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300"/>
 </div>
 
 * Determine if a binary tree is vertically symmetric. That is, the left subtree of the root node is a

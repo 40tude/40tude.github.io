@@ -81,7 +81,7 @@ generates slides
 <small>40tude · 2026</small>
 </div>
 
-<img src="assets/img00.webp" style="max-height: 30vh;">
+<img loading="lazy" src="assets/img00.webp" style="max-height: 30vh;">
 
 
 
@@ -151,7 +151,7 @@ Because these equations describe
 <!-- * More atoms means more decay events per second. -->
 * Solution (exponential decay): $N(t) = N_0 e^{-\lambda t}$
 
-<img src="assets/img09.webp" style="max-height: 30vh;">
+<img loading="lazy" src="assets/img09.webp" style="max-height: 30vh;">
 
 
 
@@ -164,7 +164,7 @@ Because these equations describe
 * Any law involving force (from gravity to electromagnetism) is naturally second-order
 * In wave equations, the second derivative describes how a disturbance "snaps back" toward equilibrium, allowing energy to propagate through space.
 
-<img src="assets/img07.webp" style="max-height: 30vh;">
+<img loading="lazy" src="assets/img07.webp" style="max-height: 30vh;">
 
 
 
@@ -229,7 +229,7 @@ The second spatial derivative measures **curvature**: how different a point is f
 
 
 
-<img src="assets/img10.webp" style="max-height: 25vh;">
+<img loading="lazy" src="assets/img10.webp" style="max-height: 25vh;">
 
 
 
@@ -257,7 +257,7 @@ Which explains why the same equations appear in heat, waves, quantum mechanics, 
 
 # From local to global: variational principles
 
-<img src="assets/img02.webp" style="max-height: 30vh;">
+<img loading="lazy" src="assets/img02.webp" style="max-height: 30vh;">
 
 
 

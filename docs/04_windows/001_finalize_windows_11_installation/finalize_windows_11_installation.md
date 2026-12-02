@@ -11,7 +11,7 @@ last_modified_date: 2023-12-03 15:34:12
 ---
 
 <div align="center">
-<img src="./assets/img01.webp" alt="The blue Windows 11 logo, four-pane window and wordmark, heading the post-installation checklist" width="900" loading="lazy"/>
+<img src="./assets/img01.webp" alt="The blue Windows 11 logo, four-pane window and wordmark, heading the post-installation checklist" width="900"/>
 </div>
 
 

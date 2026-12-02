@@ -25,7 +25,7 @@ C'est le deuxième volume de cette trilogie romanesque qui va nous amener du mil
 Si besoin le [premier épisode]({%link docs/07_moto/100_trajectoires/003_le_vigeant_1/le_vigeant_1.md%}) est ici.
 
 <div align="center">
-<img src="./assets/Trajectoires-Vigeant-4-scaled.webp" alt="Plan du circuit du Vigeant découpé en trois zones numérotées 1, 2 et 3, repères de trajectoire en rouge" width="900" loading="lazy"/>
+<img src="./assets/Trajectoires-Vigeant-4-scaled.webp" alt="Plan du circuit du Vigeant découpé en trois zones numérotées 1, 2 et 3, repères de trajectoire en rouge" width="900"/>
 </div>
 
 

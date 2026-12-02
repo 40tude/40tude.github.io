@@ -723,7 +723,7 @@ print("That is the sense in which the tail is 'heavy'.")
 ```
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img11.webp"
+<img loading="lazy" src="./assets/img11.webp"
     alt="Heavy Tail > Exponential"
     style="width: 100%; height: auto;"
     loading="lazy"

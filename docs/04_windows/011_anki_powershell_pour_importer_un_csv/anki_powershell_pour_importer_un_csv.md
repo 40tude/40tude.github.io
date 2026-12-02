@@ -13,7 +13,7 @@ last_modified_date: 2023-03-01 23:48:57
 # Anki - PowerShell pour importer un .csv
 
 <div align="center">
-<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise" loading="lazy"/>
+<img src="./assets/image-84.webp" alt="Icône de l'application Anki, deux étoiles bleues sur une carte grise"/>
 </div>
 
 ## Les épisodes de la série

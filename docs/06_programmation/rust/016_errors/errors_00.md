@@ -649,7 +649,7 @@ The program '[30708] ex02.exe' has exited with code 0 (0x0).
 In fact, with [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}), if I press `CTRL+ALT` I can reveal the datatype. Click on the screen capture below and look for the data type in gray:
 
 <div align="center">
-<img src="./assets/img11.webp" alt="ex02.rs with inlay hints: f is a Result<File, Error> returned by std::fs::File::open(foo.txt)" width="450" loading="lazy"/><br/>
+<img loading="lazy" src="./assets/img11.webp" alt="ex02.rs with inlay hints: f is a Result<File, Error> returned by std::fs::File::open(foo.txt)" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -683,7 +683,7 @@ fn main() {
 On the lhs of the equal sign, I express my expectation. I expect a `std::fs::File`. Obviously this does not fly very well. We don't even need to try to build. Indeed, the red squiggles warn us and if we hover them with the cursor we get a clear explanation and some advises. See below:
 
 <div align="center">
-<img src="./assets/img12.webp" alt="Compiler error in ex03.rs: mismatched types, expected std::fs::File, found Result<File, io::Error>, with a hint to use expect" width="450" loading="lazy"/><br/>
+<img loading="lazy" src="./assets/img12.webp" alt="Compiler error in ex03.rs: mismatched types, expected std::fs::File, found Result<File, io::Error>, with a hint to use expect" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -853,7 +853,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 1. We get access to the type alias `pub type Result<T> = result::Result<T, Error>`
 
 <div align="center">
-<img src="./assets/img16.webp" alt="Hover on io::Result in the Read trait source: pub type Result<T> = result::Result<T, Error>, a specialized Result for I/O" width="450" loading="lazy"/><br/>
+<img loading="lazy" src="./assets/img16.webp" alt="Hover on io::Result in the Read trait source: pub type Result<T> = result::Result<T, Error>, a specialized Result for I/O" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 

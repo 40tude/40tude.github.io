@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Combine Sorted Linked Lists
 
 <div align="center">
-<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300" loading="lazy"/>
+<img src="../assets/chap_08.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 08 label, the chapter on heaps" width="300"/>
 </div>
 
 * Given ``k`` linked lists, each sorted ascending, combine them in one sorted linked list

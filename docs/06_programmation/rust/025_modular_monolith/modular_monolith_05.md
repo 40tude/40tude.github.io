@@ -74,7 +74,7 @@ All the [examples](https://github.com/40tude/modular_monolith_tuto) are on GitHu
 
 
 <div align="center">
-<img src="./assets/img05.webp" alt="A weathered standing stone, a menhir, in a grassy field under a cloudy sky" width="450" loading="lazy"/><br/>
+<img src="./assets/img05.webp" alt="A weathered standing stone, a menhir, in a grassy field under a cloudy sky" width="450"/><br/>
 <span></span>
 </div>
 

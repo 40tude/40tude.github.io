@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Swap Odd and Even Bits
 
 <div align="center">
-<img src="../assets/chap_18.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 18 label, the chapter on bit manipulation" width="300" loading="lazy"/>
+<img src="../assets/chap_18.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 18 label, the chapter on bit manipulation" width="300"/>
 </div>
 
 * Given an u32 return an integer where all the  bits in even position are swapped with their adjacent odd bits

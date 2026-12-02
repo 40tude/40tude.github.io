@@ -14,7 +14,7 @@ last_modified_date : 2026-03-07 18:00:00
 ---
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Glowing purple troll-like character holding a UV capsule, under the title UV Package Manager, Python logos around" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Glowing purple troll-like character holding a UV capsule, under the title UV Package Manager, Python logos around" width="450"/><br/>
 <span>UV Python Package Manager: The Essentials</span>
 </div>
 

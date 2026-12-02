@@ -16,7 +16,7 @@ last_modified_date: 2023-01-12 00:12:28
 We are in May 2021 and my version of Visual Studio Communitiy is 16.9.5
 
 <div align="center">
-<img src="./assets/image-1.webp" alt="About Microsoft Visual Studio dialog: Visual Studio Community 2019 version 16.9.5" width="600" loading="lazy"/>
+<img src="./assets/image-1.webp" alt="About Microsoft Visual Studio dialog: Visual Studio Community 2019 version 16.9.5" width="600"/>
 </div>
 
 

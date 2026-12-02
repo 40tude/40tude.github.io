@@ -224,7 +224,7 @@ The **generalized** Riemann Hypothesis extends the same statement to a whole fam
 > **Does this break RSA and my credit card?** No. RSA security relies on the difficulty of factoring a number $$n = p \times q$$ into its two big primes. The Riemann Hypothesis describes how primes are distributed *on average*. It gives no method to factor anything. Besides, cryptographers already assumed it was true. The real long-term threat to RSA is quantum computing, not Riemann.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img00a.webp"
+<img loading="lazy" src="./assets/img00a.webp"
     alt="Pierre de Fermat, quill in hand, at a desk covered with old books, next to a glowing blue humanoid AI writing on a transparent screen. The screen shows Fermat's Last Theorem, a^n + b^n = c^n with n > 2, followed by a chain of derivatives and integrals that ends with 'Contradiction for integer n > 2', every line ticked with a green check mark"
     style="width: 100%; height: auto;"
     loading="lazy"

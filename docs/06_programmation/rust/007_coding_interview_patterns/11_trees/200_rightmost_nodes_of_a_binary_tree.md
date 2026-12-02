@@ -14,7 +14,7 @@ last_modified_date : 2025-06-22 09:00:00
 # Rightmost Nodes of a Binary Tree
 
 <div align="center">
-<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300" loading="lazy"/>
+<img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300"/>
 </div>
 
 * Return an array containing the values of the rightmost nodes at each level of a binary tree.

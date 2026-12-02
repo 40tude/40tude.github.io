@@ -14,7 +14,7 @@ last_modified_date: 2026-12-02 22:40:56
 # Install Windows 11 with a USB key
 
 <div align="center">
-<img src="./assets/image-47.webp" alt="An ISO disc image file icon next to the blue Windows logo, the two ingredients of a bootable Windows 11 USB key" loading="lazy"/>
+<img src="./assets/image-47.webp" alt="An ISO disc image file icon next to the blue Windows logo, the two ingredients of a bootable Windows 11 USB key"/>
 </div>
 
 ## Check the target PC

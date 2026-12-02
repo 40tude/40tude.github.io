@@ -12,7 +12,7 @@ last_modified_date: 2023-11-30 15:35:48
 # Patch
 
 <div align="center">
-<img src="./assets/image-38.webp" width=450 alt="Main posant un patch rond couleur chair sur un bras, clin d'oeil au titre de cette page sur diff et patch" loading="lazy"/>
+<img src="./assets/image-38.webp" width=450 alt="Main posant un patch rond couleur chair sur un bras, clin d'oeil au titre de cette page sur diff et patch"/>
 </div>
 
 C'est juste une cheat-sheet car je ne me rappelle jamais comment on doit procéder. J'en profite pour coller ici un moyen de faire la différence entre 2 répertoires.
