@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 140
 date               : 2025-06-27 09:00:00
-last_modified_date : 2025-06-30 12:00:00
+last_modified_date : 2026-12-02 17:26:51
 ---
 
 <!-- <h2 align="center">
@@ -357,7 +357,7 @@ Just to make sure we are on the same page. There are 2 kinds of mutability to co
 1. Mutability of the reference target controls whether we can modify the value through the reference.
 1. Mutability of the binding controls whether we can assign a new reference to the variable.
 
-If you don't feel confident enough to explain this concept to your kids, read this [page about Mutability]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}).
+If you don't feel confident enough to explain this concept to your kids, read this [page about Mutability]({%link docs/06_programmation/rust/004_mutability/mutability_04_us.md%}).
 
 In the the code below we focus on the mutability of the reference. Let's run the code!
 
