@@ -8,7 +8,7 @@ nav_order: 6
 
 #math: mathjax
 date: 2017-10-05 23:12:29
-last_modified_date: 2020-05-01 23:35:59
+last_modified_date: 2026-12-03 00:42:19
 ---
 
 
@@ -30,17 +30,17 @@ Dans un cas très simple (oui, oui je connais mes tables de multiplication et je
 </div>
 
 
-### Ligne 1
-Y a un 9 au dénominateur.  
-Je remarque que 18 est un multiple de 9.  
-Je fais apparaître le 9 en haut.  
-Ensuite je divise par 9 en haut et en bas.  
+## Ligne 1
+Y a un 9 au dénominateur.
+Je remarque que 18 est un multiple de 9.
+Je fais apparaître le 9 en haut.
+Ensuite je divise par 9 en haut et en bas.
 Il reste 2 sur 1. Donc le résultat c'est 2.
 
-### Ligne 2
-C'est la version "TGV" de la version précédente.  
-Je fais apparaître le 9 en haut.  
-Je simplifie (en rayant les 9) directement en haut et en bas. 
+## Ligne 2
+C'est la version "TGV" de la version précédente.
+Je fais apparaître le 9 en haut.
+Je simplifie (en rayant les 9) directement en haut et en bas.
 Il reste le 2.
 
 Voici un autre exemple ou on utilise la méthode TGV. Ceci dit, il ne faut jamais oublier que lorsqu'on raye, en fait, on divise par un même nombre le dénominateur et le numérateur.
@@ -50,22 +50,22 @@ Voici un autre exemple ou on utilise la méthode TGV. Ceci dit, il ne faut jamai
 </div>
 
 
-Dans l'exemple ci-dessus, pas la peine d'additionner les puissances au dénominateur ou au numérateur. Rappelons-nous le fameux mantra Indien : 
+Dans l'exemple ci-dessus, pas la peine d'additionner les puissances au dénominateur ou au numérateur. Rappelons-nous le fameux mantra Indien :
 
 {: .important }
-Avant de me lancer dans le calcul, je prends un peu de recul. 
+Avant de me lancer dans le calcul, je prends un peu de recul.
 
-On réalise alors que l'on a que des fractions qui se multiplient entre elles et qu'on retrouve au numérateur et au dénominateur des termes communs.  
-Cela entraîne les simplifications 
+On réalise alors que l'on a que des fractions qui se multiplient entre elles et qu'on retrouve au numérateur et au dénominateur des termes communs.
+Cela entraîne les simplifications
 1. Le 1 rouge. Je raye le x carré en haut et en bas
 2. Le 2 rouge. Je raye le x cube en haut et en bas
 
-Au pire, on pouvait faire la somme des exposants en haut et en bas.    
-Allez-y faites le.   
-Vous devez trouver le même résultat.  
+Au pire, on pouvait faire la somme des exposants en haut et en bas.
+Allez-y faites le.
+Vous devez trouver le même résultat.
 Je rappelle que 5-5 = 0 et que $$ x^0=1$$.
 
-### Un exemple plus vraisemblable
+## Un exemple plus vraisemblable
 
 <div align="center">
 <img src="./assets/fraction.webp" alt="Simplification manuscrite de (3x²-18x+27)/(6x-18) : on factorise en 3(x-3)²/6(x-3), on raye, résultat (x-3)/2" width="900" loading="lazy"/>
@@ -86,7 +86,7 @@ Je rappelle que 5-5 = 0 et que $$ x^0=1$$.
 
 
 ## Next ?
-A toi de jouer.  
-Personne ne peut le faire à ta place. 
+A toi de jouer.
+Personne ne peut le faire à ta place.
 Prend ton bouquin de maths et fais des exercices, reprends les exercices que vous avez fait en cours
 Au pire si tu bute sur un truc, ramène tes calculs sur une copie propre puis demande à ton prof demain
