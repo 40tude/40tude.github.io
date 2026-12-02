@@ -21,6 +21,9 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   # is accessibility/SEO metadata, not content. To detect it, every alt value is
   # blanked in the removed and in the added lines; if both lists are then equal,
   # nothing else changed.
+  # Same for loading="..." (lazy-loading of iframes and images): a performance
+  # hint, not content. The attribute is removed from both lists, and a line
+  # holding nothing but that attribute (multi-line tag) is ignored.
   # Category and series index pages carry a fake 1964 date on purpose (keeps
   # them out of "recently updated" and out of the sitemap lastmod): never
   # overwrite it. Only the front matter is checked.
@@ -32,11 +35,13 @@ git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR \
   if git cat-file -e "HEAD:$file" 2>/dev/null; then
     other=$(git diff --cached -U0 -- "$file" \
       | grep -E '^[-+]' | grep -vE '^(\+\+\+|---) ' \
-      | grep -vE '^[-+](description|lang|image)[[:space:]]*:')
-    removed=$(printf '%s\n' "$other" | grep '^-' | cut -c2- | sed -E 's/alt="[^"]*"/alt=""/g' | sort)
-    added=$(printf '%s\n' "$other" | grep '^+' | cut -c2- | sed -E 's/alt="[^"]*"/alt=""/g' | sort)
+      | grep -vE '^[-+](description|lang|image)[[:space:]]*:' \
+      | grep -vE '^[-+][[:space:]]*loading="[^"]*"[[:space:]]*'$'\r''?$')
+    normalize='s/alt="[^"]*"/alt=""/g; s/[[:space:]]+loading="[^"]*"//g'
+    removed=$(printf '%s\n' "$other" | grep '^-' | cut -c2- | sed -E "$normalize" | sort)
+    added=$(printf '%s\n' "$other" | grep '^+' | cut -c2- | sed -E "$normalize" | sort)
     if [ -z "$other" ] || [ "$removed" = "$added" ]; then
-      echo "pre-commit: $file: only description/lang/image/alt changed, last_modified_date kept" >&2
+      echo "pre-commit: $file: only description/lang/image/alt/loading changed, last_modified_date kept" >&2
       continue
     fi
   fi
