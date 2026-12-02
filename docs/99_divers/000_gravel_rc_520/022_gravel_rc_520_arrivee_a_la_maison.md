@@ -6,7 +6,7 @@ image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-02 22:52:31
 ---
 
 # Gravel RC 520
@@ -77,7 +77,6 @@ J'aime bien les [vidéos de cette chaine](https://youtu.be/S-P_yTPgGn4). J'ai eu
 </figure>
 
 
-Une vidéo de promo du RC 520 : <https://youtu.be/DtjGuMFUijY>
 
 ## Réception
 
@@ -315,7 +314,7 @@ Pour coller la protection sur l'avant du cadre (juste derrière la roue donc), c
 <img src="./assets/20230425_170007-scaled.webp" alt="Gravel suspendu dans le garage atelier, devant l'établi et les outils" width="600" loading="lazy"/>
 </div>
 
-Heu... Oui, je confirme Bonemine m'a demandé entre temps de pas rester dans le salon et d'aller jouer dans le garage. 
+Heu... Oui, je confirme Bonemine m'a demandé entre temps de pas rester dans le salon et d'aller jouer dans le garage.
 
 <div align="center">
 <img src="./assets/image-1.webp" alt="Bonemine du village d'Astérix, furieuse, qui court avec un poisson et un panier" width="600" loading="lazy"/>
