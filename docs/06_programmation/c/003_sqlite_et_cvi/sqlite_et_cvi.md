@@ -5,7 +5,7 @@ description: "Un tutoriel rapide pour utiliser SQLite dans un projet LabWindows/
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-18 16:45:04
-last_modified_date: 2020-05-03 18:12:19
+last_modified_date: 2026-12-03 00:42:20
 ---
 
 # SQLite et CVI
@@ -143,7 +143,7 @@ Age = 20
 Strike ENTER to exit :
 ```
 
-### Explications
+## Explications
 
 À la ligne 40 on ouvre la base que l'on a créé dans la console et on affiche le contenu de la table MaTable à l'écran. Notez que l'affichage se fait via une fonction callback passée en paramètre à la ligne 44. Notez aussi qu'on ne gère pas trop les erreurs.
 
