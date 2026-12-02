@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 351
 date               : 2025-09-03 14:00:00
-last_modified_date : 2025-09-10 19:00:00
+last_modified_date : 2026-12-03 00:41:54
 ---
 
 
@@ -26,8 +26,8 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 </h2>
 -->
 
-### This is Episode 01
-{: .no_toc }
+## This is Episode 01
+{: .no_toc .fs-5 }
 
 
 ## TL;DR
@@ -50,8 +50,8 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 </div>
 
 
-#### Posts
-{: .no_toc }
+### Posts
+{: .no_toc .text-delta }
 
 * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
 * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
