@@ -8,7 +8,7 @@ parent: "Windows"
 nav_order: 2
 #math: mathjax
 date: 2023-02-26 15:04:27
-last_modified_date: 2023-11-05 15:34:54
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Install Windows 11 with a USB key
@@ -152,6 +152,37 @@ Just to make sure... Buy the product key for the version of Windows you download
 Wait a minute... How is it possible to get a product key at that price while the Windows option is so expensive when I buy it from Dell, Lenovo or directly from Microsoft? In fact, the licenses hereinabove are OEM licenses. These are legal perpetual licenses installed on PCs whose configuration is NOT supposed to change. This means that if next year, if you make a RAM upgrade or swap your hard drive, you may have to get a new product key. However, divide the price of a Personal licence by the price of an OEM licence and you should realize that the ROI is damn good (256€/0.90€ = 284 potential re-installations).
 
 For more detailed information, you can watch this [video in French](https://youtu.be/1N_YcnbRegM?t=63) or this one in plain [English](https://youtu.be/UZcuRiZIIRY?t=149)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/1N_YcnbRegM?start=63"
+    title="LA FACE CACHÉE DES CLÉS WINDOWS à 10€"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    LA FACE CACHÉE DES CLÉS WINDOWS à 10€
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/UZcuRiZIIRY?start=149"
+    title="Windows OEM VS Retail Keys | Are They Safe? Which is for You?"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Windows OEM VS Retail Keys | Are They Safe? Which is for You?
+</figcaption>
+</figure>
+
 
 
 
@@ -357,6 +388,22 @@ Two points to keep in mind:
 
 * Make sure to use choco always in an elevated terminal (it is as important as water for a [Mogwaï](https://youtu.be/NLZP4QA4mU4?t=101))
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/NLZP4QA4mU4?start=101"
+    title="Gremlins (1984) - Gizmo Gets Wet Scene (HD)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Gremlins (1984) - Gizmo Gets Wet Scene (HD)
+</figcaption>
+</figure>
+
+
 
 
 ```
@@ -378,6 +425,22 @@ Believe it or not, this is important to clean up a fresh Windows installation. I
 
 * You can watch [this video in English](<https://youtu.be/tPRv-ATUBe4?t=160>)
     * **Summary** : one PowerShell command and one click). Try it. If needed, you can always now reinstall Windows with your USB key and the same Product key 😊
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/tPRv-ATUBe4?start=160"
+    title="The Best Windows Tool for 2022"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    The Best Windows Tool for 2022
+</figcaption>
+</figure>
+
 
 
 ## Next step

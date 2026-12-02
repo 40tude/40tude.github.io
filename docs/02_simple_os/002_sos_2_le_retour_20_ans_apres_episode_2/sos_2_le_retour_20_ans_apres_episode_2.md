@@ -7,7 +7,7 @@ parent: "Simple OS"
 nav_order: 4
 #math: mathjax
 date: 2023-12-05 17:19:12
-last_modified_date: 2026-11-30 23:46:18
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Simple OS
@@ -819,6 +819,22 @@ Allez, sauve tous les fichiers, `Make clean`, `Make` dans le terminal docker pui
 ## Conclusion
 
 Ben voilà, on y est enfin arrivé. Pour info je viens de déposer sur [GitHub](https://github.com/40tude/sos2-2) le dernier update. Je ne sais pas trop à quelle sauce on va être mangé dans l'épisode 3 (j'ai rien lu encore). Mais bon, [nom de Zeus](https://www.youtube.com/watch?v=DYH4Q2AQxs4), avec toute l'épaisseur du trait acquise lors des derniers plans galère, j'imagine que cela va être une promenade de santé 🤞.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/DYH4Q2AQxs4?start=0"
+    title="Retour Vers Le Futur - &quot;Nom de Zeus!&quot;"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Retour Vers Le Futur - "Nom de Zeus!"
+</figcaption>
+</figure>
+
 
 Je vais avoir un peu de charge côté boulot. Je ne promet donc rien côté calendirer. Je fais au mieux mais moi aussi j'ai hate de voir comment l'épisode 3 va se dérouler.
 

@@ -6,7 +6,7 @@ image: docs/99_divers/002_jeune_6_jours_juin_2023/assets/image-22.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-06-16 10:46:03
-last_modified_date: 2023-06-24 18:48:11
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Jeûne de 6 jours - Juin 2023
@@ -47,6 +47,22 @@ Ci-dessous, les mesures sont faites le matin, au levé.
 Je ne m'attends pas à ce qu'il évolue beaucoup en si peu de temps mais bon, on verra bien. En plus, alors que je débute la rédaction du billet cela participe à la préparation du mental. Je mesure 169 cm. Il faudrait que mon tour de taille vale la moitié, soit 84.5 cm.
 
 À propos de la mesure du tour de taille... Je trouve que ce n'est pas si facile que ça (si besoin, tu peux regarder cette [vidéo](https://youtu.be/cAEHRZCV_9s)). J'ai donc décidé de faire toujours la même mesure, quitte à me planter mais bon ce qui compte c'est la variation, la dérivée.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/cAEHRZCV_9s?start=0"
+    title="Comment mesurer mon tour de taille?"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment mesurer mon tour de taille?
+</figcaption>
+</figure>
+
 
 Je sais, c'est un peu ridicule. D'un côté je mesure le tour de taille avec un mètre rouleau tout moisi sur lequel il y a, au mieux, 0.5 cm de précision et de l'autre je mets 4 chiffres après la virgule dans le calcul du ratio. En fait, compte tenu des valeurs utilisées pour l'évaluation du ratio je n'ai pas trop le choix. Par exemple entre 86 et 85 cm, il faut au moins 3 chiffres après la virgule pour voir quelque chose. Voir ci-dessous :
 

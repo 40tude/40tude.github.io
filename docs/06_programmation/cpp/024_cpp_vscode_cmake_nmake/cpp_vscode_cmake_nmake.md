@@ -7,7 +7,7 @@ image: docs/06_programmation/cpp/024_cpp_vscode_cmake_nmake/assets/CppVSCode1.we
 parent: "C++"
 #math: mathjax
 date: 2018-03-24 13:17:49
-last_modified_date: 2023-01-12 00:13:53
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # C++ with VS Code, CMake & NMake
@@ -25,6 +25,37 @@ last_modified_date: 2023-01-12 00:13:53
 Bonjour. Today, under Windows, we will use VS Code to compile and link C++ code with CMake and NMake. As you will see the compiler and the linker I use are the ones coming with Visual Studio 2017. However the steps explained here below would be similar if you use another toolchain (clang, Intel...).
 
 Oh, by the way... Before to read further, I realize you need to know (more or less) what is CMake, Make (or NMake) and a Makefile. Yes, I will give some short explanations but this page is **NOT** a CMake tutorial. As for everything else, YouTube is your friend : [here](https://youtu.be/HPMvU64RUTY) and [there](https://youtu.be/elycr5wi9_g) for example.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/HPMvU64RUTY?start=0"
+    title="C++ Weekly - Ep 78 - Intro to CMake (Old version - see links)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    C++ Weekly - Ep 78 - Intro to CMake (Old version - see links)
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/elycr5wi9_g?start=0"
+    title="Compiling C++ using CMake and Make (CS20170204)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Compiling C++ using CMake and Make (CS20170204)
+</figcaption>
+</figure>
+
 
 
 

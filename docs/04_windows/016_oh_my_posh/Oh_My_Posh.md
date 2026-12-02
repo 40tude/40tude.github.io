@@ -6,7 +6,7 @@ image: docs/04_windows/016_oh_my_posh/assets/image-16.webp
 parent : "Windows"
 #math: mathjax
 date: 2017-03-05 14:25:28
-last_modified_date: 2023-01-12 00:14:42
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Oh My Posh
@@ -67,6 +67,22 @@ choco upgrade all
 3. "Aie confiance..." dis oui à tout.
 
 Ensuite, bien sûr, faut configurer Git etc. Pour ça, on ne va pas chez [Ollivander](https://harrypotter.fandom.com/fr/wiki/Garrick_Ollivander) mais on peut aller voir [cette excellente vidéo](https://youtu.be/8JJ101D3knE)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/8JJ101D3knE?start=0"
+    title="Git Tutorial for Beginners: Learn Git in 1 Hour"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Git Tutorial for Beginners: Learn Git in 1 Hour
+</figcaption>
+</figure>
+
 
 
 

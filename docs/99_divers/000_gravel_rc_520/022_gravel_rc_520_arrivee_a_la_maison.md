@@ -6,7 +6,7 @@ image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00
-last_modified_date: 2023-05-07 10:57:25
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Gravel RC 520
@@ -61,6 +61,22 @@ Attention. En 2023 le prix c'est 1 220 € (prix livré). À ce jour la vidéo d
 
 J'aime bien les [vidéos de cette chaine](https://youtu.be/S-P_yTPgGn4). J'ai eu un peu de mal avec ses casquettes au début... Mais à part ça c'est top, informatif et pas prise de tête.
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/S-P_yTPgGn4?start=0"
+    title="Gravel TRIBAN GRVL 120 ou GRVL 520 : lequel choisirez-vous ? Saga Triban - EP1"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Gravel TRIBAN GRVL 120 ou GRVL 520 : lequel choisirez-vous ? Saga Triban - EP1
+</figcaption>
+</figure>
+
+
 Une vidéo de promo du RC 520 : <https://youtu.be/DtjGuMFUijY>
 
 ## Réception
@@ -84,6 +100,22 @@ Je fais attention au carton afin de pouvoir l'utiliser de nouveau s'il faut reto
 C'est vraiment bien emballé. Il y a une petite documentation et 2 ou 3 trucs dans une boite en carton. Il y a même une sonnette 😊.
 
 Une vidéo que j'ai trouvé après... : <https://youtu.be/zEuBvuRX5b0>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/zEuBvuRX5b0?start=0"
+    title="TRIBAN- unboxing"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    TRIBAN- unboxing
+</figcaption>
+</figure>
+
 
 ## T'as d'autres images en gros plan ?
 
@@ -175,9 +207,57 @@ Y a 12 000 vidéos sur le sujet sur YouTube. Il faut un niveau, une clé et un f
 
 Un exemple de vidéo ici : <https://youtu.be/CyGVjuSPsTQ>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/CyGVjuSPsTQ?start=0"
+    title="Comment choisir sa position quel que soit votre vélo de route | Tuto"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment choisir sa position quel que soit votre vélo de route | Tuto
+</figcaption>
+</figure>
+
+
 Allez, une autre sur le même sujet ci-dessous. On apprécie ou pas le ton utilisé mais il y a de l'information. Dans cette vidéo comme dans les autres du même auteur, on sent qu'il y a du vécu. En plus il a quelques expressions marrantes : <https://youtu.be/flewCvbgjj4?t=25>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/flewCvbgjj4?start=25"
+    title="ÉTUDE POSTURALE FAÇON CMU"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    ÉTUDE POSTURALE FAÇON CMU
+</figcaption>
+</figure>
+
+
 Une dernière pour la route : <https://youtu.be/K1QiMfD4p0o>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/K1QiMfD4p0o?start=0"
+    title="Régler sa POSTURE VÉLO 🚴‍♂️ en 5 ÉTAPES faciles! (6 minutes)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Régler sa POSTURE VÉLO 🚴‍♂️ en 5 ÉTAPES faciles! (6 minutes)
+</figcaption>
+</figure>
+
 
 ### Rien à voir
 

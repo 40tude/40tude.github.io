@@ -14,7 +14,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-11-23 09:43:48
 # last_modified_date is updated by tools/hooks/pre-commit
-last_modified_date: 2026-12-02 21:51:32
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -163,6 +163,22 @@ Not much, really:
 * **Python**: we will read a few lines of code, nothing fancy.
 * **The idea of a neural network**: layers with weights, a loss that tells how wrong we are, and weights that get adjusted to reduce that loss. If "gradient descent" does not ring a bell, start with [Understanding Gradient Descent]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}.
 * **Matrix-vector product**: knowing that a matrix of shape `m x n` times a vector of length `n` gives a vector of length `m`. If you want a visual refresher, the [Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab){:target="_blank"} series by 3Blue1Brown is perfect.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/videoseries?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
+    title="Essence of linear algebra"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Essence of linear algebra
+</figcaption>
+</figure>
+
 
 
 {: .fortytude}

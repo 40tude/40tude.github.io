@@ -6,7 +6,7 @@ image: docs/04_windows/013_windows_10_debloat/assets/image-75_1.webp
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:16:38
-last_modified_date: 2026-12-01 08:02:30
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Nettoyage de Windows 10
@@ -622,6 +622,22 @@ Il y a là moyen de paramétrer certains nettoyages ou allègements. Par exemple
 
 Sors le popcorn et regardons cette vidéo : <https://youtu.be/9a_BHAMrdsw?t=94>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/9a_BHAMrdsw?start=94"
+    title="🔧How To DEBLOAT Windows 10 for Better Performance! *SPEED UP WINDOWS* ✅"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    🔧How To DEBLOAT Windows 10 for Better Performance! *SPEED UP WINDOWS* ✅
+</figcaption>
+</figure>
+
+
 
 
 
@@ -877,6 +893,37 @@ Diagnostic
 * Si tu sais lire, passe un peu de temps sur cette [page](https://christitus.com/debloat-windows-10-2020/)
 * Enfin, comme il y a pas mal de mise à jour sur le projet, il peut être utile de regarder cette [vidéo](https://youtu.be/vXyMScSbhk4) mais bon ce n'est pas indispensable. Tu peux passer à la suite directement si besoin
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/GOz_foQcPcY?start=0"
+    title="Making Windows Faster without Tools"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Making Windows Faster without Tools
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/vXyMScSbhk4?start=0"
+    title="One Tool for Everything"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    One Tool for Everything
+</figcaption>
+</figure>
+
+
 
 
 
@@ -926,6 +973,22 @@ On passe de 159 à 95 process. Depuis le départ on a diminué le nombre de proc
 ## Faisons un break
 
 Sors les Curly et regardons cette vidéo : <https://youtu.be/AAC0Jb4YRc0>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/AAC0Jb4YRc0?start=0"
+    title="Speed up Windows 10 PC for MAXIMUM performance (Hidden secrets) - 2021"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Speed up Windows 10 PC for MAXIMUM performance (Hidden secrets) - 2021
+</figcaption>
+</figure>
+
 
 
 
@@ -1143,6 +1206,22 @@ J'ai toujours Dropbox et l'antivirus qui prennent pas mal de ressources. Je me d
 
 Sors les Magnums (les [glaces](https://www.magnumicecream.com/fr/produits.html) pas les [357](https://www.spotern.com/fr/spot/movie/l-inspecteur-harry/9301/le-magnum-357-de-harry-callahan-clint-eastwood-dans-l-inspecteur-harry)) et regardons cette vidéo : <https://youtu.be/sUXcMaP6wRQ>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/sUXcMaP6wRQ?start=0"
+    title="Finding Hidden Startup Programs in Windows: Ultimate Guide"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Finding Hidden Startup Programs in Windows: Ultimate Guide
+</figcaption>
+</figure>
+
+
 
 
 
@@ -1151,6 +1230,22 @@ Sors les Magnums (les [glaces](https://www.magnumicecream.com/fr/produits.html) 
 [SysInternals](https://learn.microsoft.com/en-us/sysinternals/) est dorénavant développé et maintenu par Microsoft. Il s'agit d'une collection d'outils (je compte 69 outils en 64 bit) très puissants qui peuvent nous aider à très rapidement mettre le brin sur notre machine.
 
 Remember : "Un grand pouvoir implique de grandes responsabilités" : <https://youtu.be/s0F3Tvc-3eI>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/s0F3Tvc-3eI?start=0"
+    title="Un grand pouvoir...  Spiderman 1"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Un grand pouvoir...  Spiderman 1
+</figcaption>
+</figure>
+
 
 On va utiliser un de leurs outils : Autoruns. Cela dit comme les outils de la suite évoluent très vite on va se faire un lien sur le repository "live" ce qui nous permettra de toujours utiliser la dernière version à jour
 
@@ -1276,8 +1371,38 @@ Il y a vraiment plein de bonnes choses dans Autoruns. Mon conseil ? Vu que la do
 
 Sors les Knackis et la moutarde et regardons ces vidéos
 
-* <https://youtu.be/L6Zp_fwYJa8>
-* <https://youtu.be/G_YlltkI2mA>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/L6Zp_fwYJa8?start=0"
+    title="Advanced Autoruns Tutorial - How to disable programs that start with Windows"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Advanced Autoruns Tutorial - How to disable programs that start with Windows
+</figcaption>
+</figure>
+
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/G_YlltkI2mA?start=0"
+    title="Sysinternals: Autoruns deep dive (demo) | Startup, Boot, Login, Apps, Windows | Microsoft"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Sysinternals: Autoruns deep dive (demo) | Startup, Boot, Login, Apps, Windows | Microsoft
+</figcaption>
+</figure>
+
 
 
 

@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/002_dijkstra_en_cpp/assets/im2.webp
 parent: "C++"
 #math: mathjax
 date: 2015-05-15 19:41:59
-last_modified_date: 2020-05-01 22:31:34
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Algorithme de Dijkstra en C++
@@ -140,6 +140,22 @@ Autre exemple de fichier :
 ```
 
 Dernier fichier correspondant à la vidéo [YouTube](https://www.youtube.com/watch?v=8Ls1RqHCOPw) qui est dans les commentaires. 
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/8Ls1RqHCOPw?start=0"
+    title="Graphs: Dijkstra&#x27;s Algorithm"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Graphs: Dijkstra's Algorithm
+</figcaption>
+</figure>
+
 
 **Attention**, pour l'utiliser il faut commenter la ligne 26 du code source car comme on le voit dans la vidéo, les liaisons entre noeuds sont directionnelles :
 

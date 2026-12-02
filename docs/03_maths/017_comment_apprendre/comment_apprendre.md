@@ -7,7 +7,7 @@ parent: Maths
 #nav_order: 100
 #math: mathjax
 date: 2017-09-18 00:02:15
-last_modified_date: 2023-09-20 09:28:58
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -179,6 +179,22 @@ Faire les choses importantes (ou qu'on aime moins) en début de matinée puis en
 * C'est la méthode [Feynman](https://youtu.be/q-16DPh_VWw)
 * Ça s’appelle "**Apprendre en enseignant**" car on se sent obligé de bien potasser le sujet avant d'en parler. Certains profs fonctionnent comme ça.
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/q-16DPh_VWw?start=0"
+    title="How to Use the Feynman Technique - Study Tips - How to Study"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    How to Use the Feynman Technique - Study Tips - How to Study
+</figcaption>
+</figure>
+
+
 ### Travailler à 3 (pas à 4 ou à 5, à 3)
 
 * Bien choisir ses comparses. Il faut éviter d’avoir le même niveau dans toutes les matières.
@@ -220,6 +236,52 @@ Sur une feuille A4, faire des agendas spécifiques à telle ou telle période de
 * Une autre [vidéo en Anglais](https://youtu.be/eVlvxHJdql8) (mais avec beaucoup de dessins) qui présente différentes options pour mieux apprendre
 * J'aime bien ce que fait [David Louarpe](https://youtu.be/RVB3PBPxMWg?si=rtQJkQbPGJQzpPXD) et la vidéo ci-dessous ne déroge pas à la règle.
 * Un [article sur LinkedIn](https://www.linkedin.com/pulse/savoir-g%C3%A9rer-son-temps-stephan-comelli/?trackingId=zhZ%2BV2dqwIiHnLJNX%2Bv%2B8w%3D%3D) sur la gestion du temps que je trouve vraiment pas mal.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/vd2dtkMINIw?start=0"
+    title="Barbara Oakley | Learning How to Learn | Talks at Google"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Barbara Oakley | Learning How to Learn | Talks at Google
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/eVlvxHJdql8?start=0"
+    title="13 Study Tips: The Science of Better Learning"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    13 Study Tips: The Science of Better Learning
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/RVB3PBPxMWg?start=0"
+    title="MIEUX APPRENDRE &amp; ÉTUDIER : les (vraies) techniques scientifiques"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    MIEUX APPRENDRE &amp; ÉTUDIER : les (vraies) techniques scientifiques
+</figcaption>
+</figure>
+
 
 <div align="center">
 <img src="./assets/GestionTemps.webp" alt="Infographie Savoir gérer son temps : les 6 lois de Murphy, Pareto, Parkinson, Laborit, Illich et Carlson, chacune résumée en une phrase" width="450" loading="lazy"/>

@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 547
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-02-07 17:00:00
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -390,6 +390,22 @@ impl NameReader for FileInput {
 * Then, no matter if it is the first call or not, if the `index` is not at the end of the list of names, a name build and returned.
 * If the index is at the end of the vector we return "quit" as we used to do on the console.
 * In `load_names()` we do not filter the empty lines. This is not our job. An input adapter get the names from the outside world and if the [WOPR](https://youtu.be/iRsycWRQrc8) did not kill everybody (no `InfraError`), it returns them, as they are.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/iRsycWRQrc8?start=0"
+    title="WarGames clip - WOPR described"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    WarGames clip - WOPR described
+</figcaption>
+</figure>
+
 
 
 

@@ -7,7 +7,7 @@ parent: "Divers"
 nav_order: 2
 #math: mathjax
 date: 2019-04-19 19:38:53
-last_modified_date: 2022-08-28 23:15:06
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Débuter la course à pied
@@ -207,6 +207,22 @@ Là, il n'y a pas 36 solutions, faut faire des tests à la maison avec une montr
 
 
 Un bon indicateur c'est qu'en faisant comme ça (foulée courte et rythme soutenu) tu dois être capable de parler sans avoir l'impression de mourir ou de courir en ne respirant que par le nez. Si tu es tout seul, récites une [fable de la Fontaine](https://youtu.be/0Q_V7yZaEDE?si=BThSt1mx2ANAgIZ3&t=9) ou la [table de multiplication]({%link docs/03_maths/999_erreurs/001_table_multiplication/table_multiplication.md%}).
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/0Q_V7yZaEDE?start=9"
+    title="La minute de poésie : Le Corbeau et le Renard [Jean de La Fontaine]"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    La minute de poésie : Le Corbeau et le Renard [Jean de La Fontaine]
+</figcaption>
+</figure>
+
 
 
 

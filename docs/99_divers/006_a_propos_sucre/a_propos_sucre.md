@@ -6,7 +6,7 @@ parent : "Divers"
 nav_order: 3
 #math: mathjax
 date: 2017-08-05 18:06:26
-last_modified_date: 2023-02-23 19:12:16
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # À propos du sucre
@@ -49,6 +49,22 @@ Les traitements… Cela me fait toujours penser à l'insuline. Le marché est é
 Je ne vais pas être politiquement correct mais je crois sincèrement qu'on ferait mieux de s'occuper des générations à venir plutôt qu'à celles passées. Mais non, je n'ai pas dit que je voulais zigouiller tous les gens en surpoids ou obèses. Je dis simplement qu'il est plus important de faire en sorte que les futures générations ne deviennent pas des générations d'obèses. Quand je dis ça, j'ai en tête l'image des passagers du vaisseau Axiom dans le film Wall-E.
 
 Qu'est-ce qui nous fait grossir? Et commencez pas à me parler de causes multifactorielles. C'est le meilleur moyen de parler de tout et de ne s'attaquer à rien (c'est d'ailleurs l'un des arguments favoris de l'industrie alimentaire). Vue l'ampleur du drame (les américains n'arrivent même plus à [recruter dans l'armée](https://youtu.be/sWN13pKVp9s) parce que les mecs sont pas fichus de passer les tests physiques) il faut faire dans le brutal, le méchant, l'efficace. Je propose donc de ressortir cette bonne vieille [loi de Pareto](https://fr.wikipedia.org/wiki/Loi_de_Pareto) et de nous intéresser au truc qui à 80% nous fait grossir. Je ne dis pas que les 20% restants c'est de la poésie et ne sont pas importants. Je dis juste, que vue l'ampleur du problème, une fois qu'on aura tordu le cou aux 80% on aura bien le temps de s'intéresser aux 20% restants.  
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/sWN13pKVp9s?start=0"
+    title="Obesity is a National Security Issue: Lieutenant General Mark Hertling at TEDxMidAtlantic 2012"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Obesity is a National Security Issue: Lieutenant General Mark Hertling at TEDxMidAtlantic 2012
+</figcaption>
+</figure>
+
 
 Alors? On fait quoi? Ben, je vous propose de regarder des photos… Prenez des photos de classe des années 50, 60, 70. Regardez des reportages ou des films de ces époques. Oui, bien sûr, il y avait toujours le bouboule de la classe ou du village. Mais bon, globalement 50% des gens n'étaient pas en surpoids. Franchement, vous avez prêté attention aux gamins à la plage ou autour d'une piscine l'été dernier? Y a pas une petite led rouge qui s'allume et qui vous dit que ça va pas bien se passer? Qu'est ce qui a changé depuis les années 50? Réfléchissez 2 min. mais attention faut me sortir un gros truc, car on s'intéresse au truc qui explique à 80% l'augmentation de l'IMC de la planète entière. Moui, on dort moins longtemps, mouai, on est un peu plus sédentaire… Mais bon ça va pas le faire, c'est pas assez fort. Non, en fait, ce qui a vraiment changé c'est la bouffe. Afin d'être précis, ce qui a changé dans cette dernière, c'est la quantité de sucre qu'on nous fait ingurgiter tous les jours, année après année. Pour les plus vieux, rappelez-vous votre grand-mère qui disait qui fallait pas se gaver de bonbons, qu'on allait grossir. Idem pour le pain, les patates…
 

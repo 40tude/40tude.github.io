@@ -7,7 +7,7 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2017-05-05 01:24:37
-last_modified_date: 2020-12-06 18:07:48
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Forme intégrale et différentielle de la loi de Gauss
@@ -57,6 +57,22 @@ Pour représenter les champ électriques on utilise généralement des lignes, d
 
 
 Dans cette  [vidéo](https://www.youtube.com/watch?v=Y6YdC2UoDYY), via diverses expériences, on visualise les lignes de champs électrique :
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/Y6YdC2UoDYY?start=0"
+    title="10 Ways to SEE the ELECTRIC FIELD - Part 1"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    10 Ways to SEE the ELECTRIC FIELD - Part 1
+</figcaption>
+</figure>
+
 
 
 
@@ -381,4 +397,20 @@ Et c'est terminé. La suite au prochain épisode...
 ## Pour aller plus loin
 
 * **LE** cours du professeur [R. SHANKAR](https://www.youtube.com/playlist?list=PLD07B2225BB40E582)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/videoseries?list=PLD07B2225BB40E582"
+    title="Fundamentals of Physics II with Ramamurti Shankar"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Fundamentals of Physics II with Ramamurti Shankar
+</figcaption>
+</figure>
+
 

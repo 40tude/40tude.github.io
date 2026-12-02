@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 500
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-04-11 09:59:55
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -921,6 +921,22 @@ Context: It is 8 AM. Coffee in one hand, eyes on the screen, we are reviewing ye
 <img src="./assets/img01.webp" alt="Cover of the album Solid by Ashford and Simpson, the singers posing in black and white outfits" width="450" loading="lazy"/><br/>
 <span><a href="https://youtu.be/KrLFEHeKNBw?si=cpM1aUZl3V5-6yx_&t=28" target="_blank">1984</a></span>
 </div>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/KrLFEHeKNBw?start=28"
+    title="Solid"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Solid
+</figcaption>
+</figure>
+
 
 
 

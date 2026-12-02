@@ -5,7 +5,7 @@ description: "Ce que j'essayais de respecter en 2017 côté alimentation et acti
 parent: "Divers"
 #math: mathjax
 date: 2017-08-22 01:25:57
-last_modified_date: 2022-08-30 19:03:40
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # 2017 - alimentation et sport
@@ -145,31 +145,137 @@ Dans les sorties du Lundi, Mercredi, Vendredi si j'en ai marre, j'arrête de cou
 
 3 - Faire des pompes. Après la dernière faut plus être capable d'en faire une supplémentaire. Faut vraiment tout donner. Si au commencement on ne fait que 4 pompes et bien on fait 4 pompes. Il n'y a pas mort d'homme. Ensuite on rajoute 1 (une) pompe par semaine. Au début de la vidéo ci-dessous il explique comment débuter les pompes : <https://youtu.be/TR13PiA4KHs?t=3m20s>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/TR13PiA4KHs?start=200"
+    title="Pompes : comment débuter - LVSM"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Pompes : comment débuter - LVSM
+</figcaption>
+</figure>
+
+
 4 - Faire des pompes excentriques. On abaisse sur les bras et on tient la position 30 sec. À faire 5 fois de suite par exemple. Ce qui compte c'est la descente et la tenue, PAS la montée.
 
 5 - Faire le grimpeur.
 
-<https://youtu.be/sgi-mEtVOa8?t=53s>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/sgi-mEtVOa8?start=53"
+    title="Comment faire des Mountain Climber: exercice de gainage - Tutoriel"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment faire des Mountain Climber: exercice de gainage - Tutoriel
+</figcaption>
+</figure>
+
 
 6 - Faire des squats
 
-<https://youtu.be/TIhtpItTuxc?t=53s>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/TIhtpItTuxc?start=53"
+    title="Comment faire des Squats correctement: 4 variantes - Tutoriel"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment faire des Squats correctement: 4 variantes - Tutoriel
+</figcaption>
+</figure>
+
 
 7 - Faire des Burpees
 
-<https://youtu.be/Xz92bPeXp7w?t=50s>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/Xz92bPeXp7w?start=50"
+    title="Comment faire des Burpees: 5 variantes - Tutoriel"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment faire des Burpees: 5 variantes - Tutoriel
+</figcaption>
+</figure>
+
 
 8 - Faire des Jumping Jack
 
-<https://youtu.be/AX0IRq3WYLc?t=1m50s>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/AX0IRq3WYLc?start=110"
+    title="Comment faire du cardio en 5 minutes tous les jours !"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment faire du cardio en 5 minutes tous les jours !
+</figcaption>
+</figure>
+
 
 9 - Faire des chaises
 
-<https://youtu.be/O1l1DBqYUfc?t=18>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/O1l1DBqYUfc?start=18"
+    title="Comment bien faire la chaise pour des jambes musclées"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment bien faire la chaise pour des jambes musclées
+</figcaption>
+</figure>
+
 
 10 - Faire des sauts de grenouille (on plie les jambes, on saute en extension et on repli les jambes à l’atterrissage)
 
-<https://youtu.be/3Q4OXWcoJqU?t=57s>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/3Q4OXWcoJqU?start=57"
+    title="Entraînement Physique-Sauts de grenouilles"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Entraînement Physique-Sauts de grenouilles
+</figcaption>
+</figure>
+
 
 Ensuite je récupère en courant encore 10-15 minutes en rentrant chez moi.
 

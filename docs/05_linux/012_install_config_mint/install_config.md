@@ -8,7 +8,7 @@ parent: "Linux"
 nav_order: 2
 #math: mathjax
 date:               2023-11-02 12:00:00
-last_modified_date: 2025-01-13 17::00:00
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Linux Mint Installation and Configuration
@@ -102,6 +102,22 @@ busctl call org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login
 <!-- ##################################################### -->
 ## Configure TimeShift
 * Watch : https://youtu.be/HKCowLHiQ8o?si=4mzAjuonjO3upx9p&t=775
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/HKCowLHiQ8o?start=775"
+    title="Linux Mint Tips &amp; Tricks"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Linux Mint Tips &amp; Tricks
+</figcaption>
+</figure>
+
 
 
 
@@ -463,6 +479,22 @@ cat id_rsa.pub
 
 * Voir : https://youtu.be/3O4ZmH5aolg?si=OVWCEeq_0nj-UExM&t=359
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/3O4ZmH5aolg?start=359"
+    title="Custom Error Pages and Version Control - Flask Fridays #3"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Custom Error Pages and Version Control - Flask Fridays #3
+</figcaption>
+</figure>
+
+
 
 
 
@@ -626,6 +658,22 @@ sudo apt install btop -y
 ```
 * Once on screen strike "m" for menu, visit the help and options
 * Watch : https://youtu.be/ghWECXWi9kU?si=MNThwKisHp2yfTD7&t=170
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/ghWECXWi9kU?start=170"
+    title="5 Awesome Linux Terminal Tools You Must Know"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    5 Awesome Linux Terminal Tools You Must Know
+</figcaption>
+</figure>
+
 
 
 

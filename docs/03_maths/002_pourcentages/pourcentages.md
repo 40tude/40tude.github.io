@@ -11,7 +11,7 @@ parent: "Maths"
 nav_order: 2
 math: mathjax
 date: 2023-03-21 23:27:31
-last_modified_date: 2026-11-16 18:23:33
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -222,6 +222,22 @@ Bref, je cherche $$n$$ mais là, je suis un peu coincé. On pourrait prendre la 
 ### Stop ! In the name of love, 🎶
 
 *Si besoin, pour comprendre le titre de cette section, effectuez une recherche sur YouTube sur les [Supremes](https://youtu.be/UGJQPkfwlAc) en 1965, mais bon, cela n'a vraiment, vraiment rien à voir avec le second challenge* 😊.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/UGJQPkfwlAc?start=0"
+    title="Diana Ross &amp; The Supremes - Stop! In The Name Of Love"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Diana Ross &amp; The Supremes - Stop! In The Name Of Love
+</figcaption>
+</figure>
+
 
 Marty, en maths, il y a une recommandation qui dit à peu près ceci (ne pas oublier la grosse voix) :
 
@@ -691,6 +707,22 @@ Et ça c'est tout le temps vrai. En langage compliqué par les indices et les ex
 
 Il faut vraiment garder ça en tête, c'est important. Regardez cette [vidéo](https://www.youtube.com/live/FkiMqLD3_YQ?feature=share&t=436) par exemple.
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/FkiMqLD3_YQ?start=436"
+    title="Effondrement : notre civilisation au bord du gouffre ? Aurore Stéphant [EN DIRECT]"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Effondrement : notre civilisation au bord du gouffre ? Aurore Stéphant [EN DIRECT]
+</figcaption>
+</figure>
+
+
 Cela permet aux politiques et aux journalistes de faire des gros titres alarmistes mais en fait ce type d'annonce n'est qu'une conséquence de la nature exponentielle de la croissance commentée. Il y a donc des cas où il faut donc rester impassible (car on sait d'où ça vient et que cela n'a rien de magique) et d'autres où il faut carrément remettre son interlocuteur en place tout simplement parce qu'il dit des choses qui sont des aberrations.
 
 ## Le huitième challenge de Mamie - À propos des ressources non renouvelables
@@ -913,6 +945,22 @@ Quand, pour me rassurer, je vérifie la quantité de cuivre recyclé annuellemen
 
 
 Dans cette [vidéo](https://youtu.be/UmbFaPrXFcE?t=1144) on retrouve les chiffres du cuivre précédent **MAIS**, il explique pourquoi il en est ainsi. Toute la vidéo est vraiment superbe mais je pointe sur la section qui m’intéresse. Prenez le temps de tout regarder, ça vaut vraiment le coup.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/UmbFaPrXFcE?start=1144"
+    title="Peut-on modéliser la transition ? [Baptiste Andrieu]"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Peut-on modéliser la transition ? [Baptiste Andrieu]
+</figcaption>
+</figure>
+
 
 
 

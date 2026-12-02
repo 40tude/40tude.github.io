@@ -6,7 +6,7 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2016-04-15 22:29:19
-last_modified_date: 2022-01-29 19:25:24
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # La formule d'Euler depuis le début, étape par étape
@@ -25,4 +25,35 @@ Voir ou revoir les vidéos ci-dessous ne peut pas faire de mal non plus 😁
 
 * [Vidéo 1](https://youtu.be/-dhHrg-KbJ0)
 * [Vidéo 2](https://youtu.be/IAEASE5GjdI)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/-dhHrg-KbJ0?start=0"
+    title="e to the pi i for dummies"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    e to the pi i for dummies
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/IAEASE5GjdI?start=0"
+    title="Imaginary interest rates | Ep. 5 Lockdown live math"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Imaginary interest rates | Ep. 5 Lockdown live math
+</figcaption>
+</figure>
+
 

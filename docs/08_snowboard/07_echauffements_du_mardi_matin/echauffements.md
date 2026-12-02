@@ -5,7 +5,7 @@ description: "Mardi matin, après la tartiflette : quelques échauffements ludiq
 parent: "Apprendre le Snowboard"
 nav_order: 7
 date: 2015-01-18 23:38:01
-last_modified_date: 2020-05-02 23:51:35
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Échauffements pour le Snowboard
@@ -26,6 +26,22 @@ On est mardi en tout début de matinée. Bon... Là on va faire court et ludique
 * Bras écartés tu fais le moulin à vent avec tes bras. Dans un sens puis dans l'autre. Là aussi, pendant une minute environ au total.
 
 * T'enlève tes gants si besoin. Tu croise tes doigts. Tu fais rouler tes poignets dans un sens puis dans l'autre pendant une minute environ.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/57ivuBX1kLU?start=42"
+    title="Tête, épaule et genoux pieds - Lutin Plop | Le Jardin des Refrains"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Tête, épaule et genoux pieds - Lutin Plop | Le Jardin des Refrains
+</figcaption>
+</figure>
+
 
 
 <div align="center">

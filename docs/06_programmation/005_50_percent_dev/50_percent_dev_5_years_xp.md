@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 # nav_order: 35
 date:               2026-02-15 22:00:00
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -814,5 +814,21 @@ We are no longer just training developers, we are training managers who can guid
 18. [Junior Dev Jobs are Gone](https://youtu.be/bDcgHzCBgmQ?si=5i3Ht-fAPmuOuq-G&t=1609)
 19. [Spec-driven development](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/)
 20. [How AI Impacts Skill Formation](https://arxiv.org/pdf/2601.20245)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/bDcgHzCBgmQ?start=1609"
+    title="The 5 Levels of AI Coding (Why Most of You Won&#x27;t Make It Past Level 2)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    The 5 Levels of AI Coding (Why Most of You Won't Make It Past Level 2)
+</figcaption>
+</figure>
+
 
 *Article researched and written with data collected February 2026. All survey data cited is from publicly available reports.*

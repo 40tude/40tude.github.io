@@ -6,7 +6,7 @@ image: docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/fautyaller.
 parent: "Apprendre le Snowboard"
 nav_order: 4
 date: 2015-01-11 23:14:28
-last_modified_date: 2020-05-02 23:49:47
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -161,6 +161,22 @@ Une fois la fixe arrière bloquée, passez de la position quatre pattes à la po
 ### Note
 
 **La ligne de pente**. C'est tout simplement le chemin qu'emprunterait une bille si vous la lâchiez à partir de l'endroit où vous êtes (c'est la direction où le [gradient](https://www.youtube.com/watch?v=ynzRyIL2atU) est maximum). Cette ligne change donc en fonction du relief et de votre position. 
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/ynzRyIL2atU?start=0"
+    title="Environmental Science – Grad, Div and Curl (1/3)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Environmental Science – Grad, Div and Curl (1/3)
+</figcaption>
+</figure>
+
 
 À 5 ou 10 m d’écart d'un de vos potes, ne soyez pas étonné si vos planches, perpendiculaires à vos lignes de pente respectives, n'ont pas exactement la même orientation. Heu... ceci dit, sur Pitchoun qui est généralement une piste large et rectiligne, si les orientations diffèrent de plus de 30°, vérifiez que votre collègue ne surfe pas avec 4 grammes dans le nez...
 

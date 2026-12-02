@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 101
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+last_modified_date : 2026-12-02 22:40:56
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -57,6 +57,22 @@ Two questions were left open: why split a vector into 2 pieces? And if mutabilit
 ***But why is it so complicated?*** Sorry, but we're going to have to take an extra detour to understand why a vector is separated into two parts. Indeed, we need to understand the basic principle of passing parameters from one function to another, and then introduce the two memory areas, heap and stack. Once that's done, we'll be able to truly understand why mutability is the mutability of the binding and not the data.
 
 Here we go again. Imagine... Imagine that we are in a function ``main()``. We want to call another function and pass it a parameter. Let's keep it simple to start. Let's imagine that we want to pass an integer value [^1] . In order to properly decompose the events, we will use the PC that we saw in [The 3-Body Problem](https://www.youtube.com/watch?v=yEnW_1YdoS4).
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/yEnW_1YdoS4?start=0"
+    title="L&#x27;ordinateur humain ALU"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    L'ordinateur humain ALU
+</figcaption>
+</figure>
+
 
 <div align="center">
 <img src="./assets/alu_3_bodies.webp" alt="ALU 3 bodies problem" width="900" loading="lazy"/>

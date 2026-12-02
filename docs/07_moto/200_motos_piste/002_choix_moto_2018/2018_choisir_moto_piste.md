@@ -8,7 +8,7 @@ parent: "Motos"
 nav_order: 97
 #math: mathjax
 date: 2018-11-01 17:02:55
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # 2018 - Choisir sa moto pour la piste
@@ -376,6 +376,22 @@ Il est temps de demander s'il n'y a pas du matériel qui vient avec la moto. Un 
 Il est temps de revoir tes notes et de faire une proposition. Bien sûr faut avoir une idée de combien coûtent certains éléments : pot, roues, disque, reconditionnement de fourche etc.
 
 Attention dans une négociation c'est celui qui donne le premier un chiffre qui fixe le ton. Si je pars à 5000 € ce n'est pas la même chose que si je pars à 8500 €. Fais une recherche sur YouTube sur "l'ancrage négociation". Sinon il y a [cette excellente vidéo](https://youtu.be/fxTxU0Echq8)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/fxTxU0Echq8?start=0"
+    title="L&#x27;effet d&#x27;ancrage — Crétin de cerveau #2"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    L'effet d'ancrage — Crétin de cerveau #2
+</figcaption>
+</figure>
+
 
 Il est temps de parler des modalités de paiement. Chèque de banque c'est ce qui me parait le mieux. Quand tu auras le chèque de banque en main tu indiques que tu enverras une photo du chèque par SMS et qu'il pourra appeler ta banque pour confirmer que le chèque est bien réel.
 

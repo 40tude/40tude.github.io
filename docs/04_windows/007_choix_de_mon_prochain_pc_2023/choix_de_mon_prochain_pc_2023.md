@@ -6,7 +6,7 @@ image: docs/04_windows/007_choix_de_mon_prochain_pc_2023/assets/image-6.webp
 parent: "Windows"
 math: mathjax
 date: 2022-11-19 01:05:56
-last_modified_date: 2023-01-12 00:21:15
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Choix de mon prochain PC (2023)
@@ -156,6 +156,22 @@ Ce qui m'a un peu déçu chez Dell c'est qu'il y a encore quelques années on po
 
 Une revue du G15 (il ne faut pas se laisser avoir par le titre alarmiste). Ce n'est pas tout à fait la même configuration (par exemple il y a une 3070Ti et pas une 3060 comme dans "ma" configuration) mais bon, c'est assez complet je pense : <https://www.youtube.com/watch?v=T8EzGLfRdiI>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/T8EzGLfRdiI?start=0"
+    title="Dell G15 (2022) - Worst Gaming Laptop Ever, But I Fixed It!"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Dell G15 (2022) - Worst Gaming Laptop Ever, But I Fixed It!
+</figcaption>
+</figure>
+
+
 Une vue de l'intérieur du G15. C'est classique et upgradable (mémoire, carte Wifi, disque SSD à interface NVMe [Non-Volatile Memory Express])
 
 <div align="center">
@@ -186,6 +202,52 @@ Un résumé des specs. Note au passage qu'il a autant de RAM dans la carte vidé
 * Une vidéo plus récente où le gars l'a eu entre les mains 30 jours : <https://youtu.be/4aWxK3bFzZo>
 * Une autre vidéo qui évalue précisément cette configuration : <https://youtu.be/xK1HbpUoxyE>
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/iMuRFO5YuFQ?start=0"
+    title="Legion 5i Pro Review - The Best Gaming Laptop Right Now"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Legion 5i Pro Review - The Best Gaming Laptop Right Now
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/4aWxK3bFzZo?start=0"
+    title="1 Month Later Should you buy the Lenovo Legion 5i Pro"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    1 Month Later Should you buy the Lenovo Legion 5i Pro
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/xK1HbpUoxyE?start=0"
+    title="Lenovo Legion 5i Pro (2022) Review - Still One Of The Best?"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Lenovo Legion 5i Pro (2022) Review - Still One Of The Best?
+</figcaption>
+</figure>
+
+
 Voilà ce qui a été mesuré sur le disque
 
 <div align="center">
@@ -200,6 +262,22 @@ Deux liens :
 1. Un second pour aller [un peu plus loin](https://blog.westerndigital.com/nvme-important-data-driven-businesses/) dans les détails. 
 
 Finalement, [une vidéo](https://youtu.be/HvfIeTieXOI) assez ancienne mais qui explique bien la transition disque dur classique, SSD puis SSD via interface NVMe.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/HvfIeTieXOI?start=0"
+    title="M.2 NVMe SSD Explained - M.2 vs SSD"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    M.2 NVMe SSD Explained - M.2 vs SSD
+</figcaption>
+</figure>
+
 
 
 
@@ -218,6 +296,22 @@ Pour info, un comparatif des principales specs des cartes graphiques que l'on pe
 Tout simplement parce que l'on passe un temps infini devant l'écran. Un peu comme pour le clavier, on a intérêt à savoir ce que l'on choisit, quels compromis on fait, leurs conséquences etc.
 
 Pour commencer, je vous propose d'aller voir cette [vidéo](https://youtu.be/vEKtElvxl8A?si=Q9tznF3uVMe9JcWH) qui fait le point sur les résolutions, les prix etc.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/vEKtElvxl8A?start=0"
+    title="Don’t Buy the Wrong Resolution - 1080p vs 1440p vs 4K"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Don’t Buy the Wrong Resolution - 1080p vs 1440p vs 4K
+</figcaption>
+</figure>
+
 
 Ensuite, il faut aller jouer avec cette [feuille de calcul](https://bit.ly/techless-rescalc). J'ai fait quelques modifications dans ma copie pour tenir compte de la diagonale de 16 pouces ainsi que du ratio et du format QHD+. 
 
@@ -294,6 +388,22 @@ Un dernier couple de jeu de mesures que j'ai trouvé
 C'est quand même bizarre qu'on n'arrive pas à avoir deux jeux de résultats identiques.  
 Bon allez, [une dernière vidéo](https://youtu.be/fmw1uE6DDco) à propos des gamuts.
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/fmw1uE6DDco?start=0"
+    title="Color Accurate Screens Explained"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Color Accurate Screens Explained
+</figcaption>
+</figure>
+
+
 
 
 ### Note
@@ -312,6 +422,22 @@ Advanced Optimus permet dorénavant de bénéficier d'Optimus (changement de GPU
 Pour utiliser l'Advanced Optimus, il faut d'abord que sous Vantage (le soft de Lenovo), le "GPU Working Mode" soit sur "Hybrid-Auto Mode". Ensuite on peut aller dans le panneau de contrôle de NVIDIA pour activer l'Advanced Optimus.
 
 Une vidéo spécifique sur [Advanced Optimus](https://youtu.be/h73dFLZgfh4).
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/h73dFLZgfh4?start=0"
+    title="Boost Game FPS Automatically with Advanced Optimus!"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Boost Game FPS Automatically with Advanced Optimus!
+</figcaption>
+</figure>
+
 
 
 
@@ -333,6 +459,22 @@ Une vidéo spécifique sur [Advanced Optimus](https://youtu.be/h73dFLZgfh4).
 * Le bundle de la promotion de novembre incluait une carte graphique 3070Ti plutôt qu'une 3060.
 
 Une vidéo qui rentre plus dans [les détails de la comparaison](https://youtu.be/HxGt_gZJybQ?t=276).
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/HxGt_gZJybQ?start=276"
+    title="Legion 5 vs Legion 5 PRO - EVERYTHING You Need to Know!"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Legion 5 vs Legion 5 PRO - EVERYTHING You Need to Know!
+</figcaption>
+</figure>
+
 
 
 
@@ -368,15 +510,79 @@ Attention, à part pour la premiere video, il ne faut peut-être pas trop perdre
 
 [Explications détaillées](https://youtu.be/7J7X7aZvMXQ) sur le fonctionnement de la RAM DDR5
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/7J7X7aZvMXQ?start=0"
+    title="How does Computer Memory Work? 💻🛠"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    How does Computer Memory Work? 💻🛠
+</figcaption>
+</figure>
+
+
 [Les explications de Linus Tech](https://youtu.be/R7CO9v9rpOk) (au pire allez directement à 9:22 pour comprendre ce qui se passait). En augmentant la densité de la RAM en diminuant le nombre de composants (1R16), on se retrouve avec plus qu'un seul contrôleur mémoire pour aller lire/écrire. En configuration 1R8 (deux fois plus de composants installés sur les 2 faces du module) on pouvait avoir 2 accès mémoire parallélisés.
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/R7CO9v9rpOk?start=0"
+    title="The Dirty Way Manufacturers are Downgrading Your PC"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    The Dirty Way Manufacturers are Downgrading Your PC
+</figcaption>
+</figure>
+
+
 [La vidéo de Jarod's Tech](https://youtu.be/zUbryj294Cs) spécifique au Legion 5 Pro équipé à l'époque de DDR4
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/zUbryj294Cs?start=0"
+    title="Why Legion 5 Pro Underperforms Explained (How To Improve!)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Why Legion 5 Pro Underperforms Explained (How To Improve!)
+</figcaption>
+</figure>
+
 
 
 
 ## Et à propos du clavier?
 
 Bien évidement je n'ai pas encore eu la possibilité de mettre les doigts dessus. Cependant, il semble qu'il y ait un consensus pour dire qu'avec une course de 1.5mm le clavier du Legion 5 Pro fait partie des meilleurs du marché (à vérifier quand même à son arrivée). Du côté temps de réponse il est annoncé inférieur à la milliseconde. Pour le reste, le clavier n'est malheureusement pas mécanique comme celui du [AERO](https://youtu.be/3id8tArV5ww?t=671) [15G](https://www.youtube.com/watch?v=3id8tArV5ww). Cela dit, il y a un "track record" côté claviers chez Lenovo (Thinkpad etc.)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/3id8tArV5ww?start=671"
+    title="World&#x27;s Lightest Mechanical Keyboard Laptop"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    World's Lightest Mechanical Keyboard Laptop
+</figcaption>
+</figure>
+
 
 <div align="center">
 <img src="./assets/image-19-scaled.webp" alt="Gros plan sur les touches rétroéclairées du clavier d'un Legion" width="900" loading="lazy"/>
@@ -386,11 +592,43 @@ Bien évidement je n'ai pas encore eu la possibilité de mettre les doigts dessu
 * Un point sur les [différentes conceptions de claviers](http://www.ergopedia.ca/ergonomic_concepts/Mechanical_Keyswitches_Membrane_Keyswitches_and_Scissor_Switch_Membrane_Keyswitches_Ergonomic_Considerations.html) 
 * La page [Wikipédia dédiée aux claviers.](https://en.wikipedia.org/wiki/Keyboard_technology)
 
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/VdN1AzDxJAE?start=0"
+    title="What makes Lenovo Legion TrueStrike keyboard excel in the game?"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    What makes Lenovo Legion TrueStrike keyboard excel in the game?
+</figcaption>
+</figure>
+
+
 
 
 ### Note
 
 Je suis en train de m'intéresser aux claviers mécaniques. C'est marrant, c'est un monde à part. Allez, [une vidéo](https://youtu.be/gYOEWMAX3W4), vite fait pour la route. Je pense que j'aurai l'occasion d'écrire un billet un jour.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/gYOEWMAX3W4?start=0"
+    title="Comment améliorer un clavier mécanique pour moins d&#x27;Un Euros"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Comment améliorer un clavier mécanique pour moins d'Un Euros
+</figcaption>
+</figure>
+
 
 
 
@@ -413,6 +651,67 @@ Ensuite j'installerai comme d'habitude mes softs avec l'excellent [Chocolatey](h
 * Une [procédure d'installation](https://www.reddit.com/r/LenovoLegion/comments/p0zdx2/softwaredrivers_to_install_when_buying_a_lenovo/), "pas à pas", à lire absolument
 * Une [vidéo](https://youtu.be/x9BGn4MivJw) qui montre une autre façon de faire ses propres points de restauration
 * L'outil de nettoyage de Windows dont il est question dans cette [vidéo](https://youtu.be/WmOvg0MagW0) a pas mal évolué depuis.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/1N_YcnbRegM?start=0"
+    title="LA FACE CACHÉE DES CLÉS WINDOWS à 10€"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    LA FACE CACHÉE DES CLÉS WINDOWS à 10€
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/_zUbVvhYI3M?start=0"
+    title="How to boot from USB? (Lenovo Legion 5 Pro)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    How to boot from USB? (Lenovo Legion 5 Pro)
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/x9BGn4MivJw?start=0"
+    title="DO THIS before using your new Laptop !"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    DO THIS before using your new Laptop !
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/WmOvg0MagW0?start=0"
+    title="Extreme Windows | The Future of Gaming"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Extreme Windows | The Future of Gaming
+</figcaption>
+</figure>
+
 
 
 

@@ -6,7 +6,7 @@ parent: "Programmation"
 nav_order: 2
 #math: mathjax
 date: 2017-02-26 15:15:44
-last_modified_date: 2025-07-31 15:00:00
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -293,6 +293,22 @@ Pour que le code ainsi modifié se retrouve sur GitHub il faut :
 * Learn Git branching <http://learngitbranching.js.org/>
 * Voir [Using Git with Visual Studio 2013 Jump Start](https://mva.microsoft.com/en-us/training-courses/using-git-with-visual-studio-2013-jump-start-8306?l=ABt74sYy_404984382)
 * Voir : <https://www.youtube.com/watch?list=PL8jcXf-CLpxrw3ipflS7mujA-hM7m2YnH&v=1ieJbCFgXQs>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/1ieJbCFgXQs?start=0"
+    title="Introduction"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Introduction
+</figcaption>
+</figure>
+
 
 *La suite au prochain épisode...*
 

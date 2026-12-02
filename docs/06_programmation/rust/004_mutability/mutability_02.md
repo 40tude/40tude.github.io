@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 105
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+last_modified_date : 2026-12-02 22:40:56
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -57,6 +57,22 @@ Deux questions restaient en suspens : pourquoi découper un vecteur en 2 morceau
 ***Mais pourquoi c'est si compliqué?*** Désolé mais il va falloir faire un détour supplémentaire afin de comprendre pourquoi un vecteur est séparé en 2 parties. En effet, il faut qu'on comprenne le principe de base du passage de paramètres d'une fonction à une autre puis qu'on introduise les 2 zones mémoire heap et stack. Quand se sera fait on pourra vraiment comprendre pourquoi la mutabilité c'est la mutabilité du binding et pas des données.
 
 Allez, c'est reparti. Imagine... Imagine qu'on se trouve dans une fonction ``main()``. On souhaite appeler une autre fonction et lui passer un paramètre. Faisons simple pour démarrer. Imaginons qu'on veut passer une valeur entière[^1]. Afin de bien décomposer les évènements on va utiliser le PC qu'on a vu dans [Le problème à 3 corps](https://www.youtube.com/watch?v=yEnW_1YdoS4).
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/yEnW_1YdoS4?start=0"
+    title="L&#x27;ordinateur humain ALU"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    L'ordinateur humain ALU
+</figcaption>
+</figure>
+
 
 <div align="center">
 <img src="./assets/alu_3_bodies.webp" alt="ALU 3 bodies problem" width="900" loading="lazy"/>
@@ -320,6 +336,22 @@ fn main() {
 ```
 
 Cela devenait plus clair pour moi et intérieurement je pouvais me dire : `vec0` est un binding immutable qui lie le nom ``vec0`` au hash code de l'instance du vecteur. Et là "[Bingo, voilà ADN dyno...](https://www.youtube.com/watch?v=uGKRYYgCPjY)". Non, pas tout à fait mais "Bingo, maintenant je comprends que si je modifie une des valeurs du PLC ou une des valeurs du tableau je vais en prendre une car cela modifierai la valeur hash code."
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/uGKRYYgCPjY?start=0"
+    title="Jurassic Park | Extrait : Monsieur ADN | (VF)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Jurassic Park | Extrait : Monsieur ADN | (VF)
+</figcaption>
+</figure>
+
 
 Mais si on réfléchit. Le hash code capture, synthétise, dans une unique valeur, l'état à un instant ``t`` de l'instance que j'ai dans les mains. Autrement dit, si dorénavant je parle d'**état** plutôt que de hash code, ça revient au même.
 

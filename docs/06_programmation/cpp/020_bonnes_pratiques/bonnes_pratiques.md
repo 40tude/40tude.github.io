@@ -5,7 +5,7 @@ description: "Les liens que je garde sous la main sur les bonnes pratiques en C+
 parent: "C++"
 #math: mathjax
 date: 2017-03-09 18:17:31
-last_modified_date: 2020-05-03 15:02:18
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Bonnes pratiques C++
@@ -67,6 +67,37 @@ Dans l'ordre il faut donc :
   + Removing effort is OK
   + Use libraries (STL)
   + Comments are ugly (use GIT)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/LDxAgMe6D18?start=0"
+    title="CppCon 2014: James McNellis &amp; Kate Gregory &quot;Modernizing Legacy C++ Code&quot;"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    CppCon 2014: James McNellis &amp; Kate Gregory "Modernizing Legacy C++ Code"
+</figcaption>
+</figure>
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/BiYliKliFvs?start=1037"
+    title="CppCon 2014: James McNellis &amp; Kate Gregory &quot;Making C++ Code Beautiful&quot;"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    CppCon 2014: James McNellis &amp; Kate Gregory "Making C++ Code Beautiful"
+</figcaption>
+</figure>
+
 
 ### Pages & Sites Web utiles
 

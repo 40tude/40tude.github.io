@@ -8,7 +8,7 @@ parent: "Programmation"
 nav_order: 1
 #math: mathjax
 date:               2024-11-29 15:00:00
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 
@@ -1500,3 +1500,19 @@ C'est peut être pas cool ni dans l'air du temps, mais ça passe par une politiq
 * Voir : <https://www.youtube.com/watch?list=PL8jcXf-CLpxrw3ipflS7mujA-hM7m2YnH&v=1ieJbCFgXQs>
 * [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 * Je suis assez d'accord avec ce qui est dit dans ce [billet sur Medium](https://medium.com/lets-code-future/git-confused-me-for-years-until-i-found-this-simple-guide-a45223bebb40)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/1ieJbCFgXQs?start=0"
+    title="Introduction"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Introduction
+</figcaption>
+</figure>
+

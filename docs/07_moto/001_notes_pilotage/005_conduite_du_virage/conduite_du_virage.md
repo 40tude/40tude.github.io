@@ -10,7 +10,7 @@ twitter:
 parent: "Notes de pilotage moto sur circuit"
 nav_order: 7
 date: 2019-09-08 18:33:15
-last_modified_date: 2026-11-30 22:28:39
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # {{ page.title }}
@@ -962,6 +962,22 @@ Dans la vidéo ci-dessous c'est instructif de voir, au ralenti, ce qui se passe 
 
 
 Maj. 17/03/23 : Sylvain Guintoli vient de dédier une [vidéo](https://youtu.be/f1NR1VdvmTA) à ce sujet. C'est dire si c'est important.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/f1NR1VdvmTA?start=0"
+    title="🇫🇷 TUTO PILOTAGE: LA RECHARGE DU POIGNET"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    🇫🇷 TUTO PILOTAGE: LA RECHARGE DU POIGNET
+</figcaption>
+</figure>
+
 
 
 

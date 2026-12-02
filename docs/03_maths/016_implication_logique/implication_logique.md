@@ -7,7 +7,7 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2017-09-30 19:51:43
-last_modified_date: 2023-02-22 23:22:53
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Implication logique
@@ -278,6 +278,22 @@ Pas besoin d'un coup de fil ou d'en appeler au public ?
 Très bien, on va voir si vous faites partie des 4% qui ont trouvé la bonne réponse.
 
 La réponse se trouve dans cette [vidéo](https://youtu.be/1c1jZQ9Bkq0?t=2m2s). Oh, by the way... Abonnez-vous à la chaîne [Hygiène Mentale](https://www.youtube.com/channel/UCMFcMhePnH4onVHt2-ItPZw), je peux pas le faire à votre place.
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/1c1jZQ9Bkq0?start=122"
+    title="Ep10 Raisonner de façon correcte (Testez votre logique)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Ep10 Raisonner de façon correcte (Testez votre logique)
+</figcaption>
+</figure>
+
 
 Compte tenu de ce que nous avons vu à propos de l'implication logique, le choix des cartes à retourner s'explique de la façon suivante :
 

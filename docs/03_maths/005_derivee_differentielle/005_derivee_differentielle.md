@@ -7,7 +7,7 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2014-05-08 19:06:36
-last_modified_date: 2022-11-24 06:02:08
+last_modified_date: 2026-12-02 22:40:56
 ---
 
 # Dérivée et différentielle
@@ -38,6 +38,22 @@ Relisez les 2 dernières phrases. Elles sont importantes.
 Déterminons l'équation de la droite tangente qui passe par Mo. Honnêtement, je ne connais pas la formule par cœur (et en plus il est hors de question que je l'apprenne). On va voir 2 méthodes pour retrouver nos petits.
 
 Sinon, il y a cette [vidéo](https://youtu.be/GVWad0mqKtQ) 
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/GVWad0mqKtQ?start=0"
+    title="Équation de la tangente à une courbe (1/2)"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Équation de la tangente à une courbe (1/2)
+</figcaption>
+</figure>
+
 
 ### Méthode 1
 
@@ -201,6 +217,22 @@ $$\ln(y) = x \ln(\tan(x))$$
 On différencie l'équation ci-dessus. Faites-le sur un bout de papier sur le côté. Il n'y a rien de terrible si on se rappelle les règles qu'on utilise pour le calcul des dérivées. Au pire, jetez un oeil sur les règles qu'on a rappelé un peu avant. Heu... N'oubliez pas que la dérivée de tg c'est 1/cos2.
 
 Sinon, à propos des dérivées, j'ai [quelques vidéos sur YouTube](https://youtu.be/Bfa6pNC4YzE)
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    loading="lazy"
+    src="https://www.youtube.com/embed/Bfa6pNC4YzE?start=0"
+    title="Dérivée d&#x27;une composition de fonctions I"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    Dérivée d'une composition de fonctions I
+</figcaption>
+</figure>
+
 
 
 
