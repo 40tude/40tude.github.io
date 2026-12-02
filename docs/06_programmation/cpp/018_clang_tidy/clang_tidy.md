@@ -5,7 +5,7 @@ description: "Moderniser et vérifier son code C++ avec clang-tidy, qui intègre
 parent: "C++"
 #math: mathjax
 date: 2017-02-23 08:26:15
-last_modified_date: 2020-05-03 14:24:12
+last_modified_date: 2026-12-03 00:42:23
 ---
 
 # clang-tidy
@@ -286,7 +286,7 @@ clang-tidy raspicam.cpp -config='' -- -std=c++11
 clang-tidy raspicam_test.cpp -config='' -- -std=c++11
 ```
 
-### À lire :
+## À lire :
 
 * clang-tidy -help
 * [L'aide en ligne](http://clang.llvm.org/extra/clang-tidy/)
