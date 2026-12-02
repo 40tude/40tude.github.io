@@ -215,6 +215,9 @@ li.home-card {
   h3 a {
     color: $body-text-color;
     text-decoration: none;
+    // A short one-line title is only 20px high: reach the 24px tap target
+    // (inline padding, the line height does not change).
+    padding: 0.1875rem 0;
   }
 
   h3 a::after {
@@ -245,6 +248,9 @@ li.home-card {
   a {
     color: $orange-300;
     font-weight: 400;
+    // Taller tap target (WCAG 2.5.8 wants 24px, the text is 15px high).
+    // Padding on an inline element grows the clickable box, not the line.
+    padding: 0.375rem 0;
   }
 }
 
@@ -304,4 +310,14 @@ ul.social-links>li {
 
 ul.social-links a {
   text-decoration: none;
+}
+
+// Highlight callout title: the theme uses $yellow-300 (#e7af06), only 1.95:1
+// on the pale yellow background. A dark amber keeps the hue at 5.4:1.
+// The yellow left border is unchanged (not text).
+p.highlight > .highlight-title,
+blockquote.highlight > .highlight-title,
+p.highlight-title > p:first-child,
+blockquote.highlight-title > p:first-child {
+  color: #8a6100;
 }

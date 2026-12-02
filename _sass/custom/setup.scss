@@ -14,3 +14,9 @@
 //       green 5.8:1, purple 10.9:1).
 $orange-000: #fd851c;
 $orange-300: #b54708;
+
+// Links: theme default is $purple-000 (#7253ed), 5.0:1 on white but only
+// 4.3:1 on the tinted callout backgrounds (WCAG AA wants 4.5:1).
+// $purple-100 gives 6.7:1 on white and at least 5.7:1 in callouts.
+// Read by color_schemes/light.scss ($link-color: ... !default).
+$link-color: $purple-100;
