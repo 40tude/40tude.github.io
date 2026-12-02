@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-03 00:42:25
 ---
 
 # First and Last Occurence of a Number
@@ -26,7 +26,7 @@ last_modified_date : 2025-06-22 09:00:00
     * find upper bound
 * In upper-bound binary search => bias the midpoint to the right. `mid = 1 + (left+right)//2`
 
-### Checklist : Find lower bound
+## Checklist : Find lower bound
 * **1 - Sorted search space**
     * [0, n-1]
 * **2 - Narrow search space**
@@ -40,7 +40,7 @@ last_modified_date : 2025-06-22 09:00:00
 * **4 - Return the correct value**
     * return left (or right)
 
-### Checklist : Find upper bound 
+## Checklist : Find upper bound
 * **1 - Sorted search space**
     * [0, n-1]
 * **2 - Narrow search space**
@@ -65,19 +65,19 @@ last_modified_date : 2025-06-22 09:00:00
 | O(log(n)) | O(1)  |
 
 * O(log(n)) because the search space is of size n
-* O(1) because in place 
+* O(1) because in place
 
 **About Rust :**
-* I assume the array is NOT empty (one can check `nums.is_empty()` otherwise) 
+* I assume the array is NOT empty (one can check `nums.is_empty()` otherwise)
 * I spent way too much time on a issue I did'nt realize when I was using Python
     * Indeed with `right = mid - 1;` the index `right` may become negative.
     * And in Python it is OK to look at ``nums[-1]`` and if this happen, `if nums[right] == target` "works" in Python and panic in Rust
-    * This explain the `right = mid.checked_sub(1).unwrap_or(0);` 
+    * This explain the `right = mid.checked_sub(1).unwrap_or(0);`
 * `lower_bound_binary_search(nums: &[i32], target: i32)` and `upper_bound_binary_search(nums:&[i32], target:i32)` returns `Option<usize>`
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
-<!-- <span style="color:red"><b>TODO : </b></span> 
-* Add comments in the source code        
+<!-- <span style="color:red"><b>TODO : </b></span>
+* Add comments in the source code
  -->
 
 <!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
@@ -103,13 +103,13 @@ fn lower_bound_binary_search(nums: &[i32], target: i32) -> Option<usize> {
 }
 
 fn upper_bound_binary_search(nums:&[i32], target:i32) -> Option<usize>{
-    let(mut left, mut right) = (0, nums.len() - 1);   
+    let(mut left, mut right) = (0, nums.len() - 1);
     while left < right{
         let mid = 1 + left + (right - left) / 2; // biasing midpoint to the right
         if nums[mid] > target{
             // right = mid - 1; // right can be negative in Python, not in Rust
             // right = mid.checked_sub(1).unwrap_or(0); // avoid underflow and exclude midpoint from the search space
-            right = mid.saturating_sub(1); 
+            right = mid.saturating_sub(1);
         }else if nums[mid] < target{
             left = mid + 1; // exclude midpoint from the search space
         }else{
@@ -123,13 +123,13 @@ fn first_last_occurrences(nums:&[i32], target:i32) -> (Option<usize>, Option<usi
     (lower_bound_binary_search(nums, target), upper_bound_binary_search(nums, target))
 }
 
-fn main(){     // no main() if this code runs in a Jupyter cell 
+fn main(){     // no main() if this code runs in a Jupyter cell
     println!("{:?}", first_last_occurrences(&[1, 2, 3, 4, 4, 4, 5, 6, 6, 8, 9, 10, 11], 4)); // (Some(3), Some(5))
     println!("{:?}", first_last_occurrences(&[1, 2, 3, 4, 4, 4, 5, 6, 6, 8, 9, 10, 11], 7)); // (None, None)
     println!("{:?}", first_last_occurrences(&[1, 2, 3, 4, 4, 4, 5, 6, 6, 8, 9, 10, 11], 11)); // (Some(12), Some(12))
     println!("{:?}", first_last_occurrences(&[1, 2, 3, 4, 4, 4, 5, 6, 6, 8, 9, 10, 11], 42)); // (None, None)
     println!("{:?}", first_last_occurrences(&[1, 2, 3, 4, 4, 4, 5, 6, 6, 8, 9, 10, 11], 0)); // (None, None)
-} // end of local scope OR end of main()       
+} // end of local scope OR end of main()
 
 ```
 
