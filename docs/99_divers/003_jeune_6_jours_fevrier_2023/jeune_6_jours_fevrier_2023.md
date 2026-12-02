@@ -11,7 +11,7 @@ twitter:
 parent: "Divers"
 math: mathjax
 date:               2023-02-25 10:08:45
-last_modified_date: 2026-05-25 12:04:17
+last_modified_date: 2026-12-02 22:59:13
 ---
 
 # {{ page.title }}
@@ -277,21 +277,7 @@ Avec le même calcul on voit que le mercredi (G=67 mg/dl et K=3 mmol/l) le ratio
 | 6 < val < 9 | Cétonémie basse |
 | 9 < val | Cétonémie absente |
 
-<!-- Voir : <https://youtu.be/96dv7Xrgksw> -->
-
-<figure style="max-width: 560px; margin: auto;">
-<div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe loading="lazy"
-    src="https://www.youtube.com/embed/96dv7Xrgksw"
-    title="Autophagy & Fasting: How Long To Biohack Your Body For Maximum Health? (GKI)"
-    style="position: absolute; inset: 0; width: 100%; height: 100%;"
-    allowfullscreen>
-    </iframe>
-</div>
-<figcaption style="text-align: center;">
-    Autophagy & Fasting: How Long To Biohack Your Body For Maximum Health? (GKI)
-</figcaption>
-</figure>
+Voir sur YouTube : [Autophagy & Fasting: How Long To Biohack Your Body For Maximum Health? (GKI)](https://youtu.be/96dv7Xrgksw){:target="_blank"}
 
 Pour finir, une vidéo d'une personne que je ne trouve pas trop mal et que je suis où il explique ce qui se passe lors d'un jeûne. Oui, oui c'est anglais mais tu peux mettre les sous-titres et baisser la vitesse de lecture à 75% si besoin (mais il parle lentement).
 
