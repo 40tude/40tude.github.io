@@ -9,7 +9,7 @@ nav_order: 4
 
 #math: mathjax
 date: 2022-08-26 18:57:27
-last_modified_date: 2026-04-24 12:06:37
+last_modified_date: 2026-12-03 00:42:28
 ---
 
 # {{ page.title }}
@@ -61,11 +61,11 @@ Quand je suis en forme, mon repère de freinage c'est le poteau de la caméra qu
 
 Août 2023 : le poteau à 200 m est toujours là mais le panneau 200 a disparu.
 
-### Question
+## Question
 
 Après réflexion, je me demande si je n'ai pas un faux souvenir ou si je ne fais pas une bêtise en ayant un point de freinage aussi loin. Je vais mettre ça sur ma TO DO liste la prochaine fois que je vais au Vigeant. J'ai l'impression que le point de freinage c'est 200 m. À vérifier. Si un expert veut bien donner son avis dans les [commentaires](https://github.com/40tude/40tude.github.io/discussions) je suis preneur.
 
-### Réponse
+## Réponse
 
 En discutant avec certains, j'ai entendu l'explication suivante. À 200 m j'approche les plaquettes et je fais le transfert de masse. Au poteau de caméra je freine fort. Si un expert peut confirmer/infirmer dans les [commentaires](https://github.com/40tude/40tude.github.io/discussions), ce serait sympa.
 
