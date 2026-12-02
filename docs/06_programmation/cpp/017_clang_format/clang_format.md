@@ -5,7 +5,7 @@ description: "Formater son code C++ avec clang-format sous Windows : lister les 
 parent: "C++"
 #math: mathjax
 date: 2017-02-23 23:30:08
-last_modified_date: 2020-05-03 14:18:53
+last_modified_date: 2026-12-03 00:42:22
 ---
 
 # clang-format
@@ -93,7 +93,7 @@ Bon après, c'est une guerre de religion qui commence et/ou quelques heures de r
 
 Un seul regret. Il n'y a pas, comme dans Visual Studio, un moyen de configurer graphiquement son fichier .clang-format. J'ai quand même trouvé cette [page](https://clangformat.com/) ou mieux encore [celle-là](https://zed0.co.uk/clang-format-configurator/). Il ne faut surtout pas hésiter à utiliser l'éditeur à droite, à modifier le code source et à appliquer les modifications (bouton Update!)
 
-### À lire :
+## À lire :
 
 * clang-format -help
 * [L’aide en ligne](https://clang.llvm.org/docs/ClangFormat.html) de clang-format
