@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 107
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:22:23
+last_modified_date : 2026-12-02 17:26:47
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -16,6 +16,8 @@ last_modified_date : 2026-12-02 17:22:23
 
 Références, emprunts et durées de vie
 {: .lead }
+
+The English version of this page is available [here]({%link docs/06_programmation/rust/004_mutability/mutability_04_us.md%})
 
 Cet article est le quatrième et dernier épisode d'une série de 4. Si besoin, commence par l'[épisode 1]({%link docs/06_programmation/rust/004_mutability/mutability.md%}). La liste des épisodes est à la [fin de la page](#les-episodes).
 
