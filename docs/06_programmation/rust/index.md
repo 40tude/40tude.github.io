@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-02 17:22:25
+last_modified_date: 2026-12-02 17:26:50
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -48,7 +48,7 @@ Install the tools and get a working environment.
 
 The core ideas that make Rust different: bindings, ownership, references, and functions.
 
-* [Bindings in Rust: Much More Than Just Variables]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}): mutability, ownership, references, and lifetimes. A French version, in 4 episodes, is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
+* Bindings in Rust: Much More Than Just Variables, [episode 1]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}), [episode 2]({%link docs/06_programmation/rust/004_mutability/mutability_02_us.md%}), [episode 3]({%link docs/06_programmation/rust/004_mutability/mutability_03_us.md%}) and [episode 4]({%link docs/06_programmation/rust/004_mutability/mutability_04_us.md%}): mutability, ownership, references, and lifetimes. A French version is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
 * [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): the documentation is our best friend, provided we know how to read it. Read Part 1 now, and come back to Parts 2 and 3 once traits and generics feel familiar (Step 3).
 * [Who Owns What in Rust Loops?]({%link docs/06_programmation/rust/008_for_loops/for_loops.md%}): ownership and borrowing applied to `for` loops.
 * Rust Dereferencing vs Destructuring, [part 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) and [part 2]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}): `*`, `&`, and patterns, explained step by step.
