@@ -1,19 +1,36 @@
 ---
+published: true
+author: 40tude
+lang: fr
 layout: default
 title: "Pourquoi moins par moins égale plus ?"
+
 description: "Pourquoi moins par moins égale plus, et pourquoi ce n'est pas vrai pour moins plus moins ? Une explication en 2 minutes à ressortir devant un enfant."
+
+image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2017-09-24 14:56:28
-last_modified_date: 2026-12-01 13:48:27
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 12:08:47
+
 ---
 
 # Moins par moins égale plus
 
-<div align="center">
-<img src="./assets/negative2.webp" alt="Plongeur sous l'eau dans une fosse, à côté d'une échelle de profondeur graduée -1m et -2m, image des nombres négatifs"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Professeur de mathématiques exubérant des années 1970 expliquant au tableau que moins un multiplié par moins un égale plus un."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Moin par moins égale plus. Vraiment?</figcaption>
+</figure>
+
 
 Il n'est généralement pas très difficile d'expliquer pourquoi, lorsqu'on multiplie deux nombres positifs le résultat est positif. En revanche, se rappeler comment expliquer "moins par moins égale plus" est généralement plus "touchy". Je vais donc prendre 2 minutes pour faire le point.
 
@@ -120,7 +137,7 @@ Pour ne plus se mélanger les pinceaux :
 
 Le cas qui embrouille, c'est "moins moins", comme dans $$5 - (-3)$$. Ici le premier signe moins est une soustraction et le second est le signe du nombre.
 
-Retirer une dette, c'est comme gagner de l'argent : 
+Retirer une dette, c'est comme gagner de l'argent :
 
 $$5 - (-3) = 5 + 3 = 8$$.
 
