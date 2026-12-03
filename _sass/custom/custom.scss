@@ -207,7 +207,9 @@ li.home-card {
   }
 
   h3 {
-    margin: 0 0 0.125rem !important;
+    // 0.375rem: room for the padded tap targets of the title and of the
+    // crumbs below, so the crumbs do not overlap the title link.
+    margin: 0 0 0.375rem !important;
     font-size: 1.0625rem !important;
     line-height: 1.3;
   }
