@@ -93,35 +93,22 @@ last_modified_date: 2026-12-03 11:33:19
 
 
 ```text
-
-
-
-Moto (2)
-DONE - 002_feuille_sessions
-003_checklist_roulage
-
 Windows (3)
 001_finalize_windows_11_installation : images trop petites ou trop allongées.
 014_raccourcis_powershell_windows_terminal
 023_virtualbox
-
-Maths (4)
-DONE - 003_equations_differentielles_premier_ordre
-DONE - 011_le_nombre_e
-DONE - 012_formule_deuler
-DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
-
-Divers (4)
-005_2017_alimentation_sport
-006_a_propos_sucre
-009_el_capitan_hibernate
-010_changement_batterie_mac
 
 Snowboard (4)
 07_echauffements_du_mardi_matin
 08_premier_tire_fesses_en_snowboard
 10_le_ollie
 11_le_fakie
+
+Divers (4)
+005_2017_alimentation_sport
+006_a_propos_sucre
+009_el_capitan_hibernate
+010_changement_batterie_mac
 
 Linux (9)
 001_format_use_usb_key_linux_cli
@@ -162,7 +149,22 @@ Programmation (19)
     014_design_patterns_decorator
 
   Rust :
-  010_codingame_setup (images trop petites)
+  DONE - 010_codingame_setup (images trop petites)
+
+
+
+
+Moto (2)
+DONE - 002_feuille_sessions
+DONE - 003_checklist_roulage
+
+Maths (4)
+DONE - 003_equations_differentielles_premier_ordre
+DONE - 011_le_nombre_e
+DONE - 012_formule_deuler
+DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
+
+
 ```
 
 * SEO - Le taux de clic (le vrai levier, après le 28/12)

@@ -1,13 +1,22 @@
 ---
 published: true
+author: 40tude
+lang: fr
 layout: default
 title: "Rust, mon setup pour CodinGame"
+
 description: "Mon organisation pour développer et déboguer en local mes solutions Rust aux puzzles de CodinGame : répertoires, GitHub, debug, puis test en ligne."
+
+image: "docs/06_programmation/rust/010_codingame_setup/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Rust"
-#math: mathjax
 nav_order: 50
+# math: mathjax
 date               : 2025-07-03 16:00:00
-last_modified_date : 2026-01-05 10:00:00
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 16:51:35
 ---
 
 # Rust, mon setup pour CodinGame
@@ -32,6 +41,17 @@ Le truc, c'est qu'à l'instar de ce que j'ai déjà fait pour les quiz en C++ (v
 * Alors que je suis au fin fond de mon projet je veux être capable de "commiter"
 
 Je ne vais pas parler du mon Setup VSCode pour coder en Rust. J'ai déjà expliquer tout ça dans ce [post]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}). Par contre, je viens de terminer un premier puzzle "Easy" (je débute, poussez pas...), le setup semble fonctionner, alors je vais t'expliquer tout ça gentiment.
+
+
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Profil d'utilisateur sous Codingame"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption></figcaption>
+</figure>
 
 ## Organisation des répertoires
 

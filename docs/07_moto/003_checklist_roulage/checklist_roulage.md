@@ -1,15 +1,10 @@
 ---
-
-
-
 published: true
 author: 40tude
 lang: fr
 layout: default
 title: "Checklist pour les roulages"
-
 description: "Ma checklist pour partir rouler sur circuit : papiers, équipement piste, fringues et outillage, avec les quantités selon le nombre de jours."
-
 image: "docs/07_moto/003_checklist_roulage/assets/img00.webp"
 twitter:
   card: summary_large_image
@@ -20,12 +15,6 @@ date: 2022-03-26 12:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
 last_modified_date: 2026-12-03 16:29:48
-
-
-
-
-
-
 ---
 
 # Checklist pour les roulages
