@@ -91,6 +91,14 @@ date: 2016-04-15 22:29:19
 last_modified_date: 2026-12-03 11:33:19
 
 
+Moto (2)
+002_feuille_sessions
+003_checklist_roulage
+
+Windows (3)
+001_finalize_windows_11_installation : images trop petites ou trop allongées.
+014_raccourcis_powershell_windows_terminal
+023_virtualbox
 
 Maths (4)
 DONE - 003_equations_differentielles_premier_ordre
@@ -98,10 +106,17 @@ DONE - 011_le_nombre_e
 DONE - 012_formule_deuler
 DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
 
-Windows (3)
-001_finalize_windows_11_installation : images trop petites ou trop allongées.
-014_raccourcis_powershell_windows_terminal
-023_virtualbox
+Divers (4)
+005_2017_alimentation_sport
+006_a_propos_sucre
+009_el_capitan_hibernate
+010_changement_batterie_mac
+
+Snowboard (4)
+07_echauffements_du_mardi_matin
+08_premier_tire_fesses_en_snowboard
+10_le_ollie
+11_le_fakie
 
 Linux (9)
 001_format_use_usb_key_linux_cli
@@ -113,40 +128,36 @@ Linux (9)
 013_linux_from_scratch
 015_install_clang
 
-
-Moto (2)
-002_feuille_sessions
-003_checklist_roulage
-
-Snowboard (4)
-07_echauffements_du_mardi_matin
-08_premier_tire_fesses_en_snowboard
-10_le_ollie
-11_le_fakie
-
-Divers (4)
-005_2017_alimentation_sport
-006_a_propos_sucre
-009_el_capitan_hibernate
-010_changement_batterie_mac
-
 Programmation (19)
-
   Général :
   002_algorithmie_en_classe
 
   C :
-  001_parcours_repertoire_recursif, 003_sqlite_et_cvi, 12_clang_pour_generer_du_code_assembleur, 13_top_50_fonctions_cvi
+  001_parcours_repertoire_recursif,
+  003_sqlite_et_cvi,
+  12_clang_pour_generer_du_code_assembleur,
+  13_top_50_fonctions_cvi
 
   C++ :
-  CodinGame : 004_codingame, 006_codingame_medium
-  Langage et outils : 009_rvalue_references_move_semantics, 010_compiler_llvm_clang_libcabi_libc, 015_the_rule_of_the_big_three..., 017_clang_format, 018_clang_tidy, 020_bonnes_pratiques
-  Design patterns : 012_design_patterns_strategy, 013_design_patterns_observer, 014_design_patterns_decorator
+    CodinGame :
+    004_codingame,
+    006_codingame_medium
+
+    Langage et outils :
+    009_rvalue_references_move_semantics,
+    010_compiler_llvm_clang_libcabi_libc,
+    015_the_rule_of_the_big_three...,
+    017_clang_format,
+    018_clang_tidy,
+    020_bonnes_pratiques
+
+    Design patterns :
+    012_design_patterns_strategy,
+    013_design_patterns_observer,
+    014_design_patterns_decorator
 
   Rust :
   010_codingame_setup (images trop petites)
-
-
 ```
 
 * SEO - Le taux de clic (le vrai levier, après le 28/12)
