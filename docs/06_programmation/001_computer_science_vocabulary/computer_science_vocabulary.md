@@ -8,7 +8,7 @@ parent: "Programmation"
 # nav_order: 4
 math: mathjax
 date: 2015-09-27 21:42:50
-last_modified_date: 2026-01-21 21:00:00
+last_modified_date: 2026-12-03 10:20:05
 ---
 
 # My Computer Science Vocabulary Page
@@ -26,6 +26,9 @@ last_modified_date: 2026-01-21 21:00:00
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Introduction
 {: .no_toc }
 
@@ -33,6 +36,8 @@ Too often I have "problems" with computer science vocabulary. In addition, there
 
 Usually Googling helps a lot to get an "answer" at the speed of light. On the other hand, working on this page, adding words, taking the time to read, copy/paste, write, summarize what I understood helps me a lot.
 
+
+<!-- ###################################################################### -->
 ### How does it works?
 {: .no_toc }
 
@@ -46,6 +51,13 @@ Usually Googling helps a lot to get an "answer" at the speed of light. On the ot
 
 
 
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
@@ -54,6 +66,9 @@ Usually Googling helps a lot to get an "answer" at the speed of light. On the ot
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Algorithm
 
 [Knuth,1968] A finite set of rules which gives a sequence of operations for solving a specific set of problems [and] has five important features:
@@ -67,6 +82,10 @@ Usually Googling helps a lot to get an "answer" at the speed of light. On the ot
 In the context of the C++ standard library, an algorithm is a function template operating on sequences of elements.
 
 
+
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Arguments and Parameters
@@ -94,6 +113,11 @@ Mnemoni in English
 * **P**arameters are **P**laceholders
 
 
+
+
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Amdahl's law
@@ -105,6 +129,11 @@ For example, if a program needs 20 hours using a single processor core, and a pa
 [http://en.m.wikipedia.org/wiki/Amdahl's_law](http://en.m.wikipedia.org/wiki/Amdahl%27s_law)
 
 
+
+
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Assignment vs Initialization
@@ -115,10 +144,14 @@ For example, if a program needs 20 hours using a single processor core, and a pa
 
 
 
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Call vs Invoke
 
+<!-- ###################################################################### -->
 ### TL;DR
 * **Call** → The concrete act of executing a function directly.
 * **Invoke** → Broader term that means “cause the function to execute”. Used when the function is executed indirectly (pointer, closure, trait object, reflection). **In**voke - **In**direct
@@ -126,6 +159,7 @@ For example, if a program needs 20 hours using a single processor core, and a pa
 
 
 
+<!-- ###################################################################### -->
 ### Call
 
 * **Meaning:** We explicitly tell the compiler/runtime to execute a function by name (or by reference).
@@ -153,8 +187,10 @@ fn main() {
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Composition vs Inheritance
 
+<!-- ###################################################################### -->
 ### TL;DR
 
 | Feature      | Inheritance | Composition |
@@ -166,6 +202,7 @@ fn main() {
 | C++ support  | ✅          | ✅         |
 
 
+<!-- ###################################################################### -->
 ### When to Use What?
 
 | Situation            | Prefer                     |
@@ -176,6 +213,7 @@ fn main() {
 | Avoid tight coupling | Composition                |
 | Runtime polymorphism | Traits / Virtual functions |
 
+<!-- ###################################################################### -->
 ### Inheritance (IS-A)
 
 A class derives from another class and **inherits behavior**.
@@ -194,6 +232,7 @@ Example:
 * Harder to refactor
 
 
+<!-- ###################################################################### -->
 ### Composition (HAS-A)
 
 A type **contains** another type and delegates behavior.
@@ -212,12 +251,14 @@ Example:
 * Less implicit behavior
 
 
+<!-- ###################################################################### -->
 ### Rust: No Classical Inheritance
 
 * Rust **does not support inheritance** like C++ or Java.
 * Instead, it uses **composition + traits**.
 
 
+<!-- ###################################################################### -->
 ### Composition in Rust
 
 ```rust
@@ -253,6 +294,7 @@ fn main() {
 * Very flexible design
 
 
+<!-- ###################################################################### -->
 ### Rust Traits = Interface-like Inheritance
 
 Traits in Rust provide **behavior contracts**, not state inheritance.
@@ -285,6 +327,7 @@ fn main() {
 
 
 
+<!-- ###################################################################### -->
 ### Simulating Polymorphism in Rust
 
 ```rust
@@ -325,6 +368,7 @@ fn main() {
 * Still no inheritance hierarchy
 
 
+<!-- ###################################################################### -->
 ### Inheritance in C++
 
 ```cpp
@@ -363,6 +407,7 @@ int main() {
 * Polymorphism via base pointer
 
 
+<!-- ###################################################################### -->
 ### Composition in C++
 Same behavior using composition instead.
 
@@ -416,71 +461,12 @@ int main() {
 
 
 
+
+
+
+
+
 <!-- ###################################################################### -->
-<!-- ###################################################################### -->
-
-### Invoke
-
-* **Meaning:** To "invoke" a function means to cause the function to run, but it doesn’t necessarily specify *how*. This can include:
-  * Direct calls (calling the function)
-  * Indirect calls through function pointers (C/C++) or closures (Rust, Python)
-  * Reflection or dynamic dispatch (Python)
-* **Connotation:** Invoke is used when the mechanism is indirect - invoking via an object, pointer, or reflection.
-* **Examples:**
-
-**Rust (closure / trait object):**
-
-```rust
-fn main() {
-    let f: fn(i32, i32) -> i32 = |a, b| a + b;
-
-    // We can "invoke" the function object through the variable
-    let result = f(2, 3); // Technically still a call, but invoked through a pointer
-    println!("Result = {}", result);
-}
-```
-
-**C++ (function pointer):**
-
-```cpp
-#include <iostream>
-
-int add(int a, int b) { return a + b; }
-
-int main() {
-    int (*func_ptr)(int, int) = &add;
-
-    // Direct call
-    int x = add(2, 3);
-
-    // Indirect invoke through pointer
-    int y = func_ptr(2, 3);
-
-    std::cout << "x=" << x << ", y=" << y << std::endl;
-}
-```
-
-**Python (reflection via `getattr`):**
-
-```python
-class Calculator:
-    def add(self, a, b):
-        return a + b
-
-calc = Calculator()
-
-# Normal call
-print(calc.add(2, 3))
-
-# Invoke dynamically by name
-method = getattr(calc, "add")
-print(method(2, 3))
-```
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Concurrency
@@ -501,10 +487,15 @@ See : https://www.youtube.com/watch?v=QIHy8pXbneI at 6:30
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Dependency Injection Framework
 
 See : https://stackoverflow.com/questions/130794/what-is-dependency-injection
 
+
+
+
+<!-- ###################################################################### -->
 ### In French
 Design principle qui consiste à fournir à un objet ses dépendances plutôt que de les créer lui-même. Au lieu qu'une classe crée les objets dont elle a besoin, on les lui injecte de l'extérieur. Ça permet :
 * de réduire le couplage entre les classes,
@@ -556,6 +547,7 @@ assert test_generator.generate() == "Report based on: test data"
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## DRY
 
 Don't repeat yourself
@@ -567,12 +559,17 @@ Don't repeat yourself
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Expressions
 
 * If an instruction or a set of instructions evaluate to a single value this is an expression otherwise it is a statement
 * Are made up of Operators and Operands.
 * Are made of Operators and Values (literals or variable)
 
+
+
+
+<!-- ###################################################################### -->
 ### In French
 * Une expression est évaluée pour retourner un résultat
 * Une expression est une combinaison de valeurs, de variables, d'opérateurs et de fonctions qui produit une valeur
@@ -594,6 +591,7 @@ Don't repeat yourself
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Fat pointer and vtable
@@ -681,6 +679,10 @@ area = 12.566370614359172
 * `&dyn Trait` carries **(data ptr, vtable ptr)** where the vtable holds function pointers (for the trait methods), a drop function, size, alignment, and some metadata (layout is compiler-defined, not a stable ABI).
 * Generic code with **monomorphization** (e.g., `fn f<T: Area>(t: &T)`) often compiles down to **static dispatch** (no vtable). Using `dyn Trait` opts into **dynamic dispatch**.
 
+
+
+
+<!-- ###################################################################### -->
 ### ASCII: Rust trait object at callsite
 
 ```
@@ -701,12 +703,14 @@ area = 12.566370614359172
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Fiber
 
 
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Function, Method, Procedure
@@ -762,6 +766,7 @@ fn main() {
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Framework
 
 Frameworks are distinct from libs :
@@ -774,6 +779,7 @@ Frameworks are distinct from libs :
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Gall's law
@@ -796,6 +802,7 @@ Frameworks are distinct from libs :
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Heuristic
 
 *Example* : I used to use `reserve()`  to try to improve performance, but that turned out to be a waste of effort: The **heuristic** used by vector is better than my guesses, so now I only use `reserve()` to avoid reallocation of elements when I want to use pointers to elements.
@@ -812,12 +819,17 @@ In programming, a **heuristic** is:
 
 > A practical rule or strategy that gives a *good enough* solution, fast, but **not always the perfect one**.
 
-## Use heuristics when:
+
+<!-- ###################################################################### -->
+### Use heuristics when:
 * The exact solution is too slow or complex but performance matters
 * We want a fast approximation and perfect accuracy is not required
 * We don’t need 100% optimal results
 
 
+
+
+<!-- ###################################################################### -->
 ### Example 1 – Heuristic for choosing a number
 
 Let’s say we want a number close to a target. Instead of checking every possibility, we use a **simple rule**.
@@ -843,6 +855,7 @@ fn main() {
 * It’s **not guaranteed** to be the best answer
 
 
+<!-- ###################################################################### -->
 ### Example 2 – Heuristic for path cost (A* style)
 
 In pathfinding, heuristics estimate distance.
@@ -865,6 +878,7 @@ fn main() {
 * It’s not the real path length
 
 
+<!-- ###################################################################### -->
 ### Example 3 – Heuristic sorting shortcut
 
 Instead of a full sort, we just check the first element.
@@ -912,6 +926,7 @@ fn main() {
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Indirection
 
 * "All problems in computer science can be solved by another level of indirection."
@@ -923,6 +938,7 @@ fn main() {
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Initialization vs copy vs assignments
@@ -1013,6 +1029,7 @@ int main() {
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Introspection
 
 Usage?
@@ -1020,6 +1037,7 @@ Usage?
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Invariant
@@ -1040,6 +1058,10 @@ Invariant helps:
 * Safe refactoring : we can modify the code while ensuring that it still complies with the operating rules (invariant remains the same)
 * Simpler tests : a test can be limited to checking that invariants are respected. This reduces the number of error cases.
 
+
+
+
+<!-- ###################################################################### -->
 ### Loop invariant
 This is a property that is true before each iteration of a loop.
 It allows to
@@ -1060,6 +1082,8 @@ def find_max(lst):
     return max_val
 ```
 
+
+<!-- ###################################################################### -->
 ### Class or structure invariant
 This is a condition that is always true for a valid object after its construction and after each public method.
 
@@ -1083,6 +1107,80 @@ public:
 ```
 
 
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Invoke
+
+* **Meaning:** To "invoke" a function means to cause the function to run, but it doesn’t necessarily specify *how*. This can include:
+  * Direct calls (calling the function)
+  * Indirect calls through function pointers (C/C++) or closures (Rust, Python)
+  * Reflection or dynamic dispatch (Python)
+* **Connotation:** Invoke is used when the mechanism is indirect - invoking via an object, pointer, or reflection.
+* **Examples:**
+
+**Rust (closure / trait object):**
+
+```rust
+fn main() {
+    let f: fn(i32, i32) -> i32 = |a, b| a + b;
+
+    // We can "invoke" the function object through the variable
+    let result = f(2, 3); // Technically still a call, but invoked through a pointer
+    println!("Result = {}", result);
+}
+```
+
+**C++ (function pointer):**
+
+```cpp
+#include <iostream>
+
+int add(int a, int b) { return a + b; }
+
+int main() {
+    int (*func_ptr)(int, int) = &add;
+
+    // Direct call
+    int x = add(2, 3);
+
+    // Indirect invoke through pointer
+    int y = func_ptr(2, 3);
+
+    std::cout << "x=" << x << ", y=" << y << std::endl;
+}
+```
+
+**Python (reflection via `getattr`):**
+
+```python
+class Calculator:
+    def add(self, a, b):
+        return a + b
+
+calc = Calculator()
+
+# Normal call
+print(calc.add(2, 3))
+
+# Invoke dynamically by name
+method = getattr(calc, "add")
+print(method(2, 3))
+```
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## KISS
@@ -1093,6 +1191,7 @@ Keep it simple stupid. Ne complique pas les choses.
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Literals
@@ -1106,6 +1205,7 @@ Keep it simple stupid. Ne complique pas les choses.
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Parallelism
 
 * When two or more tasks execute simultaneously
@@ -1114,6 +1214,7 @@ Keep it simple stupid. Ne complique pas les choses.
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Parameters and Arguments
@@ -1126,6 +1227,7 @@ Keep it simple stupid. Ne complique pas les choses.
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## POD (Plain Old Data)
@@ -1143,6 +1245,7 @@ POD type is a scalar or a POD class with
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Pointer dereferencing
 
 * A variable (such as number) directly references a value,
@@ -1152,6 +1255,7 @@ POD type is a scalar or a POD class with
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Predicates
@@ -1164,6 +1268,7 @@ Read this [page](https://stackoverflow.com/questions/3230944/what-does-predicate
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Programming idioms
 
 * Simple Factory
@@ -1174,6 +1279,7 @@ Read this [page](https://stackoverflow.com/questions/3230944/what-does-predicate
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Reflexion
@@ -1189,6 +1295,7 @@ The ability of some programming languages to inspect type and code information a
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Semantic
 
 * **Example** : What is common for all iterators is their **semantics** and the naming of their operations.  However, when you really need the **semantics** of pointers, unique_ptr  is a very lightweight mechanism with no space or time overhead compared to correct use of a built-in pointer.
@@ -1197,6 +1304,7 @@ The ability of some programming languages to inspect type and code information a
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Semantic Versioning
@@ -1213,6 +1321,7 @@ The ability of some programming languages to inspect type and code information a
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Serialisation (object serialization)
 
 See Python Pickle
@@ -1220,6 +1329,7 @@ See Python Pickle
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## SFINAE
@@ -1324,6 +1434,14 @@ int main() {
 
 
 
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## SOLID
@@ -1350,6 +1468,7 @@ int main() {
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Statement
 
 * Statements are made up of expressions
@@ -1367,6 +1486,9 @@ int main(){
 }
 ```
 
+
+
+<!-- ###################################################################### -->
 ### In French
 * Une **instruction** est une ligne de code qui exécute une action, mais qui ne renvoie pas nécessairement une valeur.
 * Elles sont formées d'une combinaison de littéraux, d'identifiants et d’opérateurs.
@@ -1390,6 +1512,7 @@ y = (x = 5)  # ❌ Erreur : l'affectation n'est pas une expression en Python !
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Strength reduction
@@ -1447,6 +1570,7 @@ Because in the case above one can easily demonstrate that :
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Syntax (difference between syntax and semantic)
 
 Syntax is about the **structure** or the grammar of the language. It answers the question: how do I construct a valid sentence? All languages, even English and other human (aka "natural") languages have grammars, that is, rules that define whether or not the sentence is properly constructed.
@@ -1489,6 +1613,7 @@ See : <http://stackoverflow.com/questions/17930267/what-is-the-difference-betwee
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Tasks
 Cooperative multitasking. Think about Windows 3.1 when true parallelism via multithread was not yet available under Windows. However, even with one CPU, we were able, at the same time, to play music, print a document and draw in MSPaint.
 
@@ -1525,6 +1650,7 @@ It makes sense to use tasks when we know they will spend time waiting on I/O. If
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Threads
 Execution environment consisting of a stack and processor state running in parallel with other threads.
 
@@ -1539,6 +1665,7 @@ In practice, many applications combine both threads and taks. Threads provide pa
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Wadler's law
