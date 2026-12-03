@@ -7,7 +7,7 @@ title: "Pourquoi moins par moins égale plus ?"
 
 description: "Pourquoi moins par moins égale plus, et pourquoi ce n'est pas vrai pour moins plus moins ? Une explication en 2 minutes à ressortir devant un enfant."
 
-image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+image: "docs/03_maths/015_moins_par_moins_egale_plus/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Maths"

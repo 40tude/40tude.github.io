@@ -96,7 +96,7 @@ Maths (4)
 DONE - 003_equations_differentielles_premier_ordre
 DONE - 011_le_nombre_e
 DONE - 012_formule_deuler
-015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
+DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
 
 Windows (3)
 001_finalize_windows_11_installation : images trop petites ou trop allongées.
@@ -112,6 +112,23 @@ Linux (9)
 011_debian_8_vmware_12
 013_linux_from_scratch
 015_install_clang
+
+
+Moto (2)
+002_feuille_sessions
+003_checklist_roulage
+
+Snowboard (4)
+07_echauffements_du_mardi_matin
+08_premier_tire_fesses_en_snowboard
+10_le_ollie
+11_le_fakie
+
+Divers (4)
+005_2017_alimentation_sport
+006_a_propos_sucre
+009_el_capitan_hibernate
+010_changement_batterie_mac
 
 Programmation (19)
 
@@ -129,21 +146,7 @@ Programmation (19)
   Rust :
   010_codingame_setup (images trop petites)
 
-Moto (2)
-002_feuille_sessions
-003_checklist_roulage
 
-Snowboard (4)
-07_echauffements_du_mardi_matin
-08_premier_tire_fesses_en_snowboard
-10_le_ollie
-11_le_fakie
-
-Divers (4)
-005_2017_alimentation_sport
-006_a_propos_sucre
-009_el_capitan_hibernate
-010_changement_batterie_mac
 ```
 
 * SEO - Le taux de clic (le vrai levier, après le 28/12)
