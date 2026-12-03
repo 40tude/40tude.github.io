@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "La formule d'Euler"
 description: "Comprendre la formule d'Euler, e^(iπ) = -1, avec un niveau de terminale : on part tout doucement pour finir par saisir ce qu'elle veut dire. Article en PDF."
-image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+image: "docs/03_maths/012_formule_deuler/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Maths"
