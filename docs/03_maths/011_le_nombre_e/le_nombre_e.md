@@ -1,13 +1,24 @@
 ---
-layout: default
+published: true
+author: 40tude
 lang: fr
+layout: default
 title: "Une définition du nombre e"
 description: "Une définition du nombre e à partir d'intérêts versés par une banque, rédigée avec LaTeX et Asymptote. L'article complet est en PDF."
+image: "docs/03_maths/011_le_nombre_e/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Maths"
+#nav_order: 2
 math: mathjax
 date: 2015-11-22 12:36:50
-last_modified_date: 2026-12-03 11:39:19
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 11:55:03
 ---
+
+
+
 
 # Une définition du nombre $$e$$
 

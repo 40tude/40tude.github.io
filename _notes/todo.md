@@ -72,10 +72,30 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
     1. une vraie image par article : plus long.
 
 ```text
+
+published: true
+author: 40tude
+lang: fr
+layout: default
+title: "La formule d'Euler"
+description: "Comprendre la formule d'Euler, e^(iπ) = -1, avec un niveau de terminale : on part tout doucement pour finir par saisir ce qu'elle veut dire. Article en PDF."
+image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+twitter:
+  card: summary_large_image
+parent: "Maths"
+#nav_order: 2
+math: mathjax
+date: 2016-04-15 22:29:19
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 11:33:19
+
+
+
 Maths (4)
 DONE - 003_equations_differentielles_premier_ordre
 DONE - 011_le_nombre_e
-012_formule_deuler
+DONE - 012_formule_deuler
 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
 
 Windows (3)

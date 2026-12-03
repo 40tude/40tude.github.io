@@ -1,15 +1,21 @@
 ---
-layout: default
+published: true
+author: 40tude
 lang: fr
+layout: default
 title: "Equation différentielle du 1er ordre"
 description: "Résoudre une équation différentielle du premier ordre y' + p(x)y = q(x) avec une méthode simple en 4 points, appliquée sur 4 exemples."
+image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2012-06-05 23:34:21
-last_modified_date: 2026-12-03 11:33:19
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 11:55:03
 ---
-
 
 # Equation différentielle du 1er ordre, méthode et exemples
 

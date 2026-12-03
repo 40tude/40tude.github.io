@@ -1,13 +1,21 @@
 ---
-layout: default
+published: true
+author: 40tude
 lang: fr
+layout: default
 title: "La formule d'Euler"
 description: "Comprendre la formule d'Euler, e^(iπ) = -1, avec un niveau de terminale : on part tout doucement pour finir par saisir ce qu'elle veut dire. Article en PDF."
+image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2016-04-15 22:29:19
-last_modified_date: 2026-12-03 11:42:35
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 11:55:03
+
 ---
 
 # La formule d'Euler depuis le début, étape par étape
