@@ -1,14 +1,34 @@
 ---
+
+published: true
+author: 40tude
+lang: fr
 layout: default
 title: "Feuille de sessions"
 description: "La feuille à imprimer pour chaque journée de roulage : un objectif par session, à remplir avant d'arriver au circuit, et les pressions des pneus."
+image: "docs/07_moto/002_feuille_sessions/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Motos"
 nav_order: 5
+math: mathjax
 date:                2022-03-26 12:00:00
-last_modified_date : 2022-03-26 12:00:00
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 16:29:48
+
 ---
 
 # Feuille de sessions
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Le virage 12 du circuit de la Ferté Gaucher"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Se faire mener à la baguette par une femme tout de cuir vétue...</figcaption>
+</figure>
 
 Imprimer une feuille par journée de roulage ([version pdf](assets/sessions.pdf))
 
@@ -32,8 +52,8 @@ Imprimer une feuille par journée de roulage ([version pdf](assets/sessions.pdf)
 | Température    | Après-Midi :          |
 | Vent           | OUI - NON             |
 
-## Sessions 
-* 1 objectif par session 
+## Sessions
+* 1 objectif par session
 * À remplir **AVANT** d'arriver sur le circuit
 
 

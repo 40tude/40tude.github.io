@@ -71,8 +71,8 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
     1. une image par défaut pour tout le site (le logo 40tude, par exemple) : une ligne dans `_config.yml` ;
     1. une vraie image par article : plus long.
 
-```text
 
+```markdown
 published: true
 author: 40tude
 lang: fr
@@ -89,10 +89,15 @@ date: 2016-04-15 22:29:19
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
 last_modified_date: 2026-12-03 11:33:19
+```
+
+
+```text
+
 
 
 Moto (2)
-002_feuille_sessions
+DONE - 002_feuille_sessions
 003_checklist_roulage
 
 Windows (3)

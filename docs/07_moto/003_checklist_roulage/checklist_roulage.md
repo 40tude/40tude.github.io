@@ -1,15 +1,44 @@
 ---
+
+
+
+published: true
+author: 40tude
+lang: fr
 layout: default
 title: "Checklist pour les roulages"
+
 description: "Ma checklist pour partir rouler sur circuit : papiers, équipement piste, fringues et outillage, avec les quantités selon le nombre de jours."
+
+image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+twitter:
+  card: summary_large_image
 parent: "Motos"
 nav_order: 6
-#math: mathjax
-date:                2022-03-26 12:00:00
-last_modified_date : 2022-03-26 12:00:00
+# math: mathjax
+date: 2022-03-26 12:00:00
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-03 16:29:48
+
+
+
+
+
+
 ---
 
 # Checklist pour les roulages
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Le matériel à emporter pour une journée de roulage moto sur circuit."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Il en faut un b@rd%l...</figcaption>
+</figure>
+
 
 **N** = Nombre de jours de roulage. La [version pdf](assets/checklist.pdf)
 
