@@ -10,7 +10,7 @@ title: "Checklist pour les roulages"
 
 description: "Ma checklist pour partir rouler sur circuit : papiers, équipement piste, fringues et outillage, avec les quantités selon le nombre de jours."
 
-image: "docs/03_maths/003_equations_differentielles_premier_ordre/assets/img00.webp"
+image: "docs/07_moto/003_checklist_roulage/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Motos"
