@@ -74,7 +74,7 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 ```text
 Maths (4)
 DONE - 003_equations_differentielles_premier_ordre
-011_le_nombre_e
+DONE - 011_le_nombre_e
 012_formule_deuler
 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
 
