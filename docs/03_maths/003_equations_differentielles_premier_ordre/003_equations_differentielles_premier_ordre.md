@@ -1,16 +1,26 @@
 ---
 layout: default
+lang: fr
 title: "Equation différentielle du 1er ordre"
 description: "Résoudre une équation différentielle du premier ordre y' + p(x)y = q(x) avec une méthode simple en 4 points, appliquée sur 4 exemples."
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2012-06-05 23:34:21
-last_modified_date: 2022-11-24 09:03:34
+last_modified_date: 2026-12-03 11:33:19
 ---
 
 
 # Equation différentielle du 1er ordre, méthode et exemples
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="La couverture du livre Fundamentals of Physics du professeur R. Shankar"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>La couverture du livre Fundamentals of Physics du professeur R. Shankar</figcaption>
+</figure>
 
 ## Introduction
 

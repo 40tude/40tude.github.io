@@ -8,7 +8,6 @@ Idées de billets, choses à faire, choses faites.
 ## Table des matières
 
 - [Idées de billets](#idées-de-billets)
-- [MAINTENANCE \& BUGS](#maintenance--bugs)
 - [TODO](#todo-1)
 - [DONE](#done)
 
@@ -19,23 +18,31 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 ## Idées de billets
 
-* GPG & Pass
-* Pareto et 50%-1%
-* SOS Chapitres IV et suivants
+La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
+
+* 000 - Pareto et 50%-1%
+* 010 - GPG & Pass
+
+* 100 - ?????????
+
+* 200 - IA et ML - Relire les notes OneNote de préparation certification Architect IA
+
+* 300 - ?????????
+
+* 400 - 52 nuances de physique
+
+* 500 - SOS Chapitres IV et suivants
   * Faire un driver de carte réseau avec Claude?
-* IA et ML - Relire les notes OneNote de préparation certification Architect IA
-* 52 nuances de physique
-* Faire un billet sur le portage de WP vers markdown
-* Mettre à jour la page : 022_compile_cpp_code_with_vscode
-* Mettre à jour la page : Knee to knee
+
+* 600 - ?????????
+
+* 700 - ?????????
+
+* 800 - Faire un billet sur le portage de WP vers markdown
+
+* 900 - ?????????
 
 ---
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## MAINTENANCE & BUGS
-* Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus commodi repudiandae natus consectetur tempora fugiat sequi animi maiores aut iusto, facilis non consequuntur veniam officia, corrupti perferendis molestiae. Nulla, molestias!
 
 
 
@@ -43,6 +50,9 @@ Idées de billets, choses à faire, choses faites.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
+* Faire plus de liens sur la page docs\06_programmation\001_computer_science_vocabulary\computer_science_vocabulary.md
+* Mettre à jour la page : Knee to knee
+* Mettre à jour la page : 022_compile_cpp_code_with_vscode
 * Liens `NOT YET TRANSFERED` (2026-11-29) : remplacés par un lien vers l'article quand il existe, sinon par du texte simple (ils créaient des URL en 404 dans la Search Console). Articles de l'ancien site jamais transférés, à réécrire un jour peut-être puis à relier :
     * RSV4 sur circuit : roulages et stages 2023 (LFG 13 et 14/05, Le Vigeant 27-28/05, H2S 07-08/06, DRRS 23-24/08), roulage LFG du 30/04/23
     * ZX6R sur circuit (« Kawette »)
@@ -56,7 +66,6 @@ Idées de billets, choses à faire, choses faites.
     * Façade YouTube
     * `defer` sur `lunr.min.js` et `just-the-docs.js`
 
-
 * SEO - 42 articles sans image de partage (moyen)
   * Ils n'ont aucune image utilisable. Il y a deux solutions :
     1. une image par défaut pour tout le site (le logo 40tude, par exemple) : une ligne dans `_config.yml` ;
@@ -64,7 +73,7 @@ Idées de billets, choses à faire, choses faites.
 
 ```text
 Maths (4)
-003_equations_differentielles_premier_ordre
+DONE - 003_equations_differentielles_premier_ordre
 011_le_nombre_e
 012_formule_deuler
 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop petite (300 x 168).
