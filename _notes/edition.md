@@ -84,6 +84,15 @@ offers three options....
 Roue crantée en bas à gauche > Snippets > Choisir markdown.json
 Le fichier est dans `C:\Users\phili\AppData\Roaming\Code\User\snippets`
 
+Raccourcis perso (dans `keybindings.json`) :
+* `Ctrl+Alt+K` : sélection -> `[sel]({%link %}#ANCHOR)` (snippet `lnk`), `Tab` pour passer à ANCHOR
+* `Ctrl+Alt+S` : sélection, `\` -> `/`
+* Les retrouver : `Ctrl+K Ctrl+S` puis taper `@source:user`. Icône en haut à droite pour ouvrir le JSON.
+* Voir aussi `Ctrl+Shift+P`, Preferences: Open Keyboard Shortcuts (JSON)
+
+
+
+
 
 ### Caractères spéciaux et tirets
 
