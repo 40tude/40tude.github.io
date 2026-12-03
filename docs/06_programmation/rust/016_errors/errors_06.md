@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 00:41:57
+last_modified_date : 2026-12-03 09:54:36
 ---
 
 
@@ -755,7 +755,7 @@ Do not look at the code yet but realize that since:
 1. the `error.rs` file is standalone
 2. `pub type Error = Box<dyn std::error::Error>;` is on its own line
 
-We can now change the implementation of `Error` **without impacting the rest of the project** thanks to the level of indirection.
+We can now change the implementation of `Error` **without impacting the rest of the project** thanks to the [level of indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection).
 
 
 Now, in the code above, only pay **attention** to `Error`.

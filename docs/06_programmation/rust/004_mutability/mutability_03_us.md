@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 102
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+last_modified_date : 2026-12-03 09:54:36
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -197,7 +197,7 @@ The question we can ask ourselves is how, at the time of the function call, the 
 
 I'll let you think about it... So?
 
-Remember, Barbara, what circulates through the stack is not the data set itself. Here we have only that, ``[22, 44, 66]`` but in fact, thanks to the principle of indirection and the pointer of the control structure, the number of values ​​in the vector does not matter. Only the control structure (PLC) which contains 3 simple type values ​​will pass through the stack. To give you an idea, we can assimilate these 3 data to 3 64-bit integers. It's super fast and, above all, it's independent of the number of values ​​in the vector.
+Remember, Barbara, what circulates through the stack is not the data set itself. Here we have only that, ``[22, 44, 66]`` but in fact, thanks to the [principle of indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) and the pointer of the control structure, the number of values ​​in the vector does not matter. Only the control structure (PLC) which contains 3 simple type values ​​will pass through the stack. To give you an idea, we can assimilate these 3 data to 3 64-bit integers. It's super fast and, above all, it's independent of the number of values ​​in the vector.
 
 On the other hand, you have to keep in mind that it's not a **copy** of ``vec0`` in ``vec`` but a **move** (hence the name of the exercise. Clever guys...).
 

@@ -12,7 +12,7 @@ parent: "ML & AI"
 # nav_order: 36
 math: mathjax
 date:               2026-04-01 12:00:00
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-12-03 09:54:36
 ---
 
 
@@ -784,6 +784,10 @@ One last thing: do not forget to delete the `py_delete_me_02` and `rust_delete_m
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Post-scriptum
+
+{: .note }
+> A more complete and up-to-date version of this section is available in [OneDrive and Dev Projects: Keep .git, .venv and target Out of the Sync]({%link docs/04_windows/030_onedrive_and_dev_projects/onedrive_and_dev_projects.md%}#the-rust-case). It also covers `.git`, Python projects and how to check what OneDrive is actually doing.
+
 
 This is the script `New-RustProject.ps1` I use to create my Rust project
 

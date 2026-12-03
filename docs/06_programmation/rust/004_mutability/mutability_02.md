@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 105
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 22:52:30
+last_modified_date : 2026-12-03 09:54:36
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -92,7 +92,12 @@ Alors? Comment on fait? Je te propose de mettre la valeur dans un classeur, de d
 <img src="./assets/vector.webp" alt="vecteur" width="900" loading="lazy"/>
 </div>
 
-***On est mort... C'est pas pôssible...*** En effet, tu as raison, à l'arrivée du cavalier, la fonction ne va pas savoir combien de pages elle doit dépiler (lire) du classeur. Cela dit, on peut s'en sortir si on applique le **principe d'indirection** (“All problems in computer science can be solved by another level of indirection.” [David Wheeler]).
+***On est mort... C'est pas pôssible...*** En effet, tu as raison, à l'arrivée du cavalier, la fonction ne va pas savoir combien de pages elle doit dépiler (lire) du classeur. Cela dit, on peut s'en sortir si on applique [le principe d'indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) de David Wheeler.
+
+
+
+J'ai vu bob et les martiens
+
 
 En gros, au lieu de passer le vecteur lui même on va passer la description de ce dernier. Elle, elle a une taille fixe. Par exemple on peut décider de décrire un vecteur avec 2 pages dans le classeur. Une page contient un entier qui indique le nombre de valeurs dans le vecteur et une autre page indique avec un autre entier, l'endroit où dans le champs, aller chercher les valeurs quand on en a besoin. Tout se passe comme si on passait à la fonction un vecteur de taille variable mais cela se fait au prix d'une mise à disposition plus lente. En effet, au lieu de lire les valeurs du vecteur directement dans les pages du classeur, il va falloir faire faire à un cavalier des aller-retours à l'autre bout du champs pour rapatrier les valeurs dont on aura besoin.
 

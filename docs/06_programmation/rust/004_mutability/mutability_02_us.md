@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 101
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 22:55:38
+last_modified_date : 2026-12-03 09:54:36
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -92,7 +92,7 @@ So? How do we do it? I suggest we put the value in a workbook, give this workboo
 <img src="./assets/vector.webp" alt="vecteur" width="900" loading="lazy"/>
 </div>
 
-***We're dead... It's not possible...*** Indeed, you're right, when the rider arrives, the function won't know how many pages it has to pop (read) from the binder. That said, we can get out of it if we apply the ***principle of indirection*** (“All problems in computer science can be solved by another level of indirection." [David Wheeler]).
+***We're dead... It's not possible...*** Indeed, you're right, when the rider arrives, the function won't know how many pages it has to pop (read) from the binder. That said, we can get out of it if we apply the [principle of indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection)(David Wheeler)
 
 Basically, instead of passing the vector itself, we will pass the description of the latter. It has a fixed size. For example, we can decide to describe a vector with 2 pages in the workbook. One page contains an integer that indicates the number of values ​​in the vector and another page indicates with another integer, the place in the field, where to fetch the values ​​when we need them. Everything happens as if we were passing a vector of variable size to the function, but this comes at the cost of slower provision. Indeed, instead of reading the values ​​of the vector directly from the pages of the workbook, we will have to make a rider go back and forth to the other end of the field to retrieve the values ​​we will need.
 

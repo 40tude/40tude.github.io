@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 106
 date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+last_modified_date : 2026-12-03 09:54:36
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -196,7 +196,7 @@ La question qu'on peut se poser c'est comment, au moment de l'appel de la foncti
 
 Je te laisse réfléchir... Ayé?
 
-Rappelle-toi Barbara, ce qui circule par la stack c'est pas le jeu de données lui même. Ici on a que `[22, 44, 66]` mais en fait, grâce au principe d'indirection et au pointeur de la structure de contrôle, peu importe la quantité de valeurs dans le vecteur. Seule la structure de contrôle (PLC) qui contient 3 valeurs de type simple va transiter par la stack. Pour te donner un ordre d'idée on peut assimiler ces 3 données à 3 entiers 64 bits. C'est hyper rapide et surtout, c'est indépendant du nombre de valeur dans le vecteur.
+Rappelle-toi Barbara, ce qui circule par la stack c'est pas le jeu de données lui même. Ici on a que `[22, 44, 66]` mais en fait, grâce au [principe d'indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) et au pointeur de la structure de contrôle, peu importe la quantité de valeurs dans le vecteur. Seule la structure de contrôle (PLC) qui contient 3 valeurs de type simple va transiter par la stack. Pour te donner un ordre d'idée on peut assimiler ces 3 données à 3 entiers 64 bits. C'est hyper rapide et surtout, c'est indépendant du nombre de valeur dans le vecteur.
 
 Par contre il faut garder en tête que c'est pas une **copie** de ``vec0`` dans ``vec`` sur mais un **move** (d'où le nom de l'exercice. Malins les mecs...).
 

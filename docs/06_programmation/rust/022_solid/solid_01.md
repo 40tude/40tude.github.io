@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 501
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-12-03 00:42:02
+last_modified_date: 2026-12-03 09:54:36
 ---
 
 
@@ -1008,7 +1008,7 @@ The text processor doesn’t even know which trait are stored and that’s exact
 **Summary:**
 * In the report generator examples, both dynamic and static dispatch work because the formatter is passed as a parameter and never stored. Each call to `generate()` can be monomorphized independently.
 * In the text processor example, tools are registered and stored in a collection. With static dispatch, this requires a single concrete type, which makes heterogeneous plugins impossible.
-* Dynamic dispatch solves this by erasing the concrete type behind a trait object, allowing runtime extensibility at the cost of indirection.
+* Dynamic dispatch solves this by erasing the concrete type behind a trait object, allowing runtime extensibility at the cost of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection).
 * In Rust, choosing between static and dynamic dispatch is not about OCP correctness, but about whether behavior composition happens at compile time or at runtime.
 
 Ok... So there is no solution. I just can sit and cry if I want plugins and avoid runtime overhead of the dynamic dispatch... Really?

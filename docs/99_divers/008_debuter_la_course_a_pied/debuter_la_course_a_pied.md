@@ -7,7 +7,7 @@ parent: "Divers"
 nav_order: 2
 #math: mathjax
 date: 2019-04-19 19:38:53
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-03 09:54:36
 ---
 
 # Débuter la course à pied
@@ -20,9 +20,9 @@ last_modified_date: 2026-12-02 22:40:56
 {:toc}
 
 
-<!-- 
+<!--
 {: .note }
-Il y a un **Update août 2022** au bas de la page 
+Il y a un **Update août 2022** au bas de la page
 -->
 
 
@@ -71,9 +71,22 @@ Arrête de lire je te dis, vas marcher, là maintenant. Allez, ouste, dehors !
 
 Ayé, tu es revenu ? T'es pas mouru?
 
-<div align="center">
+<!-- <div align="center">
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/_qEe6Krz5JI?si=cIu0-Yq2E-y2WSpP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div> -->
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe loading="lazy"
+    src="https://www.youtube.com/embed/_qEe6Krz5JI"
+    title=""
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;"></figcaption>
+</figure>
+
 
 
 
@@ -199,10 +212,20 @@ On a parlé de la longueur des foulées. Quid du rythme de ces dernières ? Afin
 
 Là, il n'y a pas 36 solutions, faut faire des tests à la maison avec une montre et se mettre le rythme dans la tête (1, 2, 3, 4...1, 2, 3, 4...). Pour info, 180 bpm c'est le rythme de "I'm so excited" des Pointer Sisters.
 
-
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/8iwBM_YB1sE?si=TCLWXrQI7dOIEqOv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/8iwBM_YB1sE?start=0"
+    loading="lazy"
+    title="I'm a legend"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">
+</figcaption>
+</figure>
+
 
 
 
@@ -276,7 +299,7 @@ Cependant, si tu veux absolument montrer aux autres de la tribu que tu te bouges
 
 
 ### *Courir tout seul ou à plusieurs ?*
-Je m'en fous. Ton problème c'est de te remettre à sortir et à te bouger. Si le fait d'aller avec un ou des potes t'aide à débuter la course à pied, tant mieux. Sinon, assume ta décision de t'y remettre et sors tout seul. Encore une fois personne ne peut le faire à ta place. Le reste c'est de la poésie ou des discussions de comptoir. 
+Je m'en fous. Ton problème c'est de te remettre à sortir et à te bouger. Si le fait d'aller avec un ou des potes t'aide à débuter la course à pied, tant mieux. Sinon, assume ta décision de t'y remettre et sors tout seul. Encore une fois personne ne peut le faire à ta place. Le reste c'est de la poésie ou des discussions de comptoir.
 
 <div align="center">
 &nbsp;
@@ -441,10 +464,19 @@ Si maintenant tu as vraiment un problème emmène une "petite" bouteille d'eau e
 ### *T'as rien à dire à propos des étirements ?*
 Nan! Je suis nul et je n'ai jamais rien compris... En revanche il y a pas mal de choses intelligentes qui sont dites dans cette vidéo.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/wTU4BM_FxCY?si=DUKd6m2ABER6OcBt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/wTU4BM_FxCY?start=0"
+    loading="lazy"
+    title="I'm a legend"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
-
+<figcaption style="text-align: center;">
+</figcaption>
+</figure>
 
 Par exemple, mollets 1/2 :
 
@@ -548,7 +580,7 @@ Après, y a 12 000 pros sur YouTube qui peuvent t'inspirer. Moi je te recommande
 
 Une fois que tu es à 60 minutes, il faut voir où tu en es. Tu as perdu du poids, tu te sens bien, tout va bien... Bon, ben gardes le rythme et ne changes rien (c'est d’ailleurs aussi valable une fois que tu arrives à tenir 45 minutes non-stop).
 
-Tu cours 60 minutes, tu es très content mais tu voudrais aller un peu plus vite. "No problemo". Tu as le souffle, tu sais ce que c'est que de courir une heure. Vas-y mais vas-y dou-ce-ment. Il faudra peut-être investir dans une montre qui te donnera ta cadence (c'est l'inverse de la vitesse) pour savoir en combien de minutes tu parcours un kilomètre. Prends alors une montre simple, pas trop cher. Idéalement tu veux ta cadence et peut être, je dis bien peut être ton rythme cardiaque. Tu pêteras ta tirelire dans une montre à 2 millions de $ plus tard. 
+Tu cours 60 minutes, tu es très content mais tu voudrais aller un peu plus vite. "No problemo". Tu as le souffle, tu sais ce que c'est que de courir une heure. Vas-y mais vas-y dou-ce-ment. Il faudra peut-être investir dans une montre qui te donnera ta cadence (c'est l'inverse de la vitesse) pour savoir en combien de minutes tu parcours un kilomètre. Prends alors une montre simple, pas trop cher. Idéalement tu veux ta cadence et peut être, je dis bien peut être ton rythme cardiaque. Tu pêteras ta tirelire dans une montre à 2 millions de $ plus tard.
 
 Tu cours 60 minutes, tu es très content mais tu voudrais aller un peu plus loin. Là aussi, "No problemo". Tu as le souffle, tu sais ce que c'est que de courir une heure. Vas-y mais vas-y doucement. Par exemple, tu peux ajouter 10 minutes de course (5 dans un sens et 5 dans l'autre). Tenir la distance pendant deux ou trois semaines puis rallonger la distance de 10 minutes.
 
@@ -584,7 +616,7 @@ Bon, de toute manière tu vas te faire avoir une ou deux fois et tu vas apprendr
 Ah si quand même... En cas de pluie, que tu portes des lunettes ou pas, le mieux c'est encore la casquette.
 
 ### À propos des chaussures
-C'est **le seul truc** où il ne faut pas trop plaisanter. Avant de faire ta première vraie sortie en 5/5, tu vas chez Décathlon (ou un autre) et tu t'achètes une paire de pompes pas trop cher (évite les tout premiers prix quand même). 
+C'est **le seul truc** où il ne faut pas trop plaisanter. Avant de faire ta première vraie sortie en 5/5, tu vas chez Décathlon (ou un autre) et tu t'achètes une paire de pompes pas trop cher (évite les tout premiers prix quand même).
 
 Oui, oui je sais, tu as au fond d'un placard les pompes que tu utilisais il y a 5 ans quand tu t'étais remis du tennis... Bon, je t'arrête tout de suite. Elles sont cuites tes tennis. Mieux vaut aller en acheter une paire neuve que tu réserveras à la course à pied.
 
@@ -611,10 +643,10 @@ Pense aussi à acheter 2 paires de chaussettes. Il faut quelles remontent au-des
 
 
 ### À propos des chaussures - Synthèse
-* Ne prends pas le premier prix 
+* Ne prends pas le premier prix
 * Prends une pointure au-dessus
 * Réserve ces chaussures à la course
-* Typiquement une paire de pompe c'est 1000 km 
+* Typiquement une paire de pompe c'est 1000 km
 * Tu ne serres pas tes lacets comme un sourd et tu fais un **double noeud** (non négociable)
 * Coupe-toi les ongles de pieds régulièrement
 * Mets des chaussettes dans tes chaussures
