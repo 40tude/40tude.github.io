@@ -39,3 +39,23 @@ timestamp,label,target,commit,machine,lighthouse,page,profile,runs,perf,a11y,bes
 2026-12-02T21:53:33+01:00,baseline,live,4dab239e,5PRO,13.6.0,home,desktop,3,100,96,100,100,339,339,0,0.002,339,339,424,26,0,results/2026-12-02_215333/home_desktop.html
 2026-12-02T21:53:33+01:00,baseline,live,4dab239e,5PRO,13.6.0,article,mobile,3,97,95,100,100,1211,1211,188,0,1893,6563,1063,14,0,results/2026-12-02_215333/article_mobile.html
 2026-12-02T21:53:33+01:00,baseline,live,4dab239e,5PRO,13.6.0,article,desktop,3,100,95,100,100,346,346,2,0,642,1399,1192,15,0,results/2026-12-02_215333/article_desktop.html
+2026-12-02T23:22:10+01:00,baseline,live,c4bb9933,5PRO,13.6.0,home,mobile,3,100,96,100,100,1176,1176,14,0,1176,3039,391,25,0,results/2026-12-02_232210/home_mobile.html
+2026-12-02T23:22:10+01:00,baseline,live,c4bb9933,5PRO,13.6.0,home,desktop,3,100,96,100,100,287,287,0,0.002,287,287,389,24,0,results/2026-12-02_232210/home_desktop.html
+2026-12-02T23:22:10+01:00,baseline,live,c4bb9933,5PRO,13.6.0,article,mobile,3,99,95,96,100,1128,1128,109,0,2209,9927,2134,30,0,results/2026-12-02_232210/article_mobile.html
+2026-12-02T23:22:10+01:00,baseline,live,c4bb9933,5PRO,13.6.0,article,desktop,3,100,95,96,100,381,381,2,0,707,1975,2263,31,0,results/2026-12-02_232210/article_desktop.html
+2026-12-02T23:34:37+01:00,move playlist embed to end,live,162fb89c,5PRO,13.6.0,home,mobile,3,100,96,100,100,1055,1055,14,0.009,1055,3045,379,26,0,results/2026-12-02_233437/home_mobile.html
+2026-12-02T23:34:37+01:00,move playlist embed to end,live,162fb89c,5PRO,13.6.0,home,desktop,3,100,96,100,100,406,406,0,0.002,406,406,404,25,0,results/2026-12-02_233437/home_desktop.html
+2026-12-02T23:34:37+01:00,move playlist embed to end,live,162fb89c,5PRO,13.6.0,article,mobile,3,99,95,100,100,1085,1085,116,0,1832,6530,1063,14,0,results/2026-12-02_233437/article_mobile.html
+2026-12-02T23:34:37+01:00,move playlist embed to end,live,162fb89c,5PRO,13.6.0,article,desktop,3,97,95,100,100,303,1164,88,0.002,563,1454,1192,15,0,results/2026-12-02_233437/article_desktop.html
+2026-12-02T23:47:24+01:00,move playlist embed to end 5 runs,live,162fb89c+dirty,5PRO,13.6.0,home,mobile,5,98,96,100,100,1235,1235,139,0.009,1235,3246,385,26,0,results/2026-12-02_234724/home_mobile.html
+2026-12-02T23:47:24+01:00,move playlist embed to end 5 runs,live,162fb89c+dirty,5PRO,13.6.0,home,desktop,5,100,96,100,100,335,335,0,0.002,335,335,387,25,0,results/2026-12-02_234724/home_desktop.html
+2026-12-02T23:47:24+01:00,move playlist embed to end 5 runs,live,162fb89c+dirty,5PRO,13.6.0,article,mobile,5,98,95,100,100,1080,1080,161,0,1690,6593,1064,14,0,results/2026-12-02_234724/article_mobile.html
+2026-12-02T23:47:24+01:00,move playlist embed to end 5 runs,live,162fb89c+dirty,5PRO,13.6.0,article,desktop,5,97,95,100,100,957,957,0,0,957,957,1192,15,0,results/2026-12-02_234724/article_desktop.html
+2026-12-03T00:45:10+01:00,jump of level,live,0dbd1442,5PRO,13.6.0,home,mobile,3,100,96,100,100,1164,1164,24,0.018,1164,3071,397,24,0,results/2026-12-03_004510/home_mobile.html
+2026-12-03T00:45:10+01:00,jump of level,live,0dbd1442,5PRO,13.6.0,home,desktop,3,100,96,100,100,332,332,0,0.002,332,332,373,22,0,results/2026-12-03_004510/home_desktop.html
+2026-12-03T00:45:10+01:00,jump of level,live,0dbd1442,5PRO,13.6.0,article,mobile,3,73,100,100,100,4478,4478,85,0,4478,6649,1063,14,0,results/2026-12-03_004510/article_mobile.html
+2026-12-03T00:45:10+01:00,jump of level,live,0dbd1442,5PRO,13.6.0,article,desktop,3,97,100,100,100,1031,1031,0,0,1031,1031,1192,15,0,results/2026-12-03_004510/article_desktop.html
+2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,home,mobile,3,100,100,100,100,1143,1143,25,0.04,1143,3055,393,25,0,results/2026-12-03_010433/home_mobile.html
+2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,home,desktop,3,100,100,100,100,332,332,0,0.002,332,332,377,24,0,results/2026-12-03_010433/home_desktop.html
+2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,article,mobile,3,99,100,100,100,1108,1108,109,0,1834,6596,1064,14,0,results/2026-12-03_010433/article_mobile.html
+2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,article,desktop,3,100,100,100,100,347,347,0,0,579,347,1192,15,0,results/2026-12-03_010433/article_desktop.html

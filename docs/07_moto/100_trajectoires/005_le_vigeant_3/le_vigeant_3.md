@@ -8,7 +8,7 @@ parent: "Trajectoires de quelques circuits"
 nav_order: 5
 #math: mathjax
 date: 2022-10-15 14:29:19
-last_modified_date: 2026-12-03 00:42:29
+last_modified_date: 2026-12-03 01:09:08
 ---
 
 # {{ page.title }}
@@ -380,7 +380,7 @@ Faut accélérer fort. Je passe la 3 quand je suis en forme. Parfois ça va trop
 </div>
 
 ## La remarque de Gregg
-{: .fs-5 }
+<!-- {: .fs-5 } -->
 
 Voir la "Remarque de Gregg" dans la section 1 si besoin. "Là je passe la 3 pour pouvoir rentrer vite dans le droit qui suit et ne pas être arrêter par le frein moteur de la 2."
 Perso, je n'y arrive pas souvent. Ça fait trop de choses à faire.
