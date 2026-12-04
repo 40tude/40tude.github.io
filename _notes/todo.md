@@ -64,7 +64,7 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
     * Reste : un plugin sous forme de gem demande `Gemfile` + `_config.yml` (`bundle install`)
 * Performance : suite possible, voir « Pistes restantes » dans [exploitation.md](exploitation.md#pistes-restantes)
     * Façade YouTube
-    * `defer` sur `lunr.min.js` et `just-the-docs.js`
+    * FCP bimodal sur l'article en mobile (voir « Pistes restantes »)
 
 * SEO - 42 articles sans image de partage (moyen)
   * Ils n'ont aucune image utilisable. Il y a deux solutions :
