@@ -7,11 +7,20 @@ parent: "Erreurs de calcul"
 nav_order: 2
 #math: mathjax
 date: 2017-10-01 12:29:47
-last_modified_date: 2020-05-02 11:19:43
+last_modified_date: 2026-12-04 12:48:51
 ---
 
 
 # La table de multiplication
+
+Les articles de la série [Erreurs de calcul]({%link docs/03_maths/999_erreurs/index.md%}) :
+
+1. **La table de multiplication** (vous êtes ici)
+2. [Priorité des opérateurs]({%link docs/03_maths/999_erreurs/002_priorite_des_operateurs/priorite_des_operateurs.md%})
+3. [Factorisations et développements]({%link docs/03_maths/999_erreurs/003_factorisations_et_developpements/factorisations_developpements.md%})
+4. [Manipulation des puissances]({%link docs/03_maths/999_erreurs/004_manipulation_des_puissances/les_puissances.md%})
+5. [Autour de la barre de fraction]({%link docs/03_maths/999_erreurs/005_autour_de_la_barre_de_fraction/barre_de_fraction.md%})
+6. [Autour de l'égalité]({%link docs/03_maths/999_erreurs/006_autour_de_legalite/egalite.md%})
 
 <div align="center">
 <img src="./assets/TableDeMult.webp" width="450" alt="Ancienne table de multiplication rose de dos de cahier, de 2 à 13 fois 1 à 10, avec signes d'arithmétique et chiffres romains"/>
@@ -252,3 +261,7 @@ Dessine une demi table de multiplication
 Gribouille toutes les cases que tu connais
 Accroche-la dans les toilettes (vois quand même avec ta mère avant)  
 
+
+----
+
+[Précédent : Introduction]({%link docs/03_maths/999_erreurs/index.md%}) | [Suivant : Priorité des opérateurs]({%link docs/03_maths/999_erreurs/002_priorite_des_operateurs/priorite_des_operateurs.md%})

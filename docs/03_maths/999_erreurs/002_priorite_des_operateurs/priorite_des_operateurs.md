@@ -7,11 +7,20 @@ parent: "Erreurs de calcul"
 nav_order: 3
 #math: mathjax
 date: 2017-10-05 23:07:28
-last_modified_date: 2020-12-06 18:28:02
+last_modified_date: 2026-12-04 12:48:51
 ---
 
 
 # Priorité des opérateurs
+
+Les articles de la série [Erreurs de calcul]({%link docs/03_maths/999_erreurs/index.md%}) :
+
+1. [La table de multiplication]({%link docs/03_maths/999_erreurs/001_table_multiplication/table_multiplication.md%})
+2. **Priorité des opérateurs** (vous êtes ici)
+3. [Factorisations et développements]({%link docs/03_maths/999_erreurs/003_factorisations_et_developpements/factorisations_developpements.md%})
+4. [Manipulation des puissances]({%link docs/03_maths/999_erreurs/004_manipulation_des_puissances/les_puissances.md%})
+5. [Autour de la barre de fraction]({%link docs/03_maths/999_erreurs/005_autour_de_la_barre_de_fraction/barre_de_fraction.md%})
+6. [Autour de l'égalité]({%link docs/03_maths/999_erreurs/006_autour_de_legalite/egalite.md%})
 
 ## Rappels
 Ce sont des choses que l'on commence à voir en cinquième je crois. De toute façon, aucune honte à avoir. Personne ne sait que vous lisez ce billet. Voici les 4 règles à appliquer.
@@ -73,3 +82,7 @@ Personne ne peut le faire à ta place.
 Prend ton bouquin de maths et fais des exercices, reprends les exercices que vous avez fait en cours  
 Au pire si tu bute sur un truc, ramène tes calculs sur une copie propre puis demande à ton prof demain
 
+
+----
+
+[Précédent : La table de multiplication]({%link docs/03_maths/999_erreurs/001_table_multiplication/table_multiplication.md%}) | [Suivant : Factorisations et développements]({%link docs/03_maths/999_erreurs/003_factorisations_et_developpements/factorisations_developpements.md%})

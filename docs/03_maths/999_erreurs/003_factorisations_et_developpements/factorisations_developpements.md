@@ -7,11 +7,20 @@ parent: "Erreurs de calcul"
 nav_order: 4
 #math: mathjax
 date: 2017-10-05 23:09:38
-last_modified_date: 2020-12-06 18:24:18
+last_modified_date: 2026-12-04 12:48:51
 ---
 
 
 # Factorisations et développements
+
+Les articles de la série [Erreurs de calcul]({%link docs/03_maths/999_erreurs/index.md%}) :
+
+1. [La table de multiplication]({%link docs/03_maths/999_erreurs/001_table_multiplication/table_multiplication.md%})
+2. [Priorité des opérateurs]({%link docs/03_maths/999_erreurs/002_priorite_des_operateurs/priorite_des_operateurs.md%})
+3. **Factorisations et développements** (vous êtes ici)
+4. [Manipulation des puissances]({%link docs/03_maths/999_erreurs/004_manipulation_des_puissances/les_puissances.md%})
+5. [Autour de la barre de fraction]({%link docs/03_maths/999_erreurs/005_autour_de_la_barre_de_fraction/barre_de_fraction.md%})
+6. [Autour de l'égalité]({%link docs/03_maths/999_erreurs/006_autour_de_legalite/egalite.md%})
 
 On s'intéresse ici aux différents outils qui permettent de simplifier les écritures algébriques. Pour cela on va être amené à développer, déplier ces dernières. Ensuite on va sans doute factoriser, les condenser. 
 
@@ -174,3 +183,8 @@ A toi de jouer.
 Personne ne peut le faire à ta place. 
 Prend ton bouquin de math et fais des exercices, reprends les exercices que vous avez fait en cours
 Au pire si tu bute sur un truc, ramène tes calculs sur une copie propre puis demande à ton prof demain
+
+
+----
+
+[Précédent : Priorité des opérateurs]({%link docs/03_maths/999_erreurs/002_priorite_des_operateurs/priorite_des_operateurs.md%}) | [Suivant : Manipulation des puissances]({%link docs/03_maths/999_erreurs/004_manipulation_des_puissances/les_puissances.md%})
