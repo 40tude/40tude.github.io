@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:11:11
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 19:03:13
+last_modified_date: 2026-12-04 23:15:13
 ---
 
 
@@ -53,7 +53,7 @@ $$
 Essayons de faire le tri :
 * On remarque que la ligne 2 est une application de la ligne 3.
 * De même la ligne 3 c'est la nature même de l'exposant.
-* On a peut-être pas besoin de les garder dans la liste.
+* Du coup, on a peut-être pas besoin de garder 2 et 3 dans notre liste.
 * La ligne 1, quant à elle, c'est une convention qui se démontre si on accepte la ligne 4.
 
 On peut se convaincre que $$ q^0 = 1 $$ de cette façon :
@@ -69,7 +69,7 @@ On peut se convaincre que $$ q^0 = 1 $$ de cette façon :
 
 
 
-À ce stade il semble utile de ne **garder QUE la règle 4** qui peut poser quelques problèmes de mémorisation.
+À ce stade il semble utile de ne garder **QUE la règle 4** qui peut poser quelques problèmes de mémorisation.
 
 $$ q^{-n} = \frac{1}{q^n}$$
 
@@ -82,7 +82,7 @@ Il faut faire un travail similaire sur les autres lignes et **ne garder que cell
 
 
 ## Mise en applications
-C'est bien gentil tout ça mais on peut regarder les rappels précédents autant de temps que l'on veut, si on ne les utilise pas on n'arrivera jamais à se les approprier et à les manipuler efficacement.
+C'est bien gentil tout ça mais on peut regarder les rappels précédents autant de temps que l'on veut, si on ne les utilise pas, on n'arrivera jamais à se les approprier et à les manipuler efficacement.
 
 Voici des exemples de mise en œuvre :
 
@@ -122,7 +122,7 @@ Diviser c'est multiplier par son inverse
 ### Ligne 3
 
 * Je fais la somme des puissances au dénominateur (règle 5).
-* Ensuite on applique la règle 4 et on fait la somme des exposants (règle 5).
+* Ensuite, on applique la règle 4 et on fait la somme des exposants (règle 5).
 
 
 
