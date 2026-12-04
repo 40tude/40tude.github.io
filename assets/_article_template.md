@@ -11,11 +11,12 @@ twitter:
   card: summary_large_image
 parent: "TODO: Add category"
 # nav_order: 36
-math: mathjax
+# It is better to not include mathjax by default
+# math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-03 00:08:03
+last_modified_date: 2026-12-04 16:18:48
 ---
 
 
