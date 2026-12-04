@@ -36,6 +36,7 @@ Voilà les principales règles qu'il faut *comprendre*. Je dis comprendre car id
 
 
 $$
+
 \begin{align}
 q^0 &= 1 \\
 q^1 &= q \\
