@@ -324,6 +324,17 @@ blockquote.highlight-title > p:first-child {
   color: #8a6100;
 }
 
+// Compact tables: the theme gives every cell min-width: 7.5rem, so a table
+// with many short columns (e.g. a 10x10 multiplication table) overflows and
+// scrolls. Opt in per table with {: .compact } right after the table.
+.main-content table.compact {
+  th,
+  td {
+    min-width: 0;
+    padding: 0.25rem 0.5rem;
+  }
+}
+
 // -----------------------------------------------------------------------------
 // Desktop reading comfort. Only above the theme's lg breakpoint
 // ($content-width + $nav-width = 66.5rem), where the sidebar is shown and the

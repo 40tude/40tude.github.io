@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-01 12:29:47
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 17:05:38
+last_modified_date: 2026-12-04 23:44:07
 ---
 
 
@@ -40,11 +40,11 @@ Hop, pop, pop... Ne quittez pas la page, ne tournez pas les talons, je n'en ai p
 
 En règle générale, l’addition et la soustraction ça va à peu près (quoique...). Cependant, je suis toujours étonné de voir autant d’erreurs de calcul liées à la non-connaissance de la table de multiplication. Très souvent l’élève ou l'étudiant traîne ce problème depuis des années. Jusque-là, il a toujours réussi à s'en sortir en utilisant sa calculatrice, son téléphone ou ses petits doigts boudinés...
 
-Attention, ne vous méprenez pas. J’ai une calculatrice qui fait du calcul formel, un téléphone, des PC, des feuilles de calcul... Oui, oui je confirme j’utilise [Wolfram Alpha](http://www.wolframalpha.com/) avec beaucoup de plaisir, j’adore [GeoGebra](https://www.geogebra.org/graphing) et [Desmos Graph](https://www.desmos.com/). Bref, je ne vis pas dans une grotte et non, je ne râle pas après tous ces jeunes chevelus qui écoutent de la musique *bizarre* et qui savent à peine compter.
+Attention, ne vous méprenez pas. J’ai une calculatrice qui fait du calcul formel, un téléphone, des PC, des feuilles de calcul... Oui, oui je confirme j’utilise [Wolfram Alpha](http://www.wolframalpha.com/) avec beaucoup de plaisir, j’adore [GeoGebra](https://www.geogebra.org/graphing){:target="_blank"} et [Desmos Graph](https://www.desmos.com/){:target=_blank}. Bref, je ne vis pas dans une grotte et non, je ne râle pas après tous ces jeunes chevelus qui écoutent de la musique *bizarre* et qui savent à peine compter.
 
 ### Des choix et des conséquences
 
-Il n'empêche, du côté des tables de multiplication, le constat n'est pas brillant et donc, il faut vraiment prendre conscience que le fait de ne pas les **connaître par coeur** (et c'est malheureusement, tout simplement, non discutable) a des répercussions significatives :
+Il n'empêche, du côté des tables de multiplication, le constat n'est pas brillant et donc, il faut vraiment prendre conscience que le fait de ne pas les **connaître par cœur** (et c'est tout simplement, non discutable) a des répercussions significatives :
 
 * Erreurs dans les calculs. C’est la moindre des choses… C’est le sujet de cette série.
 * Lenteur dans les calculs. Tout le temps passé à vérifier ou à refaire ses calculs c’est du temps qu’on ne passe pas sur les autres questions du DST et/ou à construire un raisonnement.
@@ -57,12 +57,12 @@ Il n'empêche, du côté des tables de multiplication, le constat n'est pas bril
 
 De mon point de vue tout se passe comme si on se proposait de lire et de commenter ce qui a déjà été écrit alors qu'on ne sait lire et écrire que de manière approximative. Dit autrement, on essaie de courir avant de savoir marcher.
 
-Le problème serait le même avec l'étude de l'histoire, de la philo, etc. "Ce n'est pas grave puisque mon PC peut lire un texte à ma place et si je fais des fautes, le correcteur me remettra dans le droit chemin"... Peut-être... Au pays des "Bisousnours" sans doute... C'est oublier que le fait de ne pas avoir une base solide (lire/écrire) empêche de construire des raisonnements élaborés à l'aide d'un vocabulaire précis. Bref, on aura peu d'idées et on les exprimera pauvrement.
+Le problème serait le même avec l'étude de l'histoire, de la philo, etc. "Ce n'est pas grave puisque mon PC peut lire un texte à ma place et si je fais des fautes, le correcteur me remettra dans le droit chemin"... Peut-être... Au pays des "Bisousnours" sans doute... C'est oublier le fait que de ne pas avoir une base solide (lire/écrire) empêche de construire des raisonnements élaborés à l'aide d'un vocabulaire précis. Bref, on aura peu d'idées et on les exprimera pauvrement.
 
 
 ## Apprendre la table de multiplication
 
-La solution ? Je suis désolé mais il n'y en a pas 36. Il faut revenir sur la table de multiplication et **l’apprendre par coeur**. Ceci dit la bonne nouvelle c’est qu’en fait, il y a très peu de choses à **apprendre par coeur**.
+La solution ? Je suis désolé mes petits lapins, mais y en a pas 36. Faut revenir sur la table de multiplication et **l’apprendre par coeur**. Ceci dit la bonne nouvelle c’est qu’en fait, il y a très peu de choses à **apprendre par coeur**.
 
 Allons-y, Alonso. Voilà une table de multiplication. Si, si, je te jure, ça ressemble à ça :
 
@@ -77,8 +77,9 @@ Allons-y, Alonso. Voilà une table de multiplication. Si, si, je te jure, ça re
 | 7  | 7  | 14 | 21 | 28 | 35 | 42 | 49 | 56 | 63 |
 | 8  | 8  | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 |
 | 9  | 9  | 18 | 27 | 36 | 45 | 54 | 63 | 72 | 81 |
+{: .compact }
 
-Bon, alors pour ceux qui dormaient en cours ou qui ont subi des profs "top moumoutte, néo progressistes etc.", je rappelle le fonctionnement de la bête. Si je veux apprendre $$7 \cdot 8$$, dans la première colonne, je retrouve le $$7$$, ensuite, je vais vers la gauche (selon votre écran faudra peut être faire glisser la table) et quand je suis à la verticale de $$8$$ je lis le contenu de la cellule : $$56$$.
+Bon, alors pour ceux qui dormaient en cours ou qui ont subi des profs "top moumoutte, néo progressistes etc.", je rappelle le fonctionnement de la bête. Si je veux apprendre $$7 \cdot 8$$, dans la première colonne, je retrouve le $$7$$, ensuite, je vais vers la droite et quand je suis à la verticale de $$8$$ je lis le contenu de la cellule : $$56$$.
 
 
 
@@ -100,6 +101,7 @@ Voilà la nouvelle table à apprendre. Nous sommes passé de 81 multiplications 
 | 7  |    |    |    |    |    |    | 49 | 56 | 63 |
 | 8  |    |    |    |    |    |    |    | 64 | 72 |
 | 9  |    |    |    |    |    |    |    |    | 81 |
+{: .compact }
 
 
 
@@ -117,6 +119,7 @@ Bon... On va peut-être remarquer que depuis le temps, on connaît la table de $
 | 7  |    |    |    |    |    |    | 49 | 56 | 63 |
 | 8  |    |    |    |    |    |    |    | 64 | 72 |
 | 9  |    |    |    |    |    |    |    |    | 81 |
+{: .compact }
 
 Idem avec la table de 2. Allez zou, on supprime la seconde ligne et la colonne du $$2$$. Il reste :
 
@@ -131,6 +134,7 @@ Idem avec la table de 2. Allez zou, on supprime la seconde ligne et la colonne d
 | 7  |    |    |    |    |    |    | 49 | 56 | 63 |
 | 8  |    |    |    |    |    |    |    | 64 | 72 |
 | 9  |    |    |    |    |    |    |    |    | 81 |
+{: .compact }
 
 
 
@@ -149,6 +153,7 @@ Idem avec la table de 2. Allez zou, on supprime la seconde ligne et la colonne d
 | 7  |    |    |    |    |    |    | 49 | 56 | 63 |
 | 8  |    |    |    |    |    |    |    | 64 | 72 |
 | 9  |    |    |    |    |    |    |    |    | 81 |
+{: .compact }
 
 ### Simplification N°4
 Ensuite c'est un peu dépendant de la personne. En règle générale, on se rappelle bien les carrés. Par exemple $$4 \cdot 4 = 16$$ ou $$7 \cdot 7 = 49$$.
@@ -166,6 +171,7 @@ J'aurai tendance à les enlever mais ce n'est peut-être pas votre cas. À vous 
 | 7  |    |    |    |    |    |    |    | 56 | 63 |
 | 8  |    |    |    |    |    |    |    |    | 72 |
 | 9  |    |    |    |    |    |    |    |    |    |
+{: .compact }
 
 
 ### Du sur mesure
@@ -202,6 +208,7 @@ Oui, oui... Je confirme, pour les terminales. Allez, je vous donne une table de 
 | 7  |    |    |    |    |    |    |    | 56 | 63 |
 | 8  |    |    |    |    |    |    |    |    | 72 |
 | 9  |    |    |    |    |    |    |    |    |    |
+{: .compact }
 
 
 Admettons que ce soit *votre* table de multiplication "trouée". Que faire maintenant ?
