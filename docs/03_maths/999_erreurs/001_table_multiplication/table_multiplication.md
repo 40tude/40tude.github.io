@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-01 12:29:47
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 23:44:07
+last_modified_date: 2026-12-05 00:06:19
 ---
 
 
@@ -177,11 +177,9 @@ J'aurai tendance à les enlever mais ce n'est peut-être pas votre cas. À vous 
 ### Du sur mesure
 Là, pour le coup, on rentre vraiment dans le spécifique et le cas par cas. Concernant les multiplications par $$4$$ et $$3$$ soit vous savez, soit vous hésitez. Ne vous bercez pas d'illusions. Une demi-seconde d’hésitation et vous devez considérer que vous ne connaissez pas $$8 \cdot 4$$ par exemple.
 
-On est pas dans un conseil de classe pour le passage en sixième ni au 53eme conciliabule pour donner le bac à 99.9% des candidats.
+On est pas dans un conseil de classe pour le passage en sixième ni au 53eme conciliabule pour donner le bac à 99.9 % des candidats. Soyez dur mais honnête avec vous-même.
 
-Soyez dur mais honnête avec vous-même.
-
-Demandez à une autre personne de vous interroger. Oui, je sais, c'est un peu la honte mais bon, par exemple, vous pouvez faire le test avec un collègue de classe ou une personne de confiance. La grand-mère semble une bonne candidate et comme en plus il y a de fortes chances pour qu'elle vous mette la honte, y a moyen de passer un bon moment avec elle. C'est important les mamies, faut les chouchouter.
+Demandez à une autre personne de vous interroger. Oui, je sais, c'est un peu la honte mais bon, par exemple, vous pouvez faire le test avec un collègue de classe ou une personne de confiance. La grand-mère semble une bonne candidate et comme en plus il y a de fortes chances pour qu'elle vous mette la honte, y a moyen de passer un bon moment avec elle. C'est important les [mamies]({%link docs/03_maths/002_pourcentages/pourcentages.md%}#ANCHOR), faut les chouchouter.
 
 De plus, je confirme qu'il est difficile de se tester sois même. En effet, lorsqu'on prononce la question $$5 \cdot 3$$, notre cerveau est déjà en mode recherche de la réponse. Il faut donc vraiment que l'on ne s'attende pas à la question, qu'on soit surpris, etc. On peut aussi utiliser une application en ligne (voir plus bas).
 
@@ -194,7 +192,7 @@ Encore une fois. Si vous hésitez, il faut laisser la case en question dans *vot
 
 ### Pour les terminales
 
-Oui, oui... Je confirme, pour les terminales. Allez, je vous donne une table de multiplication "trouée" typique d'un niveau de terminale.
+Oui, oui... Je confirme, pour les terminales, ceux qui dans un an auront le droit de vote et un **A** à l'arrière de leur voiture. Allez, je vous donne une table de multiplication "trouée" typique d'un niveau de terminale.
 
 
 | x  | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  |
@@ -222,7 +220,7 @@ Dans tous les cas, il faut que la table de multiplication "trouée" prenne le ma
 
 
 ### Then ?
-Enfin, il faut se fixer une discipline qui dit un truc du style "Je n'attaque pas mes devoirs sans avoir testé 5 multiplications".
+Enfin, il faut se fixer une discipline qui dit un truc du style "Je n'attaque pas mes [devoirs]({%link docs/03_maths/017_comment_apprendre/comment_apprendre.md%}) sans avoir testé 5 multiplications".
 
 On peut aussi essayer le fameux "Je ne vais pas sur "face de bouc", WhatsApp, TickTock... Sans avoir testé 5 multiplications".
 
@@ -230,17 +228,17 @@ On peut aussi, quand on va aux toilettes, emmener la feuille volante. Je sais, �
 
 Sinon... Sinon, emmenez la feuille volante lors du prochain voyage familial en voiture.
 
-Dernier truc. Quoiqu'il en soit, c'est une question d'une à deux semaines. Typiquement, il ne reste plus qu'une dizaine de multiplications à **apprendre par coeur**.
+Dernier truc. Il en va des table de multiplication comme de la corde à saute. On parle de une à deux semaines car il ne reste plus qu'une dizaine de multiplications à **apprendre par cœur**.
 
 
 
 ### Dernières remarques
 1. Parfois on connaît mieux $$4 \cdot 8$$ que $$8 \cdot 4$$. Il ne faut pas hésiter à s’interroger sur les 2 cas.
-1. **Révisez aussi les divisions**. Par exemple, je prends 63 dans la table de multiplication "trouée" et j'annonce "63 divisé par 9". J'attends 7 comme réponse.
+1. **Révisez aussi les divisions**. Par exemple, je prends $$63$$ dans la table de multiplication "trouée" et j'annonce "$$63$$ divisé par $$9$$". J'attends $$7$$ comme réponse.
 1. Ne pas hésiter de temps à autre, à revenir sur les multiplications qui sont censées être connues (histoire de se rassurer)
-1. Faites-vous plaisir. Quand une multiplication est connue dans les 2 sens ($$6 \cdot 7$$ et $$7 \cdot 6$$) enlevez la case de la table de multiplication trouée (vous la rayez par exemple).
+1. Faites-vous plaisir. Quand une multiplication est connue dans les 2 sens ($$6 \cdot 7$$ et $$7 \cdot 6$$) enlevez la case de la table de multiplication trouée (vous la rayez, ça fait un bien fou).
 
-Selon l'intensité et le temps que vous allez y consacrer c'est une question de semaines ou de jours... N'écoutez pas ceux qui vous disent que cela ne sert à rien. Bref, à vous de voir. De toute façon **personne ne le fera à votre place**.
+Selon l'intensité et le temps que vous allez y consacrer c'est une question de jours... N'écoutez pas ceux qui vous disent que cela ne sert à rien. Bref, à vous de voir. De toute façon **personne ne le fera à votre place**.
 
 
 
@@ -265,7 +263,7 @@ Mais bon c'est mignon, ça fait marrer autour de la table en fin de repas mais c
 ## Une remarque
 
 1. Je dois effectuer $$6 \cdot 9$$.
-2. Avec l'astuce précédente, je remarque que le chiffre des dizaines c'est le plus petit des opérandes moins 1.
+2. Je remarque que le second opérande c'est $$10$$ moins $$1$$.
 3. Donc ici le résultat sera un truc du style $$5?$$
 4. Du coup, pas la peine de sortir $$45$$ ou $$63$$
 5. Le résultat c'est $$54$$.
