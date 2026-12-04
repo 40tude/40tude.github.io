@@ -1,14 +1,25 @@
 ---
+published: true
+author: 40tude
+lang: fr
 layout: default
 title: "Erreurs de calcul"
+description: "On prend le temps de faire un point sur les grandes classes d'erreurs de calcul. Tu va voir, ça va bien se passer."
+image: "docs/03_maths/999_erreurs/assets/ErreurDeCalcul.webp"
+twitter:
+  card: summary_large_image
 parent: "Maths"
+#nav_order: 2
 # math: mathjax
 date:               2025-01-05 14:00:00 +0000
-last_modified_date: 1964-01-01 08:00:00 +0000   # Ne tient pas compte de cette page dans les pages récemment mises à jour
-#last_modified_date: 2025-01-05 14:00:00 +0000
-# nav_order: 4
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-04 01:43:04
 permalink: /erreurs_de_calcul/
 ---
+
+
+
 
 # Erreurs de calcul
 
