@@ -14,7 +14,7 @@ parent: "Maths"
 date:               2025-01-05 14:00:00 +0000
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 01:43:04
+last_modified_date: 2026-12-04 01:54:00
 permalink: /erreurs_de_calcul/
 ---
 
@@ -26,7 +26,7 @@ permalink: /erreurs_de_calcul/
 ## Une introduction
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/ErreurDeCalcul.webp"
+<img src="/docs/03_maths/999_erreurs/assets/ErreurDeCalcul.webp"
     alt="Tableau noir couvert de formules mathématiques écrites à la craie, de E=mc² aux intégrales et aux triangles"
     style="max-width: 100%; height: auto;"
     loading="lazy"
@@ -49,7 +49,7 @@ Une analogie pour commencer et pour bien fixer les idées. Au départ, la copie 
 C'est comme au tennis. À chaque fois qu'on met la balle dans le filet on donne un point à l'adversaire. Ici c'est pareil. Une erreur de calcul et c'est un point que prend le correcteur. Autant se donner les moyens de limiter la casse et évitons les erreurs de calcul (les erreurs de raisonnement c'est une autre histoire dont on ne va pas parler ici).
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/BalleFilet.webp"
+<img src="/docs/03_maths/999_erreurs/assets/BalleFilet.webp"
     alt="Balle de tennis jaune qui finit dans le filet : comme une erreur de calcul, c'est un point donné à l'adversaire"
     style="max-width: 100%; height: auto;"
     loading="lazy"
@@ -78,7 +78,7 @@ Bref, il faut se donner les moyens d'éradiquer au mieux les erreurs de calculs 
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/sources-erreurs.webp"
+<img src="/docs/03_maths/999_erreurs/assets/sources-erreurs.webp"
     alt="Cycle de six sources d'erreurs à traiter dans l'ordre : table de multiplication, priorité des opérateurs, factorisation, puissances, fractions, égalités"
     style="max-width: 100%; height: auto;"
     loading="lazy"
