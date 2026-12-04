@@ -20,6 +20,7 @@ Aide-mémoire pour écrire les articles : Markdown, kramdown, Liquid, équations
   - [Sous-titre](#sous-titre)
   - [Tableaux](#tableaux)
   - [Regex utiles](#regex-utiles)
+  - [Latex](#latex)
   - [Aperçu VSCode et équations](#aperçu-vscode-et-équations)
   - [PowerShell](#powershell)
   - [Template d'article](#template-darticle)
@@ -509,11 +510,8 @@ CTRL + H + Exp Reg
 $$$
 ```
 
-```
-$$y\_target$$           WORKS in both
-$$\text{y_target}$$     Does NOT work in VSCode
-$$\text{y\_target}$$    Does NOT work in rendering
-```
+
+### Latex
 
 Exemples d'équations :
 L'alignement se fait sur le `&`. `align*` sans numérotation. `align` avec numérotation.

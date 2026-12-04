@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:07:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 17:05:38
+last_modified_date: 2026-12-04 19:03:13
 ---
 
 
@@ -101,7 +101,8 @@ Un autre exemple pour souligner le fait que l'on peut traiter en parallèle le c
 
 * À toi de jouer.
 * **Personne ne peut le faire à ta place.**
-* Prends ton bouquin de maths et fais des exercices, reprends les exercices que vous avez faits en cours. Au pire si tu butes sur un truc, ramène tes calculs sur une copie propre puis demande à ton prof demain.
+* Prends ton bouquin de maths et fais des exercices, reprends les exercices que vous avez faits en cours.
+* Au pire si tu butes sur un truc, ramène tes calculs sur une copie propre puis demande à ton prof demain.
 
 
 ----
