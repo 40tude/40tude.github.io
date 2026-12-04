@@ -59,3 +59,23 @@ timestamp,label,target,commit,machine,lighthouse,page,profile,runs,perf,a11y,bes
 2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,home,desktop,3,100,100,100,100,332,332,0,0.002,332,332,377,24,0,results/2026-12-03_010433/home_desktop.html
 2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,article,mobile,3,99,100,100,100,1108,1108,109,0,1834,6596,1064,14,0,results/2026-12-03_010433/article_mobile.html
 2026-12-03T01:04:33+01:00,space home card title and crumbs,live,87137771+dirty,5PRO,13.6.0,article,desktop,3,100,100,100,100,347,347,0,0,579,347,1192,15,0,results/2026-12-03_010433/article_desktop.html
+2026-12-04T10:37:54+01:00,après fonts adjustment,live,f4b38bc9,5PRO,13.6.0,home,mobile,3,100,100,100,100,1116,1116,31,0.004,1116,3189,424,26,0,results/2026-12-04_103754/home_mobile.html
+2026-12-04T10:37:54+01:00,après fonts adjustment,live,f4b38bc9,5PRO,13.6.0,home,desktop,3,100,100,100,100,321,321,0,0.002,374,321,410,25,0,results/2026-12-04_103754/home_desktop.html
+2026-12-04T10:37:54+01:00,après fonts adjustment,live,f4b38bc9,5PRO,13.6.0,article,mobile,3,98,100,100,100,1105,1105,153,0,1747,6568,1064,14,0,results/2026-12-04_103754/article_mobile.html
+2026-12-04T10:37:54+01:00,après fonts adjustment,live,f4b38bc9,5PRO,13.6.0,article,desktop,3,97,100,100,100,981,981,3,0,981,1303,1064,14,0,results/2026-12-04_103754/article_desktop.html
+2026-12-04T10:44:59+01:00,après fonts adjustment - 5 runs,live,f4b38bc9,5PRO,13.6.0,home,mobile,5,100,100,100,100,1064,1064,26,0.013,1064,3146,410,26,0,results/2026-12-04_104459/home_mobile.html
+2026-12-04T10:44:59+01:00,après fonts adjustment - 5 runs,live,f4b38bc9,5PRO,13.6.0,home,desktop,5,100,100,100,100,304,304,0,0.002,318,304,387,25,0,results/2026-12-04_104459/home_desktop.html
+2026-12-04T10:44:59+01:00,après fonts adjustment - 5 runs,live,f4b38bc9,5PRO,13.6.0,article,mobile,5,98,100,100,100,1115,1115,139,0,1650,6581,1064,14,0,results/2026-12-04_104459/article_mobile.html
+2026-12-04T10:44:59+01:00,après fonts adjustment - 5 runs,live,f4b38bc9,5PRO,13.6.0,article,desktop,5,97,100,100,100,998,998,3,0,998,1315,1064,14,0,results/2026-12-04_104459/article_desktop.html
+2026-12-04T11:23:50+01:00,après defer theme scripts,live,161d1c17,5PRO,13.6.0,home,mobile,5,100,100,100,100,1047,1047,33,0.007,1444,3164,448,26,0,results/2026-12-04_112350/home_mobile.html
+2026-12-04T11:23:50+01:00,après defer theme scripts,live,161d1c17,5PRO,13.6.0,home,desktop,5,100,100,100,100,270,270,0,0.002,270,270,411,26,0,results/2026-12-04_112350/home_desktop.html
+2026-12-04T11:23:50+01:00,après defer theme scripts,live,161d1c17,5PRO,13.6.0,article,mobile,5,95,100,100,100,1231,1231,243,0,1552,6534,1064,14,0,results/2026-12-04_112350/article_mobile.html
+2026-12-04T11:23:50+01:00,après defer theme scripts,live,161d1c17,5PRO,13.6.0,article,desktop,5,97,100,100,100,991,991,3,0,991,1325,1064,14,0,results/2026-12-04_112350/article_desktop.html
+2026-12-04T12:11:28+01:00,defer lunr only,live,b8179b42+dirty,5PRO,13.6.0,home,mobile,5,100,100,100,100,1080,1080,47,0.005,1080,3077,390,24,0,results/2026-12-04_121128/home_mobile.html
+2026-12-04T12:11:28+01:00,defer lunr only,live,b8179b42+dirty,5PRO,13.6.0,home,desktop,5,100,100,100,100,319,319,0,0.002,319,319,386,25,0,results/2026-12-04_121128/home_desktop.html
+2026-12-04T12:11:28+01:00,defer lunr only,live,b8179b42+dirty,5PRO,13.6.0,article,mobile,5,73,100,100,100,4491,4491,73,0,4491,6559,1064,14,0,results/2026-12-04_121128/article_mobile.html
+2026-12-04T12:11:28+01:00,defer lunr only,live,b8179b42+dirty,5PRO,13.6.0,article,desktop,5,97,100,100,100,991,991,0,0,991,991,1064,14,0,results/2026-12-04_121128/article_desktop.html
+2026-12-04T12:32:48+01:00,MathJax after load,live,980a7b9d+dirty,5PRO,13.6.0,home,mobile,5,100,100,100,100,1090,1090,33,0.035,1090,3143,401,25,0,results/2026-12-04_123248/home_mobile.html
+2026-12-04T12:32:48+01:00,MathJax after load,live,980a7b9d+dirty,5PRO,13.6.0,home,desktop,5,100,100,100,100,389,389,0,0.002,389,389,377,25,0,results/2026-12-04_123248/home_desktop.html
+2026-12-04T12:32:48+01:00,MathJax after load,live,980a7b9d+dirty,5PRO,13.6.0,article,mobile,5,98,100,100,100,1062,1062,178,0,1867,6865,1064,14,0,results/2026-12-04_123248/article_mobile.html
+2026-12-04T12:32:48+01:00,MathJax after load,live,980a7b9d+dirty,5PRO,13.6.0,article,desktop,5,100,100,100,100,321,321,0,0,525,321,1064,14,0,results/2026-12-04_123248/article_desktop.html

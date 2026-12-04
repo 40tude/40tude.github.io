@@ -50,6 +50,8 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
+* Relire et améliorer les pages snowboard (c'est la saison)
+* Voir ces histoire de MàJ du thème et la comparaison de certians fichiers (just-the-docs.js). Voir exploitation.md
 * Faire plus de liens sur la page docs\06_programmation\001_computer_science_vocabulary\computer_science_vocabulary.md
 * Mettre à jour la page : Knee to knee
 * Mettre à jour la page : 022_compile_cpp_code_with_vscode
@@ -64,7 +66,6 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
     * Reste : un plugin sous forme de gem demande `Gemfile` + `_config.yml` (`bundle install`)
 * Performance : suite possible, voir « Pistes restantes » dans [exploitation.md](exploitation.md#pistes-restantes)
     * Façade YouTube
-    * FCP bimodal sur l'article en mobile (voir « Pistes restantes »)
 
 * SEO - 42 articles sans image de partage (moyen)
   * Ils n'ont aucune image utilisable. Il y a deux solutions :
@@ -202,6 +203,7 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ## DONE
+* Perfs : FCP bimodal sur l'article en mobile (voir « Pistes restantes »)
 * Revoir ces histoires de permalink. C'est pas clair pour moi
   * Doc Jekyll : <https://jekyllrb.com/docs/permalinks/#front-matter>
   * Fait le 2026-12-01 : une seule règle pour toutes les catégories et sous-catégories (minuscules, `_`, slash final), 12 permalinks créés ou corrigés, 11 redirections des anciennes adresses, 12 `# permalink` commentés supprimés. Le hook pre-commit garde désormais les dates `1964`. Voir [exploitation.md](exploitation.md#permalinks).
