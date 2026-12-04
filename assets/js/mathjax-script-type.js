@@ -1,5 +1,10 @@
 // Copied from https://docs.mathjax.org/en/latest/upgrading/v2.html#changes-in-the-mathjax-api
+// Single source of MathJax config: this deferred script runs after any inline
+// config and replaces the whole MathJax object, so all settings live here.
 MathJax = {
+  tex: {
+    tags: 'ams'
+  },
   options: {
     renderActions: {
       findScript: [10, function (doc) {

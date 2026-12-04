@@ -4,7 +4,9 @@
 },
   
   mathjaxConfig: {
-  "tex": {},
+  "tex": {
+    "tags": "ams"
+  },
   "options": {
     "enableEnrichment": false
   },
