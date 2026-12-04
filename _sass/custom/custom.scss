@@ -323,3 +323,34 @@ p.highlight-title > p:first-child,
 blockquote.highlight-title > p:first-child {
   color: #8a6100;
 }
+
+// -----------------------------------------------------------------------------
+// Desktop reading comfort. Only above the theme's lg breakpoint
+// ($content-width + $nav-width = 66.5rem), where the sidebar is shown and the
+// content column is at full width. Phones and tablets are unchanged.
+// The theme sets font sizes with !important (fs-* mixins), hence the
+// !important on the heading and sidebar overrides below.
+// -----------------------------------------------------------------------------
+@include mq(lg) {
+  // Body text: 16px -> 18px. Inline code follows (0.75em in the theme).
+  .main-content {
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+
+  // h1 at weight 300 looks thin next to the larger body text.
+  .main-content h1 {
+    font-weight: 400;
+  }
+
+  // The theme's h3 is 18px: the same size as the new body text. 20px keeps
+  // it clearly above the paragraphs and below h2 (24px).
+  .main-content h3 {
+    font-size: 1.25rem !important;
+  }
+
+  // Sidebar links: 14px -> 15px.
+  .nav-list .nav-list-item {
+    font-size: 0.9375rem !important;
+  }
+}

@@ -20,3 +20,9 @@ $orange-300: #b54708;
 // $purple-100 gives 6.7:1 on white and at least 5.7:1 in callouts.
 // Read by color_schemes/light.scss ($link-color: ... !default).
 $link-color: $purple-100;
+
+// Body text: theme default is $grey-dk-100 (#5c5962, 6.6:1 on white), a bit
+// washed out for long reads. $grey-dk-200 (#44434d) gives 9.7:1 and stays
+// lighter than the headings ($grey-dk-300). Applies to all screen sizes.
+// Read by color_schemes/light.scss ($body-text-color: ... !default).
+$body-text-color: $grey-dk-200;
