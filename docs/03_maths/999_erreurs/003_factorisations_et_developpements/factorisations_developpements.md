@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:09:38
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 17:58:18
+last_modified_date: 2026-12-04 18:04:33
 ---
 
 
@@ -41,13 +41,9 @@ Quelques rappels sur les règles et les outils qui sont à notre disposition.
 Pour alléger les écritures algébriques, je peux supprimer le signe multiplier devant une lettre ou une parenthèse. En règle générale, on met d'abord le scalaire puis les variables. On écrit donc $$5t$$ plutôt que $$t5$$ car on dit "j'ai 2 portables" plutôt que "j'ai portables 2". De manière pratique ça donne :
 
 
-$$
-\begin{align}
-6 \cdot t &= 6t \\
-3 \cdot (2 \cdot t - 3) &= 3 \cdot (2t -3) = 3(2t - 3) \\
-1 \cdot t &= t
-\end{align}
-$$
+* Exemple 1 : $$6 \cdot t = 6t$$
+* Exemple 2 : $$3 \cdot (2 \cdot t - 3) = 3 \cdot (2t -3) = 3(2t - 3)$$
+* Exemple 3 : $$1 \cdot t = t$$
 
 
 
