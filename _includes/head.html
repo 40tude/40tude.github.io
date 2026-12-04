@@ -12,13 +12,16 @@
 
 {%- comment -%}
   40tude: override of the theme's _includes/head.html (Just the Docs 0.12.0).
-  Only change: `defer` on lunr.min.js and just-the-docs.js (perf point 4), so
-  they no longer block the first paint. Safe because defer keeps their order
-  (lunr first), just-the-docs.js waits for the DOM with jtd.onReady(), and no
-  inline script uses jtd or lunr. Lines changed are marked "40tude".
+  Only change: `defer` on lunr.min.js (perf point 4), so it no longer blocks
+  the first paint. Safe because lunr is only used by initSearch(), which runs
+  on the first focus of the search box (lazy search in just-the-docs.js).
+  just-the-docs.js stays blocking on purpose: deferred, its init (nav, copy
+  buttons) moved after the first paint and Lighthouse counted it in TBT
+  (article mobile 139 -> 243 ms) for no gain on the home page FCP.
+  The changed line is marked "40tude".
   When updating the theme (Gemfile), copy the new head.html from the gem and
-  re-apply the `defer` attributes, or delete this file if the theme defers
-  them itself. See _notes/exploitation.md, section Performance.
+  re-apply the `defer`, or delete this file if the theme defers lunr itself.
+  See _notes/exploitation.md, section Performance.
 {%- endcomment -%}
 
 <head>
@@ -51,7 +54,7 @@
     <script src="{{ '/assets/js/vendor/lunr.min.js' | relative_url }}" defer></script>{%- comment -%} 40tude: defer {%- endcomment -%}
   {% endif %}
 
-  <script src="{{ '/assets/js/just-the-docs.js' | relative_url }}" defer></script>{%- comment -%} 40tude: defer {%- endcomment -%}
+  <script src="{{ '/assets/js/just-the-docs.js' | relative_url }}"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
