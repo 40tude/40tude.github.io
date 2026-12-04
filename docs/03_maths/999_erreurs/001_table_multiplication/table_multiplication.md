@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 author: 40tude
 lang: fr
 #lang: en-US
@@ -11,11 +11,11 @@ twitter:
   card: summary_large_image
 parent: "Erreurs de calcul"
 nav_order: 2
-#math: mathjax
+math: mathjax
 date: 2017-10-01 12:29:47
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 16:18:48
+last_modified_date: 2026-12-04 17:05:38
 ---
 
 
@@ -78,7 +78,7 @@ Allons-y, Alonso. Voilà une table de multiplication. Si, si, je te jure, ça re
 | 8  | 8  | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 |
 | 9  | 9  | 18 | 27 | 36 | 45 | 54 | 63 | 72 | 81 |
 
-Bon, alors pour ceux qui dormaient en cours ou qui ont subit des profs "top moumoutte, néo progressistes etc.", je rappelle le fonctionnement de la bête. Si je veux apprendre $$7 \cdot 8$$, dans la première colonne je retrouve le $$7$$, ensuite je vais vers la gauche et quand je suis à la verticale de $$8$$ je lis le contenu de la cellule: $$56$$.
+Bon, alors pour ceux qui dormaient en cours ou qui ont subi des profs "top moumoutte, néo progressistes etc.", je rappelle le fonctionnement de la bête. Si je veux apprendre $$7 \cdot 8$$, dans la première colonne, je retrouve le $$7$$, ensuite, je vais vers la gauche (selon votre écran faudra peut être faire glisser la table) et quand je suis à la verticale de $$8$$ je lis le contenu de la cellule : $$56$$.
 
 
 
@@ -273,7 +273,7 @@ Concernant la table de $$11$$, trop facile. Allez-y, ajoutez-les cellules à vot
 
 ## Pour faire une évaluation
 
-Allez faire un tour sur ce site de [révision des tables de multiplication](https://www.tablesdemultiplication.fr/test-de-vitesse/). Ce n'est pas le seul dans son genre, loin de là.
+Allez faire un tour sur ce site de [révision des tables de multiplication](https://www.tablesdemultiplication.fr/test-de-vitesse/){:target="blank"}. Ce n'est pas le seul dans son genre, loin de là.
 
 
 
