@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:13:22
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 19:50:44
+last_modified_date: 2026-12-05 00:54:15
 ---
 
 # Erreurs de calcul autour de l'égalité
@@ -40,9 +40,9 @@ Petite remarque. Je dis "ajouter". Si on se rappelle que soustraire c'est additi
 
 *Oui mais moi j'ai vu des trucs avec des chiffres qui changent de signe quand ils passent de l'autre côté et d'autres qui passent en dessous... je sais plus quoi...*
 
-Peut-être mais nous, pour l'instant, on va faire simple, on va s'en tenir aux deux règles précédentes et les utiliser sur des exemples que l'on va expliquer en détail.
+Peut-être mais nous, pour l'instant, on va faire simple, on va s'en tenir aux deux règles précédentes et les utiliser sur des exemples que l'on va expliquer en détail. Apprendre à marcher avant de courir.
 
-Un premier exemple très simple pour commencer où on cherche à déterminer la valeur de $$x$$
+Un premier exemple très simple pour commencer et où on cherche à déterminer la valeur de $$x$$
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/egalite2.webp"
@@ -57,7 +57,7 @@ Un premier exemple très simple pour commencer où on cherche à déterminer la 
 Heu... Déjà, il faut prendre ça comme un jeu, une intrigue, une enquête. C'est surtout pas une punition. Dis-toi qu'on a une situation, un meurtre dans la cuisine, t'arrives, tu inspectes les lieux, tu cherches des indices, tu utilises ton flaire... Et tu découvres l'assassin. Ben ici c'est pareil. T'arrives, je te donne les faits, à toi de chercher la valeur de $$x$$ qui répond à la situation.
 
 * Ligne 1. J'ai un $$x$$ à gauche de l'égalité. Je vais essayer de le laisser là.
-* Ligne 2. Je veux me débarrasser du $$8$$ de gauche. Le mieux c'est de soustraire $$8$$. Oui mais avec une égalité si j'enlève $$8$$ à gauche *je dois* enlever $$8$$ à droite. C'est ce que je fais ressortir en rouge. Quand c'est fait, je simplifie en rayant le $$+8$$ et le $$-8$$ du membre de gauche.
+* Ligne 2. Je veux me débarrasser du $$+8$$ de gauche. Le mieux c'est de soustraire $$8$$. Oui mais avec une égalité si j'enlève $$8$$ à gauche *je dois* enlever $$8$$ à droite. C'est ce que je fais ressortir en rouge. Quand c'est fait, je simplifie en rayant le $$+8$$ et le $$-8$$ du membre de gauche.
 * J'admire le résultat et je peux même prendre le temps de vérifier dans la première ligne que si $$x=4$$ alors $$x$$ plus $$8$$ ça fait bien $$12$$.
 
 ## Remarque
@@ -113,7 +113,7 @@ Le but du jeu (oui, oui je persiste et je signe, c'est un jeu, un casse-tête, u
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>On commence par la colonne de gauche et on termine à droite</figcaption>
 </figure>
 
 
@@ -125,7 +125,7 @@ Le but du jeu (oui, oui je persiste et je signe, c'est un jeu, un casse-tête, u
 * Ligne 5. La multiplication par $$4$$ va impacter le numérateur. Comme ce dernier comporte deux termes ($$10x$$ et $$-3$$) on "sécurise la scène du crime" avec des parenthèses. Il n'y a pas besoin de parenthèses au dénominateur car elles n'entoureraient que le nombre $$15$$.
 * Ligne 6. On distribue le 4 sur le contenu de la parenthèse.
 * Ligne 7. **IMPORTANT**. À droite, on a ce $$15$$ sous la fraction qui gâche le paysage. Comment se débarrasser de $$\frac{1}{15}$$? Il suffit de multiplier par $$15$$. OK, mais attention. En effet, si on multiplie d'un côté de l'égalité alors, il faut multiplier par $$15$$ de l'autre côté. C'est ce que l'on fait apparaître en rouge.
-* Ligne 8. On simplifie les $$15$$ à droite et on distribue le $$15$$ entre les parenthèses à gauche.
+* Ligne 8. En haut de la colonne de droite. On simplifie les $$15$$ à droite et on distribue le $$15$$ entre les parenthèses à gauche.
 * Ligne 9. On étudie le résultat intermédiaire. Oh, finalement, tout se passe comme si le $$15$$ qui était en bas à droite était passé en haut à gauche.
 * Ligne 10. Je décide de regrouper tous les $$x$$ à droite de l'égalité. Il faut que je commence par me débarrasser de ce $$-12$$. Comment faire disparaître un $$-12$$ ? En ajoutant un $$+12$$. OK, mais si j'ajoute $$12$$ à droite, il faut que j'ajoute $$12$$ à gauche. C'est ce que l'on fait ressortir en rouge. Ensuite, on simplifie le $$+12$$ et le $$-12$$ de gauche en les rayant en bleu.
 * Ligne 11. J'étudie le résultat intermédiaire.
