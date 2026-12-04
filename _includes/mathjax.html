@@ -10,6 +10,20 @@
 <script type="text/javascript" defer src="{{ site.baseurl }}/assets/js/mathjax-script-type.js">
 </script>
 
-<!-- Copied from https://docs.mathjax.org/en/latest/web/components/combined.html -->
-<script type="text/javascript" id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+{% comment %}
+  MathJax itself (tex-svg.js, ~500 KB) is loaded only after the window "load" event
+  (perf point 5, Dec. 2026). Loaded with `defer`, it sometimes finished downloading
+  before the first paint; Lighthouse (and PageSpeed) then counted it in the simulated
+  FCP: 4.4 s instead of 1.05 s, score ~72 instead of 99 on math articles (mobile).
+  Measured: CLS unchanged (0), formulas render as before, a bit later.
+  Script URL from https://docs.mathjax.org/en/latest/web/components/combined.html
+{% endcomment %}
+<script>
+  window.addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.id = 'MathJax-script';
+    s.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js';
+    s.async = true;
+    document.head.appendChild(s);
+  });
 </script>
