@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:07:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 19:03:13
+last_modified_date: 2026-12-05 00:36:51
 ---
 
 
@@ -62,7 +62,7 @@ Voici un exemple typique
 
 1. Ligne 1. Je repère les parenthèses enfouies le plus profondément. Règle 1
 2. J'additionne le $$6$$ et le $$7$$ et je pose $$13$$. Règle 2
-3. Comme c'était la dernière opération entre les parenthèses en question, je les fais (Règle 3). Bien sûr, j'écris le reste de l'expression.
+3. Comme c'était la dernière opération entre les parenthèses en question, je les fais sauter (Règle 3). Bien sûr, j'écris le reste de l'expression.
 4. Ligne 2. Je repère les parenthèses enfouies le plus profondément. Règle 1
 5. Elles contiennent $$13 \cdot 3 + 4$$. J'effectue la multiplication et je pose $$39$$ devant le $$+\, 4$$. Règle 2
 6. Ligne 3. Je repère les parenthèses enfouies le plus profondément. Règle 1

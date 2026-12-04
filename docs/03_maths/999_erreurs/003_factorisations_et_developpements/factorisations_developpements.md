@@ -15,7 +15,7 @@ math: mathjax
 date: 2017-10-05 23:09:38
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 23:44:07
+last_modified_date: 2026-12-05 00:36:51
 ---
 
 
@@ -70,7 +70,7 @@ Dans la pratique cela donne :
 Pour alléger les écritures algébriques, quand il y a un signe $$+$$ devant une parenthèse que je veux supprimer
 
 1. Je supprime le signe $$+$$ en question
-2. J'écris chaque terme de la parenthèse en faisant apparaître son signe
+2. J'écris chaque terme de la parenthèse **en faisant apparaître son signe**
 
 Deux exemples vite fait :
 
@@ -89,7 +89,7 @@ Généralement, c'est cette règle qui pose problème.
 Pour alléger les écritures algébriques, quand il y a un signe $$-$$ devant une parenthèse que je veux supprimer
 
 1. Je supprime le signe $$-$$ en question
-2. J'écris chaque terme de la parenthèse en faisant apparaître son **signe opposé**
+2. J'écris chaque terme de la parenthèse **en faisant apparaître son signe opposé**
 
 Deux exemples :
 
@@ -99,9 +99,9 @@ Deux exemples :
 Il faut *vraiment* bien voir ce qui se passe :
 1. Dans le second exemple j'écris $$x$$.
 1. Comme je veux faire sauter les parenthèses je n'écris pas le signe moins et je n'écris pas la parenthèse ouvrante.
-1. Ensuite pour chaque terme de la parenthèse j'inverse le signe.
+1. Ensuite pour chaque terme de la parenthèse je fais apparaître le signe opposé.
 1. Je vois $$y$$.
-1. Je lis "plus $$y$$".
+1. Je lis "plus $$y$$" dans ma tête.
 1. J'inverse son signe dans ma tête et j'écris $$-y$$.
 1. De même, je vois $$-42$$, j'inverse son signe dans ma tête et j'écris $$+42$$.
 
@@ -116,7 +116,7 @@ Il faut multiplier chaque élément du premier terme par chaque élément du sec
 
 Lors des multiplications les opérandes gardent leur signe.
 
-De plus, on peut faire la remarque suivante : s'il y a 3 éléments dans le premier terme et 4 dans le second alors je dois me retrouver avec $$4 \cdot 3 = 12$$ éléments. Un moyen comme un autre de vérifier qu'on n'a pas fait l'erreur d'oublier une multiplication entre termes.
+De plus, on peut faire la remarque suivante : s'il y a 3 éléments dans le premier terme et 4 dans le second alors, je dois me retrouver avec $$4 \cdot 3 = 12$$ éléments. Un moyen comme un autre de vérifier qu'on n'a pas fait l'erreur d'oublier une multiplication entre termes.
 
 Deux exemples typiques :
 
@@ -127,7 +127,7 @@ Dans le second exemple on a un terme avec 2 éléments et un autre terme avec en
 
 1. $$(+5a) \cdot (+a) = 5a^2$$ (les deux opérandes sont positifs)
 2. $$(+5a) \cdot (-b) = - 5ab$$ (le premier opérande est positif et le second est négatif)
-3. $$(-2b) \cdot (+a) = - 2ba$$ (ça va c'est bon, tu suis toujours ?)
+3. $$(-2b) \cdot (+a) = - 2ba$$ (ça va, c'est bon, tu suis toujours ?)
 4. $$(-2b) \cdot (-b) = 2b²$$ (c'est le fameux [moins par moins égale plus]({%link docs/03_maths/015_moins_par_moins_egale_plus/moins_par_moins_egale_plus.md %}))
 
 
@@ -152,12 +152,12 @@ Prenons la ligne 3 par exemple
 
 1. Qu'est-ce qui est en commun ? Le $$t$$. Je pose $$t$$ et j'ouvre une parenthèse.
 2. Pour remplir la parenthèse je me demande "$$6t$$ divisé par $$t$$, il reste quoi?". Il reste $$6$$.
-3. Je pose $6$ dans la parenthèse.
+3. Je pose $$6$$ dans la parenthèse.
 4. Ensuite entre $$6t$$ et $$2t$$ je repère un signe négatif ($$-$$). Je reporte le signe négatif ($$-$$) dans la parenthèse.
 5. Pour continuer à remplir la parenthèse, je me demande "$$2t$$ divisé par $$t$$, il reste quoi ?". Il reste $$2$$.
 6. Je pose le $$2$$ dans la parenthèse.
 7. Il n'y a plus de facteurs qui contiennent de $$t$$, je referme la parenthèse. Je me retrouve avec $$t \cdot (6-2)$$
-8. Les règles de priorité des opérateurs (voir paragraphe précédent) m'incitent à calculer $$6-2$$. Je me retrouve avec $t4$
+8. Les règles de priorité des opérateurs (voir paragraphe précédent) m'incitent à calculer $$6-2$$. Je me retrouve avec $$t4$$
 9. Comme on ne dit pas "passe-moi bananes 4" mais plutôt "passe-moi 4 bananes" j'écris $$4t$$.
 
 On est d'accord ? Les 4 premiers exemples sont débiles. En effet, si 't' est une orange, la première ligne revient à dire "6 oranges plus 2 oranges". Et tout le monde voit (... ben si, quand même...) que cela fait 8 oranges ($$8t$$ dans le cas qui nous occupe).
