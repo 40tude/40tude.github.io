@@ -1,10 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Apprendre le Snowboard"
+description: "Conseils de surfeur à surfeur pour débuter le snowboard : matériel, premier contact, traversées, virages, tire-fesses et programme des premiers jours."
+image: "docs/08_snowboard/assets/img_02.webp"
+twitter:
+  card: summary_large_image
+nav_order: 8
+# It is better to not include mathjax by default
+# math: mathjax
 date:               2025-01-12 12:00:00 +0000
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
 last_modified_date: 1964-01-01 08:00:00 +0000   # Ne tient pas compte de cette page dans les pages récemment mises à jour
 #last_modified_date: 2025-01-12 12:00:00 +0000
-nav_order: 8
 permalink: /apprendre_snowboard/
 ---
 
