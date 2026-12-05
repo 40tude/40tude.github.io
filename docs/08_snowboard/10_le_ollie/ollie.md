@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Le Ollie en snowboard"
 description: "Le Ollie, petit saut à la base de presque toutes les figures : sentir l'élasticité de la planche, s'entraîner à l'arrêt, puis en glissant."
-image: "docs/08_snowboard/assets/img_02.webp"
+image: "docs/08_snowboard/10_le_ollie/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 10
 date:               2015-01-19 23:55:09
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 15:57:57
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 
@@ -34,6 +34,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. **Le Ollie** (vous êtes ici)
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Snowboarder en veste blanche et bonnet orange qui décolle, le nez de la planche levé, sur fond de ciel bleu"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Le Ollie : on charge l'arrière de la planche et ça décolle.</figcaption>
+</figure>
 
 ## En deux mots
 
@@ -74,8 +83,6 @@ Quand vous en êtes là, penser à diriger votre regard non pas sur vos pieds, m
 Vu la mécanique ? Nan... Oui, je sais, ce n'est pas facile. Au pire allez faire un tour sur YouTube. Y a des vidéos qui montrent des Ollies à l'arrêt. Cela dit, ce n'est pas le tout de regarder les autres faire. Faut y retourner. Allez, faites lever le nez de la planche, sautez, assurez-vous que vous êtes à l'horizontal quand vous êtes en l'air, plaquez et amortissez. Encore, encore et encore.
 
 
-
-
 ## En glissant
 
 Bon ben là, ce n'est pas sorcier (tu parles) "y a ka, faut kon" fasse la même chose en "glissouillant" gentiment sur une partie très peu pentue de la piste.
@@ -88,24 +95,11 @@ Bon, vous êtes en sueur, vous puez, vous êtes crevé... Oubliez tout. Descende
 
 ## Vidéos sur YouTube
 
-<figure style="max-width: 560px; margin: auto;">
-<div style="position: relative; padding-bottom: 56.25%; height: 0;">
-    <iframe
-    src="https://www.youtube.com/embed/BDpxekjUCqw"
-    loading="lazy"
-    title="Initiation snowboard: Comment faire un ollie."
-    style="position: absolute; inset: 0; width: 100%; height: 100%;"
-    allowfullscreen>
-    </iframe>
-</div>
-<figcaption style="text-align: center;">Initiation snowboard: Comment faire un ollie.</figcaption>
-</figure>
-
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    src="https://www.youtube.com/embed/H_tSuAipjWc"
+    src="https://www.youtube.com/embed/H_tSuAipjWc?start=40"
     loading="lazy"
     title="Snowboard Trick Tips: Ollie and Nollie"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -115,6 +109,19 @@ Bon, vous êtes en sueur, vous puez, vous êtes crevé... Oubliez tout. Descende
 <figcaption style="text-align: center;">Snowboard Trick Tips: Ollie and Nollie</figcaption>
 </figure>
 
+
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/BDpxekjUCqw?start=11"
+    loading="lazy"
+    title="Initiation snowboard: Comment faire un ollie."
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">Initiation snowboard: Comment faire un ollie.</figcaption>
+</figure>
 
 
 ----

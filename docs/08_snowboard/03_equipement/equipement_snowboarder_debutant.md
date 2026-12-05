@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Équipement du snowboarder débutant"
 description: "Gants, pantalon, veste, casque : ce qu'il faut vraiment pour débuter en snowboard, quand on va passer ses premières journées à quatre pattes dans la neige."
-image: "docs/08_snowboard/03_equipement/assets/img_04.webp"
+image: "docs/08_snowboard/03_equipement/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 3
 date:               2015-01-11 23:31:47
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 11:24:06
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 
@@ -34,6 +34,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Enfant souriant en tenue rose et noire, casque et masque, qui tient sa planche debout dans la neige"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Casque, masque, gants : la panoplie du débutant</figcaption>
+</figure>
 
 Autant sur la planche je pouvais paraître laxiste autant là, vraiment y a des choses à dire. Pourquoi ? Tout simplement parce que j'ai pas envie qu'il vous arrive ce qui m'est arrivé...
 
@@ -130,7 +139,6 @@ Comment j'ai choisi le casque? Simple, après discussion avec mon vendeur préf�
 </figure>
 
 Heu... Un dernier truc tout bête pour ceux qui ont des gamins. En discutant avec d'autres parents, j'ai appris que mettre un casque permettait d'inciter les ados (pas les moins de 12 ans) à faire de même... Qu'est-ce qui faut pas faire pour ces chères petites têtes blondes...
-
 
 
 ----

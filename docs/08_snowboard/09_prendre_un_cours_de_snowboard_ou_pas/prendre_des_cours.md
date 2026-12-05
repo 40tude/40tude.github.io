@@ -16,7 +16,7 @@ nav_order: 9
 date:               2015-01-19 00:23:20
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 15:43:25
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 # Prendre des cours de Snowboard
@@ -34,7 +34,7 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
+<figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img_01.webp"
     alt="Moniteur de l'ESF en tenue rouge qui guide deux élèves snowboarders sur une piste ensoleillée"
@@ -55,7 +55,7 @@ Y a pas, faut passer par un cours. Voyons ensemble les options qui s'offrent à 
 
 ## Cours perso
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
+<figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img_02.webp"
     alt="Snowboardeuse en bleu en virage, suivie par un autre snowboarder"
@@ -73,7 +73,7 @@ Si vous êtes seul, vous pourriez prendre une heure (ou 1:30) de cours mercredi 
 
 ## Cours collectif
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
+<figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img_03.webp"
     alt="Groupe d'élèves snowboarders autour d'un moniteur ESF en rouge, en haut d'une piste"

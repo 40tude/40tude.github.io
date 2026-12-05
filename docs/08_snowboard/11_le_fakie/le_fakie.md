@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Le Fakie en Snowboard"
 description: "Rouler à l'envers, pied arrière devant : traversées, hameçons et virages en Fakie. Et la question d'apéro : pourquoi ne pas l'apprendre dès le début ?"
-image: "docs/08_snowboard/assets/img_02.webp"
+image: "docs/08_snowboard/11_le_fakie/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 11
 date:               2015-01-20 00:31:04
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 16:26:36
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 
@@ -34,6 +34,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. **Le Fakie** (vous êtes ici)
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Snowboarder de dos en veste bleue qui glisse sur une piste ensoleillée"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Fakie : même planche, autre pied devant.</figcaption>
+</figure>
 
 ## Question existentielle à propos du Fakie
 
@@ -131,7 +140,6 @@ Ah oui, j'oubliais. N'essayez pas non plus d'abréger le virage en donnant des c
 Là, j'ai fait court. Allez, à vous de jouer.
 
 
-
 ## Enchaînement de virages en Fakie
 
 C'est comme lorsque l'on a appris les premiers [virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%}). On a fait des hameçons vers la gauche, vers la droite.
@@ -139,7 +147,6 @@ C'est comme lorsque l'on a appris les premiers [virages]({%link docs/08_snowboar
 On est donc mûrs pour enchaîner. Je ne reviens pas sur la méthode, y a pas d'autre choix que de se lancer. Par contre, le truc c'est qu'on repart de zéro. Il faut bien penser à tous les petits détails : bras écartés, mains au-dessus de la planche, regard au loin, poids sur la jambe qui est devant, etc.
 
 En gros le Fakie vous offre la possibilité de réapprendre le snowboard. Elle est pas belle la vie ?
-
 
 
 ----

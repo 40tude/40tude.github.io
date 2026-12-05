@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Premier contact avec le Snowboard"
 description: "Premier après-midi sur la planche en 5 étapes : chausser un pied, patiner, chausser l'autre, se relever, déraper. Et pourquoi skier le matin d'abord."
-image: "docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/fautyaller.webp"
+image: "docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 4
 date:               2015-01-11 23:14:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 12:09:45
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 
@@ -34,6 +34,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Snowboardeuse de profil, la planche en bois sous le bras, sur fond de ciel bleu"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Premier contact avec la board</figcaption>
+</figure>
 
 On est lundi matin, la planche est là, il fait beau, vous êtes équipé, tout va bien... On y va ? Nan ! Rhabillez-vous, prenez vos skis et allez faire une matinée de descentes avec vos potes... Pourquoi ? Je vois trois bonnes raisons :
 
@@ -64,14 +73,13 @@ Ah, au fait, bien sûr, si vous avez un collègue qui débute aussi, emmenez-le 
     src="./assets/fautyaller.webp"
     alt="Deux jeunes snowboarders en combinaison jaune posent avec leur planche, prêts à y aller"
     style="max-width: 100%; height: auto;"
+    loading="lazy"
 />
 <figcaption>Allez, faut y aller !</figcaption>
 </figure>
 
 
 Heu... Dans le même état d'esprit, si vous avez des potes qui surfent déjà, dites-leur d'aller faire un tour et de revenir vous voir plus tard. En effet, vous allez galérer, vous allez vous énerver, c'est pas la peine de leur gâcher une après midi et c'est pas la peine, non plus, de vous montrer sous votre mauvais jour...
-
-
 
 
 ## 1. Chausser un pied
@@ -121,8 +129,6 @@ Notez aussi que si vous avez des coques, à l'arrière de la fixation, il y a un
 </div>
 <figcaption style="text-align: center;">Cours de snowboard débutant. Chausser son snowboard. 1</figcaption>
 </figure>
-
-
 
 
 ## 2. Patiner et pousser
@@ -208,7 +214,6 @@ Une autre pour la route...
 </div>
 <figcaption style="text-align: center;">How To Skate On A Snowboard</figcaption>
 </figure>
-
 
 
 ## 3. Chausser l'autre pied
@@ -297,7 +302,6 @@ Si la planche part, c'est qu'elle n'est pas perpendiculaire à la ligne de pente
 Quand vous êtes finalement relevé, la planche ne bouge pas, vous êtes face à la montagne, vous avez les genoux pliés, les épaules dans l'axe longitudinal de la planche, les bras le long du corps, les mains à la verticale de l'axe central de la planche et la tête relevée, le regard fier... "Surf attitude" quoi !
 
 
-
 ### 2. Moins facile (surtout en terrain plat) :
 
 Vous restez assis, vous pliez bien les jambes afin de ramener la planche le plus près de vos fesses. Vous mettez un bras derrière, la main à plat dans la neige et vous essayez de vous relever ainsi. Cette méthode est bien plus facile à mettre en œuvre quand il y a de la pente car alors, vos jambes et la planche se trouve "naturellement" sous votre centre de gravité et c'est un jeu d'enfant que de se relever.
@@ -318,11 +322,6 @@ Finalement, vous êtes en position "surf attitude" et vous avez la montagne dan
 </div>
 <figcaption style="text-align: center;">How To Stand Up On A Snowboard</figcaption>
 </figure>
-
-
-
-
-
 
 
 ## 5. Déraper
@@ -433,9 +432,7 @@ Allez, maîtrisez votre équilibre... Ça peut pas vous faire de mal et en plus,
 </figure>
 
 
-
 Allez, on passe à la suite... Les [traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%}) de piste.
-
 
 
 ----

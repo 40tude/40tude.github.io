@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Premiers virages en Snowboard"
 description: "Du virage en J à l'enchaînement front-back : tourner avec les épaules, peser sur la jambe avant et passer d'une carre à l'autre sans paniquer."
-image: "docs/08_snowboard/06_premiers_virages_en_snowboard/assets/nezdanslapente.webp"
+image: "docs/08_snowboard/06_premiers_virages_en_snowboard/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 6
 date:               2015-01-18 01:46:04
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 13:07:49
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 # Premiers virages en Snowboard
@@ -33,6 +33,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Snowboarder en veste orange en virage frontside, main près de la neige, sur une piste damée de haute montagne"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Premiers virages</figcaption>
+</figure>
 
 On est toujours lundi après midi et comme on est en forme, il est temps de passer aux choses vraiment sérieuses : on va s'attaquer aux virages avec la planche. Pour cela, on reste toujours sur la piste Pitchoun, vous montez un peu et vous chaussez. Mettez-vous à quatre pattes puis relevez-vous, on va y aller gentiment. Attention, on est bien d'accord... Vous êtes sur Pitchoun mais vous êtes sur une section de la piste où il y a un peu de pente. Bon allez, on y va et avec le sourire s'il vous plait...
 
@@ -245,7 +254,6 @@ Si vous êtes tout seul, en plus du reste, essayez "d'écouter" la board. Si ell
 Allez au boulot, et n'hésitez pas à y passer le temps qu'il faut (en gros, tout le reste de l'après midi).
 
 
-
 ## Ce soir après la douche
 
 Prends le temps de noter au dos de la feuille tes impressions du jour. Ces notes sont les tiennes. Personne ne viendra les lire, sauf toi l'année prochaine. Donc tu écris comme tu veux mais débrouille-toi pour que tu puisses te relire et te comprendre dans un an.
@@ -255,7 +263,6 @@ Par exemple, demain soir, quand tu auras terminé d'écrire tes notes du jour, r
 Note tes sensations, comment tu te sentais... Comment ça se passait dans les chaussures, les gants, ce qui allait, ce qui n'allait pas...
 
 Une fois les notes prises, si tu as des ajustements à faire sur les fixations, rapporte la planche à ton loueur ou vas le voir et achètes lui un petit tournevis multifonction (cruciforme, plat...) et fais les réglages toi même.
-
 
 
 ----

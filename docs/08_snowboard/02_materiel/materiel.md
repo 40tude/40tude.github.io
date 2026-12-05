@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Matériel pour apprendre le snowboard"
 description: "Chez le loueur, la veille du premier jour : pourquoi la planche importe peu, quelles fixations choisir, et comment laisser parler vos pieds pour les chaussures."
-image: "docs/08_snowboard/02_materiel/assets/img_00.webp"
+image: "docs/08_snowboard/02_materiel/assets/img_99.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 2
 date:               2015-01-11 21:03:37
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 11:24:06
+last_modified_date: 2026-12-05 17:23:16
 ---
 
 # Matériel pour apprendre le snowboard
@@ -33,6 +33,15 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img_99.webp"
+    alt="Snowboards et skis enneigés alignés sur un râtelier en bois devant un chalet"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>La planche ? Le loueur en a plein, faites-lui confiance.</figcaption>
+</figure>
 
 Dimanche soir, 18:00. Les skis sont rangés, la douche prise, vous avez enfilé votre jean, (un truc pas trop slim dont vous pouvez facilement remonter le bas des jambes jusqu'aux genoux) vous portez **vos chaussettes de ski préférées** et vous voilà dans le sous-sol de votre loueur local. Nerveuse à l'idée d'aller chercher votre première planche ? Normal... T'inquiète paupiette, on va faire simple, très simple...
 
@@ -169,7 +178,6 @@ Pourquoi tout ce protocole ? En fait, le truc c'est qu'il ne faut pas serrer tro
 Ah oui, ne soyez pas complètement surpris si, lorsque vous pliez les genoux, vous avez l'impression que votre tibia "flotte" un peu dans la chaussure. Bon, bien sûr faut pas que vous puissiez passer la main entre la chaussure et la jambe mais s'il y a un petit espace ce n'est pas mortel. Ne l'oubliez pas, ce que vous avez aux pieds, ce ne sont plus des pompes de ski.
 
 
-
 ### Une autre petite remarque
 
 Il y a de plus en plus de chaussures sans lacet. Elles ont un système BOA. En gros avec deux mollettes on règle le niveau de serrage. C'est assez pratique et ça marche bien. Sur mes chaussures perso, j'ai cassé un seul câble en 10 000 ans. Le constructeur m'en a renvoyé 2 gratuitement. Entre temps j'avais commandé et reçu une paire de câbles achetée sur le Web (faut juste faire attention car il y a plusieurs longueurs, etc.)
@@ -237,13 +245,9 @@ Le môssieur te dit : serre les fixes gentiment et vérifie que les dents des la
 À ton avis banane ? Tu es poli et tu causes avec le loueur... Idem si demain matin y a des problèmes de languette, tu ne te prends pas la tête et tu retournes voir ton loueur à midi. Bon, allez, il est temps de conclure.
 
 
-
-
 ## Conclusion
 
 Bon ben, vous voilà l'heureux locataire d'un ensemble qui devrait vous permettre d'attaquer gentiment demain le cœur léger. Bonne tartiflette et bonne nuit !
-
-
 
 
 ## Toc, toc ? Vous dormez ?
@@ -291,7 +295,6 @@ Soyez consciencieux, prenez votre temps. Si enfin, sur le bout des orteils ce n'
 Une fois que vous avez fait le test avec une chaussure dans une fixe, faite les mêmes vérifications avec l'autre fixe et l'autre chaussure. C'est important pour que vous soyez tranquille demain matin.
 
 Ça va toujours ? Bon ben maintenant, vous pouvez aller vous coucher. Faites de beaux rêves de glisse parce que demain... Ah demain... Ce sera une toute autre histoire...
-
 
 
 ----
