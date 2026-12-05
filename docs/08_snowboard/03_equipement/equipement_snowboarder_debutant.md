@@ -1,13 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Équipement du snowboarder débutant"
 description: "Gants, pantalon, veste, casque : ce qu'il faut vraiment pour débuter en snowboard, quand on va passer ses premières journées à quatre pattes dans la neige."
-image: docs/08_snowboard/03_equipement/assets/img_04.webp
+image: "docs/08_snowboard/03_equipement/assets/img_04.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 3
-#math: mathjax
-date: 2015-01-11 23:31:47
-last_modified_date: 2020-05-02 23:50:18
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-11 23:31:47
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:47
 ---
 
 
