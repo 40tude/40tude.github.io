@@ -16,7 +16,7 @@ nav_order: 4
 date:               2015-01-11 23:14:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:02:55
+last_modified_date: 2026-12-05 10:10:33
 ---
 
 
@@ -94,9 +94,18 @@ Notez aussi que si vous avez des coques, à l'arrière de la fixation, il y a un
 
 Ça y est, c'est fait ? Vous êtes bien embêté avec ce machin collé à votre jambe hein ? Bon, normalement puisque vous êtes en terrain plat vous devriez être capable de faire 2 exercices simples.
 
-<div align="center">
-\1
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/n7UHStne0Ag?start=5"
+    loading="lazy"
+    title="Cours de snowboard débutant. Chausser son snowboard. 1"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Cours de snowboard débutant. Chausser son snowboard. 1</figcaption>
+</figure>
 
 
 
@@ -157,15 +166,33 @@ Allez, courage, faites l'aller et le retour et revenez à l'endroit initial. Not
 
 Jusque là, ça va ? Bon, ben après la vidéo on passera à la suite...
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/kGpGC1l7il0?si=mtwamqDTdPV45UIC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/kGpGC1l7il0"
+    loading="lazy"
+    title="How to Skate on a Snowboard - How to Snowboard"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How to Skate on a Snowboard - How to Snowboard</figcaption>
+</figure>
 
 Une autre pour la route...
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/eFH00ZH425c?si=x9wWLyGpSd_KKSH6&amp;start=47" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/eFH00ZH425c?start=47"
+    loading="lazy"
+    title="How To Skate On A Snowboard"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How To Skate On A Snowboard</figcaption>
+</figure>
 
 
 
@@ -192,16 +219,14 @@ Une fois la fixe arrière bloquée, passez de la position quatre pattes à la po
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    loading="lazy"
     src="https://www.youtube.com/embed/ynzRyIL2atU?start=0"
-    title="Environmental Science – Grad, Div and Curl (1/3)"
+    loading="lazy"
+    title="Environmental Science - Grad, Div and Curl (1/3)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">
-    Environmental Science – Grad, Div and Curl (1/3)
-</figcaption>
+<figcaption style="text-align: center;">Environmental Science - Grad, Div and Curl (1/3)</figcaption>
 </figure>
 
 
@@ -239,9 +264,18 @@ Bref, au contraire, quand vous sentez que vous allez être en position verticale
 
 Ouf, ça y est... Ooops, la planche à tendance à partir... Cherchez pas, "jetez-vous" gentiment par terre en vous penchant en avant et en vous retenant avec les mains (ici y a pas de problème car c'est un mouvement volontaire de votre part et donc, y a peu de risques de se casser quelque chose)
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/x4caDjjOQS4?si=NRsQ-oxtj1lbS-Zy&amp;start=88" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/x4caDjjOQS4?start=88"
+    loading="lazy"
+    title="How To Stand Up On A Snowboard"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How To Stand Up On A Snowboard</figcaption>
+</figure>
 
 Si la planche part, c'est qu'elle n'est pas perpendiculaire à la ligne de pente. Si vous vous êtes "jeté" par terre, vous êtes à nouveau sur le ventre, le nez dans la neige ou à quatre pattes. Bon, ben y a plus qu'à recommencer en vérifiant bien la position de la planche par rapport à la ligne de pente.
 
@@ -257,9 +291,18 @@ Quoiqu'il en soit, tout ce qui a été dit précédemment reste vrai ici: ne vou
 
 Au final vous êtes en position "surf attitude" et vous avez la montagne dans le dos.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/x4caDjjOQS4?si=2hVQHFjRZDWnX1Ss&amp;start=28" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/x4caDjjOQS4?start=28"
+    loading="lazy"
+    title="How To Stand Up On A Snowboard"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How To Stand Up On A Snowboard</figcaption>
+</figure>
 
 
 
@@ -333,9 +376,18 @@ Bien sûr, ce que l'on a fait dans un sens, on peut le faire dans l'autre. Autre
 
 Soyez fier, ne regardez pas vos pieds, relevez la tête, bras le long du corps, mains au dessus de la planche, genoux fléchis, soyez détendu et n'hésitez pas à faire ces exercices à plusieurs reprises. 
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/8sdaseV7SEk?si=oYHz3FRNcnBsi17Y&amp;start=106" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/8sdaseV7SEk?start=106"
+    loading="lazy"
+    title="TUTO - Apprendre à faire des virages en Snowboard | Decathlon"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">TUTO - Apprendre à faire des virages en Snowboard | Decathlon</figcaption>
+</figure>
 
 Encore une fois, au début, afin de vous aider à bien glisser perpendiculairement à la ligne de pente, il faut équilibrer le poids du corps sur la planche (via vos deux pieds). Pour cela, vous pouvez choisir d'écarter largement les bras (à l'horizontal) et de bien vérifier qu'ils sont effectivement à l'aplomb de l'axe longitudinal de la planche.
 
@@ -351,9 +403,18 @@ Ah oui, j'allais oublier... À chaque arrêt, évitez de vous laisser tomber et 
 
 Allez, maîtrisez votre équilibre... Ça peut pas vous faire de mal et en plus, vous rendrez un grand service à l'image de marque des surfeurs. Que demande le peuple ?
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/H5Och_4QLyE?si=zZMYyqBPMFUDY-ZK&amp;start=62" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/H5Och_4QLyE?start=62"
+    loading="lazy"
+    title="The Falling Leaf - Edge Practice For Beginners! How to Snowboard Step 3"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">The Falling Leaf - Edge Practice For Beginners! How to Snowboard Step 3</figcaption>
+</figure>
 
 
 

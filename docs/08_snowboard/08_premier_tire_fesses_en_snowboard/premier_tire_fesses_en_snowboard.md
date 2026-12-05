@@ -16,7 +16,7 @@ nav_order: 8
 date:               2015-01-19 00:02:43
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:58:55
+last_modified_date: 2026-12-05 10:10:33
 ---
 
 # Premier tire-fesses en Snowboard
@@ -41,9 +41,18 @@ Une fois en position, c'est le technicien qui va déclencher le départ du tire-
 
 Ceci dit, dès que la planche démarre, patinez un coup ou deux avec votre jambe arrière puis mettez votre pied arrière entre les deux fixations. N'oubliez pas de garder votre bras arrière tendu dans l'axe de la trace du tire-fesses. Pour le reste, regardez au loin, gainez les abdos, restez droit et oubliez que votre planche est à plat.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/87BQilfgisg?si=VPQj6ZNhINHDACSn&amp;start=28" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/87BQilfgisg?start=28"
+    loading="lazy"
+    title="TUTO - Comment prendre un téléski en Snowboard ? I Decathlon"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">TUTO - Comment prendre un téléski en Snowboard ? I Decathlon</figcaption>
+</figure>
 
 Si en cours de route ça ratatouille, c'est de votre faute! Êtes-vous un peu fléchi, avez-vous votre bras tendu vers l'arrière, êtes-vous souple au niveau des genoux et des chevilles ? Tous ces éléments comptent.
 
@@ -53,9 +62,18 @@ Ne vous leurrez pas quand même. Avant d'aller sur les autres tire-fesses (qui v
 
 Une petite vidéo?
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/YVJJaXJ0k6g?si=8qqtzTN5idJCcPOI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/YVJJaXJ0k6g"
+    loading="lazy"
+    title="Snowboard Sécurité - Comment prendre un tire-fesse en One Foot ?"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Snowboard Sécurité - Comment prendre un tire-fesse en One Foot ?</figcaption>
+</figure>
 
 
 
@@ -82,9 +100,18 @@ Bon ben là faut réfléchir. Vous êtes plus vieux, plus gros et plus fort que 
 
 Ça, je sais pas faire mais j'aimerai bien. En fait j'ai jamais essayé. Faut que je trouve le courage de m'y essayer un jour. De toute façon c'est une arme de plus dans notre ratelier. Toujours bon à prendre.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ZbwMp4uvDNc?si=5LlFTnCjrIpYtKT-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/ZbwMp4uvDNc"
+    loading="lazy"
+    title="Snowboard - Comment se relever sur le tire-fesses"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Snowboard - Comment se relever sur le tire-fesses</figcaption>
+</figure>
 
 
 

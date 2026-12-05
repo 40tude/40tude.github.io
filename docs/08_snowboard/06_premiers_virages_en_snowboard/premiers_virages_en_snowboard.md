@@ -16,7 +16,7 @@ nav_order: 6
 date:               2015-01-18 01:46:04
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:02:55
+last_modified_date: 2026-12-05 10:10:33
 ---
 
 # Premiers virages en Snowboard
@@ -86,9 +86,18 @@ En fait, on a pas fait un vrai virage mais juste une partie de virage. Comme en 
 </figure>
 
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/PL969NUdTxk?si=ShyZO5eEgKtyU-Dc&amp;start=78" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/PL969NUdTxk?start=78"
+    loading="lazy"
+    title="5 Simple Tips For Your First Snowboard Turn"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">5 Simple Tips For Your First Snowboard Turn</figcaption>
+</figure>
 
 Allez, faites en quelques uns comme ça. Quand vous en aurez marre d'avoir les bras écartés, mettez vos mains sur vos hanches (comme des danseurs Russes) et faites encore une fois pivoter les épaules, les hanches et les bras qui y sont accrochés.
 
@@ -143,9 +152,18 @@ En back comme en front, un bon moyen de se forcer à appuyer sur la jambe avant 
 
 ## Une petite vidéo qui reprend tout ça
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/i9af352o5Ok?si=AXp0x6jG_w-cphfG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/i9af352o5Ok"
+    loading="lazy"
+    title="How to Turn on a Snowboard - Beginner Step-by-Step Guide"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How to Turn on a Snowboard - Beginner Step-by-Step Guide</figcaption>
+</figure>
 
 ## Enchaînement de virages
 
@@ -161,9 +179,18 @@ N'ayez pas peur au début de continuer à faire tourner exagérément vos bras q
 
 Dans les premiers exercices de virages en front ou en back on faisait partir la planche à plat. D'autre part, même si on ne l'a pas encore fait, la planche dans le tire fesse sera, là aussi, à plat. Conclusion, rassurez vous, une board n'est pas un être vicieux qui attend la moindre occasion pour vous faire du mal. Non, non, au contraire, elle sait glisser à plat et n'attend qu'une chose... Que vous passiez le cap mental du "carre-plat-carre" pour vraiment commencer à jouer avec vous.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/PL969NUdTxk?si=xcxCW5zF2KeCLoKV&amp;start=264" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/PL969NUdTxk?start=264"
+    loading="lazy"
+    title="5 Simple Tips For Your First Snowboard Turn"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">5 Simple Tips For Your First Snowboard Turn</figcaption>
+</figure>
 
 Si jamais vous rencontrez des problèmes, ils sont certainement dû au fait que vous n'appuyez pas suffisamment sur votre jambe avant (en fait, c'est à mon avis tout le secret des premiers virages).
 

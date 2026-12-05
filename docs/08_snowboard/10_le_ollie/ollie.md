@@ -16,7 +16,7 @@ nav_order: 10
 date:               2015-01-19 23:55:09
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:59:00
+last_modified_date: 2026-12-05 10:10:33
 ---
 
 
@@ -67,12 +67,30 @@ Bon, vous êtes en sueur, vous puez, vous êtes crevé... Oubliez tout. Descende
 
 ## Vidéos sur YouTube
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/BDpxekjUCqw?si=LcaO1Ub0sUMjfYRY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/BDpxekjUCqw"
+    loading="lazy"
+    title="Initiation snowboard: Comment faire un ollie."
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Initiation snowboard: Comment faire un ollie.</figcaption>
+</figure>
 
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/H_tSuAipjWc?si=0knjP2RW8plFLDmS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/H_tSuAipjWc"
+    loading="lazy"
+    title="Snowboard Trick Tips: Ollie and Nollie"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Snowboard Trick Tips: Ollie and Nollie</figcaption>
+</figure>
 

@@ -16,7 +16,7 @@ nav_order: 7
 date:               2015-01-18 23:38:01
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:58:53
+last_modified_date: 2026-12-05 10:10:33
 ---
 
 # Échauffements pour le Snowboard
@@ -41,23 +41,30 @@ On est mardi en tout début de matinée. Bon... Là on va faire court et ludique
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    loading="lazy"
     src="https://www.youtube.com/embed/57ivuBX1kLU?start=42"
+    loading="lazy"
     title="Tête, épaule et genoux pieds - Lutin Plop | Le Jardin des Refrains"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">
-    Tête, épaule et genoux pieds - Lutin Plop | Le Jardin des Refrains
-</figcaption>
+<figcaption style="text-align: center;">Tête, épaule et genoux pieds - Lutin Plop | Le Jardin des Refrains</figcaption>
 </figure>
 
 
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/FPs_w7J4_mo?si=n3wYzS8HoA30MW7_&amp;start=64" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/FPs_w7J4_mo?start=64"
+    loading="lazy"
+    title="Snowboard Warm up | Snowboarding Drills"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Snowboard Warm up | Snowboarding Drills</figcaption>
+</figure>
 
 
 ### Petits sauts à plat
@@ -65,9 +72,18 @@ Dans un premier temps, on chausse les deux pieds sur la planche sur un terrain p
 
 Dans la vidéo ci-dessous ne regarde que les "petits sauts". Le reste c'est un peu trop avancé pour nous.
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/7D6oZnJAFng?si=lA99uWsWuYWAIF8Z&amp;start=28" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/7D6oZnJAFng?start=28"
+    loading="lazy"
+    title="How To Warm Up For Snowboarding"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">How To Warm Up For Snowboarding</figcaption>
+</figure>
 
 Bien... Allez on passe à la suite.
 
@@ -112,8 +128,17 @@ Remarquez... Comme vous êtes chauds et que vous avez déjà remonté la piste d
 
 Fentes et squat classiques sans snowboard au pied évidemment !
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/O1sqFSHiED8?si=GakMfZy-wzJU4mPM&amp;start=14" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/O1sqFSHiED8?start=14"
+    loading="lazy"
+    title="Wf Athletics Snowboard Warm up tips"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">Wf Athletics Snowboard Warm up tips</figcaption>
+</figure>
 
 
