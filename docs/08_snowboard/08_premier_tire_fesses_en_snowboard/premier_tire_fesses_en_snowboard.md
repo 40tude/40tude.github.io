@@ -1,11 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Premier tire-fesses en snowboard"
 description: "Prendre son premier tire-fesses en snowboard : le départ, la montée sans sortir de la trace, l'arrivée, et le dérapage d'urgence quand ça part mal."
+image: "docs/08_snowboard/assets/img_02.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 8
-date: 2015-01-19 00:02:43
-last_modified_date: 2020-05-02 23:52:09
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-19 00:02:43
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:55
 ---
 
 # Premier tire-fesses en Snowboard
