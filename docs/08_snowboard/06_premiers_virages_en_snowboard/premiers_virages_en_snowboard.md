@@ -16,12 +16,23 @@ nav_order: 6
 date:               2015-01-18 01:46:04
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:10:33
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 # Premiers virages en Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md %})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. **Premiers virages** (vous êtes ici)
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 On est toujours Lundi après midi et comme on est en forme, il est temps de passer aux choses vraiment sérieuses : on va s'attaquer aux virages avec la planche. Pour cela, on reste toujours sur la piste Pitchoun, vous montez un peu et vous chaussez. Mettez vous à quatre pattes puis relevez-vous, on va y aller gentiment. Attention, on est bien d'accord... Vous êtes sur Pitchoun mais vous êtes sur une section de la piste où il y a un peu de pente. Bon allez, on y va et avec le sourire s'il vous plait...
 
@@ -230,3 +241,9 @@ Par exemple, demain soir, quand tu aura terminé d'écrire tes notes du jour, re
 Note tes sensations, comment tu te sentais... Comment ça se passait dans les chaussure, les gants, ce qui allait, ce qui n'allait pas...
 
 Une fois les notes prises, si tu as des ajustements à faire sur les fixations, rapporte la planche à ton loueur ou vas le voir et achète lui un petit tournevis multi-fonction (cruciforme, plat...) et fais les réglages toi même.
+
+
+
+----
+
+[Précédent : Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%}) | [Suivant : Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})

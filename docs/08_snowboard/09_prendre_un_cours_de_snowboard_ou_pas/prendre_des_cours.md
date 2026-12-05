@@ -16,12 +16,23 @@ nav_order: 9
 date:               2015-01-19 00:23:20
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:02:55
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 # Prendre des cours de Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. **Prendre des cours** (vous êtes ici)
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
@@ -84,5 +95,10 @@ Cela dit faudra attendre l'année prochaine et intégrer le cours "débutant Sno
 
 ## Conclusion
 
-Que vous soyez seul ou à deux, commencez par prendre quelques leçons particulières cette semaine. L'investissement est vraiment (oui vraiment) rentable. Le dernier jour, pensez à demander à votre instructeur en quel niveau vous inscrire la prochaine fois. L'année prochaine, inscrivez-vous dans un cours collectif. 
+Que vous soyez seul ou à deux, commencez par prendre quelques leçons particulières cette semaine. L'investissement est vraiment (oui vraiment) rentable. Le dernier jour, pensez à demander à votre instructeur en quel niveau vous inscrire la prochaine fois. L'année prochaine, inscrivez-vous dans un cours collectif.
 
+
+
+----
+
+[Précédent : Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%}) | [Suivant : Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})

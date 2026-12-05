@@ -16,12 +16,23 @@ nav_order: 7
 date:               2015-01-18 23:38:01
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:10:33
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 # Échauffements pour le Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%}).
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. **Échauffements** (vous êtes ici)
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 On est mardi en tout début de matinée. Bon... Là on va faire court et ludique car je sens bien que je ne vais pas soulever l'enthousiasme général. Si, si, je le vois bien... Tartiflette, boîte de nuit... En plus il ne fait pas chaud ce matin alors ces histoires d'échauffements...OK, mais bon on va quand même essayer...
 
@@ -142,3 +153,7 @@ Fentes et squat classiques sans snowboard au pied évidemment !
 </figure>
 
 
+
+----
+
+[Précédent : Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%}) | [Suivant : Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})

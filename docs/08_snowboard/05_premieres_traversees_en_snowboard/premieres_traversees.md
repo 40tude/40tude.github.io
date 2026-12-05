@@ -16,13 +16,24 @@ nav_order: 5
 date:               2015-01-14 23:56:13
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:10:33
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 
 # Premières traversées en Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. **Premières traversées** (vous êtes ici)
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 ## Un point de vocabulaire
 
@@ -133,3 +144,8 @@ Bon, là il va un peu vite pour nous mais en fin d'après midi on doit être cap
 
 Vous partez en traversée de la piste (en front par exemple), vous êtes fléchi sur les genoux et quand vous le sentez, vous faites un petit saut (5-10 cm de haut par exemple) vertical. Attention, faut êtes clair... Vous étiez en front, donc sur la carre située sous vos orteils. Vous sautez et... Et, vous retombez sur la même carre. Hors de question de tricher en retombant à plat et de faire une faute de carre quand vous allez toucher la neige.
 
+
+
+----
+
+[Précédent : Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%}) | [Suivant : Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})

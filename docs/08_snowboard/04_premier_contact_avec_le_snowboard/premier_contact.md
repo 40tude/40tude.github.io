@@ -16,13 +16,24 @@ nav_order: 4
 date:               2015-01-11 23:14:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:10:33
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 
 # Premier contact avec le Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md %})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. **Premier contact** (vous êtes ici)
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 On est lundi matin, la planche est là, il fait beau, vous êtes équipé, tout va bien... On y va ? Nan ! Rhabillez-vous, prenez vos skis et allez faire une matinée de descentes avec vos potes... Pourquoi ? Je vois trois bonnes raisons :
 
@@ -420,3 +431,8 @@ Allez, maîtrisez votre équilibre... Ça peut pas vous faire de mal et en plus,
 
 Allez, on passe à la suite... Les [traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%}) de piste.
 
+
+
+----
+
+[Précédent : Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%}) | [Suivant : Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})

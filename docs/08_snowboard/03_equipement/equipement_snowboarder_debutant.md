@@ -16,13 +16,24 @@ nav_order: 3
 date:               2015-01-11 23:31:47
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:02:55
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 
 # Équipement du snowboarder débutant
 
-C'est la suite de cet [article]({%link docs/08_snowboard/02_materiel/materiel.md%}).
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. **Équipement** (vous êtes ici)
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 Autant sur la planche je pouvais paraître laxiste autant là, vraiment y a des choses à dire. Pourquoi? Tout simplement parce que j'ai pas envie qu'il vous arrive ce qui m'est arrivé...
 
@@ -120,3 +131,8 @@ Comment j'ai choisi le casque? Simple, après discussion avec mon vendeur préf�
 
 Heu... Un dernier truc tout bête pour ceux qui ont des gamins. En discutant avec d'autres parents, j'ai appris que mettre un casque permettait d'inciter les ados (pas les moins de 12 ans) à faire de même... Qu'est-ce qui faut pas faire pour ces chères petites têtes blondes...
 
+
+
+----
+
+[Précédent : Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%}) | [Suivant : Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})

@@ -16,12 +16,23 @@ nav_order: 8
 date:               2015-01-19 00:02:43
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:10:33
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 # Premier tire-fesses en Snowboard
 
-C'est la suite de cet [article]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. [Matériel]({%link docs/08_snowboard/02_materiel/materiel.md%})
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. **Premier tire-fesses** (vous êtes ici)
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 Normalement on est mardi matin il est 10H. Vous êtes arrivé avec un sourire "benêt" sur la piste ce matin, après deux ou trois échauffements vite bâclés, vous avez ré-attaqué les virages mais bon, là, vous en avez marre de monter à pied cette satanée piste Pitchoun afin d'enchaîner 3-4 malheureux virages. Ce qu'il vous faut, c'est une arme secrète, une porte vers la 4eme dimension afin d'être téléporté instantanément en haut de cette piste qui vous sort par les yeux.
 
@@ -179,7 +190,10 @@ Pour aujourd'hui, divise ça peut-être en sections:
 
 Encore une fois, ces notes sont les tiennes. Personne ne viendra les lire, sauf toi l'année prochaine. Donc tu écris comme tu veux mais débrouille toi pour que tu puisse te relire et te comprendre dans un an. 
 
-Par exemple, demain soir, quand tu auras terminé d'écrire tes notes du jour, reviens sur celle d’aujourd’hui. Fais de même les jours suivants de la semaine avance. 
+Par exemple, demain soir, quand tu auras terminé d'écrire tes notes du jour, reviens sur celle d’aujourd’hui. Fais de même les jours suivants de la semaine avance.
 
 
 
+----
+
+[Précédent : Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%}) | [Suivant : Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})

@@ -16,12 +16,23 @@ nav_order: 2
 date:               2015-01-11 21:03:37
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:02:55
+last_modified_date: 2026-12-05 10:21:21
 ---
 
 # Matériel pour apprendre le snowboard
 
-C'est la suite de la toute première page de cette série à ceux qui veulent [apprendre le Snowboard]({%link docs/08_snowboard/index.md%})
+Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) :
+
+1. **Matériel** (vous êtes ici)
+2. [Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
+3. [Premier contact]({%link docs/08_snowboard/04_premier_contact_avec_le_snowboard/premier_contact.md%})
+4. [Premières traversées]({%link docs/08_snowboard/05_premieres_traversees_en_snowboard/premieres_traversees.md%})
+5. [Premiers virages]({%link docs/08_snowboard/06_premiers_virages_en_snowboard/premiers_virages_en_snowboard.md%})
+6. [Échauffements]({%link docs/08_snowboard/07_echauffements_du_mardi_matin/echauffements.md%})
+7. [Premier tire-fesses]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
+8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
+9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
+10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
 Dimanche soir, 18H. Les skis sont rangés, la douche prise, vous avez enfilé votre jean, (un truc pas trop slim dont vous pouvez facilement remonter le bas des jambes jusqu'aux genoux) vous portez **vos chaussettes de ski préférées** et vous voilà dans le sous-sol de votre loueur local. Nerveuse à l'idée d'aller chercher votre première planche ? Normal... T'inquiète paupiette, on va faire simple, très simple...
 
@@ -279,3 +290,8 @@ Une fois que vous avez fait le test avec une chaussure dans une fixe, faite les 
 
 Ça va toujours ? Bon ben maintenant vous pouvez aller vous coucher. Faites de beaux rêves de glisse parce que demain... Ah demain... Ce sera une toute autre histoire...
 
+
+
+----
+
+[Précédent : Introduction]({%link docs/08_snowboard/index.md%}) | [Suivant : Équipement]({%link docs/08_snowboard/03_equipement/equipement_snowboarder_debutant.md%})
