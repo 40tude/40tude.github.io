@@ -16,16 +16,21 @@ nav_order: 9
 date:               2015-01-19 00:23:20
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:58:58
+last_modified_date: 2026-12-05 10:02:55
 ---
 
 # Prendre des cours de Snowboard
 
 C'est la suite de cet [article]({%link docs/08_snowboard/08_premier_tire_fesses_en_snowboard/premier_tire_fesses_en_snowboard.md%})
 
-<div align="center">
-<img src="./assets/img_01.webp" alt="Moniteur de l'ESF en tenue rouge qui guide deux élèves snowboarders sur une piste ensoleillée" width="450"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="./assets/img_01.webp"
+    alt="Moniteur de l'ESF en tenue rouge qui guide deux élèves snowboarders sur une piste ensoleillée"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Un moniteur de l'ESF et ses élèves.</figcaption>
+</figure>
 
 Aujourd'hui nous devrions être mercredi. En l'état actuel des choses, vous êtes capable de chausser rapidement et de patiner avec grâce. De plus, vous virez à plat en front et en back et vous prenez le tire fesse de la piste Pitchoun avec facilité (hein, vous confirmez...).
 
@@ -39,9 +44,15 @@ Y a pas, faut passer par un cours. Voyons ensemble les options qui s'offrent à 
 
 ## Cours perso
 
-<div align="center">
-<img src="./assets/img_02.webp" alt="Snowboardeuse en bleu en virage, suivie par un autre snowboarder" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="./assets/img_02.webp"
+    alt="Snowboardeuse en bleu en virage, suivie par un autre snowboarder"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le cours perso : cher, mais le jeu en vaut la chandelle.</figcaption>
+</figure>
 
 C'est de loin ce qu'il y a de mieux pour apprendre vite et bien. C'est cher (très cher même), mais bon, je suis intimement persuadé que le jeu en vaut vraiment la chandelle (surtout au début). De plus, soyez-en persuadés, vous avez des atouts dans votre poche. Oui, en effet, compte tenu de ce que vous savez déjà faire, votre moniteur ne va pas passer son temps (votre argent) à vous regarder chausser ou à attendre que vous vous releviez. Encore une fois, compte tenu de ce que vous savez déjà faire, vous allez pleinement rentabiliser les heures que vous allez passer avec lui.
 
@@ -51,9 +62,15 @@ Si vous êtes seul vous pourriez peut-être prendre une heure (ou 1H30) de cours
 
 ## Cours collectif
 
-<div align="center">
-<img src="./assets/img_03.webp" alt="Groupe d'élèves snowboarders autour d'un moniteur ESF en rouge, en haut d'une piste" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="./assets/img_03.webp"
+    alt="Groupe d'élèves snowboarders autour d'un moniteur ESF en rouge, en haut d'une piste"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le cours collectif : un moniteur pour tout un groupe.</figcaption>
+</figure>
 
 Bon, il ne faut pas se leurrer... Malgré toute son expérience, son enthousiasme et la durée du cours (3H en collectif), le moniteur ne pourra pas, dans un cours collectif, vous prêter autant d'attention que dans un cours perso. Par exemple, si vous vous trouvez en queue de peloton, que la file s'allonge un tantinet, vos défauts auront moins de chance d'être détectés et corrigés. Dans tous les cas, il sera difficile pour le moniteur de délaisser tous les autres afin de passer avec vous les 5 ou 10 min. dont vous avez besoin.
 

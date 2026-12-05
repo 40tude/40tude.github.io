@@ -16,7 +16,7 @@ nav_order: 6
 date:               2015-01-18 01:46:04
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:58:51
+last_modified_date: 2026-12-05 10:02:55
 ---
 
 # Premiers virages en Snowboard
@@ -33,34 +33,57 @@ Puisque la pente est faible, mettez le nez de la planche dans la pente. Vous gar
 
 Une petite remarque : quand je dis, "mettez le nez de la planche dans la pente", il ne s'agit pas de débouler à 100 km/h ou d'aller sauter un mur avec les cameramen de M6 en dessous. Du calme, on est d'accord, vous êtes sur Pitchoun... Alors même si la phrase semble "agressive" et tonique, je ne vous demande pas d'aller vous fracasser mais plutôt d'être volontaire, physique et de ne pas avoir peur de glisser à plat sur une faible distance (2-3 m par exemple).
 
-<div align="center">
-<img src="./assets/nezdanslapente.webp" alt="Snowboarder en veste orange, le nez de la planche dans la pente faible, bras tendus" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/nezdanslapente.webp"
+    alt="Snowboarder en veste orange, le nez de la planche dans la pente faible, bras tendus"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Le nez de la planche dans la pente (sur Pitchoun, hein).</figcaption>
+</figure>
 
 
 On en était où ? Ah, oui, on en était à : "Ooops ! Ça va bien vite tout d'un coup..." Pas de panique. Surtout, vous ne reculez pas le tronc vers l'arrière de la planche et vous ne tendez pas la jambe avant. Au contraire, vous gardez la position fléchie, volontaire, et vous continuez à peser sur la jambe avant. Ceci dit, vous tournez progressivement les épaules et les bras. La main avant doit quitter la verticale de la planche et venir pointer vers l'amont (vers le haut de la montagne) alors que la main arrière doit quitter la verticale de la planche et aller vers l'aval (le bas de la montagne). Bien sûr, vous restez fléchi et vous appuyez toujours sur la jambe avant. 
 
 *Ouais, mais ça marche pas, la planche continue tout droit !*
 
-<div align="center">
-<img src="./assets/findevirage.webp" alt="Le même snowboarder qui finit son virage frontside, la planche qui commence à tourner" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/findevirage.webp"
+    alt="Le même snowboarder qui finit son virage frontside, la planche qui commence à tourner"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>On pèse sur la jambe avant, on tourne les épaules : la planche finit par tourner.</figcaption>
+</figure>
 
 
 Encore une fois, pas de panique, regardez, ça y est elle commence à tourner. Faut juste lui donner un peu de temps (2 ou 3 secondes). Ne vous arrêtez pas, continuez à faire pivoter vos épaules et vos bras. La "board" continue son virage. Quand vous êtes satisfait, ré-équilibrez votre poids sur les deux jambes et redressez-vous un peu quand le mouvement est arrêté.
 
 Vous avez commencé en mettant le nez de la planche dans la pente vous devriez être maintenant à l'arrêt, perpendiculaire à la ligne de pente et bien équilibré sur vos deux pieds (dans la même position qu'au départ avant que vous ne "plongiez" dans la pente, mais un peu plus bas).
 
-<div align="center">
-<img src="./assets/frontparfait.webp" alt="Enfant en combinaison rouge qui tourne en frontside, un moniteur en noir à côté" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/frontparfait.webp"
+    alt="Enfant en combinaison rouge qui tourne en frontside, un moniteur en noir à côté"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Un virage frontside dans les règles de l'art.</figcaption>
+</figure>
 
 
 En fait, on a pas fait un vrai virage mais juste une partie de virage. Comme en plus on s'est arrêté, y a encore du boulot...
 
-<div align="center">
-<img src="./assets/marie.webp" alt="Enfant en combinaison rouge accompagnée par un adulte en noir dans son premier virage" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/marie.webp"
+    alt="Enfant en combinaison rouge accompagnée par un adulte en noir dans son premier virage"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Un premier bout de virage, bien accompagné.</figcaption>
+</figure>
 
 
 <div align="center">
@@ -71,25 +94,49 @@ Allez, faites en quelques uns comme ça. Quand vous en aurez marre d'avoir les b
 
 Enfin, quand vous en aurez marre de passer pour un danseur Russe qui aurait du mal à se recycler, essayez d'être "surf attitude" et continuez à faire des virages mais en laissant vos bras à la verticale. Attention comme il faut impérativement que vos épaules tournent, vos bras, même verticaux, vont tourner aussi. Aidez-vous du regard... Vous partez "nez dans la pente", quand vous faites pivoter vos épaules, votre regard lui aussi remonte vers la montagne. Allez, faites encore des virages frontside, expérimentez, faites des tests. Ah oui, puisqu'on est en front, c'est genoux pliés et c'est "orteils, orteils, orteils".
 
-<div align="center">
-<img src="./assets/arthur.webp" alt="Enfant en combinaison jaune qui enchaîne les virages bras écartés" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/arthur.webp"
+    alt="Enfant en combinaison jaune qui enchaîne les virages bras écartés"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Les virages s'enchaînent, bras écartés.</figcaption>
+</figure>
 
-<div align="center">
-<img src="./assets/arthur2.webp" alt="Enfant en jaune qui tourne en surf attitude, d'autres élèves et un moniteur derrière" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/arthur2.webp"
+    alt="Enfant en jaune qui tourne en surf attitude, d'autres élèves et un moniteur derrière"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Surf attitude : les bras restent verticaux mais les épaules tournent.</figcaption>
+</figure>
 
-<div align="center">
-<img src="./assets/marie2.webp" alt="Enfant en rouge qui tourne pendant qu'une autre élève est assise dans la neige" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/marie2.webp"
+    alt="Enfant en rouge qui tourne pendant qu'une autre élève est assise dans la neige"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Ça tourne... pendant que d'autres font une pause dans la neige.</figcaption>
+</figure>
 
 ## Virage Backside
 
 Tout ce que l'on vient de dire à propos du front est valable en back. Ici vous partez assis, vous vous relevez avec grâce, vous mettez le nez de la planche dans la "pente", vous tournez vos épaules vers la montagne etc. Tout pareil je vous dis. Bien sûr, vous étiez fléchi, vous pesez sur votre jambe avant et c'est "talons, talons, talons".
 
-<div align="center">
-<img src="./assets/degaine.webp" alt="Snowboarder en veste orange en virage backside sur une piste damée, bras ouverts" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/degaine.webp"
+    alt="Snowboarder en veste orange en virage backside sur une piste damée, bras ouverts"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Virage backside : talons, talons, talons.</figcaption>
+</figure>
 
 
 En back comme en front, un bon moyen de se forcer à appuyer sur la jambe avant c'est de mettre le bras avant en bas et le bras arrière en haut. Bonjour la dégaine...

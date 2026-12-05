@@ -23,17 +23,28 @@ permalink: /apprendre_snowboard/
 
 # Apprendre le Snowboard
 
-<div align="center">
-<img src="{%link docs/08_snowboard/assets/img_02.webp%}" alt="Selfie d'un snowboarder couvert de neige, casque, masque et cagoule givrés" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="{%link docs/08_snowboard/assets/img_02.webp%}"
+    alt="Selfie d'un snowboarder couvert de neige, casque, masque et cagoule givrés"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Une bonne journée de snowboard, ça finit comme ça.</figcaption>
+</figure>
 
 Vous trouverez dans les billets de la catégorie [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) un certain nombre de conseils qui devraient vous aider à **débuter** dans la joie et la bonne humeur. L'idée c'est de permettre aux débutants de pouvoir poursuivre dans les meilleures conditions par un cours et en tout cas d'arriver en sachant chausser, patiner, glissouiller, virer et prendre un tire-fesses. De mon point de vue il n'y a en effet aucun intérêt à aller en cours pour apprendre à se relever.  
 
 Attention, je ne suis, ni un [moniteur de l'ESF](http://www.esf.net), ni un [pro](https://www.ecole-ski-buissonniere.com/). Tout ce que vous pourrez lire ici devra donc être interprété comme une série de conseils que pourrait donner un surfeur à un autre. Typiquement le genre d'infos que l'on peut s'échanger lors d'une conversation sur le bord d'une piste...
 
-<div align="center">
-<img src="{%link docs/08_snowboard/assets/img_03.webp%}" alt="Moniteur ESF en rouge debout sur sa planche devant deux élèves assis dans la neige" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="{%link docs/08_snowboard/assets/img_03.webp%}"
+    alt="Moniteur ESF en rouge debout sur sa planche devant deux élèves assis dans la neige"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Je ne suis pas moniteur, juste un surfeur qui partage ses trucs.</figcaption>
+</figure>
 
 Ces billets ne visent qu'à **rendre service aux débutants** et je ne demande à personne d'être d'accord avec moi. Si vous trouvez qu'à un moment, je raconte des bêtises (préjudiciable à la sécurité des lecteurs par exemple) faites le moi savoir et je tiendrai, compte de vos remarques.
 
@@ -47,18 +58,30 @@ C'est Dimanche après-midi, vous êtes arrivé la veille, vous avez skié ce mat
 
 Et là, à gauche, ce groupe de nains assis les fesses dans la neige...
 
-<div align="center">
-<img src="{%link docs/08_snowboard/assets/img_05.webp%}" alt="Trois débutants assis dans la neige, les fesses au sol, en train d'attacher leur planche" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="{%link docs/08_snowboard/assets/img_05.webp%}"
+    alt="Trois débutants assis dans la neige, les fesses au sol, en train d'attacher leur planche"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Ce groupe de nains assis les fesses dans la neige...</figcaption>
+</figure>
 
 
 Là encore, à droite, un pauvre gars en perdition. Sûr, il a le look et l'équipement mais, tout raide sur ses jambes, sa planche fait un bruit d'enfer, ça gratte, ça talonne de tous les côtés, une vraie pitié.
 
 Et là, en bas de la petite pente, sur le gros plat, y encore ce "jobar" qui arrive à fond la caisse. Il attaque un virage, plie les genoux, tend le bras vers l'intérieur du virage, penche, penche encore jusqu'à se trouver pratiquement à l'horizontal. Sûr, il va manger de sorbet nature… Tu parles Charles, il termine cet énorme "hameçon" comme une fleur par un petit saut histoire de se trouver dos à la pente. Cool, vraiment cool… Et la trace qu'il a laissé dans la neige… Un vrai coup de rasoir !
 
-<div align="center">
-<img src="{%link docs/08_snowboard/assets/img_04.webp%}" alt="Snowboarder qui fait un carving extrême, presque allongé sur la neige" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img
+    src="{%link docs/08_snowboard/assets/img_04.webp%}"
+    alt="Snowboarder qui fait un carving extrême, presque allongé sur la neige"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le jobar et son énorme hameçon.</figcaption>
+</figure>
 
 Et puis il y a toujours la petite de tout à l'heure, sa descente tout en douceur, sans bruit, avec une belle trace bien coupée... ça donne envie. Allez zou, la décision est prise, ce soir vous irez chercher une planche et demain... *Ah, oui, tiens au fait, on commence comment, on fait quoi et dans quel ordre... Ooops !*
 

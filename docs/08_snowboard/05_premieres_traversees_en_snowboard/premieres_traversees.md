@@ -16,7 +16,7 @@ nav_order: 5
 date:               2015-01-14 23:56:13
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 09:58:50
+last_modified_date: 2026-12-05 10:02:55
 ---
 
 
@@ -65,9 +65,14 @@ Un dernier point : quoi qu'il arrive, durant la traversée en front, c'est toujo
 
 Quand vous faites des traversée frontside, c'est genoux pliés et orteils, orteils, orteils.
 
-<div align="center">
-<img src="./assets/traversee.webp" alt="Snowboarder en veste orange qui traverse la pente sur sa carre amont, bras écartés" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img
+    src="./assets/traversee.webp"
+    alt="Snowboarder en veste orange qui traverse la pente sur sa carre amont, bras écartés"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Traversée frontside : genoux pliés et orteils, orteils, orteils.</figcaption>
+</figure>
 
 ## Traversée en Back
 
