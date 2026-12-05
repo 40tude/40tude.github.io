@@ -1,12 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Premier contact avec le Snowboard"
 description: "Premier après-midi sur la planche en 5 étapes : chausser un pied, patiner, chausser l'autre, se relever, déraper. Et pourquoi skier le matin d'abord."
-image: docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/fautyaller.webp
+image: "docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/fautyaller.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 4
-date: 2015-01-11 23:14:28
-last_modified_date: 2026-12-02 22:40:56
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-11 23:14:28
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:48
 ---
 
 
