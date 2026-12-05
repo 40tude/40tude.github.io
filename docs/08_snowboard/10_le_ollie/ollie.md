@@ -1,11 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Le Ollie en snowboard"
 description: "Le Ollie, petit saut à la base de presque toutes les figures : sentir l'élasticité de la planche, s'entraîner à l'arrêt, puis en glissant."
+image: "docs/08_snowboard/assets/img_02.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 10
-date: 2015-01-19 23:55:09
-last_modified_date: 2020-05-02 23:52:58
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-19 23:55:09
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:59:00
 ---
 
 
