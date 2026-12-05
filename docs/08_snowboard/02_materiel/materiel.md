@@ -16,7 +16,7 @@ nav_order: 2
 date:               2015-01-11 21:03:37
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:21:21
+last_modified_date: 2026-12-05 10:21:34
 ---
 
 # Matériel pour apprendre le snowboard
@@ -44,7 +44,7 @@ Au stade où on en est (débutant), **on se fout complètement du type de board*
 
 Ok, ok, mais bon soyons honnêtes. Actuellement le marché est entièrement dominé par les boards de type **FreeStyle** (souples, symétriques avec des spatules à chaque bout). En conséquence, le commerçant a en sa possession un maximum de planches de ce type. Comme en plus vous n'avez normalement aucune référence, vous êtes incapables de vraiment faire la différence entre une planche à pain et une board de la mort qui tue avec un noyau carbone à percolateur intégré.
 
-Bref, à ce stade, faites-lui confiance. De toute façon, [c'est un pro](https://www.docteur-feelgood.fr/) et le dimanche soir, il a plus de temps à vous consacrer puisque la vague des nouveaux arrivants du samedi est passée. Quoiqu'il en soit, il va vous passer une planche FreeStyle qui sera toute bonne pour ce que vous allez en faire. Attention quand même à ne pas accepter une planche trop grande. Typiquement, en FreeStyle elle ne devrait pas dépasser votre menton. Elle doit vous arriver à mi-coup typiquement.
+Bref, à ce stade, faites-lui confiance. De toute façon, [c'est un pro](https://www.docteur-feelgood.fr/){:target="_blank"} et le dimanche soir, il a plus de temps à vous consacrer puisque la vague des nouveaux arrivants du samedi est passée. Quoiqu'il en soit, il va vous passer une planche FreeStyle qui sera toute bonne pour ce que vous allez en faire. Attention quand même à ne pas accepter une planche trop grande. Typiquement, en FreeStyle elle ne devrait pas dépasser votre menton. Elle doit vous arriver à mi-coup typiquement.
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img

@@ -16,7 +16,7 @@ nav_order: 4
 date:               2015-01-11 23:14:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:21:21
+last_modified_date: 2026-12-05 10:21:34
 ---
 
 
@@ -225,7 +225,7 @@ Une fois la fixe arrière bloquée, passez de la position quatre pattes à la po
 
 ### Note
 
-**La ligne de pente**. C'est tout simplement le chemin qu'emprunterait une bille si vous la lâchiez à partir de l'endroit où vous êtes (c'est la direction où le [gradient](https://www.youtube.com/watch?v=ynzRyIL2atU) est maximum). Cette ligne change donc en fonction du relief et de votre position. 
+**La ligne de pente**. C'est tout simplement le chemin qu'emprunterait une bille si vous la lâchiez à partir de l'endroit où vous êtes (c'est la direction où le [gradient](https://www.youtube.com/watch?v=ynzRyIL2atU){:target="_blank"} est maximum). Cette ligne change donc en fonction du relief et de votre position. 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">

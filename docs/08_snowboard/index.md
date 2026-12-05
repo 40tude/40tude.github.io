@@ -34,7 +34,7 @@ permalink: /apprendre_snowboard/
 
 Vous trouverez dans les billets de la catégorie [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) un certain nombre de conseils qui devraient vous aider à **débuter** dans la joie et la bonne humeur. L'idée c'est de permettre aux débutants de pouvoir poursuivre dans les meilleures conditions par un cours et en tout cas d'arriver en sachant chausser, patiner, glissouiller, virer et prendre un tire-fesses. De mon point de vue il n'y a en effet aucun intérêt à aller en cours pour apprendre à se relever.  
 
-Attention, je ne suis, ni un [moniteur de l'ESF](http://www.esf.net), ni un [pro](https://www.ecole-ski-buissonniere.com/). Tout ce que vous pourrez lire ici devra donc être interprété comme une série de conseils que pourrait donner un surfeur à un autre. Typiquement le genre d'infos que l'on peut s'échanger lors d'une conversation sur le bord d'une piste...
+Attention, je ne suis, ni un [moniteur de l'ESF](http://www.esf.net){:target="_blank"}, ni un [pro](https://www.ecole-ski-buissonniere.com/){:target="_blank"}. Tout ce que vous pourrez lire ici devra donc être interprété comme une série de conseils que pourrait donner un surfeur à un autre. Typiquement le genre d'infos que l'on peut s'échanger lors d'une conversation sur le bord d'une piste...
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
