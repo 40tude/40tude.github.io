@@ -16,7 +16,7 @@ nav_order: 7
 date:               2015-01-18 23:38:01
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:21:21
+last_modified_date: 2026-12-05 10:23:04
 ---
 
 # Échauffements pour le Snowboard
@@ -39,7 +39,7 @@ On est mardi en tout début de matinée. Bon... Là on va faire court et ludique
 ## Idées
 
 ### Tête, Epaules et Genoux Pieds
-À propos du [titre](https://youtu.be/57ivuBX1kLU?si=bI3xfPOcipMe5F3O&t=42){:target="_blank"}. Attention c'est un peu violent.
+À propos du titre : [Tête, épaule et genoux pieds](https://youtu.be/57ivuBX1kLU?t=42){:target="_blank"}. Attention c'est un peu violent.
 
 * Tu es debout, bien droit. Tu fais rouler ta tête. À un moment ton menton "roule" sur le haut de ton torse. À un autre moment tu as les yeux au ciel. Tu roules ta tête **dou-ce-ment**. T'en fais 5 dans un sens 5 dans l'autre et t'évite de vomir ton ptit'dej. 
 
