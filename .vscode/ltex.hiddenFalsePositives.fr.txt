@@ -1,0 +1,1 @@
+{"rule":"FR_SPELLING_RULE","sentence":"^\\QBref, tout ça pour dire que \"mécaniquement\" il n'y a aucune raison, je dis bien aucune, pour que l'ensemble planche plus snowboarder aille plus dans un sens que dans l'autre.\\E$"}
