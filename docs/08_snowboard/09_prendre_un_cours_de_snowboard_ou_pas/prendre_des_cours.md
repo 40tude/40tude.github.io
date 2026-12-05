@@ -16,7 +16,7 @@ nav_order: 9
 date:               2015-01-19 00:23:20
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 10:21:21
+last_modified_date: 2026-12-05 13:33:13
 ---
 
 # Prendre des cours de Snowboard
@@ -43,9 +43,9 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 <figcaption>Un moniteur de l'ESF et ses élèves.</figcaption>
 </figure>
 
-Aujourd'hui nous devrions être mercredi. En l'état actuel des choses, vous êtes capable de chausser rapidement et de patiner avec grâce. De plus, vous virez à plat en front et en back et vous prenez le tire fesse de la piste Pitchoun avec facilité (hein, vous confirmez...).
+Aujourd'hui, nous devrions être mercredi. En l'état actuel des choses, vous êtes capable de chausser rapidement et de patiner avec grâce. De plus, vous virez à plat en front et en back et vous prenez le tire-fesse de la piste Pitchoun avec facilité (hein, vous confirmez...).
 
-À ce niveau toutefois, vous sentez que ce n'est pas parfait. Vous avez beau visionner 12 000 vidéos le soir sur YouTube ou lire et relire le soir les pages imprimées de ce site, ça ne va pas, vous vous heurtez à un plafond de verre... 
+À ce niveau toutefois, vous sentez que ce n'est pas parfait. Vous avez beau visionner 12 000 vidéos le soir sur YouTube ou lire et relire le soir les pages imprimées de ce site, ça ne va pas, vous vous heurtez à un plafond de verre...
 
 D'un autre côté, les copains, c'est bien, mais ils sont toujours deux ou trois à "beugler" en même temps, "fais-ci, fais-ça, plis les genoux..." Et puis faut reconnaître que même s'ils se débrouillent pas mal, ce ne sont pas des pros de l'enseignement.
 
@@ -85,7 +85,7 @@ Si vous êtes seul vous pourriez peut-être prendre une heure (ou 1H30) de cours
 
 Bon, il ne faut pas se leurrer... Malgré toute son expérience, son enthousiasme et la durée du cours (3H en collectif), le moniteur ne pourra pas, dans un cours collectif, vous prêter autant d'attention que dans un cours perso. Par exemple, si vous vous trouvez en queue de peloton, que la file s'allonge un tantinet, vos défauts auront moins de chance d'être détectés et corrigés. Dans tous les cas, il sera difficile pour le moniteur de délaisser tous les autres afin de passer avec vous les 5 ou 10 min. dont vous avez besoin.
 
-Cela dit, l'énorme avantage des cours collectifs c'est qu'ils vont vous permettre de vous évaluer par rapport aux autres. Si vous avez l'esprit de compétition, l'envie de faire mieux, la "niak"... Allez-y, si y en a un qui va vite, observez, copiez et faites mieux que lui ! 
+Cela dit, l'énorme avantage des cours collectifs c'est qu'ils vont vous permettre de vous évaluer par rapport aux autres. Si vous avez l'esprit de compétition, l'envie de faire mieux, la "niak"... Allez-y, si y en a un qui va vite, observez, copiez et faites mieux que lui !
 
 En plus en cours perso si tu veux vraiment pas faire un truc (le snowpark par exemple) vous n'allez pas y aller. Par contre en collectif c'est pour tout le monde pareil et si on va au border cross... On va au border cross. C'est bête mais t'as pas le choix, tu y vas et bizarrement... Ca passe et ça se passe plutôt bine. Comme si le moniteur avait choisi un exercice qui nous fasse sortir de notre zone de confort sans nous mettre en danger. C'est bizarre ça...
 
