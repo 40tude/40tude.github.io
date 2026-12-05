@@ -1,11 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Le Fakie en Snowboard"
 description: "Rouler à l'envers, pied arrière devant : traversées, hameçons et virages en Fakie. Et la question d'apéro : pourquoi ne pas l'apprendre dès le début ?"
+image: "docs/08_snowboard/assets/img_02.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 11
-date: 2015-01-20 00:31:04
-last_modified_date: 2020-05-02 23:53:22
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-20 00:31:04
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:59:02
 ---
 
 
