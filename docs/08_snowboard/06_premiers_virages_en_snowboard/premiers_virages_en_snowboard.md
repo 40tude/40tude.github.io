@@ -1,12 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Premiers virages en Snowboard"
 description: "Du virage en J à l'enchaînement front-back : tourner avec les épaules, peser sur la jambe avant et passer d'une carre à l'autre sans paniquer."
-image: docs/08_snowboard/06_premiers_virages_en_snowboard/assets/nezdanslapente.webp
+image: "docs/08_snowboard/06_premiers_virages_en_snowboard/assets/nezdanslapente.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 6
-date: 2015-01-18 01:46:04
-last_modified_date: 2020-05-02 23:51:12
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-18 01:46:04
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:51
 ---
 
 # Premiers virages en Snowboard
