@@ -1,11 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Échauffements pour le Snowboard"
 description: "Mardi matin, après la tartiflette : quelques échauffements ludiques sur la planche (petits sauts, rotations, dauphin) avant de reprendre les virages."
+image: "docs/08_snowboard/assets/img_02.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 7
-date: 2015-01-18 23:38:01
-last_modified_date: 2026-12-02 22:40:56
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-18 23:38:01
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:53
 ---
 
 # Échauffements pour le Snowboard
