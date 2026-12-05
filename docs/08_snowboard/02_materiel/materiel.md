@@ -1,12 +1,22 @@
 ---
+# published: false
+author: 40tude
+# lang: en-US
+lang: fr
 layout: default
 title: "Matériel pour apprendre le snowboard"
 description: "Chez le loueur, la veille du premier jour : pourquoi la planche importe peu, quelles fixations choisir, et comment laisser parler vos pieds pour les chaussures."
-image: docs/08_snowboard/02_materiel/assets/img_00.webp
+image: "docs/08_snowboard/02_materiel/assets/img_00.webp"
+twitter:
+  card: summary_large_image
 parent: "Apprendre le Snowboard"
 nav_order: 2
-date: 2015-01-11 21:03:37
-last_modified_date: 2020-05-03 00:06:51
+# It is better to not include mathjax by default
+# math: mathjax
+date:               2015-01-11 21:03:37
+# last_modified_date is updated by tools/hooks/pre-commit
+# last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
+last_modified_date: 2026-12-05 09:58:46
 ---
 
 # Matériel pour apprendre le snowboard
