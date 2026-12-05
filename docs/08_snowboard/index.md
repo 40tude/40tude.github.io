@@ -32,7 +32,7 @@ permalink: /apprendre_snowboard/
 <figcaption>Une bonne journée de snowboard, ça finit comme ça.</figcaption>
 </figure>
 
-Vous trouverez dans les billets de la catégorie [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) un certain nombre de conseils qui devraient vous aider à **débuter** dans la joie et la bonne humeur. L'idée c'est de permettre aux débutants de pouvoir poursuivre dans les meilleures conditions par un cours et en tout cas d'arriver en sachant chausser, patiner, glissouiller, virer et prendre un tire-fesses. De mon point de vue il n'y a en effet aucun intérêt à aller en cours pour apprendre à se relever.  
+Vous trouverez dans les billets de la catégorie [Apprendre le Snowboard]({%link docs/08_snowboard/index.md%}) un certain nombre de conseils qui devraient vous aider à **débuter** dans la joie et la bonne humeur. L'idée c'est de permettre aux débutants de pouvoir poursuivre dans les meilleures conditions par un cours et en tout cas d'arriver en sachant chausser, patiner, glissouiller, virer et prendre un tire-fesses. De mon point de vue, il n'y a en effet aucun intérêt à aller en cours pour apprendre à se relever.
 
 Attention, je ne suis, ni un [moniteur de l'ESF](http://www.esf.net){:target="_blank"}, ni un [pro](https://www.ecole-ski-buissonniere.com/){:target="_blank"}. Tout ce que vous pourrez lire ici devra donc être interprété comme une série de conseils que pourrait donner un surfeur à un autre. Typiquement le genre d'infos que l'on peut s'échanger lors d'une conversation sur le bord d'une piste...
 
@@ -46,15 +46,15 @@ Attention, je ne suis, ni un [moniteur de l'ESF](http://www.esf.net){:target="_
 <figcaption>Je ne suis pas moniteur, juste un surfeur qui partage ses trucs.</figcaption>
 </figure>
 
-Ces billets ne visent qu'à **rendre service aux débutants** et je ne demande à personne d'être d'accord avec moi. Si vous trouvez qu'à un moment, je raconte des bêtises (préjudiciable à la sécurité des lecteurs par exemple) faites le moi savoir et je tiendrai, compte de vos remarques.
+Ces billets ne visent qu'à **rendre service aux débutants** et je ne demande à personne d'être d'accord avec moi. Si vous trouvez qu'à un moment, je raconte des bêtises (préjudiciable à la sécurité des lecteurs par exemple) [faites-le-moi savoir](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} et je tiendrai, compte de vos remarques.
 
-Avant de partir il faudra bien vous couvrir mais aussi penser à imprimer les différents billets. Il faudra les lire dans l'ordre lors de votre séjour ou pendant votre voyage. L'avantage c'est qu'en faisant ainsi, au dos de chaque feuille vous pourrez **chaque soir** mettre noir sur blanc vos commentaires et vos impressions. 
+Avant de partir, il faudra bien vous couvrir 🎅 mais aussi penser à imprimer les différents billets. Il faudra les lire dans l'ordre lors de votre séjour ou pendant votre voyage. L'avantage c'est qu'en faisant ainsi, au dos de chaque feuille vous pourrez **chaque soir** mettre noir sur blanc vos commentaires et vos impressions.
 
 De mon point de vue, il est **très important**, surtout quand on débute, de faire l'effort de noter par écrit ce qui a marché, pourquoi on n'était pas à l'aise, de retranscrire ses sensations... Le truc c'est que l'année d'après, en relisant vos propres notes, vous serez prêt plus rapidement car vous saurez quelles sensations retrouver (un genou qui se rapproche, un regard qui porte au loin...)
 
 ## La décision est prise...
 
-C'est Dimanche après-midi, vous êtes arrivé la veille, vous avez skié ce matin, un peu mal dans les "shoes" mais bon, jusque là tout va bien… 14H, il fait beau, sur le télésiège qui vous emmène, vous remarquez une petite minette qui descend, tout en douceur, une belle bleue. C'est mignon, sans bruit, tout en vagues, et pétard, ça fuse…
+C'est Dimanche après-midi, vous êtes arrivé la veille, vous avez skié ce matin, un peu mal dans les "shoes" mais bon, jusque-là tout va bien… 14:00, il fait beau, sur le télésiège qui vous emmène, vous remarquez une petite minette qui descend, tout en douceur, une belle bleue. C'est mignon, sans bruit, tout en vagues et pétard, ça fuse…
 
 Et là, à gauche, ce groupe de nains assis les fesses dans la neige...
 
@@ -83,9 +83,9 @@ Et là, en bas de la petite pente, sur le gros plat, y encore ce "jobar" qui arr
 <figcaption>Le jobar et son énorme hameçon.</figcaption>
 </figure>
 
-Et puis il y a toujours la petite de tout à l'heure, sa descente tout en douceur, sans bruit, avec une belle trace bien coupée... ça donne envie. Allez zou, la décision est prise, ce soir vous irez chercher une planche et demain... *Ah, oui, tiens au fait, on commence comment, on fait quoi et dans quel ordre... Ooops !*
+Et puis il y a toujours la petite de tout à l'heure, sa descente tout en douceur, sans bruit, avec une belle trace bien coupée... Ça donne envie. Allez zou, la décision est prise, ce soir vous irez chercher une planche et demain... *Ah, oui, tiens au fait, on commence comment, on fait quoi et dans quel ordre... Oups !*
 
-Pas de panique, ça va bien se passer, on va essayer de démystifier tout ça ensemble. Tiens, je te donne en avant première le programme des 2 jours à venir. 
+Pas de panique, ça va bien se passer, on va essayer de démystifier tout ça ensemble. Tiens, je te donne en avant-première le programme des 2 jours à venir.
 
 |          | Matin                        | Après midi       |
 |----------|------------------------------|------------------|

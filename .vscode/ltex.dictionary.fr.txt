@@ -64,3 +64,8 @@ touchy
 ratatouillages
 bô
 Testarossa
+board
+FreeStyle
+shoes
+Gooffy
+Regular
