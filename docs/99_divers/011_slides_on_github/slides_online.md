@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 19:46:56
+last_modified_date: 2026-12-06 22:16:27
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -107,6 +107,12 @@ reveal-md slide_deck.md
 <img src="./assets/img_04.webp" alt="Browser showing the third slide, CODE !, with a Python hello function printing Bonjour Pr Falken" width="900" loading="lazy"/>
 </div>
 
+While editing, add ``--watch``: the browser reloads the slides every time the Markdown file is saved.
+
+```powershell
+reveal-md slide_deck.md --watch
+```
+
 
 
 
@@ -114,19 +120,21 @@ reveal-md slide_deck.md
 
 ### Set up directories.
 
-In my case I want to extend [40tude.fr](https://www.40tude.fr/) with some presentations. The web site is already hosted on GitHub. It is based on Jekyll and a ``Just The Docs`` theme. Everything work fine and I don't want to break anything !
+In my case I want to extend [40tude.fr](https://www.40tude.fr/) with some presentations. The web site is already hosted on GitHub. It is based on Jekyll and a ``Just The Docs`` theme. Everything works fine and I don't want to break anything !
 
-As you can see below, I added a `slides` directory. I have one directory per presentation. Each directory will have one ``./docs`` sub-directory and one ``index.html`` file. More info about ``./docs`` in the next paragraph.
+As you can see below, I added a `slides` directory, with one directory per presentation. Each presentation directory holds the Markdown file of the slides, a ``css/`` directory for the custom styles, an ``assets/`` directory for the images, a ``build-slides.ps1`` script and a ``./docs`` sub-directory. The latter contains the static export of the slides, including an ``index.html`` file. More info about ``./docs`` in the next paragraph.
 
 <div align="center">
-<img src="./assets/img_06.webp" alt="VS Code Explorer of the 40tude.github.io repo with a slides folder holding presentation_1 and its docs" loading="lazy"/>
+<img src="./assets/img_06.webp" alt="VS Code Explorer showing slides/presentation_1 with assets, css, docs, build-slides.ps1 and slides_01.md; docs holds assets, css, dist, plugin, favicon.ico, index.html and slides_01.html" loading="lazy"/>
 </div>
+
+A presentation directory does not have to live under ``slides/``. When slides go with an article, I put them right next to it, for example in ``docs/03_maths/022_interets_composes/slides/``. Everything works the same way, since all the paths are relative.
 
 
 
 ### Generate the content of the ./docs directory
 
-Open a terminal where the markdown of the slides presentation is. According the previous screen capture I open a terminal in ``../slides/presentation_1``. This can and should be done within VSCode.
+Open a terminal where the markdown of the slides presentation is. According to the previous screen capture, I open a terminal in ``../slides/presentation_1``. This can and should be done within VSCode.
 
 Then issue the following command.
 
@@ -138,9 +146,9 @@ reveal-md .\slides_01.md --static docs
 <img src="./assets/img_05.webp" alt="Terminal running reveal-md slides_01.md --static docs, which writes the static site into docs" width="900" loading="lazy"/>
 </div>
 
-This create a local ``./docs`` dir which contains whats need to be committed onto GitHub.
+This creates a local ``./docs`` directory which contains what needs to be committed to GitHub.
 
-At this step, it is just a matter of commit/push to GitHub
+If the slides only contain text and code, it is just a matter of commit/push to GitHub. If they use images or a custom style sheet, read the next section first: ``reveal-md`` does not copy everything, and I use a small ``build-slides.ps1`` script instead of the command above.
 
 
 
@@ -162,10 +170,10 @@ slides/presentation_1/
     assets/
         img_01.webp            <- the image used by the slides
     css/
-        custom.css             <- my custom styles, declared in reveal-md.json
-    build.ps1                  <- builds ./docs (see below)
-    reveal-md.json             <- reveal-md options: { "css": "css/custom.css" }
-    slides_01.md               <- the slides, with <img src="./assets/img_01.webp">
+        custom.css             <- my custom styles
+    build-slides.ps1           <- builds ./docs (see below)
+    slides_01.md               <- the slides, with <link href="css/custom.css">
+                                  and <img src="./assets/img_01.webp">
 ```
 
 There is no ``./docs`` directory involved. ``reveal-md .\slides_01.md`` serves ``presentation_1/`` and the page lives there, so ``./assets/img_01.webp`` points to ``presentation_1/assets/img_01.webp``. The file exists, the image shows up.
@@ -174,12 +182,10 @@ There is no ``./docs`` directory involved. ``reveal-md .\slides_01.md`` serves `
 
 ```text
 slides/presentation_1/docs/
-    _assets/
-        css/
-            custom.css         <- copied by reveal-md, because of reveal-md.json
     assets/
-        img_01.webp            <- copied by build.ps1, NOT by reveal-md
+        img_01.webp            <- copied by build-slides.ps1, NOT by reveal-md
     css/
+        custom.css             <- copied by build-slides.ps1, NOT by reveal-md
         highlight/
             base16/
                 zenburn.css    <- code highlighting theme, provided by reveal-md
@@ -187,40 +193,101 @@ slides/presentation_1/docs/
     plugin/                    <- reveal.js plugins
     favicon.ico
     index.html                 <- same content as slides_01.html
-    slides_01.html             <- the page, still with <img src="./assets/img_01.webp">
+    slides_01.html             <- the page, still with the same <link> and <img>
 ```
 
-The page is now ``presentation_1/docs/slides_01.html``, so the same relative path points to ``presentation_1/docs/assets/img_01.webp``. The catch is that ``reveal-md --static`` only copies the images referenced with the Markdown syntax ``![alt](./assets/img_01.webp)``. It does not look inside HTML tags. Without help, ``docs/assets/`` does not exist: the image is on GitHub, just not where the page looks for it.
+The page is now ``presentation_1/docs/slides_01.html``, so the same relative path points to ``presentation_1/docs/assets/img_01.webp``. The catch is that ``reveal-md --static`` only copies the images referenced with the Markdown syntax ``![alt](./assets/img_01.webp)``. It does not look inside HTML tags. Without help, ``docs/assets/`` does not exist: the image is on GitHub, just not where the page looks for it. The same goes for the style sheet, loaded with an HTML ``<link>`` tag at the top of ``slides_01.md``: without help, ``docs/css/custom.css`` does not exist.
 
 We have two solutions:
 1. Use the Markdown syntax ``![alt](./assets/img_01.webp)``. ``reveal-md`` then copies the image into ``./docs/assets/``. Simple, but setting the width is less direct than with an HTML tag.
-1. Keep the HTML tags and copy the ``assets`` directory ourselves, right after the export.
+1. Keep the HTML tags and copy the ``assets`` and ``css`` directories ourselves, right after the export.
 
-I chose the second option, with a small ``build.ps1`` script next to the Markdown file of the slides:
+I chose the second option, with a small ``build-slides.ps1`` script next to the Markdown file of the slides. It takes the name of the Markdown file as a parameter, with or without the ``.md`` extension:
 
 ```powershell
-if (Test-Path -Path './docs') {
-    Remove-Item -Recurse -Force './docs'
-}
-
-# The custom CSS is declared in reveal-md.json: reveal-md copies it
-# into ./docs/_assets/css/ and links it, no need to copy ./css.
-reveal-md slides_01.md --static docs
-
-# reveal-md copies only the images referenced with the Markdown syntax
-# ![alt](./assets/img.webp). Images in HTML tags (<img src="./assets/...">)
-# are not copied, so copy the whole assets folder ourselves.
-# The online page lives in ./docs and looks for ./docs/assets/...
-Copy-Item -Recurse -Force assets docs
+./build-slides.ps1 slides_01
 ```
 
-Two last remarks about the tree of ``./docs``:
-* Do not confuse ``_assets/`` and ``assets/``. ``_assets/`` is created by ``reveal-md`` for the files declared in ``reveal-md.json`` (here, ``custom.css``). ``assets/`` is our copy of the images.
-* Do not confuse ``css/`` and ``_assets/css/`` either. ``docs/css/`` only holds the code highlighting theme provided by ``reveal-md``. Our own style sheet is in ``_assets/css/``. At first I also had a ``<link rel="stylesheet" href="css/custom.css">`` at the top of ``slides_01.md`` and a ``Copy-Item css docs`` in the script. The result: two copies of ``custom.css`` in ``./docs``, loaded twice. Declaring the style sheet in ``reveal-md.json`` is enough, locally and online.
+Here it is:
 
-From now on, I no longer call ``reveal-md --static`` directly. I run ``./build.ps1``, check that ``./docs/assets/`` is there, then commit/push the ``./docs`` directory.
+```powershell
+<#
+.SYNOPSIS
+    Build the static version of a reveal-md slide deck into ./docs.
+
+.EXAMPLE
+    ./build-slides.ps1 slides        # builds slides.md
+    ./build-slides.ps1 slides.md     # same thing
+#>
+param(
+    [Parameter(Mandatory = $true, Position = 0)]
+    [string]$Name
+)
+
+$ErrorActionPreference = 'Stop'
+
+# Work next to this script, wherever it is called from
+Push-Location $PSScriptRoot
+try {
+    $md = if ($Name.EndsWith('.md')) { $Name } else { "$Name.md" }
+    if (-not (Test-Path -Path $md)) {
+        throw "File not found: $PSScriptRoot\$md"
+    }
+    if (-not (Get-Command reveal-md -ErrorAction SilentlyContinue)) {
+        throw "reveal-md not found. Install it with: npm install -g reveal-md"
+    }
+
+    if (Test-Path -Path './docs') {
+        Remove-Item -Recurse -Force './docs'
+    }
+
+    reveal-md $md --static docs
+    if ($LASTEXITCODE -ne 0) {
+        throw "reveal-md failed (exit code $LASTEXITCODE)"
+    }
+
+    # reveal-md does not copy the files used by HTML tags in the .md:
+    # - <link rel="stylesheet" href="css/custom.css">
+    # - <img src="./assets/img.webp">
+    # The online page lives in ./docs, so it looks for ./docs/css/...
+    # and ./docs/assets/... Copy both folders ourselves.
+    # (Do not declare the CSS in reveal-md.json: reveal-md would put it
+    # in ./docs/_assets/, a folder Jekyll ignores, hence a 404 online.)
+    foreach ($dir in 'css', 'assets') {
+        if (Test-Path -Path $dir) {
+            New-Item -ItemType Directory -Force -Path "docs/$dir" | Out-Null
+            Copy-Item -Recurse -Force -Path "$dir/*" -Destination "docs/$dir"
+        }
+    }
+
+    Write-Host "Done: ./docs/$([IO.Path]::GetFileNameWithoutExtension($md)).html"
+}
+finally {
+    Pop-Location
+}
+```
+
+One last trap, the one I fell into. ``reveal-md`` can also load the style sheet for us: declare it in a ``reveal-md.json`` file (``{ "css": "css/custom.css" }``) and it copies it into ``./docs/_assets/css/``. Locally, it works perfectly. Online, the style sheet returns a 404. The reason: **Jekyll ignores every directory whose name starts with an underscore**, so ``_assets/`` is never published. Since the slides live inside a Jekyll site, I stick to the ``<link>`` tag and the copy made by ``build-slides.ps1``. The ``docs/css/`` directory then holds both our ``custom.css`` and the highlighting theme provided by ``reveal-md``.
+
+From now on, I no longer call ``reveal-md --static`` directly. I run ``./build-slides.ps1 slides_01``, check that ``./docs/assets/`` and ``./docs/css/custom.css`` are there, then commit/push the ``./docs`` directory.
 
 ## Testing
+
+### Test the static export locally
+{: .no_toc }
+
+Before pushing, test the content of ``./docs`` the way GitHub Pages will serve it. ``reveal-md slides_01.md`` is not enough: it serves the source directory, so it hides the path problems described above. Instead, serve the ``./docs`` directory alone:
+
+```powershell
+./build-slides.ps1 slides_01
+uv run python -m http.server 8000 -d docs
+```
+
+Then open ``http://localhost:8000/slides_01.html``. If an image or a style is missing here, it will be missing online too. Any static web server will do, I use the one that comes with Python.
+
+### Test online
+{: .no_toc }
+
 The 2 links below help me to test the links and the organization of the directories.
 * [Slidedeck 1]({%link slides/presentation_1/docs/slides_01.html%}){:target="_blank"}
 * [Slidedeck 2]({%link slides/presentation_2/docs/slides_02.html%}){:target="_blank"}
@@ -231,6 +298,6 @@ The 2 links below help me to test the links and the organization of the director
 1. Works like a charm on cell phone.
     * Make sure to be landscape oriented.
     * Swipe up or down or tap at the top of the screen to close the tab of the browser (not always obvious)
-1. I did'nt find out yet an easy way to leave the slides and come back to the page where the link to the presentation was.
+1. I didn't find out yet an easy way to leave the slides and come back to the page where the link to the presentation was.
 1. [revealjs](https://revealjs.com/) web site for much more info
 
