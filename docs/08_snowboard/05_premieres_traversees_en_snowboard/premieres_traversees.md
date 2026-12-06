@@ -16,7 +16,7 @@ nav_order: 5
 date:               2015-01-14 23:56:13
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 12:21:48
+last_modified_date: 2026-12-06 11:14:01
 ---
 
 
@@ -35,6 +35,7 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
 
+
 ## Un point de vocabulaire
 
 J'en ai marre de dire "face à la montagne", "dos à la pente"... Alors, on va se mettre d'accord sur les deux termes suivants :
@@ -42,6 +43,17 @@ J'en ai marre de dire "face à la montagne", "dos à la pente"... Alors, on va s
 * En position **Backside**, vous glissez en ayant la carre du côté des talons qui mord la neige et vous êtes **dos (back) à la pente**. Si vous êtes Regular (pied gauche devant), en back, vous partez sur votre gauche. Un pote qui est plus bas que vous et qui vous regarde vous voit partir sur sa droite.
 Si vous êtes Goofy (pied droit devant), en back, vous partez sur votre droite et donc sur la gauche du pote qui vous regarde.
 * En position **Fronside** vous glissez avec la carre du côté des orteils qui mord la neige. Vous êtes **face (front) à la montagne**. Si vous êtes Regular, en front, vous partez sur la gauche de l'observateur. Si vous êtes Goofy, en front, vous allez vers sa droite.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Deux snowboarders glissent en frontside et en backside."
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Lui est en front et elle en back.</figcaption>
+</figure>
+
+
+
 
 ## Traversée en Front
 
