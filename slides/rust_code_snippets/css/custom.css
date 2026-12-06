@@ -52,6 +52,21 @@
     font-size: 0.8em;
 }
 
+/* base16 zenburn paints .hljs-meta in #000000 (black on #383838):
+   #[derive(...)] and other attributes become invisible.
+   Comments (#6f6f6f) are also too dark once reveal.js dims
+   non-highlighted lines to 40% opacity. */
+.reveal .hljs-meta,
+.reveal .hljs-meta .hljs-keyword,
+.reveal .hljs-meta .hljs-string {
+    color: #93e0e3;
+}
+
+.reveal .hljs-comment {
+    color: #9f9f9f;
+    font-style: italic;
+}
+
 .hljs-line-numbers {
     text-align: right;
     border-right: 1px solid #ccc;

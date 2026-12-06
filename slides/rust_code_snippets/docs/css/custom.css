@@ -8,9 +8,15 @@
 }
 
 .reveal pre code {
-    font-size: 0.5em;
+    font-size: 0.6em;
     line-height: 1.2;
+    /* white-space: pre-wrap !important; */
+    /* or try pre-line or pre */
 }
+
+/* .reveal pre code span {
+    white-space: pre !important;
+} */
 
 /* .reveal .slides section {
     display: flex;
@@ -44,4 +50,26 @@
 .reveal .slides ul,
 .reveal .slides ol {
     font-size: 0.8em;
+}
+
+/* base16 zenburn paints .hljs-meta in #000000 (black on #383838):
+   #[derive(...)] and other attributes become invisible.
+   Comments (#6f6f6f) are also too dark once reveal.js dims
+   non-highlighted lines to 40% opacity. */
+.reveal .hljs-meta,
+.reveal .hljs-meta .hljs-keyword,
+.reveal .hljs-meta .hljs-string {
+    color: #93e0e3;
+}
+
+.reveal .hljs-comment {
+    color: #9f9f9f;
+    font-style: italic;
+}
+
+.hljs-line-numbers {
+    text-align: right;
+    border-right: 1px solid #ccc;
+    color: #999;
+    padding-right: 0.5em;
 }
