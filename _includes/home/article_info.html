@@ -1,6 +1,7 @@
 {%- comment -%}
   Computes the data shown on a home page card for one article.
   Usage: {% include home/article_info.html p=page %}
+         {% include home/article_info.html p=page created=true %}  (card shows `date`)
   Jekyll includes share the caller's variables, so the results below are
   available to the caller (and to home/article_card.html) after the include:
     ai_thumb        thumbnail URL ("/docs/.../img00_thumb.webp" or the site logo)
@@ -9,7 +10,7 @@
     ai_group        de-duplication key for "recently updated": the article folder,
                     or the series title for a 3rd-level category (one entry for
                     all of "Coding Interview Patterns in Rust", whatever the chapter)
-    ai_date         last_modified_date, or date if missing
+    ai_date         last_modified_date, or date if missing (always date with created=true)
     ai_date_fr      the same as "30 nov. 2026"
     ai_lang         "EN" or "FR"
     ai_desc         front matter description, backticks removed ("" if none)
@@ -104,7 +105,11 @@
   {%- endif -%}
 {%- endif -%}
 
-{%- assign ai_date = ai_p.last_modified_date | default: ai_p.date -%}
+{%- if include.created -%}
+  {%- assign ai_date = ai_p.date -%}
+{%- else -%}
+  {%- assign ai_date = ai_p.last_modified_date | default: ai_p.date -%}
+{%- endif -%}
 {%- if ai_date -%}
   {%- assign ai_m = ai_date | date: "%-m" | minus: 1 -%}
   {%- capture ai_date_fr -%}{{ ai_date | date: "%-d" }} {{ ai_months[ai_m] }} {{ ai_date | date: "%Y" }}{%- endcapture -%}

@@ -1,6 +1,6 @@
 // Home page, "À découvrir" section: a new random draw on every visit.
 // The page ships with a draw made at build time (works without JS); this script
-// fetches /articles.json, then picks 5 top-level categories at random and one
+// fetches /articles.json, then picks 4 top-level categories at random and one
 // random article in each. The "Autre sélection" button redraws without reloading.
 // The card template below must match _includes/home/article_card.html.
 (() => {
@@ -8,7 +8,7 @@
   const button = document.getElementById("home-reroll");
   if (!list || !button) return;
 
-  const NB = 5;
+  const NB = 4;
   // "YYYY-MM-DD" parses as UTC midnight: format in UTC too, or visitors west of UTC see the day before
   const fmt = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
