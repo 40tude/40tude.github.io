@@ -16,7 +16,7 @@ nav_order: 8
 date:               2015-01-19 00:02:43
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 17:23:16
+last_modified_date: 2026-12-06 10:38:07
 ---
 
 # Premier tire-fesses en Snowboard
@@ -171,6 +171,16 @@ Même si c'est pas le jour (on vient de prendre le tire-fesses pour la première
 Bon là, faut être clair, ça va être chaud... En effet, Pitchoun, c'est de la "gnognotte" et même si à la fin de la journée vous "masterisez" complètement la bête, tous les autres tire-fesses vont vous faire le même effet que lorsque vous êtes monté la toute première fois en tant que passager sur la moto du cousin Marcel. Violence du démarrage, ivresse de la vitesse, pièges classiques de la route etc.
 
 Un seul conseil. Choisissez votre tire-fesses "de grands" avec précaution. C'est idiot mais évitez d'arriver sur le haut d'une rouge qui commence par un goulet... D'autre part choisissez un tir-fesses relativement rectiligne et enfin un tir-fesses qui ne soit pas trop sec au démarrage (c'est en effet la phase qui risque de vous poser le plus de problèmes). Pour le reste... Ben y a pas... Faut vous lancer, vous planter, recommencer... Persévérer.
+
+
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Selfie de 2 snowborder dans les oeufs au ski"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Sinon y a les œufs</figcaption>
+</figure>
 
 
 ## Ce soir après la douche
