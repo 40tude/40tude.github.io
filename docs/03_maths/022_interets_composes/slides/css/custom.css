@@ -1,73 +1,214 @@
-.flex-columns {
-    display: flex;
-    gap: 2rem;
+/* Theme of the "Interets composes" deck, ported from the PowerPoint version.
+   Canvas: 1152 x 648 (reveal.json), scaled up by reveal.js. Sizes follow the PowerPoint at 128 px per inch. */
+
+:root {
+    --bg: #0B1426;
+    --card: #15233D;
+    --card-alt: #1C2E4F;
+    --text: #F1F5F9;
+    --muted: #9FB0C8;
+    --cyan: #22D3EE;
+    --gold: #F5B942;
+    --magenta: #E14FD7;
+    --green: #34D399;
+    --red: #C00000;
+    --amber: #FFC000;
+
+    --r-background-color: var(--bg);
+    --r-main-font: Calibri, "Segoe UI", Arial, sans-serif;
+    --r-main-font-size: 25px;
+    --r-main-color: var(--text);
+    --r-heading-font: Cambria, Georgia, serif;
+    --r-heading-color: var(--text);
+    --r-heading-text-transform: none;
+    --r-heading-font-weight: bold;
+    --r-heading-letter-spacing: 0;
+    --r-heading2-size: 46px;
+    --r-link-color: var(--cyan);
 }
 
-.flex-columns>.column {
+/* Slide frame: top-left aligned, PowerPoint margins */
+.reveal .slides section {
+    display: flex !important;
+    flex-direction: column;
+    gap: 22px;
+    height: 100% !important;
+    box-sizing: border-box;
+    padding: 36px 64px 40px;
+    text-align: left;
+    line-height: 1.3;
+}
+
+.reveal .slides section h2 {
+    margin: 0;
+    line-height: 1.2;
+}
+
+.reveal p {
+    margin: 0;
+    line-height: 1.3;
+}
+
+.reveal img {
+    margin: 0;
+    max-width: 100%;
+    max-height: none;
+}
+
+/* Layout helpers */
+.row {
+    display: grid;
+    gap: 32px;
+    align-items: start;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.grow {
     flex: 1;
 }
 
-.reveal pre code {
-    font-size: 0.8em;
+.center {
+    text-align: center;
 }
 
-/* .reveal .slides section {
+.middle {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+/* Cards */
+.card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 16px 24px;
+}
+
+.card.alt {
+    background: var(--card-alt);
+}
+
+.card.accent {
+    background: var(--cyan);
+    color: var(--bg);
+}
+
+.formula {
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-size: 26px;
+    text-align: center;
+}
+
+.formula-lg {
+    font-size: 40px;
+    text-align: center;
+}
+
+/* Icons: dark pictogram in a colored disc */
+.icon {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: var(--cyan);
+}
+
+.icon img {
+    width: 40px;
+    height: 40px;
+}
+
+.icon.sm {
+    width: 60px;
+    height: 60px;
+}
+
+.icon.sm img {
+    width: 30px;
+    height: 30px;
+}
+
+.icon.xs {
+    width: 46px;
+    height: 46px;
+}
+
+.icon.xs img {
+    width: 24px;
+    height: 24px;
+}
+
+.icon.dark { background: var(--bg); }
+.icon.gold { background: var(--gold); }
+.icon.red { background: var(--red); }
+.icon.amber { background: var(--amber); }
+.icon.green { background: var(--green); }
+
+/* Text */
+.cyan { color: var(--cyan); }
+.gold { color: var(--gold); }
+.magenta { color: var(--magenta); }
+.green { color: var(--green); }
+.red { color: var(--red); }
+.amber { color: var(--amber); }
+.muted { color: var(--muted); }
+.dark { color: var(--bg); }
+
+.small { font-size: 21px; }
+.xsmall { font-size: 18px; }
+.caption { font-size: 18px; font-style: italic; color: var(--muted); }
+.lead { font-size: 27px; }
+.title-sm { font-size: 32px; font-weight: bold; }
+
+.stat {
+    font-size: 54px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.stat-xl {
+    font-size: 96px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.var {
+    font-family: Cambria, Georgia, serif;
+    font-style: italic;
+    font-size: 54px;
+    line-height: 1;
+}
+
+/* Title slide */
+.reveal .slides section.title-slide {
+    justify-content: flex-end;
+    padding: 0;
+}
+
+.title-band {
+    background: rgba(11, 20, 38, 0.88);
+    padding: 26px 77px 40px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    text-align: left;
-    padding-top: 1em;
-    padding-left: 1em;
-    padding-right: 1em;
-} */
-
-.reveal .slides section {
-    display: flex !important;
-    /* force le mode flex malgré les styles Reveal par défaut */
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    /* pour aligner le texte à gauche */
-    height: 100% !important;
-    /* force la hauteur à toute la slide */
-    text-align: left;
-    padding: 1em;
+    gap: 12px;
 }
 
-/* .reveal h1,
-.reveal h2,
-.reveal h3 {
-    margin-top: 0 !important;
-} */
-
-.reveal .slides ul,
-.reveal .slides ol {
-    font-size: 0.8em;
+.title-band h1 {
+    font-size: 78px;
+    margin: 0;
 }
 
-/* base16 zenburn paints .hljs-meta in #000000 (black on #383838):
-   #[derive(...)] and other attributes become invisible.
-   Comments (#6f6f6f) are also too dark once reveal.js dims
-   non-highlighted lines to 40% opacity. */
-.reveal .hljs-meta,
-.reveal .hljs-meta .hljs-keyword,
-.reveal .hljs-meta .hljs-string {
-    color: #93e0e3;
-}
-
-.reveal .hljs-comment {
-    color: #9f9f9f;
-    font-style: italic;
-}
-
-
-/* Line highlights ([42: 4-5]): reveal.js only dims the other lines
-   (opacity 0.4). Dim them to 0.5 and give highlighted lines a light
-   background so the focus is obvious without hiding the context. */
-.reveal .hljs.has-highlights tr:not(.highlight-line) {
-    opacity: 0.5;
-}
-
-.reveal .hljs.has-highlights tr.highlight-line {
-    background: rgba(255, 255, 255, 0.10);
+/* MathJax adds 1em above and below each displayed formula: too much in a card */
+.reveal .MathJax_Display {
+    margin: 0.15em 0 !important;
 }

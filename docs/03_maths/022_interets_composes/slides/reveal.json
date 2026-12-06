@@ -1,3 +1,7 @@
 {
-    "scrollActivationWidth": null
+    "scrollActivationWidth": null,
+    "width": 1152,
+    "height": 648,
+    "margin": 0.04,
+    "center": false
 }
