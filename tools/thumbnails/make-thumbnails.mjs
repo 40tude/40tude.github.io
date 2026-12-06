@@ -83,7 +83,9 @@ function listArticles(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (entry.name === 'raw_assets' || entry.name === 'node_modules' || entry.name.startsWith('.')) continue;
+      // slides/ holds reveal-md decks, not articles (same rule as the pre-commit hook)
+      if (entry.name === 'raw_assets' || entry.name === 'node_modules' || entry.name === 'slides'
+        || entry.name.startsWith('.')) continue;
       out.push(...listArticles(p));
     } else if (entry.name.endsWith('.md')) {
       out.push(p);
