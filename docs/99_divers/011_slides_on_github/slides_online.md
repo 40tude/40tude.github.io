@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 19:12:43
+last_modified_date: 2026-12-06 19:24:41
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -111,7 +111,7 @@ reveal-md slides.md
 
 ## Push the slides to GitHub
 
-### Set up directories. 
+### Set up directories.
 
 In my case I want to extend [40tude.fr](https://www.40tude.fr/) with some presentations. The web site is already hosted on GitHub. It is based on Jekyll and a ``Just The Docs`` theme. Everything work fine and I don't want to break anything !
 
@@ -123,11 +123,11 @@ As you can see below, I added a `slides` directory. I have one directory per pre
 
 
 
-### Generate the content of the ./docs directory 
+### Generate the content of the ./docs directory
 
-Open a terminal where the markdown of the slides presentation is. According the previous screen capture I open a terminal in ``../slides/presentation_1``. This can and should be done within VSCode. 
+Open a terminal where the markdown of the slides presentation is. According the previous screen capture I open a terminal in ``../slides/presentation_1``. This can and should be done within VSCode.
 
-Then issue the following command. 
+Then issue the following command.
 
 ```powershell
 reveal-md .\slides_01.md --static docs
@@ -137,9 +137,9 @@ reveal-md .\slides_01.md --static docs
 <img src="./assets/img_05.webp" alt="Terminal running reveal-md slides_01.md --static docs, which writes the static site into docs" width="900" loading="lazy"/>
 </div>
 
-This create a local ``./docs`` dir which contains whats need to be committed onto GitHub. 
+This create a local ``./docs`` dir which contains whats need to be committed onto GitHub.
 
-At this step, it is just a matter of commit/push to GitHub 
+At this step, it is just a matter of commit/push to GitHub
 
 
 
@@ -182,21 +182,16 @@ The script also copies the ``css`` directory, for the same reason: the custom st
 From now on, I no longer call ``reveal-md --static`` directly. I run ``./build.ps1``, check that ``./docs/assets/`` is there, then commit/push the ``./docs`` directory.
 
 ## Testing
-The 2 links help me to test the links and the organization of the directories.
+The 2 links below help me to test the links and the organization of the directories.
+* [Slidedeck 1]({%link slides/presentation_1/docs/slides_01.html%}){:target="_blank"}
+* [Slidedeck 2]({%link slides/presentation_2/docs/slides_02.html%}){:target="_blank"}
 
-### Open the slides in the current tab
-* [Slidedeck 1]({%link slides/presentation_1/docs/slides_01.html%})
-* [Slidedeck 2]({%link slides/presentation_2/docs/slides_02.html%})
-
-### Open the slides in a new tab
-* <a href="{% link slides/presentation_1/docs/slides_01.html %}" target="_blank">Slidedeck 1</a>
-* <a href="{% link slides/presentation_2/docs/slides_02.html %}" target="_blank">Slidedeck 2</a>
 
 
 ## Notes
-1. Works like a charm on cell phone. 
-    * Make sure to be landscape oriented. 
+1. Works like a charm on cell phone.
+    * Make sure to be landscape oriented.
     * Swipe up or down or tap at the top of the screen to close the tab of the browser (not always obvious)
-1. I did'nt find out yet an easy way to leave the slides and come back to the page where the link to the presentation was.  
+1. I did'nt find out yet an easy way to leave the slides and come back to the page where the link to the presentation was.
 1. [revealjs](https://revealjs.com/) web site for much more info
 
