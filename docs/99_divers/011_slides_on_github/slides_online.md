@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 22:58:55
+last_modified_date: 2026-12-06 23:49:13
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -380,11 +380,14 @@ This is the case of ``presentation_1``. There is no diagram, so I simply disable
 
 ```json
 {
+    "title": "Reveal.js demo: presentation 1",
     "mermaid": false
 }
 ```
 
 Then run ``./build-slides.ps1`` again: the Mermaid script is gone from the page and so are the errors.
+
+While we are in this file, the ``title`` option sets the title shown in the browser tab, which otherwise reads "reveal-md" for every presentation. ``reveal-md`` also accepts it in a YAML front matter at the top of the ``.md`` file, but inside a Jekyll site this is a bad idea: a ``.md`` file that starts with ``---`` is turned into a page of the site by Jekyll, instead of being left alone as a plain file.
 
 ### Slides with diagrams: the presentation_2 example
 {: .no_toc }
