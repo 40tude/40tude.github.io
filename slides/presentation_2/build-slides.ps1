@@ -47,6 +47,35 @@ try {
         }
     }
 
+    # Mermaid diagrams: the page loads ./mermaid/dist/mermaid.min.js but
+    # reveal-md --static never copies it. Copy it from the reveal-md install,
+    # only when the page uses it ("mermaid": false in reveal-md.json removes it).
+    $html = Join-Path 'docs' ([IO.Path]::ChangeExtension($md, '.html'))
+    if (Select-String -Path $html -Pattern 'mermaid/dist/mermaid.min.js' -SimpleMatch -Quiet) {
+        $npmRoot = (npm root -g).Trim()
+        $candidates = @(
+            (Join-Path $npmRoot 'reveal-md/node_modules/mermaid/dist/mermaid.min.js'),
+            (Join-Path $npmRoot 'mermaid/dist/mermaid.min.js')
+        )
+        $src = $candidates | Where-Object { Test-Path -Path $_ } | Select-Object -First 1
+        if (-not $src) {
+            throw "mermaid.min.js not found under $npmRoot"
+        }
+        New-Item -ItemType Directory -Force -Path 'docs/mermaid/dist' | Out-Null
+        Copy-Item -Force -Path $src -Destination 'docs/mermaid/dist'
+
+        # reveal-md 6.1.2 only renders diagrams found in vertical slides
+        # ('.stack.present>.present'). Target the current slide, whatever it is.
+        $old = "'.stack.present>.present pre code.mermaid'"
+        $new = "'.slides section.present:not(.stack) pre code.mermaid'"
+        foreach ($page in Get-ChildItem -Path 'docs' -Filter '*.html') {
+            $content = [IO.File]::ReadAllText($page.FullName)
+            if ($content.Contains($old)) {
+                [IO.File]::WriteAllText($page.FullName, $content.Replace($old, $new))
+            }
+        }
+    }
+
     Write-Host "Done: ./docs/$([IO.Path]::GetFileNameWithoutExtension($md)).html"
 }
 finally {

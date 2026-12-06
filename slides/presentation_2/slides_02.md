@@ -24,3 +24,25 @@ This is a   **Reveal.js** presentation written in Markdown.
 ```python
 def hello():
     print("Bonjour Pr Falken")
+```
+
+---
+
+## Mermaid
+
+```mermaid
+flowchart LR
+    A[slides_02.md] -->|build-slides.ps1| B[docs/]
+    B -->|git push| C[GitHub Pages]
+    C --> D((Browser))
+```
+
+----
+
+## Mermaid (vertical slide)
+
+```mermaid
+sequenceDiagram
+    Falken->>WOPR: Shall we play a game?
+    WOPR-->>Falken: How about Global Thermonuclear War?
+```
