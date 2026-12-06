@@ -1,14 +1,13 @@
 <!--
-At the root, see :
-* reveal-md.json
-* ./css/custom.css
+Edit and watch the slides locally (live reload):
+    reveal-md slides_01.md --watch
+Custom styles, if needed: ./css/custom.css
 
-reveal-md slides_01.md --watch
-reveal-md .\slides_01.md --static docs
-
-Don't forget to ./build.ps1 before to commit
+Build the slides before committing and pushing to GitHub:
+    ./build-slides.ps1 slides_01
 -->
 
+<link rel="stylesheet" href="css/custom.css">
 
 # Welcome !
 
