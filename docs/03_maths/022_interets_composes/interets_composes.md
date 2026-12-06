@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-03 00:42:18
+last_modified_date: 2026-12-06 23:40:25
 ---
 
 
@@ -1795,6 +1795,6 @@ Et si un jour quelqu'un te vend un placement "sans risque" à 8 % par an, avec 
 
 * [Pourcentages, croissance, gestion des ressources…]({%link docs/03_maths/002_pourcentages/pourcentages.md%})
 * [Dérivée et différentielle]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%})
-
+* Une version du billet [sous forme de slides]({%link docs/03_maths/022_interets_composes/slides/docs/slides.html%}){:target="_blank"} à voir en ligne.
 
 
