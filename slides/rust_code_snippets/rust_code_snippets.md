@@ -29,7 +29,6 @@ def main{
 
 
 
-<link rel="stylesheet" href="css/custom.css">
 
 # Code Snippets
 
