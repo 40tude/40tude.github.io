@@ -675,6 +675,7 @@ docs/<categorie>/<article>/assets/img00_thumb.webp    vignette (générée)
 * **Automatique** : au `git commit`, le hook `tools/hooks/pre-commit` lance `tools/thumbnails/make-thumbnails.mjs` sur les fichiers indexés. Article nouveau ou modifié : vignette créée si absente, refaite si la couverture est plus récente. Couverture modifiée seule : vignette refaite. Les vignettes sont ajoutées au même commit (la sortie du hook affiche `THUMB ...`).
 * Donc mettre à jour un vieil article (qui remonte en haut de l'accueil) lui crée sa vignette au passage.
 * Les dossiers `slides/` (présentations reveal-md, par exemple `docs/03_maths/022_interets_composes/slides/`) ne sont pas des articles : ils sont ignorés par le hook comme par `--all`.
+* Les `.md` d'un dossier `assets/` (doc pour le lecteur, comme un `README.md`) ne sont pas des articles non plus : le hook les ignore (les images de `assets/` restent traitées, les couvertures y sont) et `--all` saute les dossiers `assets/`. Brouillons et notes de travail : dans `raw_assets/`, pas dans `assets/` (tout `assets/` est publié).
 * S'il manque Node.js ou les paquets npm, le hook affiche un avertissement et le commit passe quand même. L'accueil utilise alors la couverture : rien de cassé, juste plus lourd.
 * Pas de vignette = `index.md` reprend l'image d'origine.
 
