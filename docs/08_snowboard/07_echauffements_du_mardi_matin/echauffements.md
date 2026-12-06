@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Échauffements pour le Snowboard"
 description: "Mardi matin, après la tartiflette : quelques échauffements ludiques sur la planche (petits sauts, rotations, dauphin) avant de reprendre les virages."
-image: "docs/08_snowboard/assets/img_02.webp"
+image: "docs/08_snowboard/07_echauffements_du_mardi_matin/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
