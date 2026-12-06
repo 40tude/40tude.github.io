@@ -59,3 +59,15 @@
     color: #9f9f9f;
     font-style: italic;
 }
+
+
+/* Line highlights ([42: 4-5]): reveal.js only dims the other lines
+   (opacity 0.4). Dim them to 0.5 and give highlighted lines a light
+   background so the focus is obvious without hiding the context. */
+.reveal .hljs.has-highlights tr:not(.highlight-line) {
+    opacity: 0.5;
+}
+
+.reveal .hljs.has-highlights tr.highlight-line {
+    background: rgba(255, 255, 255, 0.10);
+}
