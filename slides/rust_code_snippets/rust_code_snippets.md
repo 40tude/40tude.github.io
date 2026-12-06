@@ -1,37 +1,16 @@
 <!--
-At the root, see :
-* reveal-md.json
-* ./css/custom.css
+Edit and watch the slides locally (live reload):
+    reveal-md rust_code_snippets.md --watch
+Custom styles, if needed: ./css/custom.css
 
-* If issue with indentation in source code on slides
-	* CTRL+SHIFT+P Convert Indentation to Tabs
-
-reveal-md ./rust_code_snippets.md --watch
-reveal-md ./rust_code_snippets.md --static docs
-
-Don't forget to ./build.ps1 before to commit
-
-
-Template
-	- Titre max à 42 chars dans VSCode
-	- 32 lignes de code max
-
-### *************************************
-```rust
-def main{
-
-}
-```
-
+Build the slides before committing and pushing to GitHub:
+    ./build-slides.ps1 rust_code_snippets
 -->
 
 
-
-
-
+<link rel="stylesheet" href="css/custom.css">
 
 # Code Snippets
-
 
 ---
 

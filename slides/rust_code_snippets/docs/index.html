@@ -11,7 +11,6 @@
     <link rel="stylesheet" href="./dist/theme/black.css" id="theme" />
     <link rel="stylesheet" href="./css/highlight/base16/zenburn.css" />
 
-    <link rel="stylesheet" href="./_assets/css/custom.css" />
   </head>
   <body>
     <div class="reveal">
@@ -19,39 +18,19 @@
         <section data-markdown data-separator="\r?\n---\r?\n" data-separator-vertical="\r?\n----\r?\n">
           <textarea data-template>
             <!--
-At the root, see :
-* reveal-md.json
-* ./css/custom.css
+Run
+reveal-md rust_code_snippets.md --watch
 
-* If issue with indentation in source code on slides
-	* CTRL+SHIFT+P Convert Indentation to Tabs
+Edit and watch the slides locally
+* If needed, modify : ./css/custom.css
 
-reveal-md ./rust_code_snippets.md --watch
-reveal-md ./rust_code_snippets.md --static docs
-
-Don't forget to ./build.ps1 before to commit
-
-
-Template
-	- Titre max à 42 chars dans VSCode
-	- 32 lignes de code max
-
-### *************************************
-```rust
-def main{
-
-}
-```
+Build the slides before to push on Github
+.\build-slides.ps1 rust_code_snippets
 
 -->
-
-
-
-
-
+<link rel="stylesheet" href="css/custom.css">
 
 # Code Snippets
-
 
 ---
 
@@ -716,7 +695,7 @@ fn num_to_ordinal_expr(x: u32) -> String {
       // options from URL query string
       var queryOptions = Reveal().getQueryHash() || {};
 
-      var options = extend(defaultOptions, {"_":["rust_code_snippets.md"],"static":"docs"}, queryOptions);
+      var options = extend(defaultOptions, {"_":[".\\rust_code_snippets.md"],"static":"docs"}, queryOptions);
     </script>
 
 
