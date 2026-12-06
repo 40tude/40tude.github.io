@@ -16,7 +16,7 @@ nav_order: 5
 date:               2015-01-14 23:56:13
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-06 12:06:40
+last_modified_date: 2026-12-06 12:11:29
 ---
 
 
@@ -76,7 +76,7 @@ Je sais c'est en anglais...
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    src="https://www.youtube.com/embed/-ingCiNILGE&start=24"
+    src="https://www.youtube.com/embed/-ingCiNILGE?start=24"
     loading="lazy"
     title="Traversée frontside"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -85,6 +85,9 @@ Je sais c'est en anglais...
 </div>
 <figcaption style="text-align: center;">Traversée frontside</figcaption>
 </figure>
+
+
+
 
 De même, si vous trouvez qu'appuyer sur la jambe arrière c'est trop puissant (vous dérapez et vous vous arrêtez à chaque fois), essayez de regarder vers l'amont (le haut de la montagne) pour vous ralentir et l'aval (la vallée, le bas de la montagne) pour continuer à glisser. En fait, ce faisant, votre visage et vos épaules vont tourner ce qui au niveau des jambes va se traduire par une différence de pression sur les pieds. Cette dernière entraînera le ralentissement ou l'accélération de la planche.
 
@@ -138,7 +141,7 @@ Bien voir comment elle laisse la board remonter la pente jusqu'à l'arrêt compl
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    src="https://www.youtube.com/embed/v=JjRV6EbxhYk?start=169"
+    src="https://www.youtube.com/embed/JjRV6EbxhYk?start=169"
     loading="lazy"
     title="La trace en J"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"

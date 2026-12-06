@@ -50,9 +50,6 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* EN_COURS - Relire et améliorer les pages snowboard (c'est la saison)
-  * Échauffements : l'article utilise toujours l'image de la catégorie (docs/08_snowboard/assets/img_02.webp) comme image de partage. C'est le seul sans image à lui.
-  * Traversées : les 2 vidéos YouTube qui n'existent plus sont toujours là, avec leur commentaire TODO.
 * Voir ces histoires de MàJ du thème et la comparaison de certains fichiers (just-the-docs.js).
   * Comment on fait la MàJ? Quelle est la version de Just the docs, celle que j'utilise...
   * Voir exploitation.md
@@ -207,7 +204,13 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ## DONE
+
+* Relire et améliorer les pages snowboard (c'est la saison)
+  * Échauffements : l'article utilise toujours l'image de la catégorie (docs/08_snowboard/assets/img_02.webp) comme image de partage. C'est le seul sans image à lui.
+  * Traversées : les 2 vidéos YouTube qui n'existent plus sont toujours là, avec leur commentaire TODO.
+
 * Perfs : FCP bimodal sur l'article en mobile (voir « Pistes restantes »)
+
 * Revoir ces histoires de permalink. C'est pas clair pour moi
   * Doc Jekyll : <https://jekyllrb.com/docs/permalinks/#front-matter>
   * Fait le 2026-12-01 : une seule règle pour toutes les catégories et sous-catégories (minuscules, `_`, slash final), 12 permalinks créés ou corrigés, 11 redirections des anciennes adresses, 12 `# permalink` commentés supprimés. Le hook pre-commit garde désormais les dates `1964`. Voir [exploitation.md](exploitation.md#permalinks).
