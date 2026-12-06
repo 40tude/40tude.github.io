@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 19:37:03
+last_modified_date: 2026-12-06 19:46:56
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -153,9 +153,44 @@ There is a trap with images. In ``slides_01.md`` I insert images with an HTML ta
 <img src="./assets/img_01.webp" alt="The C++ logo" width="225" loading="lazy"/>
 ```
 
-**Locally, everything works.** ``reveal-md .\slides_01.md`` serves the ``presentation_1`` directory, so ``./assets/img_01.webp`` points to ``presentation_1/assets/img_01.webp``. The file exists, the image shows up.
+The path ``./assets/img_01.webp`` is **relative**: the browser resolves it from the directory of the page that displays it. And the page is not in the same directory locally and online.
 
-**Online, the image is missing.** The page served by GitHub Pages is ``presentation_1/docs/slides_01.html``. The same relative path now points to ``presentation_1/docs/assets/img_01.webp``. And this directory does not exist, because ``--static`` only copies the images referenced with the Markdown syntax ``![alt](./assets/img_01.webp)``. It does not look inside HTML tags. The image is on GitHub, just not where the page looks for it.
+**Locally, everything works.** Here is the source directory of the presentation, the one I work in:
+
+```text
+slides/presentation_1/
+    assets/
+        img_01.webp            <- the image used by the slides
+    css/
+        custom.css             <- my custom styles, declared in reveal-md.json
+    build.ps1                  <- builds ./docs (see below)
+    reveal-md.json             <- reveal-md options: { "css": "css/custom.css" }
+    slides_01.md               <- the slides, with <img src="./assets/img_01.webp">
+```
+
+There is no ``./docs`` directory involved. ``reveal-md .\slides_01.md`` serves ``presentation_1/`` and the page lives there, so ``./assets/img_01.webp`` points to ``presentation_1/assets/img_01.webp``. The file exists, the image shows up.
+
+**Online, the image was missing.** GitHub Pages does not serve ``slides_01.md``, it serves the static export in ``./docs``. Here is that directory once the export is done:
+
+```text
+slides/presentation_1/docs/
+    _assets/
+        css/
+            custom.css         <- copied by reveal-md, because of reveal-md.json
+    assets/
+        img_01.webp            <- copied by build.ps1, NOT by reveal-md
+    css/
+        highlight/
+            base16/
+                zenburn.css    <- code highlighting theme, provided by reveal-md
+    dist/                      <- reveal.js itself
+    plugin/                    <- reveal.js plugins
+    favicon.ico
+    index.html                 <- same content as slides_01.html
+    slides_01.html             <- the page, still with <img src="./assets/img_01.webp">
+```
+
+The page is now ``presentation_1/docs/slides_01.html``, so the same relative path points to ``presentation_1/docs/assets/img_01.webp``. The catch is that ``reveal-md --static`` only copies the images referenced with the Markdown syntax ``![alt](./assets/img_01.webp)``. It does not look inside HTML tags. Without help, ``docs/assets/`` does not exist: the image is on GitHub, just not where the page looks for it.
 
 We have two solutions:
 1. Use the Markdown syntax ``![alt](./assets/img_01.webp)``. ``reveal-md`` then copies the image into ``./docs/assets/``. Simple, but setting the width is less direct than with an HTML tag.
@@ -168,17 +203,20 @@ if (Test-Path -Path './docs') {
     Remove-Item -Recurse -Force './docs'
 }
 
+# The custom CSS is declared in reveal-md.json: reveal-md copies it
+# into ./docs/_assets/css/ and links it, no need to copy ./css.
 reveal-md slides_01.md --static docs
 
 # reveal-md copies only the images referenced with the Markdown syntax
 # ![alt](./assets/img.webp). Images in HTML tags (<img src="./assets/...">)
 # are not copied, so copy the whole assets folder ourselves.
 # The online page lives in ./docs and looks for ./docs/assets/...
-Copy-Item -Recurse -Force css docs
 Copy-Item -Recurse -Force assets docs
 ```
 
-The script also copies the ``css`` directory, for the same reason: the custom style sheet is loaded with an HTML ``<link>`` tag.
+Two last remarks about the tree of ``./docs``:
+* Do not confuse ``_assets/`` and ``assets/``. ``_assets/`` is created by ``reveal-md`` for the files declared in ``reveal-md.json`` (here, ``custom.css``). ``assets/`` is our copy of the images.
+* Do not confuse ``css/`` and ``_assets/css/`` either. ``docs/css/`` only holds the code highlighting theme provided by ``reveal-md``. Our own style sheet is in ``_assets/css/``. At first I also had a ``<link rel="stylesheet" href="css/custom.css">`` at the top of ``slides_01.md`` and a ``Copy-Item css docs`` in the script. The result: two copies of ``custom.css`` in ``./docs``, loaded twice. Declaring the style sheet in ``reveal-md.json`` is enough, locally and online.
 
 From now on, I no longer call ``reveal-md --static`` directly. I run ``./build.ps1``, check that ``./docs/assets/`` is there, then commit/push the ``./docs`` directory.
 
