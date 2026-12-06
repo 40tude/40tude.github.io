@@ -16,7 +16,7 @@ nav_order: 5
 date:               2015-01-14 23:56:13
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-06 11:14:01
+last_modified_date: 2026-12-06 12:06:40
 ---
 
 
@@ -69,14 +69,14 @@ Il est très important de ne **pas tendre la jambe avant**, de se raidir et de r
 
 ### Une petite vidéo
 
-Je sais c'est en anglais... Regardez bien ce qu'elle fait de son bras et la façon dont le regard "pilote" la board.
+Je sais c'est en anglais...
 
 
 <!-- TODO: video unavailable (YouTube oEmbed 404 on 2026-12-05), replace or remove -->
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    src="https://www.youtube.com/embed/5HA8DkBlmXE"
+    src="https://www.youtube.com/embed/-ingCiNILGE&start=24"
     loading="lazy"
     title="Traversée frontside"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
@@ -118,6 +118,8 @@ Ah, oui, en back c'est genoux pliés et talons, talons, talons.
 Si vous ne comprenez pas ce que je viens de dire relisez la fin du paragraphe qui traite des fautes de carre.
 
 
+## Deux vidéos pour la route
+
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
@@ -131,13 +133,12 @@ Si vous ne comprenez pas ce que je viens de dire relisez la fin du paragraphe qu
 <figcaption style="text-align: center;">How To Traverse On A Snowboard</figcaption>
 </figure>
 
-Bon, là il va un peu vite pour nous mais en fin d'après midi on doit être capable de faire ça. Bien voir comment il remonte la pente et qu'il laisse la board s'arrêter toute seule quand il est de l'autre côté de la piste. La trace fait une sorte de "J".
+Bien voir comment elle laisse la board remonter la pente jusqu'à l'arrêt complet. La trace doit faire une sorte de "J".
 
-<!-- TODO: video unavailable (YouTube oEmbed 404 on 2026-12-05), replace or remove -->
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
-    src="https://www.youtube.com/embed/XNVgqDgRneA?start=23"
+    src="https://www.youtube.com/embed/v=JjRV6EbxhYk?start=169"
     loading="lazy"
     title="La trace en J"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
