@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2025-03-27 19:00:00
+last_modified_date: 2026-12-06 19:12:43
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -140,6 +140,46 @@ reveal-md .\slides_01.md --static docs
 This create a local ``./docs`` dir which contains whats need to be committed onto GitHub. 
 
 At this step, it is just a matter of commit/push to GitHub 
+
+
+
+### Images: local path vs online path
+{: .no_toc }
+
+There is a trap with images. In ``slides_01.md`` I insert images with an HTML tag, because it lets me set the width:
+
+```html
+<img src="./assets/img_01.webp" alt="The C++ logo" width="225" loading="lazy"/>
+```
+
+**Locally, everything works.** ``reveal-md .\slides_01.md`` serves the ``presentation_1`` directory, so ``./assets/img_01.webp`` points to ``presentation_1/assets/img_01.webp``. The file exists, the image shows up.
+
+**Online, the image is missing.** The page served by GitHub Pages is ``presentation_1/docs/slides_01.html``. The same relative path now points to ``presentation_1/docs/assets/img_01.webp``. And this directory does not exist, because ``--static`` only copies the images referenced with the Markdown syntax ``![alt](./assets/img_01.webp)``. It does not look inside HTML tags. The image is on GitHub, just not where the page looks for it.
+
+We have two solutions:
+1. Use the Markdown syntax ``![alt](./assets/img_01.webp)``. ``reveal-md`` then copies the image into ``./docs/assets/``. Simple, but setting the width is less direct than with an HTML tag.
+1. Keep the HTML tags and copy the ``assets`` directory ourselves, right after the export.
+
+I chose the second option, with a small ``build.ps1`` script next to the Markdown file of the slides:
+
+```powershell
+if (Test-Path -Path './docs') {
+    Remove-Item -Recurse -Force './docs'
+}
+
+reveal-md slides_01.md --static docs
+
+# reveal-md copies only the images referenced with the Markdown syntax
+# ![alt](./assets/img.webp). Images in HTML tags (<img src="./assets/...">)
+# are not copied, so copy the whole assets folder ourselves.
+# The online page lives in ./docs and looks for ./docs/assets/...
+Copy-Item -Recurse -Force css docs
+Copy-Item -Recurse -Force assets docs
+```
+
+The script also copies the ``css`` directory, for the same reason: the custom style sheet is loaded with an HTML ``<link>`` tag.
+
+From now on, I no longer call ``reveal-md --static`` directly. I run ``./build.ps1``, check that ``./docs/assets/`` is there, then commit/push the ``./docs`` directory.
 
 ## Testing
 The 2 links help me to test the links and the organization of the directories.
