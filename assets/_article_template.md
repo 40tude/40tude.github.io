@@ -16,7 +16,7 @@ parent: "TODO: Add category"
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-04 16:18:48
+last_modified_date: 2026-12-06 10:32:20
 ---
 
 
@@ -48,7 +48,7 @@ last_modified_date: 2026-12-04 16:18:48
 * Point 2
 
 
-
+<!-- The first img is NOT lazy (otherwise see the `fig` code snippet) -->
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img00.webp"
@@ -98,8 +98,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-<!-- Link to a video                     -->
-<!-- Ideally after the first 1_000 words -->
+<!-- Link to a video                                        -->
+<!-- Ideally the fisrt video is after the first 1_000 words -->
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
