@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 22:16:27
+last_modified_date: 2026-12-06 22:33:56
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -294,9 +294,47 @@ The 2 links below help me to test the links and the organization of the director
 
 
 
+## Mobile: code in black and white
+
+On my phone, the first version of the slides had a strange behavior. In portrait mode, everything was fine. As soon as I rotated the phone to landscape, the code of the slides lost its colors and showed up in black and white. Rotating back to portrait did not help: the code stayed in black and white.
+
+The culprit is the **scroll view** introduced in reveal.js 5. When the presentation is narrower than 435 pixels (a phone in portrait mode), reveal.js no longer shows one slide at a time: the slides are stacked and we scroll through them vertically. To switch back to the normal view later, reveal.js saves a copy of the HTML of the slides when it activates the scroll view.
+
+The problem is the timing. This copy is made **before** ``reveal-md`` colors the code, so the copy is in black and white. Here is what happens on the phone:
+1. The page opens in portrait mode, the scroll view is activated and the black and white copy is saved. Then the code is colored. Everything looks fine.
+1. In landscape mode, the scroll view is deactivated and reveal.js restores the saved copy: the colors are gone.
+1. Back in portrait mode, the scroll view saves a new copy... of the black and white version.
+
+The fix is to disable the scroll view. With ``reveal-md``, the options of reveal.js go in a ``reveal.json`` file, next to the Markdown file of the slides:
+
+```json
+{
+    "scrollActivationWidth": null
+}
+```
+
+``reveal-md`` injects these options directly in the HTML page, both locally and in the static export. Nothing is copied into ``_assets/``, so the Jekyll trap described above does not apply here. Do not forget to run ``./build-slides.ps1`` again.
+
+The trade-off: in portrait mode, there is no vertical scrolling anymore. Each slide is displayed in full, just smaller, and we swipe to move from one slide to the next. In practice, I prefer it this way: the behavior is the same in portrait and landscape mode, and the code keeps its colors.
+
+The source directory of a presentation now looks like this:
+
+```text
+slides/presentation_1/
+    assets/
+    css/
+        custom.css
+    docs/
+    build-slides.ps1
+    reveal.json                <- options of reveal.js
+    slides_01.md
+```
+
+
+
 ## Notes
 1. Works like a charm on cell phone.
-    * Make sure to be landscape oriented.
+    * Portrait and landscape modes behave the same way (see above), but landscape mode makes the slides bigger.
     * Swipe up or down or tap at the top of the screen to close the tab of the browser (not always obvious)
 1. I didn't find out yet an easy way to leave the slides and come back to the page where the link to the presentation was.
 1. [revealjs](https://revealjs.com/) web site for much more info
