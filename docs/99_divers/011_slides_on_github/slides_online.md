@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 22:33:56
+last_modified_date: 2026-12-06 22:47:17
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -260,12 +260,43 @@ try {
         }
     }
 
+    # Mermaid diagrams: the page loads ./mermaid/dist/mermaid.min.js but
+    # reveal-md --static never copies it. Copy it from the reveal-md install,
+    # only when the page uses it ("mermaid": false in reveal-md.json removes it).
+    $html = Join-Path 'docs' ([IO.Path]::ChangeExtension($md, '.html'))
+    if (Select-String -Path $html -Pattern 'mermaid/dist/mermaid.min.js' -SimpleMatch -Quiet) {
+        $npmRoot = (npm root -g).Trim()
+        $candidates = @(
+            (Join-Path $npmRoot 'reveal-md/node_modules/mermaid/dist/mermaid.min.js'),
+            (Join-Path $npmRoot 'mermaid/dist/mermaid.min.js')
+        )
+        $src = $candidates | Where-Object { Test-Path -Path $_ } | Select-Object -First 1
+        if (-not $src) {
+            throw "mermaid.min.js not found under $npmRoot"
+        }
+        New-Item -ItemType Directory -Force -Path 'docs/mermaid/dist' | Out-Null
+        Copy-Item -Force -Path $src -Destination 'docs/mermaid/dist'
+
+        # reveal-md 6.1.2 only renders diagrams found in vertical slides
+        # ('.stack.present>.present'). Target the current slide, whatever it is.
+        $old = "'.stack.present>.present pre code.mermaid'"
+        $new = "'.slides section.present:not(.stack) pre code.mermaid'"
+        foreach ($page in Get-ChildItem -Path 'docs' -Filter '*.html') {
+            $content = [IO.File]::ReadAllText($page.FullName)
+            if ($content.Contains($old)) {
+                [IO.File]::WriteAllText($page.FullName, $content.Replace($old, $new))
+            }
+        }
+    }
+
     Write-Host "Done: ./docs/$([IO.Path]::GetFileNameWithoutExtension($md)).html"
 }
 finally {
     Pop-Location
 }
 ```
+
+The last part of the script, about Mermaid, is explained further down, in the section dedicated to Mermaid diagrams.
 
 One last trap, the one I fell into. ``reveal-md`` can also load the style sheet for us: declare it in a ``reveal-md.json`` file (``{ "css": "css/custom.css" }``) and it copies it into ``./docs/_assets/css/``. Locally, it works perfectly. Online, the style sheet returns a 404. The reason: **Jekyll ignores every directory whose name starts with an underscore**, so ``_assets/`` is never published. Since the slides live inside a Jekyll site, I stick to the ``<link>`` tag and the copy made by ``build-slides.ps1``. The ``docs/css/`` directory then holds both our ``custom.css`` and the highlighting theme provided by ``reveal-md``.
 
@@ -326,9 +357,127 @@ slides/presentation_1/
         custom.css
     docs/
     build-slides.ps1
+    reveal-md.json             <- options of reveal-md (see next section)
     reveal.json                <- options of reveal.js
     slides_01.md
 ```
+
+
+
+## Mermaid diagrams
+
+### The 404 on mermaid.min.js
+{: .no_toc }
+
+In the console of the browser, every presentation showed a 404 error on ``./mermaid/dist/mermaid.min.js``, followed by a ``mermaid is not defined`` error. ``reveal-md`` adds this script to every page, in order to draw [Mermaid](https://mermaid.js.org/){:target="_blank"} diagrams. Locally, its server provides the file. With ``--static``, at least with version 6.1.2 of ``reveal-md``, the file is never copied into ``./docs``.
+
+Two cases: either the slides do not use Mermaid, or they do.
+
+### Slides without diagrams: disable Mermaid
+{: .no_toc }
+
+This is the case of ``presentation_1``. There is no diagram, so I simply disable Mermaid. Unlike ``reveal.json`` (options of reveal.js), ``reveal-md.json`` holds the options of ``reveal-md`` itself:
+
+```json
+{
+    "mermaid": false
+}
+```
+
+Then run ``./build-slides.ps1`` again: the Mermaid script is gone from the page and so are the errors.
+
+### Slides with diagrams: the presentation_2 example
+{: .no_toc }
+
+Now let's imagine we want to show diagrams in ``presentation_2``. Typically, a flowchart on a regular slide and a sequence diagram on a vertical slide (``----`` is the vertical separator of ``reveal-md``):
+
+~~~markdown
+## Mermaid
+
+```mermaid
+flowchart LR
+    A[slides_02.md] -->|build-slides.ps1| B[docs/]
+    B -->|git push| C[GitHub Pages]
+    C --> D((Browser))
+```
+
+----
+
+## Mermaid (vertical slide)
+
+```mermaid
+sequenceDiagram
+    Falken->>WOPR: Shall we play a game?
+    WOPR-->>Falken: How about Global Thermonuclear War?
+```
+~~~
+
+Locally, with ``reveal-md slides_02.md``, the diagrams show up. Online, it is another story. Three things are needed to get them right.
+
+**1. Enable Mermaid, with a dark theme.** In ``reveal-md.json``, instead of ``false``, the ``mermaid`` option receives the configuration of Mermaid. The default theme draws dark arrows, almost invisible on the black background of the slides. The ``dark`` theme fixes that:
+
+```json
+{
+    "mermaid": {
+        "theme": "dark"
+    }
+}
+```
+
+**2. Copy mermaid.min.js into ./docs.** Since ``--static`` does not do it, ``build-slides.ps1`` does. The file comes with ``reveal-md``: the script finds it in the global npm directory (``npm root -g``) and copies it into ``./docs/mermaid/dist/``. It only does so when the generated page loads Mermaid, so the presentations with ``"mermaid": false`` are not affected. Be aware that the file weighs about 3.3 MB, and that it is committed with every presentation that uses Mermaid.
+
+**3. Work around a bug of reveal-md.** Once the file was copied, the sequence diagram showed up, but on some test slides the raw Mermaid code was displayed instead of the diagram. In the page generated by ``reveal-md`` 6.1.2, the script that draws the diagrams only looks for them in ``.stack.present>.present``, that is, in the current slide *of a vertical stack*. My first slide is followed by a vertical slide, so it is part of a stack and it works. But a diagram on a regular slide, with no vertical slide below it, is never drawn. In the generated HTML, ``build-slides.ps1`` replaces this selector with ``.slides section.present:not(.stack)``, which targets the current slide, whatever it is.
+
+Here is the Mermaid part of ``build-slides.ps1``:
+
+```powershell
+# Mermaid diagrams: the page loads ./mermaid/dist/mermaid.min.js but
+# reveal-md --static never copies it. Copy it from the reveal-md install,
+# only when the page uses it ("mermaid": false in reveal-md.json removes it).
+$html = Join-Path 'docs' ([IO.Path]::ChangeExtension($md, '.html'))
+if (Select-String -Path $html -Pattern 'mermaid/dist/mermaid.min.js' -SimpleMatch -Quiet) {
+    $npmRoot = (npm root -g).Trim()
+    $candidates = @(
+        (Join-Path $npmRoot 'reveal-md/node_modules/mermaid/dist/mermaid.min.js'),
+        (Join-Path $npmRoot 'mermaid/dist/mermaid.min.js')
+    )
+    $src = $candidates | Where-Object { Test-Path -Path $_ } | Select-Object -First 1
+    if (-not $src) {
+        throw "mermaid.min.js not found under $npmRoot"
+    }
+    New-Item -ItemType Directory -Force -Path 'docs/mermaid/dist' | Out-Null
+    Copy-Item -Force -Path $src -Destination 'docs/mermaid/dist'
+
+    # reveal-md 6.1.2 only renders diagrams found in vertical slides
+    # ('.stack.present>.present'). Target the current slide, whatever it is.
+    $old = "'.stack.present>.present pre code.mermaid'"
+    $new = "'.slides section.present:not(.stack) pre code.mermaid'"
+    foreach ($page in Get-ChildItem -Path 'docs' -Filter '*.html') {
+        $content = [IO.File]::ReadAllText($page.FullName)
+        if ($content.Contains($old)) {
+            [IO.File]::WriteAllText($page.FullName, $content.Replace($old, $new))
+        }
+    }
+}
+```
+
+After ``./build-slides.ps1 slides_02``, the ``./docs`` directory of ``presentation_2`` gets one more sub-directory:
+
+```text
+slides/presentation_2/docs/
+    css/
+    dist/
+    mermaid/
+        dist/
+            mermaid.min.js     <- copied by build-slides.ps1
+    plugin/
+    index.html
+    slides_02.html
+```
+
+Then, as usual, test the static export locally with ``uv run python -m http.server 8000 -d docs`` and go through the slides. Both diagrams must show up, on the regular slide and on the vertical one.
+
+One last remark: the selector fix only applies to the static export. With ``reveal-md slides_02.md --watch``, a diagram on a regular slide without vertical slides may still show up as raw code. This is not a problem of the slides: the final check is the one made on ``./docs``.
 
 
 
