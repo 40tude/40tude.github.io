@@ -18,16 +18,15 @@
         <section data-markdown data-separator="\r?\n---\r?\n" data-separator-vertical="\r?\n----\r?\n">
           <textarea data-template>
             <!--
-Run
-reveal-md rust_code_snippets.md --watch
+Edit and watch the slides locally (live reload):
+    reveal-md rust_code_snippets.md --watch
+Custom styles, if needed: ./css/custom.css
 
-Edit and watch the slides locally
-* If needed, modify : ./css/custom.css
-
-Build the slides before to push on Github
-.\build-slides.ps1 rust_code_snippets
-
+Build the slides before committing and pushing to GitHub:
+    ./build-slides.ps1 rust_code_snippets
 -->
+
+
 <link rel="stylesheet" href="css/custom.css">
 
 # Code Snippets
@@ -695,7 +694,7 @@ fn num_to_ordinal_expr(x: u32) -> String {
       // options from URL query string
       var queryOptions = Reveal().getQueryHash() || {};
 
-      var options = extend(defaultOptions, {"_":[".\\rust_code_snippets.md"],"static":"docs"}, queryOptions);
+      var options = extend(defaultOptions, {"scrollActivationWidth":null,"_":["rust_code_snippets.md"],"static":"docs"}, queryOptions);
     </script>
 
 
