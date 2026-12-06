@@ -16,7 +16,7 @@ nav_order: 7
 date:               2015-01-18 23:38:01
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-05 13:33:13
+last_modified_date: 2026-12-06 10:31:50
 ---
 
 # Échauffements pour le Snowboard
@@ -33,6 +33,19 @@ Les articles de la série [Apprendre le Snowboard]({%link docs/08_snowboard/inde
 8. [Prendre des cours]({%link docs/08_snowboard/09_prendre_un_cours_de_snowboard_ou_pas/prendre_des_cours.md%})
 9. [Le Ollie]({%link docs/08_snowboard/10_le_ollie/ollie.md%})
 10. [Le Fakie]({%link docs/08_snowboard/11_le_fakie/le_fakie.md%})
+
+
+<!-- The first img is NOT lazy (otherwise see the `fig` code snippet) -->
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img00.webp"
+    alt="Un snowboarder dans la poudreuse face à la pente"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>C'est bon, t'es chaud, on y va?</figcaption>
+</figure>
+
+
 
 On est mardi en tout début de matinée. Bon... Là, on va faire court et ludique car je sens bien que je ne vais pas soulever l'enthousiasme général. Si, si, je le vois bien... Tartiflette, boîte de nuit... En plus il ne fait pas chaud ce matin alors ces histoires d'échauffements... OK, mais bon on va quand même essayer...
 
