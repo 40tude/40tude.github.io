@@ -8,8 +8,8 @@ image: docs/06_programmation/rust/004_mutability/assets/klingon.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 103
-date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+date               : 2025-05-15 11:00:00
+last_modified_date : 2026-12-06 09:09:08
 ---
 
 # Bindings in Rust: Much More Than Just Variables

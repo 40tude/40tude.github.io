@@ -8,8 +8,8 @@ image: docs/06_programmation/rust/004_mutability/assets/ownerhip_rule.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 102
-date               : 2026-12-02 11:00:00
-last_modified_date : 2026-12-03 09:54:36
+date               : 2025-05-15 11:00:00
+last_modified_date : 2026-12-06 09:09:08
 ---
 
 # Bindings in Rust: Much More Than Just Variables
