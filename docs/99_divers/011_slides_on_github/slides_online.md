@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 19:24:41
+last_modified_date: 2026-12-06 19:37:03
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -55,7 +55,7 @@ npm install -g reveal-md
 <img src="./assets/img_02.webp" alt="npm install -g reveal-md adds 449 packages, with a notice that npm 11.2.0 is available" width="900" loading="lazy"/>
 </div>
 
-
+If one day you need to update : `npm i -g reveal-md`
 
 
 
@@ -65,14 +65,14 @@ npm install -g reveal-md
 
 ## 3. Create slides
 
-```markdown
+~~~markdown
 # Welcome !
 
 ---
 
 ## Slide II
 
-This is a   **Reveal.js** presentation written in Markdown.
+This is a **Reveal.js** presentation written in Markdown.
 
 ---
 
@@ -80,8 +80,9 @@ This is a   **Reveal.js** presentation written in Markdown.
 
 ```python
 def hello():
-    print("Hi Pr Falken")
+    print("Bonjour Pr Falken")
 ```
+~~~
 
 
 
@@ -92,7 +93,7 @@ def hello():
 Let's run the slides in a local server
 
 ```powershell
-reveal-md slides.md
+reveal-md slide_deck.md
 ```
 
 
