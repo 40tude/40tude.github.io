@@ -50,7 +50,10 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* Relire et améliorer les pages snowboard (c'est la saison)
+* EN_COURS - Relire et améliorer les pages snowboard (c'est la saison)
+  * Échauffements : l'article utilise toujours l'image de la catégorie (docs/08_snowboard/assets/img_02.webp) comme image de partage. C'est le seul sans image à lui.
+  * Traversées : les 2 vidéos YouTube qui n'existent plus sont toujours là, avec leur commentaire TODO.
+
 * Voir ces histoire de MàJ du thème et la comparaison de certians fichiers (just-the-docs.js). Voir exploitation.md
 * Faire plus de liens sur la page docs\06_programmation\001_computer_science_vocabulary\computer_science_vocabulary.md
 * Mettre à jour la page : Knee to knee
