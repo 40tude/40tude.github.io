@@ -6,10 +6,13 @@ image: docs/05_linux/007_installation_raspberry/assets/vnc1.webp
 parent: "Linux"
 #math: mathjax
 date: 2015-02-22 15:59:24
-last_modified_date: 2020-05-04 13:43:58
+last_modified_date: 2026-12-06 09:32:27
 ---
 
 # Installer Configurer Raspberry
+
+{: .note }
+> Cet article date de 2020 (Raspbian, Etcher, PuTTY, VNC). Pour une installation sans écran avec Raspberry Pi Imager et une connexion SSH par clé depuis Windows 11, voir [Installer un Raspberry Pi en 2026]({%link docs/05_linux/017_installation_raspberry_2026/installation_raspberry_2026.md%}).
 
 ## Installation
 L'installation d'un Raspberry ne pose généralement pas de problème. Il s'agit donc ici d'une check list à suivre étape par étape.
