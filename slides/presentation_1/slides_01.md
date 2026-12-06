@@ -1,7 +1,7 @@
-<!-- 
-At the root, see : 
-* reveal-md.json 
-* ./css/custom.css 
+<!--
+At the root, see :
+* reveal-md.json
+* ./css/custom.css
 
 reveal-md slides_01.md --watch
 reveal-md .\slides_01.md --static docs
@@ -28,16 +28,16 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum dictum odio 
 ---
 ## Slide IV
 
-- Donec ac eros a nulla consequat sagittis. 
-- Integer nec tempus augue. 
-- Nunc in leo nec diam fringilla sodales. 
-- Donec arcu turpis, commodo vel dignissim sit amet, rhoncus id nisl. 
-- Curabitur metus erat, luctus ut libero non, malesuada egestas neque. 
-- Curabitur hendrerit gravida neque, ac fringilla nulla iaculis quis. 
+- Donec ac eros a nulla consequat sagittis.
+- Integer nec tempus augue.
+- Nunc in leo nec diam fringilla sodales.
+- Donec arcu turpis, commodo vel dignissim sit amet, rhoncus id nisl.
+- Curabitur metus erat, luctus ut libero non, malesuada egestas neque.
+- Curabitur hendrerit gravida neque, ac fringilla nulla iaculis quis.
 
 ---
 
-## Show me the Code 
+## Show me the Code
 
 ```python
 def hello():
@@ -75,7 +75,8 @@ int main() {
 fn main() {
     println!("Hello Rust");
 }
-</div>```
+```
+</div>
 
 
 ---

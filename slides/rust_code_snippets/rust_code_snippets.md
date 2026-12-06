@@ -1,7 +1,7 @@
-<!-- 
-At the root, see : 
-* reveal-md.json 
-* ./css/custom.css 
+<!--
+At the root, see :
+* reveal-md.json
+* ./css/custom.css
 
 * If issue with indentation in source code on slides
 	* CTRL+SHIFT+P Convert Indentation to Tabs
@@ -36,7 +36,7 @@ def main{
 
 ---
 
-```rust [42: 4-5] 
+```rust [42: 4-5]
 // Define a struct to represent a singly linked list node
 #[derive(Debug)]
 struct ListNode {
@@ -199,8 +199,6 @@ fn main() {
 	println!("Reader can publish: {}", can_publish_blog(reader)); // false
 	println!("Writer can publish: {}", can_publish_blog(writer)); // true
 }
-
-
 ```
 ---
 
@@ -535,7 +533,7 @@ fn main() {
 	let age = 30;
 	let height = 1.68;
 	let profile = format!("Name: {}, Age: {}, Height: {:.1}m", name, age, height);
-	println!("{profile}");    
+	println!("{profile}");
 }
 
 ```
@@ -638,106 +636,12 @@ snippet
 ```rust
 fn num_to_ordinal_expr(x: u32) -> String {
 	format!("{}{}", x, match (x % 10, x % 100) {
-		(1, 1) | (1, 21...91) => "st", 
-		(2, 2) | (2, 22...92) => "nd", 
-		(3, 3) | (3, 23...93) => "rd", 
-		_ => "th" 
-	}) 
-} 
-```
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- # Welcome !
-
----
-
-## Slide II
-
-This is a **Reveal.js** presentation written in Markdown.
-
----
-
-## Slide III
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum dictum odio id molestie iaculis. Duis vel consequat quam. Duis fermentum, dolor id imperdiet luctus, ipsum neque ultricies velit, eu ultricies risus dui ut nibh. Sed cursus hendrerit odio, eu commodo metus mattis sed. Etiam vitae commodo purus. Pellentesque nec eros in risus lobortis fringilla id et massa. Mauris vel faucibus lectus. Pellentesque molestie sit amet nibh a laoreet. Proin suscipit tortor in quam mattis, vel fermentum enim pellentesque. Fusce id dolor commodo, pretium sapien non, posuere tortor.
-
----
-## Slide IV
-
-- Donec ac eros a nulla consequat sagittis. 
-- Integer nec tempus augue. 
-- Nunc in leo nec diam fringilla sodales. 
-- Donec arcu turpis, commodo vel dignissim sit amet, rhoncus id nisl. 
-- Curabitur metus erat, luctus ut libero non, malesuada egestas neque. 
-- Curabitur hendrerit gravida neque, ac fringilla nulla iaculis quis. 
- -->
----
-
-<!-- ## Show me the Code  -->
-
-
-<!-- ## C++ vs Rust
-
-
-<div class="flex-columns">
-<div class="column">
-
-### C++
-- Langage compilé
-- Héritage du C++
-
-```cpp
-#include <iostream>
-int main() {
-	std::cout << "Hello C++" << std::endl;
+		(1, 1) | (1, 21...91) => "st",
+		(2, 2) | (2, 22...92) => "nd",
+		(3, 3) | (3, 23...93) => "rd",
+		_ => "th"
+	})
 }
 ```
-</div>
-
-<div class="column">
-
-### Rust
-- Langage compilé sécurisé
-- Gestion mémoire sans GC
-
-```rust
-fn main() {
-	println!("Hello Rust");
-}
-</div>```
-
-
 ---
 
-## Images
-
-<div align="center">
-<img src="./assets/img_01.webp" alt="" width="225" loading="lazy"/>
-</div>
-
----
-
-## Call to action
-
-I propose the **following** actions to take place *yesterday* 😁
-
-- Do this
-- Do that -->
