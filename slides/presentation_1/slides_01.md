@@ -9,7 +9,6 @@ reveal-md .\slides_01.md --static docs
 Don't forget to ./build.ps1 before to commit
 -->
 
-<link rel="stylesheet" href="css/custom.css">
 
 # Welcome !
 
