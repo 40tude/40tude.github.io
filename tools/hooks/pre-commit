@@ -60,10 +60,14 @@ done
 # <hero>_thumb.webp next to its hero image; for every staged image that already
 # has a thumbnail, refresh it. New thumbnails are added to the commit.
 # Never blocks the commit: if Node.js or the npm packages are missing, warn only.
+# Slide decks (any slides/ folder, e.g. docs/<cat>/<article>/slides/) are not
+# articles: their .md and images are skipped. In git pathspecs "*" also matches
+# "/", so the exclude covers every depth.
 thumbs_dir="tools/thumbnails"
 mapfile -d '' thumb_inputs < <(
   git -c core.quotePath=false diff --cached --name-only -z --diff-filter=ACMR -- \
-    'docs/*.md' 'docs/*.webp' 'docs/*.png' 'docs/*.jpg' 'docs/*.jpeg' 'docs/*.gif'
+    'docs/*.md' 'docs/*.webp' 'docs/*.png' 'docs/*.jpg' 'docs/*.jpeg' 'docs/*.gif' \
+    ':(exclude)docs/*/slides/*'
 )
 if [ "${#thumb_inputs[@]}" -gt 0 ]; then
   if ! command -v node >/dev/null 2>&1; then
