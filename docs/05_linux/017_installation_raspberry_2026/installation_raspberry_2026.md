@@ -14,7 +14,7 @@ parent: "Linux"
 date:               2026-12-06 09:23:41
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-06 09:32:26
+last_modified_date: 2026-12-06 10:33:06
 ---
 
 
@@ -36,9 +36,9 @@ last_modified_date: 2026-12-06 09:32:26
 
 * Raspberry Pi OS Lite (64-bit), flashé avec Raspberry Pi Imager, sans écran ni clavier sur le Pi.
 * Tout se règle dans Imager avant l'écriture : nom d'hôte, utilisateur, Wi-Fi, SSH.
-* Connexion depuis Windows 11 avec `ssh rpi`, par clé ed25519, puis connexion par mot de passe désactivée.
+* Connexion depuis Windows 11 avec `ssh rpi`, par **clé ed25519**, puis connexion par mot de passe désactivée.
 * Une carte microSD et un lecteur USB 3 corrects font gagner beaucoup de temps.
-* La version de 2020 (Raspbian, Etcher, PuTTY, VNC) est toujours [là]({%link docs/05_linux/007_installation_raspberry/installation_raspberry.md%}).
+* La version de 2020 (Raspbian, Etcher, PuTTY, VNC) de ce billet est toujours [là]({%link docs/05_linux/007_installation_raspberry/installation_raspberry.md%}).
 
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
