@@ -26,7 +26,7 @@ If no thumbnail exists, `index.md` falls back to the original image.
 
 Slide decks are not articles: files under a `slides/` folder (for example
 `docs/<category>/<article>/slides/`) are skipped, both by the hook and by
-`--all`.
+`--all`. `--all` also skips `assets/` folders, which never hold articles.
 
 Generated thumbnails are added to the same commit. If Node.js or the npm
 packages are missing, the hook prints a warning and the commit goes on.
