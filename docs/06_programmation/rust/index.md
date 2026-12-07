@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-07 09:23:12
+last_modified_date: 2026-12-07 09:29:49
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -48,10 +48,10 @@ Install the tools and get a working environment.
 
 The core ideas that make Rust different: bindings, ownership, references, and functions.
 
-* Bindings in Rust: Much More Than Just Variables, [episode 1]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}), [episode 2]({%link docs/06_programmation/rust/004_mutability/mutability_02_us.md%}), [episode 3]({%link docs/06_programmation/rust/004_mutability/mutability_03_us.md%}) and [episode 4]({%link docs/06_programmation/rust/004_mutability/mutability_04_us.md%}): mutability, ownership, references, and lifetimes. A French version is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
-* [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): the documentation is our best friend, provided we know how to read it. A series in 5 episodes: read Episodes 00 to 02 (Part 1) now, and come back to [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) and [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) (Parts 2 and 3) once traits and generics feel familiar (Step 3).
-* [Who Owns What in Rust Loops?]({%link docs/06_programmation/rust/008_for_loops/for_loops.md%}): ownership and borrowing applied to `for` loops, in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/008_for_loops/for_loops_01.md%}) covers `.iter()`, `.iter_mut()` and `.into_iter()`.
-* Rust Dereferencing vs Destructuring, [episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}), [episode 2]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}), [episode 3]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_03.md%}) and [episode 4]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_04.md%}): `*`, `&`, and patterns, explained step by step.
+* [Bindings in Rust: Much More Than Just Variables]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}) (4 episodes): mutability, ownership, references, and lifetimes. A French version is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
+* [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) (5 episodes): the documentation is our best friend, provided we know how to read it. Read Episodes 00 to 02 (Part 1) now, and come back to [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) and [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) (Parts 2 and 3) once traits and generics feel familiar (Step 3).
+* [Who Owns What in Rust Loops?]({%link docs/06_programmation/rust/008_for_loops/for_loops.md%}) (2 episodes): ownership and borrowing applied to `for` loops.
+* [Rust Dereferencing vs Destructuring]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) (4 episodes): `*`, `&`, and patterns, explained step by step.
 * [Rust and Functional Programming: A Beginner's Top 10 Functions]({%link docs/06_programmation/rust/006_rust_fp_top_10_functions/rust_fp_top_10_functions.md%}): `map`, `filter`, `fold`, and friends.
 * [Functions, Methods, Closures, Iterators, and Coroutines in Rust]({%link docs/06_programmation/rust/023_coroutine/coroutine.md%}): a short reminder with working examples.
 
@@ -61,36 +61,36 @@ The core ideas that make Rust different: bindings, ownership, references, and fu
 As soon as a project grows beyond a single file, we need modules, crates, and an understanding of what the build does.
 
 * [From Folders to Crates: A Practical Guide to Modern Rust Module Trees]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}): modules without `mod.rs`. Many later articles rely on it.
-* [From Source File to Executable: A Gentle Walk Through the Rust Build System]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe.md%}): what happens between `cargo build` and the `.exe`, in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe_01.md%}) covers libraries and packages with several binaries.
+* [From Source File to Executable: A Gentle Walk Through the Rust Build System]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe.md%}) (2 episodes): what happens between `cargo build` and the `.exe`.
 
 ## Step 3: Types and Abstractions
 {: .no_toc }
 
 `Option`, `Result`, and traits are everywhere in Rust code. These three series are best read in this order.
 
-* [Option in Rust: 15 Examples from Beginner to Advanced]({%link docs/06_programmation/rust/020_some/some_00.md%}) (3 parts): from `if let` to combinators.
-* [Rust Error Handling, Demystified]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) (7 parts): `Result`, the `?` operator, custom errors, and beyond.
-* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (5 parts): from basic syntax to plugins.
+* [Option in Rust: 15 Examples from Beginner to Advanced]({%link docs/06_programmation/rust/020_some/some_00.md%}) (3 episodes): from `if let` to combinators.
+* [Rust Error Handling, Demystified]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) (7 episodes): `Result`, the `?` operator, custom errors, and beyond.
+* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (5 episodes): from basic syntax to plugins.
 
 ## Step 4: Projects
 {: .no_toc }
 
 Time to put everything together in complete programs.
 
-* [Multithreaded Mandelbrot Sets in Rust]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}): threads and performance on a visual problem, in 3 episodes. [Episode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}) adds benchmarking and threads, [Episode 02]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_02.md%}) refactors and tries a bad idea.
-* [Building Conway's Game of Life in Rust with Pixels and Winit]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}), a series in 5 episodes, followed by [Understanding GPU Selection and Performance]({%link docs/06_programmation/rust/017_game_of_life/gpu.md%}) in 2 episodes.
+* [Multithreaded Mandelbrot Sets in Rust]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}) (3 episodes, in French): threads and performance on a visual problem.
+* [Building Conway's Game of Life in Rust with Pixels and Winit]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}) (5 episodes), followed by [Understanding GPU Selection and Performance]({%link docs/06_programmation/rust/017_game_of_life/gpu.md%}) (2 episodes).
 * [How to Deploy Your Rust API on Heroku]({%link docs/06_programmation/rust/011_api_heroku/api_heroku.md%}), followed by [CI/CD for Rust]({%link docs/06_programmation/rust/012_api_heroku_2/api_heroku_2.md%}).
-* [From Zero to Ready to Contribute: Illustrated with Microsoft Edit]({%link docs/06_programmation/rust/018_msedit/ms_edit.md%}): from the first fork to the first pull request on a real project, in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/018_msedit/ms_edit_01.md%}) covers the pull request.
+* [From Zero to Ready to Contribute: Illustrated with Microsoft Edit]({%link docs/06_programmation/rust/018_msedit/ms_edit.md%}) (2 episodes): from the first fork to the first pull request on a real project.
 
 ## Step 5: Software Architecture
 {: .no_toc }
 
 How to structure an application so that it stays easy to change. Read these in order, each one builds on the previous.
 
-* [SOLID Principles in Rust: A Practical Guide]({%link docs/06_programmation/rust/022_solid/solid_00.md%}) (5 parts).
-* [Hexagonal Architecture in Rust: A Beginner's Guide]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}), in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite_01.md%}) moves to multiple adapters and ports.
-* [Learning Modular Monolith Architecture with Rust]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_00.md%}) (7 steps and a bonus).
-* [From Monolith to Distributed Systems in Rust]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed.md%}), a series in 6 episodes, from a single file to services behind a NATS broker.
+* [SOLID Principles in Rust: A Practical Guide]({%link docs/06_programmation/rust/022_solid/solid_00.md%}) (5 episodes).
+* [Hexagonal Architecture in Rust: A Beginner's Guide]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}) (2 episodes).
+* [Learning Modular Monolith Architecture with Rust]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_00.md%}) (7 episodes and a bonus).
+* [From Monolith to Distributed Systems in Rust]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed.md%}) (6 episodes): from a single file to services behind a NATS broker.
 
 ## Step 6: Tools and AI
 {: .no_toc }
