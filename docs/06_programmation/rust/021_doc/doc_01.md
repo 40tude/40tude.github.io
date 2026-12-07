@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 17:58:19
+last_modified_date: 2026-12-07 18:48:55
 ---
 
 
@@ -84,9 +84,9 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 <span>Help information & keyboard shortcuts</span>
 </div>
 
-**Read** le content of the column on the right. Once this si done
-1. press `ESC` to close the Help window
-1. press `/` and enter `struct: vec`
+**Read** le content of the column on the right. Once this is done :
+1. press `ESC` to close the Help window,
+1. press `/` and enter `struct: vec`,
   * Please note I asked to write `struct:`, then one or more spaces, then `vec`.
 
 <div align="center">
@@ -95,7 +95,10 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 </div>
 
 
-Now, press `ESC`, press `?` and **read** again the content of the Help window. Press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
+Now :
+1. press `ESC`,
+1. press `?` and **read** again the content of the Help window,
+1. press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
 
 <div align="center">
 <img src="./assets/img36.webp" alt="Struct Vec page in summary mode: description collapsed, Implementations listing new, with_capacity and from_raw_parts" width="600" loading="lazy"/><br/>
@@ -117,12 +120,12 @@ As with your beloved code editor it is essential to be able to use the keyboard 
 
 The left sidebar acts as a quick-access navigation menu for the entire page. It lists the major groups of items related to the entity being documented. For a struct like `Vec<T>`, the sidebar typically includes entries such as:
 
-* **Sections** – Links to general page anchors like the description or examples
-* **Methods** – All inherent methods and associated functions. Note that on the page, the Implementations block starts with the `.new()` method while on left of the page, in the Methods section the methods are ordered alphabetically.
-* **Methods from Deref<Target = [...]>** – Methods inherited through the `Deref` trait
-* **Trait Implementations** – All traits implemented by the type
-* **Auto Trait Implementations** – Auto traits automatically derived by the compiler
-* **Blanket Implementations** – Traits implemented for all types meeting certain bounds
+* **Sections** : Links to general page anchors like the description or examples
+* **Methods** : All inherent methods and associated functions. Note that on the page, the Implementations block starts with the `.new()` method while on left of the page, in the Methods section the methods are ordered alphabetically.
+* **Methods from Deref<Target = [...]>** : Methods inherited through the `Deref` trait
+* **Trait Implementations** : All traits implemented by the type
+* **Auto Trait Implementations** : Auto traits automatically derived by the compiler
+* **Blanket Implementations** : Traits implemented for all types meeting certain bounds
 
 The sidebar allows us to jump directly to the part of the page we’re interested in, without scrolling through complex or long sections. It functions as a table of contents tailored for the type we are viewing.
 
@@ -145,12 +148,12 @@ The sidebar allows us to jump directly to the part of the page we’re intereste
 At the top of the main content area (on the right), again, but it doesn't hurt to repeat ourselves, you’ll find:
 
 
-1. **The path** at the top: `std::vec` — this tells you **where** the item lives.
+1. **The path** at the top: `std::vec`. This tells you **where** the item lives.
     * Here it is in the module `std::vec`.
     * Click on the word `vec` in `std::vec` at the very top
     * You will land in the  module `vec` page which belongs to the `std` crate
 1. The **type or item name** (e.g., `struct Vec<T>`)
-1. **The declaration**: `pub struct Vec<T, A = Global>` — the actual type definition
+1. **The declaration**: `pub struct Vec<T, A = Global>`. The actual type definition.
 
 
 
