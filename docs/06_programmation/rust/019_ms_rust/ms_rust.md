@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-07 12:06:44
+last_modified_date : 2026-12-07 12:28:19
 ---
 
 
@@ -284,7 +284,7 @@ Modify main.rs to display the first 10 Fibonacci numbers.
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Step 3.6: a fresh project, a new Claude session, and the prompt ready to send.</figcaption>
+<figcaption>Step 3.6: a fresh project, a new Claude session, and the prompt ready to send. Click to zoom in.</figcaption>
 </figure>
 
 - [ ] Watch the steps Claude displays. In this order, we should see:
