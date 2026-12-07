@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 09:16:17
+last_modified_date: 2026-12-07 17:31:59
 ---
 
 
@@ -58,13 +58,13 @@ TODO
   - Use VS Code hover (mouse) and F12 (Go to Definition)
   - Every doc page has the same structure: path, declaration, description, implementations, trait impls
   - **The trick:** hover over the *next* method in the chain to understand what the *previous* one must return
-  - **Methods from `Deref<Target = ???>`** is your best friend — many methods come from deref coercion
+  - **Methods from `Deref<Target = ???>`** is your best friend, many methods come from deref coercion
   - Deref coercion is transitive: `Box<String>` → `String` → `str` → `.is_ascii()`
 
 - **🔵 Part 2 — Generics & trait bounds:**
   - `<T, F, B>` are type parameters (placeholders); `where` clauses constrain them
-  - `Fn` / `FnMut` / `FnOnce` — closure traits (can call multiple times? can mutate? can consume?)
-  - `Self::Item` — associated type; the type an iterator yields
+  - `Fn` / `FnMut` / `FnOnce`, closure traits (can call multiple times? can mutate? can consume?)
+  - `Self::Item`, associated type; the type an iterator yields
   - Bounds like `Destruct`, `Sized` can often be ignored for everyday code
 
 - **🔴 Part 3 — Advanced patterns:**
@@ -135,7 +135,7 @@ where
 
 Before we start, let's make sure we're on the same page:
 - You already wrote some code and tried to find your way in the Standard Library documentation. You are not an expert but you are not a beginner either.
-- You have **read** at least half of **THE** book, [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html) (aka TRPL book).
+- You have **read** at least half of **THE** book, [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html){:target="_blank"} (aka TRPL book).
 
 <div align="center">
 <img src="./assets/img15.webp" alt="Cover of The Rust Programming Language, second edition, by Steve Klabnik and Carol Nichols, with Ferris the crab" width="300" loading="lazy"/><br/>
@@ -144,14 +144,14 @@ Before we start, let's make sure we're on the same page:
 - You are somewhat frustrated because you tried but, most of the time you don't understand what you see in the Standard Library documentation.
 - You are motivated and ready to **read** a lot knowing that you are investing for the future (walk before run)
 - **OS:** Windows 11 (but the post is OS agnostic)
-- **Editor:** VS Code with [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) installed
+- **Editor:** VS Code with [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer){:target="_blank"} installed
 - **Rust:** A working installation (run `rustc --version` to check)
     ```powershell
     rustc --version
     rustc 1.91.1 (ed61e7d7e 2025-11-07)
     ```
-    If needed, check [my Rust setup under WIN11]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%})
-- **Browser:** Any browser with [docs.rust-lang.org/std](https://doc.rust-lang.org/std/) open
+    If needed, check [my Rust setup under WIN11]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}){:target="_blank"}
+- **Browser:** Any browser with [docs.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"} open
 
 <div align="center">
 <img src="./assets/img02.webp" alt="Home page of the Rust standard library documentation, Crate std 1.91.1, with its sections sidebar" width="600" loading="lazy"/><br/>
@@ -172,18 +172,18 @@ Before we dive in, let's talk about how Rust names things. This matters because 
 | `self` | The current instance (like `this` in other languages) | `fn len(&self)` |
 | `Self` | The current *type* (an alias for the implementing type) | `fn new() -> Self` |
 
-The `self` vs `Self` distinction trips up many newcomers. When you see `&self` in a method signature, it means "a reference to this instance." When you see `-> Self`, it means "returns the same type as the one we're implementing this for."
+The `self` vs `Self` distinction trips up many newcomers. When you see `&self` in a method signature, it means "a **reference** to this instance." When you see `-> Self`, it means "returns the **same type** as the one we're implementing this for."
 
 For example, in `impl Vec<T>`, a method returning `Self` returns a `Vec<T>`. In `impl String`, that same `Self` means `String`. The actual type depends on context.
 
-Keep this table in mind as you read signatures — it will help you parse them faster.
+Keep this table in mind as you read signatures, it will help you parse them faster.
 
 
 
 
 
 
-Finally, here's the code we'll be dissecting throughout this guide. As part of your setup, copy it into the [Rust Playground](https://play.rust-lang.org/) or a local rust project:
+Finally, here's the code we'll be dissecting throughout this guide. As part of your setup, copy it into the [Rust Playground](https://play.rust-lang.org/){:target="_blank"} or a local rust project:
 
 ```rust
 fn main() {
@@ -239,7 +239,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 
 **Marty:** Okay, I'm looking at this code and I already have questions. What even is `vec!`? Is it a function? Why the exclamation mark? Is it a `not` operator?
 
-**Emmett:** Great first question! The `!` tells you it's a [macro](https://doc.rust-lang.org/book/ch20-05-macros.html), not a function. In Rust, [macros](https://doc.rust-lang.org/stable/reference/macros.html) have that **trailing bang**. Let's find it in the documentation.
+**Emmett:** Great first question! The `!` tells you it's a [macro](https://doc.rust-lang.org/book/ch20-05-macros.html){:target="_blank"}, not a function. In Rust, [macros](https://doc.rust-lang.org/stable/reference/macros.html){:target="_blank"} have that **trailing bang**. Let's find it in the documentation.
 
 **Marty:** Hey Doc, how do I even search for that?
 
@@ -258,7 +258,7 @@ macro_rules! vec // matched arm #2
 Creates a [Vec] containing the arguments.
 ```
 
-But let's also learn to use the official documents. Go to [doc.rust-lang.org/std](https://doc./rust-lang.org/std/) and use the search bar at the top. Type "vec" and you'll see results. Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
+But let's also learn to use the official documents. Go to [doc.rust-lang.org/std/](https://doc.rust-lang.org/std/){:target="_blank"} and use the search bar at the top. Type "vec" and you'll see results. Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
 
 <div align="center">
 <img src="./assets/img04.webp" alt="Rust documentation search for vec: module std::vec, struct std::vec::Vec and macro std::vec at the top" width="600" loading="lazy"/><br/>
@@ -266,7 +266,7 @@ But let's also learn to use the official documents. Go to [doc.rust-lang.org/std
 </div>
 
 
-**Marty:** Found it! [macro std::vec](https://doc.rust-lang.org/std/macro.vec.html). Okay, it says it "creates a `Vec` containing the arguments." Simple enough.
+**Marty:** Found it! [macro std::vec](https://doc.rust-lang.org/std/macro.vec.html){:target="_blank"}. Okay, it says it "creates a `Vec` containing the arguments." Simple enough.
 
 <div align="center">
 <img src="./assets/img05.webp" alt="Documentation page of Macro vec with its macro_rules definition, Creates a Vec containing the arguments" width="600" loading="lazy"/><br/>
@@ -292,7 +292,7 @@ But let's also learn to use the official documents. Go to [doc.rust-lang.org/std
 > Side Note:
 >
 >* On the previous page you can click on any of the links `Vec`.
->* Or better yet, go back to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/), search for `vec` and click on the second item in the list : `struct std::vec::Vec` (not the `macro std::vec` as before)
+>* Or better yet, go back to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, search for `vec` and click on the second item in the list : `struct std::vec::Vec` (not the `macro std::vec` as before)
 
 
 The top of the page looks like:
@@ -304,9 +304,9 @@ The top of the page looks like:
 
 At a high level we can identify:
 
-1. **The path** at the top: `std::vec` — this tells us **where** the item lives.
-1. **The name**: Struct Vec - Below is a link to the source code and the version in which it was first available.
-1. **The declaration**: `pub struct Vec<T, A = Global>` — the actual type definition
+1. **The path** at the top: `std::vec`, this tells us **where** the item lives.
+1. **The name**: Struct Vec. Below is a link to the source code and the version in which it was first available.
+1. **The declaration**: `pub struct Vec<T, A = Global>`, the actual type definition
 1. **Description**: A short description of what it does
 1. **Implementations**: The `impl` blocks shows all the methods available.
 1. **Methods from Deref`<Target = ???>`**: Types inherit behavior from their deref target. This block shows the methods provided by the dereferenced target types
