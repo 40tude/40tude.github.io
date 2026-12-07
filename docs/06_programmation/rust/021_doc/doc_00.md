@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 17:31:59
+last_modified_date: 2026-12-07 18:59:10
 ---
 
 
@@ -27,7 +27,7 @@ A survival guide for developers who stare at type signatures and feel lost
 > This post is a series in **5 episodes**.
 >
 > * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) **(you are here)**: Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, and how to make the best use of each section.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
 > * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
 > * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
 > * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
@@ -75,7 +75,7 @@ TODO
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
 <span>Great Scott!</span>
 </div>
 
