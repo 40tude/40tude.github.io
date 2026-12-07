@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 601
 date               : 2026-12-07 15:00:00
-last_modified_date : 2026-12-07 11:17:42
+last_modified_date : 2026-12-07 12:06:46
 ---
 
 
@@ -103,7 +103,7 @@ This skill automatically enforces Rust coding standards and best practices when 
 6. If the file is fully compliant, add a comment: `// Rust guideline compliant {date}`
 ```
 
-Notice the capitals. At the time, I was convinced that ALWAYS, ANY, MUST and CRITICAL made a difference. A year later, a calm description triggers the skill just as well (see [What I learned]({%link docs/06_programmation/rust/019_ms_rust/ms_rust.md%}#6-what-i-learned)).
+Notice the capitals. At the time, I was convinced that ALWAYS, ANY, MUST and CRITICAL made a difference. A year later, a calm description triggers the skill just as well (see [What I learned]({%link docs/06_programmation/rust/019_ms_rust/ms_rust.md%}#7-what-i-learned)).
 
 It worked. Claude asked permission to read the skill, then the guidelines, and the Fibonacci example came back documented, in English, with its `// Rust guideline compliant 2025-11-18` stamp. Notice also the `{date}`: nothing told Claude which date to put there, so the stamp said when the code was written, not which version of the rules it followed.
 
