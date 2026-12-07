@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:48:55
+last_modified_date: 2026-12-07 18:57:45
 ---
 
 
@@ -84,10 +84,10 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 <span>Help information & keyboard shortcuts</span>
 </div>
 
-**Read** le content of the column on the right. Once this is done :
+**Read** the content of the column on the right. Once this is done:
 1. press `ESC` to close the Help window,
 1. press `/` and enter `struct: vec`,
-  * Please note I asked to write `struct:`, then one or more spaces, then `vec`.
+   * Please note I asked to write `struct:`, then one or more spaces, then `vec`.
 
 <div align="center">
 <img src="./assets/img35a.webp" alt="A much shorter list of options" width="600" loading="lazy"/><br/>
@@ -95,7 +95,7 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 </div>
 
 
-Now :
+Now:
 1. press `ESC`,
 1. press `?` and **read** again the content of the Help window,
 1. press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
@@ -120,12 +120,12 @@ As with your beloved code editor it is essential to be able to use the keyboard 
 
 The left sidebar acts as a quick-access navigation menu for the entire page. It lists the major groups of items related to the entity being documented. For a struct like `Vec<T>`, the sidebar typically includes entries such as:
 
-* **Sections** : Links to general page anchors like the description or examples
-* **Methods** : All inherent methods and associated functions. Note that on the page, the Implementations block starts with the `.new()` method while on left of the page, in the Methods section the methods are ordered alphabetically.
-* **Methods from Deref<Target = [...]>** : Methods inherited through the `Deref` trait
-* **Trait Implementations** : All traits implemented by the type
-* **Auto Trait Implementations** : Auto traits automatically derived by the compiler
-* **Blanket Implementations** : Traits implemented for all types meeting certain bounds
+* **Sections**: Links to general page anchors like the description or examples
+* **Methods**: All inherent methods and associated functions. Note that on the page, the Implementations block starts with the `.new()` method while on the left of the page, in the Methods section, the methods are ordered alphabetically.
+* **Methods from Deref<Target = [...]>**: Methods inherited through the `Deref` trait
+* **Trait Implementations**: All traits implemented by the type
+* **Auto Trait Implementations**: Auto traits automatically derived by the compiler
+* **Blanket Implementations**: Traits implemented for all types meeting certain bounds
 
 The sidebar allows us to jump directly to the part of the page we’re interested in, without scrolling through complex or long sections. It functions as a table of contents tailored for the type we are viewing.
 
@@ -151,7 +151,7 @@ At the top of the main content area (on the right), again, but it doesn't hurt t
 1. **The path** at the top: `std::vec`. This tells you **where** the item lives.
     * Here it is in the module `std::vec`.
     * Click on the word `vec` in `std::vec` at the very top
-    * You will land in the  module `vec` page which belongs to the `std` crate
+    * You will land in the module `vec` page which belongs to the `std` crate
 1. The **type or item name** (e.g., `struct Vec<T>`)
 1. **The declaration**: `pub struct Vec<T, A = Global>`. The actual type definition.
 
@@ -174,7 +174,7 @@ At the top of the main content area (on the right), again, but it doesn't hurt t
 
 Below the header, many items include a more detailed explanation, design notes, and carefully crafted usage examples. These examples often demonstrate idiomatic ways to use the type and highlight common patterns or pitfalls.
 
-This section can be expanded or collapsed to quickly access to the Implementations section.
+This section can be expanded or collapsed to quickly access the Implementations section.
 
 
 
@@ -193,7 +193,7 @@ This section can be expanded or collapsed to quickly access to the Implementatio
 
 This is one of the most important parts of the page. The documentation groups methods and associated items by their **impl blocks**, not strictly alphabetically or by category.
 
-Take your time to visit your new home... Scroll down and find out `impl<T> Vec<T>` then continue and find `impl<T, A> Vec<T, A>`... Usually, the first implementation  (`impl<T> Vec<T>` here) is where the core behavior of the type is defined.
+Take your time to visit your new home... Scroll down and find `impl<T> Vec<T>` then continue and find `impl<T, A> Vec<T, A>`... The first one (`impl<T> Vec<T>`) only holds the constructors (`new`, `with_capacity`, `from_raw_parts`...). The everyday methods (`push`, `pop`, `len`, `insert`...) live in `impl<T, A> Vec<T, A>`. Don't stop at the first impl block.
 
 
 <!-- * **Trait implementations** (`impl<T> SomeTrait for Vec<T>`) – grouped separately from inherent methods
@@ -211,7 +211,7 @@ Take your time to visit your new home... Scroll down and find out `impl<T> Vec<T
 <span>Methods from Deref for <code>std::vec::Vec</code></span>
 </div>
 
-In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case. Duplicate the tab in your favorite browser, press `/` (or `s`) to search, type `string`, once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String`, press ENTER, scroll down the sidebar to find the section **Methods from Deref**, it should say : `Methods from Deref<Target = str>`. Don't trust me. Do it and do it now!
+In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case. Duplicate the tab in your favorite browser, press `/` (or `s`) to search, type `string`, once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String`, press ENTER, scroll down the sidebar to find the section **Methods from Deref**, it should say: `Methods from Deref<Target = str>`. Don't trust me. Do it and do it now!
 
 <div align="center">
 <img src="./assets/img27.webp" alt="Struct String page with the sidebar section Methods from Deref to str: as_ascii, as_bytes, bytes, chars, contains" width="600" loading="lazy"/><br/>
@@ -223,7 +223,7 @@ Some types implement the `Deref` trait to behave like another underlying type. W
 
 **Marty:** And, to take your metaphor, what is the story that the documentation is telling me?
 
-**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is used. Don't you remember what you **read** in Chap 15 of the TRPL book about the implicit deref coercions: "*Deref coercion* convert a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::String::string` is still available in the brwoser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
+**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is expected. Don't you remember what you **read** in [Chap 15 of the TRPL book](https://doc.rust-lang.org/book/ch15-02-deref.html){:target="_blank"} about the implicit deref coercions: "*Deref coercion* converts a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::string::String` is still available in the browser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
 
 <div align="center">
 <img src="./assets/img28.webp" alt="len() listed under Methods from Deref to str: returns the length of self in bytes, not chars" width="600" loading="lazy"/><br/>
@@ -257,10 +257,10 @@ fn main() {
 
 **Emmett:** No! This is what you *look at* but this is **NOT** what you should **read**. Again, **read** it aloud from the very beginning, and I want to hear you loud and clear.
 
-**Marty:** Ok.. It says... `pub fn is_ascii(&self) -> bool` meaning that `.is_ascii()` take as first and unique parameter a **reference** to `self`, which means here, a reference to a `str` (`&str`) because we are in the section `Methods from Deref<Target = str>`. At the end it returns a `bool`. Then the text explains "Checks if all characters in this string are within the ASCII range.".
+**Marty:** Ok.. It says... `pub fn is_ascii(&self) -> bool` meaning that `.is_ascii()` takes as first and unique parameter a **reference** to `self`, which means here, a reference to a `str` (`&str`) because we are in the section `Methods from Deref<Target = str>`. At the end it returns a `bool`. Then the text explains "Checks if all characters in this string are within the ASCII range.".
 
 I get it! The key point here is, again, in the method signature which tells us that it is called on a **reference**. So in the code when I write `group_01.is_ascii()`, what actually happens is the following:
-1. First, since `is_ascii()` takes `&self` as its parameter, the method call syntax `group_01.is_ascii()` is essentially equivalent to calling `is_ascii(&group_01)`.
+1. First, since `is_ascii()` takes `&self` as its parameter, the method call syntax `group_01.is_ascii()` is essentially equivalent to calling `str::is_ascii(&group_01)`.
 1. But wait, `is_ascii()` is a method on `str`, not on `String` so...
 1. Rust's **deref coercion** kicks in. Since `String` implements `Deref<Target = str>`, Rust compiler automatically converts `&String` to `&str` for me. So the call effectively becomes `is_ascii(&group_01_as_str)`.
 1. This implicit conversion explains why I can call `str` methods directly on a `String` without having to explicitly write `.as_str()` or `&*` everywhere.
@@ -268,7 +268,7 @@ I get it! The key point here is, again, in the method signature which tells us t
 
 **Emmett:** This is why the section `Methods from Deref<Target = ???>` is so **IMPORTANT**. If looking in the documentation you cannot find the method you need, then first thing first, scroll down to the section `Methods from Deref<Target = ???>`.
 
-Last point before we come back to the documentation of `std::vec::Vec`. The deref coercion is **transitive**. This means that if `str` had a section `Methods from Deref<Target = Xyz> ` (which is not the case) then the methods of the type `Xyz` would have been available for `String` type.
+Last point before we come back to the documentation of `std::vec::Vec`. The deref coercion is **transitive**. This means that if `str` had a section `Methods from Deref<Target = Xyz>` (which is not the case) then the methods of the type `Xyz` would have been available for `String` type.
 
 You know what? Copy'n paste the code below in Rust Playground then press `CTRL+ENTER`.
 
@@ -284,7 +284,7 @@ fn main() {
 
 Here, `bgroup_01` is a `Box<String>`, yet we can call `is_ascii()` directly on it. Rust, at compile time (**NOT** at runtime) follows the deref chain: `Box<String> → String → str`, and finds `.is_ascii()` on `str`. That's what I call transitivity in action.
 
-Now, Marty, give me a favor. Show me how you would trace the deref chain using only the Rust Standard Library documentation.
+Now, Marty, do me a favor. Show me how you would trace the deref chain using only the Rust Standard Library documentation.
 
 **Marty:** Well... Here are the steps I would follow:
 1. On the tab where the Standard Library page is, press `/` and type `box` or `Box<T>`
@@ -301,7 +301,7 @@ Now, Marty, give me a favor. Show me how you would trace the deref chain using o
     I don't know yet what `A` is (more info later) but **reading** the signature of `deref` I understand that for a `Box<String>`, dereferencing gives me a `&String`.
 1. Now I press `/`, type `string`, use the down arrow ⬇️, highlight the line `struct std::string::String`, press `ENTER` to go to the `String` documentation page.
 1. Here I realize I have 2 possibilities.
-    1. As before, I can scroll down the sidebar and Look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it
+    1. As before, I can scroll down the sidebar and look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it
     <div align="center">
     <img src="./assets/img32.webp" alt="is_ascii under Methods from Deref to str in the String page sidebar" width="600" loading="lazy"/><br/>
     <!-- <span>Trait, Auto-Trait, and Blanket Implementations</span> -->
@@ -320,7 +320,7 @@ Now, Marty, give me a favor. Show me how you would trace the deref chain using o
 That's it, and I guess the summary is: `Box<String>` → `String` → `str` → `is_ascii()`.
 
 Hey Doc, you know what?
-1. I feel much more confortable navigating and **reading** the documentation. I know I must **read** from the beginning, check if the parameters are references or not, click here and there and follow the white rabbit, use the keyboard to navigate quickly... Thank you.
+1. I feel much more comfortable navigating and **reading** the documentation. I know I must **read** from the beginning, check if the parameters are references or not, click here and there and follow the white rabbit, use the keyboard to navigate quickly... Thank you.
 2. I understand also why you said before that, for you, the section `Methods from Deref<Target = ???>` is so **IMPORTANT**. I guess this is because deref coercion is a key element of the Rust programming language.
 
 
@@ -337,9 +337,9 @@ These sections explain:
 
 * **Which traits the type implements**, such as `Clone`, `Debug`, or `Deref`
 * **Which auto traits apply**, like `Send` or `Sync`
-* **Which blanket implementations exist**, such as `impl<T> FromIterator<T> for Vec<T>`
+* **Which blanket implementations exist**, such as `impl<T, U> Into<U> for T where U: From<T>`, written once for every type meeting the bounds
 
-These sections really help to understand how the type interacts with Rust’s trait system and what behaviors it gains automatically. However, for now, focus on the previous sections, the need to master theses one will come later.
+These sections really help to understand how the type interacts with Rust’s trait system and what behaviors it gains automatically. However, for now, focus on the previous sections, the need to master these ones will come later.
 
 
 
@@ -353,7 +353,7 @@ These sections really help to understand how the type interacts with Rust’s tr
 
 * **Use the sidebar for quick navigation** when you already know what you’re looking for (e.g., a specific method).
 * **Use the Implementations section** to understand *why* a method exists and which impl block provides it. This is especially helpful when generic bounds or trait implementations matter.
-* **Check the Methods from Deref section** when a method doesn’t appear among the inherent ones. Again types can inherit behaviors from their deref target, so many methods come from other types such as slices or string slices.
+* **Check the Methods from Deref section** when a method doesn’t appear among the inherent ones. Again, types can inherit behaviors from their deref target, so many methods come from other types such as slices or string slices.
 * **Use the Trait Implementations section** to discover what extra capabilities a type has, such as formatting, iteration, conversions, or concurrency support.
 * **Use examples and descriptions** to learn idiomatic usage rather than just API details.
 * **Use search (`CTRL+F`)** on the page to quickly find method names or trait names when the page is long.
@@ -378,7 +378,7 @@ These sections really help to understand how the type interacts with Rust’s tr
 
 
 
-**Marty:** Waouh... This is a lot of information. I didn't know all that. Hm... Can we go back to the top of the page? What's that `A = Global` thing? I met it already when I checked that `Box<T>` implements `impl<T, A> Deref for Box<T, A>`. Last time I ignored it but here, it comes again...
+**Marty:** Wow... This is a lot of information. I didn't know all that. Hm... Can we go back to the top of the page? What's that `A = Global` thing? I've already met it when I checked that `Box<T>` implements `impl<T, A> Deref for Box<T, A>`. Last time I ignored it but here, it comes again...
 
 <div align="center">
 <img src="./assets/img06.webp" alt="Documentation page of Struct Vec: pub struct Vec with an Allocator parameter, a contiguous growable array type" width="600" loading="lazy"/><br/>
@@ -386,7 +386,7 @@ These sections really help to understand how the type interacts with Rust’s tr
 </div>
 
 
-**Emmett:** That's a **default type parameter**. It means "if you don't specify an allocator, use `Global`." In everyday code you only write `Vec<T>`, and Rust silently expands it to Vec<T, Global>. You can ignore it 99% of the time. Most people just write `Vec<T>` and never think about custom allocators. However, if a project decides to use a different allocator — for example the `mimalloc` crate — then `Vec` would not use `Global` anymore but `MiMalloc` instead. You can forget it for now and continue as usual.
+**Emmett:** That's a **default type parameter**. It means "if you don't specify an allocator, use `Global`." In everyday code you only write `Vec<T>`, and Rust silently expands it to `Vec<T, Global>`. You can ignore it 99% of the time. Most people just write `Vec<T>` and never think about custom allocators. Even if a project swaps the global allocator (for example with the `mimalloc` crate and `#[global_allocator]`), `Vec` still uses `Global`: `Global` simply forwards to whatever global allocator is registered. Giving a `Vec` its own allocator (`Vec::new_in(...)`) requires the unstable `allocator_api` feature. You can forget it for now and continue as usual.
 
 
 
