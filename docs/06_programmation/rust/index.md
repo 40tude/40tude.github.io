@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-07 09:16:17
+last_modified_date: 2026-12-07 09:20:27
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -88,7 +88,7 @@ Time to put everything together in complete programs.
 How to structure an application so that it stays easy to change. Read these in order, each one builds on the previous.
 
 * [SOLID Principles in Rust: A Practical Guide]({%link docs/06_programmation/rust/022_solid/solid_00.md%}) (5 parts).
-* [Hexagonal Architecture in Rust: A Beginner's Guide]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}).
+* [Hexagonal Architecture in Rust: A Beginner's Guide]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}), in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite_01.md%}) moves to multiple adapters and ports.
 * [Learning Modular Monolith Architecture with Rust]({%link docs/06_programmation/rust/025_modular_monolith/modular_monolith_00.md%}) (7 steps and a bonus).
 * [From Monolith to Distributed Systems in Rust]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed.md%}).
 
