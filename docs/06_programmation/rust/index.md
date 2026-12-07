@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-02 17:50:17
+last_modified_date: 2026-12-07 08:36:56
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -61,7 +61,7 @@ The core ideas that make Rust different: bindings, ownership, references, and fu
 As soon as a project grows beyond a single file, we need modules, crates, and an understanding of what the build does.
 
 * [From Folders to Crates: A Practical Guide to Modern Rust Module Trees]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}): modules without `mod.rs`. Many later articles rely on it.
-* [From Source File to Executable: A Gentle Walk Through the Rust Build System]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe.md%}): what happens between `cargo build` and the `.exe`.
+* [From Source File to Executable: A Gentle Walk Through the Rust Build System]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe.md%}): what happens between `cargo build` and the `.exe`, in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/014_build_system/from_src_to_exe_01.md%}) covers libraries and packages with several binaries.
 
 ## Step 3: Types and Abstractions
 {: .no_toc }
