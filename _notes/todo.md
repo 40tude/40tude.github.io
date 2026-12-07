@@ -204,6 +204,8 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ## DONE
+* Revoir l'article ms-rust et la méthodologie
+* Découper les articles Rust qui sont trop longs à lire
 
 * Relire et améliorer les pages snowboard (c'est la saison)
   * Échauffements : l'article utilise toujours l'image de la catégorie (docs/08_snowboard/assets/img_02.webp) comme image de partage. C'est le seul sans image à lui.
