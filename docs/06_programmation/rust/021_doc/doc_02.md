@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 112
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 09:16:17
+last_modified_date: 2026-12-07 18:59:09
 ---
 
 
@@ -27,7 +27,7 @@ How to read the Rust std documentation, episode 02: what does iter() return, how
 > This post is a series in **5 episodes**.
 >
 > * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, and how to make the best use of each section.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
 > * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) **(you are here)**: Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
 > * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
 > * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
@@ -42,7 +42,7 @@ How to read the Rust std documentation, episode 02: what does iter() return, how
 - Now we investigate what `.iter()` returns, see how the compiler reads our code, and practice with the Part 1 exercises
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
 <span>Great Scott!</span>
 </div>
 
@@ -361,8 +361,11 @@ Remember math tests in school? In the problem set there was always one or two qu
 |------|--------------|----------|
 | Hover | Shows type info and brief docs | Mouse hover |
 | Go to Definition | Jumps to source/declaration | F12 or Ctrl+Click |
-| Search on docs.rust-lang.org | Find any std item | Use search bar |
-| "Methods from Deref" section | Find inherited methods | Scroll down on documentation page |
+| Search on docs.rust-lang.org | Find any std item | `/` or `S` |
+| Filter the search by kind | Shorter list of results | `struct: vec`, `fn: iter`... |
+| Help window | Keyboard shortcuts and search tricks | `?` |
+| Summary mode | Collapse all the descriptions of the page | `_` |
+| "Methods from Deref" section | Find inherited methods | Scroll down the sidebar |
 
 * Keep in mind the "left to right" and "right to left" way of reading code.
 
