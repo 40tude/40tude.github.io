@@ -7,7 +7,7 @@ image: docs/99_divers/011_slides_on_github/assets/img_00.webp
 parent: "Divers"
 #math: mathjax
 date:               2025-03-27 19:00:00
-last_modified_date: 2026-12-06 23:49:13
+last_modified_date: 2026-12-07 08:16:22
 ---
 
 # Publish Slides On GitHub with revealjs
@@ -322,6 +322,13 @@ Then open ``http://localhost:8000/slides_01.html``. If an image or a style is mi
 The 2 links below help me to test the links and the organization of the directories.
 * [Slidedeck 1]({%link slides/presentation_1/docs/slides_01.html%}){:target="_blank"}
 * [Slidedeck 2]({%link slides/presentation_2/docs/slides_02.html%}){:target="_blank"}
+
+
+### Example online
+{: .no_toc }
+
+* [Slides about compound interest (FR)]({%link docs/03_maths/022_interets_composes/slides/docs/slides.html%}){:target="_blank"}
+
 
 
 
