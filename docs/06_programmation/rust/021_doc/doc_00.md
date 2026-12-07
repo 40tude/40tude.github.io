@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:59:10
+last_modified_date: 2026-12-07 23:27:37
 ---
 
 
@@ -52,7 +52,7 @@ TODO
 ## TL;DR
 {: .no_toc }
 
-- **`read != look at`** — Learn to actually **read** documentation signatures, not just glance at them
+- **read != look at** : Learn to actually **read** documentation signatures, not just glance at them
 - Once you learn to "speak documentation," every crate (`std`, `tokio`, `axum`, `serde`...) follows the same patterns
 - **🟢 Part 1 — Navigation basics:**
   - Use VS Code hover (mouse) and F12 (Go to Definition)
@@ -95,7 +95,7 @@ TODO
 <!-- ###################################################################### -->
 ## Introduction
 
-You know that feeling when you're **reading** someone else's Rust code, you hit a method you don't recognize, you open the docs, and... you're greeted by something that looks like it was written in an alien language?
+You know that feeling when you're **reading** someone else's Rust code, you hit a method you don't recognize, you open the docs, and... You're greeted by something that looks like it was written in an alien language?
 
 Yeah, we're going to fix that today.
 
@@ -104,13 +104,14 @@ This guide is a conversation between two developers: **Marty**, who's "speaking"
 The key word here is **read**. See, too often we just glance, we skim, we decode the words—kinda like when we were kids staring at a math formula in a textbook. We didn't really *get* what it meant. The formula didn't speak to us, didn't tell us a story. Well actually, it *did* tell its story, but we weren't ready to hear it or appreciate it. So we'd rush past it and cross our fingers that eventually, through sheer repetition, we'd somehow survive.
 
 The idea here is to fight that bad habit and invest the time needed to learn a new language: **the language of Rust's Standard Library documentation**. Why? Because there's a real disconnect between the code we write and how it's documented:
-- **Method calls hide the receiver** — We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
-- **We think in concrete types; docs speak in generics** — Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
-- **Extra type parameters add noise** — That `A` in `Vec<T, A>`? It's the allocator—something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
-- **Trait bounds can overwhelm** — Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
-- **Lifetimes appear out of nowhere** — The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
 
-The good news? Once you learn to "speak documentation," these signatures become readable—even helpful. That's what this guide is about: bridging the gap between the Rust you write and the Rust you read in the docs.
+- **Method calls hide the receiver** : We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
+- **We think in concrete types; docs speak in generics** : Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
+- **Extra type parameters add noise** : That `A` in `Vec<T, A>`? It's the allocator—something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
+- **Trait bounds can overwhelm** : Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
+- **Lifetimes appear out of nowhere** : The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
+
+The good news? Once you learn to "speak documentation," these signatures become readable, even helpful. That's what this guide is about: bridging the gap between the Rust you write and the Rust you read in the docs.
 
 And besides, "Great Scott!", the Rust documentation folks didn't spend all that time and energy writing this stuff just for us to ignore it. That'd be like wasting 1.21 gigawatts. **1.21 gigawatts!!!**
 
@@ -141,11 +142,13 @@ Before we start, let's make sure we're on the same page:
 <img src="./assets/img15.webp" alt="Cover of The Rust Programming Language, second edition, by Steve Klabnik and Carol Nichols, with Ferris the crab" width="300" loading="lazy"/><br/>
 <span>The Rust Programming Book</span>
 </div>
+
 - You are somewhat frustrated because you tried but, most of the time you don't understand what you see in the Standard Library documentation.
 - You are motivated and ready to **read** a lot knowing that you are investing for the future (walk before run)
 - **OS:** Windows 11 (but the post is OS agnostic)
 - **Editor:** VS Code with [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer){:target="_blank"} installed
 - **Rust:** A working installation (run `rustc --version` to check)
+
     ```powershell
     rustc --version
     rustc 1.91.1 (ed61e7d7e 2025-11-07)
@@ -172,11 +175,13 @@ Before we dive in, let's talk about how Rust names things. This matters because 
 | `self` | The current instance (like `this` in other languages) | `fn len(&self)` |
 | `Self` | The current *type* (an alias for the implementing type) | `fn new() -> Self` |
 
-The `self` vs `Self` distinction trips up many newcomers. When you see `&self` in a method signature, it means "a **reference** to this instance." When you see `-> Self`, it means "returns the **same type** as the one we're implementing this for."
+The `self` versus `Self` (lines 4 and 5) distinction trips up many newcomers.
+- When you see `&self` in a method signature, it means “a **reference** to this instance”.
+- When you see `-> Self`, it means “returns the **same type** as the one we're implementing this for”.
 
 For example, in `impl Vec<T>`, a method returning `Self` returns a `Vec<T>`. In `impl String`, that same `Self` means `String`. The actual type depends on context.
 
-Keep this table in mind as you read signatures, it will help you parse them faster.
+Keep the previous table in mind as you read signatures, it will help you parse them faster.
 
 
 
@@ -184,6 +189,7 @@ Keep this table in mind as you read signatures, it will help you parse them fast
 
 
 Finally, here's the code we'll be dissecting throughout this guide. As part of your setup, copy it into the [Rust Playground](https://play.rust-lang.org/){:target="_blank"} or a local rust project:
+
 
 ```rust
 fn main() {
@@ -231,7 +237,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 🟢 Part 1: Easy — Finding Our Way Around
+## 🟢 Part 1: Easy - Finding Our Way Around
 
 
 
@@ -258,7 +264,9 @@ macro_rules! vec // matched arm #2
 Creates a [Vec] containing the arguments.
 ```
 
-But let's also learn to use the official documents. Go to [doc.rust-lang.org/std/](https://doc.rust-lang.org/std/){:target="_blank"} and use the search bar at the top. Type "vec" and you'll see results. Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
+But let's also learn to use the official documents. Go to [doc.rust-lang.org/std/](https://doc.rust-lang.org/std/){:target="_blank"}, click the Search button and use the search bar at the top. Type in "vec" and you'll see results.
+
+Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
 
 <div align="center">
 <img src="./assets/img04.webp" alt="Rust documentation search for vec: module std::vec, struct std::vec::Vec and macro std::vec at the top" width="600" loading="lazy"/><br/>
@@ -305,7 +313,7 @@ The top of the page looks like:
 At a high level we can identify:
 
 1. **The path** at the top: `std::vec`, this tells us **where** the item lives.
-1. **The name**: Struct Vec. Below is a link to the source code and the version in which it was first available.
+1. **The name**: `Struct Vec`. Below is a link to the source code and the version in which it was first available.
 1. **The declaration**: `pub struct Vec<T, A = Global>`, the actual type definition
 1. **Description**: A short description of what it does
 1. **Implementations**: The `impl` blocks shows all the methods available.
