@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 23:27:37
+last_modified_date: 2026-12-07 23:28:24
 ---
 
 
@@ -52,7 +52,7 @@ TODO
 ## TL;DR
 {: .no_toc }
 
-- **read != look at** : Learn to actually **read** documentation signatures, not just glance at them
+- **read != look at**: Learn to actually **read** documentation signatures, not just glance at them
 - Once you learn to "speak documentation," every crate (`std`, `tokio`, `axum`, `serde`...) follows the same patterns
 - **🟢 Part 1 — Navigation basics:**
   - Use VS Code hover (mouse) and F12 (Go to Definition)
@@ -105,11 +105,11 @@ The key word here is **read**. See, too often we just glance, we skim, we decode
 
 The idea here is to fight that bad habit and invest the time needed to learn a new language: **the language of Rust's Standard Library documentation**. Why? Because there's a real disconnect between the code we write and how it's documented:
 
-- **Method calls hide the receiver** : We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
-- **We think in concrete types; docs speak in generics** : Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
-- **Extra type parameters add noise** : That `A` in `Vec<T, A>`? It's the allocator—something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
-- **Trait bounds can overwhelm** : Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
-- **Lifetimes appear out of nowhere** : The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
+- **Method calls hide the receiver**: We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
+- **We think in concrete types; docs speak in generics**: Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
+- **Extra type parameters add noise**: That `A` in `Vec<T, A>`? It's the allocator—something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
+- **Trait bounds can overwhelm**: Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
+- **Lifetimes appear out of nowhere**: The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
 
 The good news? Once you learn to "speak documentation," these signatures become readable, even helpful. That's what this guide is about: bridging the gap between the Rust you write and the Rust you read in the docs.
 
@@ -300,7 +300,7 @@ Look for `vec` in the `std` module (aka `std::vec`), select the line that says `
 > Side Note:
 >
 >* On the previous page you can click on any of the links `Vec`.
->* Or better yet, go back to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, search for `vec` and click on the second item in the list : `struct std::vec::Vec` (not the `macro std::vec` as before)
+>* Or better yet, go back to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, search for `vec` and click on the second item in the list: `struct std::vec::Vec` (not the `macro std::vec` as before)
 
 
 The top of the page looks like:
