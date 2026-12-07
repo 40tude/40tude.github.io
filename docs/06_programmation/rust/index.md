@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-07 09:08:32
+last_modified_date: 2026-12-07 09:12:03
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -80,7 +80,7 @@ Time to put everything together in complete programs.
 * [Multithreaded Mandelbrot Sets in Rust]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}): threads and performance on a visual problem, in 3 episodes. [Episode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}) adds benchmarking and threads, [Episode 02]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_02.md%}) refactors and tries a bad idea.
 * [Building Conway's Game of Life in Rust with Pixels and Winit]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}), a series in 5 episodes, followed by [Understanding GPU Selection and Performance]({%link docs/06_programmation/rust/017_game_of_life/gpu.md%}) in 2 episodes.
 * [How to Deploy Your Rust API on Heroku]({%link docs/06_programmation/rust/011_api_heroku/api_heroku.md%}), followed by [CI/CD for Rust]({%link docs/06_programmation/rust/012_api_heroku_2/api_heroku_2.md%}).
-* [From Zero to Ready to Contribute: Illustrated with Microsoft Edit]({%link docs/06_programmation/rust/018_msedit/ms_edit.md%}): from the first fork to the first pull request on a real project.
+* [From Zero to Ready to Contribute: Illustrated with Microsoft Edit]({%link docs/06_programmation/rust/018_msedit/ms_edit.md%}): from the first fork to the first pull request on a real project, in 2 episodes. [Episode 01]({%link docs/06_programmation/rust/018_msedit/ms_edit_01.md%}) covers the pull request.
 
 ## Step 5: Software Architecture
 {: .no_toc }
