@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 09:16:17
+last_modified_date: 2026-12-07 17:58:19
 ---
 
 
@@ -84,14 +84,25 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 <span>Help information & keyboard shortcuts</span>
 </div>
 
-Press `ESC` to close the Help window then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
+**Read** le content of the column on the right. Once this si done
+1. press `ESC` to close the Help window
+1. press `/` and enter `struct: vec`
+  * Please note I asked to write `struct:`, then one or more spaces, then `vec`.
+
+<div align="center">
+<img src="./assets/img35a.webp" alt="A much shorter list of options" width="600" loading="lazy"/><br/>
+<span>Shorter list (37 vs 200) of options</span>
+</div>
+
+
+Now, press `ESC`, press `?` and **read** again the content of the Help window. Press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
 
 <div align="center">
 <img src="./assets/img36.webp" alt="Struct Vec page in summary mode: description collapsed, Implementations listing new, with_capacity and from_raw_parts" width="600" loading="lazy"/><br/>
 <span>Summary of the page</span>
 </div>
 
-As with your beloved code editor it is important to be able to use the keyboard rather than the mouse if you want to save time, lot of time.
+As with your beloved code editor it is essential to be able to use the keyboard rather than the mouse if you want to save time, a lot of time.
 
 
 
