@@ -3,7 +3,7 @@ published: true
 lang: en-US
 layout: default
 title: Microsoft Pragmatic Rust Guidelines with Claude
-description: How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
+description: Make Claude Code follow the Microsoft Pragmatic Rust Guidelines. Install the ms-rust plugin, test it, keep it up to date.
 image: docs/06_programmation/rust/019_ms_rust/assets/img00.webp
 twitter:
   card: summary_large_image
@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-04-05 19:00:00
+last_modified_date : 2026-12-07 11:17:43
 ---
 
 
@@ -19,14 +19,9 @@ last_modified_date : 2026-04-05 19:00:00
 # Microsoft Pragmatic Rust Guidelines with Claude
 {: .no_toc }
 
-How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
+Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin we install in one command
 {: .lead }
 
-
-
-<!-- <h2 align="center">
-<span style="color:orange"><b> 🚧 This post is under construction 🚧</b></span>
-</h2> -->
 
 
 
@@ -36,32 +31,20 @@ How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
 ## TL;DR
 {: .no_toc }
 
-* Automatically enforces Microsoft Rust coding standards through Claude skills
-* Simple 3-step setup: download guidelines, create/tune `SKILL.md`, test with a Rust project
-* Claude will automatically apply guidelines to all future `.rs` files
-* VSCode + Win11 (not tested elsewhere)
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## History
-{: .no_toc }
-
-* April 2026:
-    * replace links to `.png` images with descriptions
-    * remove links which are not read by claude
-    * many other small improvements in the script `new-skill.ps1`
-    * create a [GitHub repo](https://github.com/40tude/ms_rust_skill)
-* Feb. 2026: slash commands merged into skills, new frontmatter fields, Agent Skills open standard
-
-
+* `ms-rust` is a Claude Code plugin built from the Microsoft Pragmatic Rust Guidelines. Before Claude writes or reviews Rust code, it reads the rules that apply to the task.
+* One command installs it: `claude plugin install ms-rust --marketplace 40tude/ms_rust_skill`
+* It also brings `/ms-rust:setup-lints` (the Microsoft lint set in `Cargo.toml`) and `rust-reviewer` (a read-only code reviewer)
+* The plugin version is the date of the guidelines (`2026.11.30`). One command updates it.
+* Source on [GitHub](https://github.com/40tude/ms_rust_skill){:target="_blank"}. How it all started in 2025: [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})
+* Win11 + VS Code. Should work elsewhere but not tested.
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Judge Dredd in his helmet above the words Follow the Rules" width="600" loading="lazy"/><br/>
-<span>A step-by-step guide to leveraging Claude and Microsoft's Rust Guidelines in VSCode.</span>
+<img src="./assets/img00.webp" alt="Judge Dredd in his helmet above the words Follow the Rules" width="600"/><br/>
+<span>Claude, meet the rules.</span>
 </div>
 
-
+{: .note }
+> In a hurry? Jump to the [checklist](#3-checklist-install-and-test-the-plugin). Everything else explains what happens behind it.
 
 
 
@@ -73,8 +56,6 @@ How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
 - TOC
 {:toc}
 
-* If you just want the skill, read the `README.md` on the [repo](https://github.com/40tude/ms_rust_skill).
-* If you are in hurry, start reading from [Update (2025-11-28)](#5-update-2025-11-28).
 
 
 
@@ -82,16 +63,20 @@ How to transform the Pragmatic Rust Guidelines into a Claude skill, step by step
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 0. Prerequisites
-In the following I suppose:
-- Windows 11
-- Rust installed
-- VSCode installed
-- "Claude Code for VSCode" extension installed
-- VSCode is closed
+## 1. Why?
 
-If you run Linux or MacOS, the procedure should be similar except may be, the names of the directories.
+Microsoft publishes the [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html){:target="_blank"}. Before being a set of rules for AI, it is a well-written book: about 90 guidelines, each with an id (`M-PANIC-ON-BUG`, `M-PUBLIC-DEBUG`...), a one-line "why", and examples. Think of the C++ Core Guidelines, but for Rust and much shorter.
 
+Left alone, Claude writes Rust that compiles and works. But "works" is not "idiomatic", and it is certainly not "the way your team agreed to write Rust". Should this function panic or return an error? Does this public type implement `Debug`? Is this magic number explained? Claude will make a choice. We want it to make *the* choice described in the guidelines, and to tell us when it deviates.
+
+The obvious idea is to paste the guidelines into every conversation. It doesn't scale. Microsoft offers the whole book as a single text file, `all.txt`, for AI agents. That file is about 34k tokens. Loading it in full at every Rust task is expensive, and too big for Claude's `Read` tool anyway (it stops at about 25k tokens).
+
+What we want instead:
+- Claude knows the guidelines **exist**, at almost no cost.
+- When a Rust task shows up, it loads a short index.
+- From that index it reads only the sections that matter: panics and `unsafe` for this function, documentation for that public API, and so on.
+
+This is exactly what Claude Code **skills** are made for. And a **plugin** is the way to ship a skill (plus a few friends) so that anybody can install and update it with one command.
 
 
 
@@ -100,688 +85,445 @@ If you run Linux or MacOS, the procedure should be similar except may be, the na
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 1. Create the Skill Structure
+## 2. What is in the plugin
 
-Open a PowerShell terminal (WIN+X then i)
+The plugin is named `ms-rust`. It lives in a marketplace named `40tude`, which is simply my GitHub repo [40tude/ms_rust_skill](https://github.com/40tude/ms_rust_skill){:target="_blank"}. It contains three things:
 
-```powershell
-# Create the skill directory
-New-Item "$env:USERPROFILE/.claude/skills/ms-rust" -ItemType Directory
-
-# Navigate to the directory
-cd "$env:USERPROFILE/.claude/skills/ms-rust"
-
-# Download the Microsoft Rust guidelines
-Invoke-WebRequest -Uri "https://microsoft.github.io/rust-guidelines/agents/all.txt" -OutFile "./rust-guidelines.txt"
-
-# To verify
-ls
-```
-
-If you prefer the GUI remember you can use:
-* WIN+E to load file explorer
-* CTRL+L to set the focus where it should
-* Type `%USERPRFILE%` or `%TMP%` when needed
-
-<div align="center">
-<img src="./assets/img01.webp" alt="Windows File Explorer with %USERPROFILE% typed in the address bar" width="600" loading="lazy"/><br/>
-<!-- <span>A step-by-step guide to leveraging Claude and Microsoft's Rust Guidelines in VSCode.</span> -->
-</div>
+| Component | Name in Claude Code | Who triggers it | What it does |
+|---|---|---|---|
+| Skill | `ms-rust:ms-rust` | Claude, automatically | Points Claude to the guideline files that match the task |
+| Command | `/ms-rust:setup-lints` | You, once per project | Adds the Microsoft lint set to `Cargo.toml`, runs `cargo clippy` |
+| Subagent | `ms-rust:rust-reviewer` | You, on request | Reviews Rust code, reports findings with guideline ids. Never edits files |
 
 
-If you are not sure of the path to Claude you can use:
 
-```powershell
-Test-Path "$env:USERPROFILE\.claude"
-```
-Read the doc, and try different directories. Indeed for what I understand (but it is not yet crystal clear) Claude Code (CLI) and Claude Desktop (GUI) are 2 different beasts.
-
-
-### Side Note
+### How a skill works
 {: .no_toc }
 
-Read the [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html). Before becoming a set of recommendations for AI, the Pragmatic Rust Guidelines are first a collection of well-structured, readable guidelines presented as a Rustdoc-generated book.
+A skill is a folder with a `SKILL.md` file and, optionally, other files next to it. Here is what happens in a Claude Code session:
 
-You can watch the end of this video
+1. **At startup**, Claude only sees the **name** and the **description** of each skill. Ours says: *"Use BEFORE writing, modifying, refactoring or reviewing any Rust code (.rs files) or Cargo.toml..."*. A few dozen tokens.
+2. **When we ask for Rust work**, Claude recognizes that the description matches and calls the skill. Only then is the full `SKILL.md` loaded: how to apply the rules, and an index of the 13 guideline files.
+3. **Then Claude reads** `universal.md` (always), plus the files whose "Read when" matches the task. For a CLI tool that reads a file, that's typically `application.md`, `correctness.md` and `documentation.md`. Not the FFI or macro rules.
 
-<!-- <div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/uDtMuS7BExE?si=tUzYObH0CAZfkZXb&amp;start=1510" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div> -->
-
-<figure style="max-width: 560px; margin: auto;">
-    <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe loading="lazy"
-        src="https://www.youtube.com/embed/uDtMuS7BExE"
-        title=""
-        style="position: absolute; inset: 0; width: 100%; height: 100%;"
-        allowfullscreen>
-        </iframe>
-    </div>
-    <figcaption style="text-align: center;"></figcaption>
-</figure>
-
-
-
-### Side Note
-{: .no_toc }
-
-A long time ago, when C++11 was introduced, there was a need to help developers transition from "old" to "modern" C++. In addition, there were so many ways to accomplish the same thing in C++ that some form of guidance became necessary. Finally, it was crucial to explain what should be avoided (raw pointers...), what should be promoted (RAII...), and why. This is why the C++ Core Guidelines were created at that time (Bjarne Stroustrup, [CppCon 2015](https://isocpp.org/blog/2015/09/bjarne-stroustrup-announces-cpp-core-guidelines?utm_source=chatgpt.com)).
-
-If you’re interested, you can [read this page](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 2. Create the `SKILL.md` File
-
-You are in the directory : `%USERPROFILE%/.claude/skills/ms-rust`
-
-Open VSCode in this directory
-
-```powershell
-
-code .
-```
-
-**IMPORTANT**: Do not use Notepad as it will modify the file without your knowledge.
-
-In VSCode, create a file named **SKILL.md** (the UPPERCASE letters are important) with the following content from the first 3 dashes to the last 3 dashes inclusive (YAML Frontmatter):
-
-
-
+Here is one entry of that index, as Claude sees it:
 
 ```markdown
----
-name: ms-rust
-description: ALWAYS use this skill BEFORE writing or modifying ANY Rust code (.rs files), even for simple Hello World programs. Enforces Microsoft Rust coding guidelines, applies M-CANONICAL-DOCS documentation, adds compliance comments, and validates against rust-guidelines.txt. This skill is MANDATORY for all Rust development.
----
-
-# Rust Development
-This skill automatically enforces Rust coding standards and best practices when creating or modifying Rust code.
-
-## Instructions
-
-**CRITICAL**: This skill MUST be invoked for ANY Rust code operation, including:
-- Creating new .rs files (even simple examples like Hello World)
-- Modifying existing .rs files (any change, no matter how small)
-- Reviewing Rust code
-- Refactoring Rust code
-
-**Process**:
-1. Read the [rust-guidelines.txt](rust-guidelines.txt) to understand all compliance requirements
-2. Before writing/modifying ANY Rust code, ensure edits are conformant to the guidelines
-3. Apply proper M-CANONICAL-DOCS documentation format
-4. Add compliance comments
-5. Comments must ALWAYS be written in American English, unless the user explicitly requests ‘write comments in French’ or provides another clear instruction specifying a different comment language.
-6. If the file is fully compliant, add a comment: `// Rust guideline compliant {date}` where {date} is the guideline date/version
-
-**No exceptions**: Even for trivial code like "Hello World", guidelines must be followed.
-
----
-
+### `guidelines/correctness.md` - Correctness Guidelines
+- Read when: Panics vs errors, panic messages, any `unsafe` code, soundness.
+- Ids: M-PANIC-CONTINUATION, M-PANIC-IS-STOP, M-PANIC-MESSAGE, M-PANIC-ON-BUG, M-UNSAFE-IMPLIES-UB, M-UNSAFE, M-UNSOUND
 ```
 
+This is called *progressive disclosure*: the 34k tokens are there, but Claude pays only for the part it needs.
 
-* **Warning**: The `name` field must contain only lowercase letters and hyphens (no underscores).
-* Since early 2026, the `name` field is technically optional (Claude uses the directory name as fallback). I still recommend setting it explicitly. Less ambiguity, fewer surprises.
-* Based on my experience... I **strongly** recommend to use the same name for the directory and the skill (`ms-rust` here, in our case).
-* The `description` is important (see the Side Note below) because this is what helps Claude to decide to apply such or such skill. For example here we make clear that the skill apply to "ANY Rust code".
-* It seems uppercase matters. I did some tests to confirm it. Do you see ALWAYS, ANY and **CRITICAL** above?
-* Be specific. See point 5 for example.
-* The official docs now recommend keeping `SKILL.md` under 500 lines. For detailed reference material, use separate files in the skill directory and reference them from `SKILL.md`. This is exactly what we do later with the splitting approach.
-* Don't be surprised if you have to iterate few times before your reach your Nirvana.
+The skill is a **reference** skill: it gives knowledge to the agent that writes the code. So it runs *inline*, in the main conversation. I insist on this point because my first version ran it in a separate subagent (`context: fork`), and that was a mistake: the subagent read the rules, and the agent writing the code never saw them. More on this in [section 6](#6-what-i-learned).
 
 
 
-### Side Note
+### The version is a date
 {: .no_toc }
 
-For what I understood, here is what happen when starting a conversation
-1. The skills are already indexed. Claude does NOT browse the `.claude/skills` directory at the beginning of each conversation. The Claude Code System has already scanned this directory and provided Claude with a list of available skills.
-2. Claude receives a prepared list. In its system instructions, there is a section that lists the available skills with their name and description (extracted from `SKILL.md` ). For example:
-    ```xml
-    <available_skills>
-    <skill>
-        <name>ms-rust</name>
-        <description>ALWAYS use this skill BEFORE writing or modifying ANY Rust code...</description>
-    </skill>
-    </available_skills>
-    ```
-3. Claude don't read `SKILL.md` at startup. It never reads the entire contents of `SKILL.md` files before we ask something. It just see the short description. This is why its content is important.
-4. Invoking the skill. When Claude decides to use a skill (based on its description), it use the Skill tool with the name of the skill. That's when the entire contents of `SKILL.md` are injected into the conversation.
-5. Applying the instructions. Once the skill is invoked, Claude sees all the detailed instructions from `SKILL.md` and have to follow them for the task at hand.
+Microsoft now writes a line at the top of `all.txt`:
 
-**About invocation control** (added Feb. 2026): by default, Claude and us can invoke a skill. But two frontmatter fields let us change this behavior. If we set `disable-model-invocation: true` then only US can trigger the skill (Claude will not auto-invoke it). If we set `user-invocable: false` the skill is a background knowledge that Claude uses when relevant, but that does not show up in the `/` menu. For `ms-rust` we want Claude to auto-invoke it, so the defaults are fine.
+```text
+It was last generated on: 2026-11-30
+```
 
-So the flow looks more or less like this:
-* Start of conversation: Claude knows the names/descriptions of the available skills.
-* Rust task requested: Claude sees that ms-rust corresponds, it invokes the skill.
-* Skill invoked: the complete content of `SKILL.md` appears, it reads and apply the instructions.
+This date is the version of everything:
+- the plugin version is `2026.11.30`,
+- the skill tells Claude which guidelines date it applies,
+- and Claude adds a stamp at the top of each compliant file: `// Rust guideline compliant 2026-11-30`.
+
+Six months from now, one look at a source file tells us which edition of the rules it followed.
 
 
 
 
-### File Organization
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 3. Checklist: install and test the plugin
+
+This is the part to follow line by line. I assume:
+- Windows 11
+- Rust installed (`rustup`, `cargo`)
+- VS Code with the **Claude Code** extension, and you are logged in
+
+Every command goes in a PowerShell terminal: WIN+X, then I. You can also use the terminal inside VS Code (CTRL+ù on a French keyboard, CTRL+` on a US one).
+
+
+
+### 3.1 Check the prerequisites
 {: .no_toc }
 
-```
-C:\Users\<your_name>\.claude\
-└── skills\
-    └── ms-rust\
-        ├── SKILL.md
-        └── rust-guidelines.txt
-```
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 3. Test the Skill
-
-Return to the terminal which should still be open.
+- [ ] Check Rust:
 
 ```powershell
-# Create a test project
-cd $env:TEMP
-cargo new test_skills
-cd test_skills/
-
-# Open the directory in VSCode
-code .
+cargo --version
 ```
 
-In VSCode:
-1. Open the `src/main.rs` file
-2. Open Claude and ask to modify the code, for example:
-   - "Modify `main.rs` to display the first 10 Fibonacci numbers"
-3. Claude will ask permission to read the `SKILL.md` then `rust-guidelines.txt` and automatically apply the Microsoft Rust guidelines while generating the code.
+- [ ] Expected: something like `cargo 1.100.1 (...)`. If the command is unknown, install Rust from [rustup.rs](https://rustup.rs/){:target="_blank"} first.
+
+- [ ] Check the Claude Code command line (CLI):
+
+```powershell
+claude --version
+```
+
+- [ ] Expected: something like `2.1.330 (Claude Code)`.
+- [ ] If the command is unknown: the VS Code extension does not always put `claude` in the PATH. Install the CLI, then **close and reopen** the terminal:
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+- [ ] Run `claude --version` again. If `claude` asks you to log in at some point, follow the prompt: it is the same account as in VS Code.
 
 
 
+### 3.2 Remove an old version (only if you followed the 2025 version of this article)
+{: .no_toc }
+
+- [ ] Check whether a hand-copied skill exists:
+
+```powershell
+Test-Path "$env:USERPROFILE\.claude\skills\ms-rust"
+```
+
+- [ ] If the answer is `True`, delete it. Otherwise Claude would have two Rust skills, and the old one has known bugs (see the [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})):
+
+```powershell
+Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\skills\ms-rust"
+```
 
 
 
+### 3.3 Install the plugin
+{: .no_toc }
+
+- [ ] Run:
+
+```powershell
+claude plugin install ms-rust --marketplace 40tude/ms_rust_skill
+```
+
+- [ ] Expected, at the end:
+
+```text
+Successfully added marketplace: 40tude (declared in user settings)
+Successfully installed plugin: ms-rust@40tude (scope: user)
+```
+
+In one go, this command declares the marketplace `40tude` (my GitHub repo), downloads it, and installs the plugin for your user account. It is then active in **all** your projects.
+
+{: .note }
+> With a Claude Code older than 2.1.275, the one-step form does not exist. Use two commands instead: `claude plugin marketplace add 40tude/ms_rust_skill`, then `claude plugin install ms-rust@40tude`.
 
 
 
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 4. Verification
+### 3.4 Check the installation
+{: .no_toc }
 
-After the modifications have been made, the code should:
-- Comply with Microsoft Rust conventions
-- Have a `// Rust guideline compliant <date>` comment if fully compliant
-- Include appropriate documentation for public functions
-- Comments be in English
+- [ ] Run:
 
+```powershell
+claude plugin list
+```
+
+- [ ] Expected, among other plugins:
+
+```text
+  > ms-rust@40tude
+    Version: 2026.11.30
+    Scope: user
+    Status: enabled
+```
+
+The version may be more recent than `2026.11.30`: it is the date of the latest guidelines.
+
+
+
+### 3.5 Create a test project
+{: .no_toc }
+
+- [ ] Run:
+
+```powershell
+cd $env:TEMP
+cargo new test_ms_rust
+code test_ms_rust
+```
+
+- [ ] VS Code opens on the project. If it was already open, the extension must start a **new** Claude session to see the plugin: close the Claude panel and open a new one.
+
+
+
+### 3.6 Ask Claude for some Rust code
+{: .no_toc }
+
+- [ ] Open `src/main.rs`.
+- [ ] Open the Claude panel and type:
+
+```text
+Modify main.rs to display the first 10 Fibonacci numbers.
+```
+
+- [ ] Watch the steps Claude displays. In this order, we should see:
+    - a call to the skill `ms-rust:ms-rust`,
+    - the reading of `guidelines/universal.md`, then one or two other guideline files (`application.md`, `correctness.md`...),
+    - only then, the edit of `main.rs`.
+- [ ] Claude may ask permission to read files under `.claude\plugins\cache\40tude\...`: accept. These are the guideline files.
+- [ ] Check the first line of `main.rs`:
 
 ```rust
-// Rust guideline compliant 2025-11-18
-
-/// Prints the first 10 Fibonacci numbers to stdout.
-///
-/// This function generates and displays the Fibonacci sequence where each number
-/// is the sum of the two preceding ones, starting from 0 and 1.
-///
-/// # Examples
-///
-/// ```
-/// main();
-/// // Output:
-/// // Fibonacci number 1: 0
-/// // Fibonacci number 2: 1
-/// // ...
-/// // Fibonacci number 10: 34
-/// ```
-fn main() {
-    print_fibonacci(10);
-}
-
-/// Calculates and prints the first n Fibonacci numbers.
-///
-/// # Examples
-///
-/// ```
-/// print_fibonacci(5);
-/// ```
-///
-/// # Panics
-///
-/// Panics if n is 0.
-fn print_fibonacci(n: usize) {
-    let mut prev = 0u64;
-    let mut curr = 1u64;
-
-    println!("Fibonacci number 1: {}", prev);
-
-    if n > 1 {
-        println!("Fibonacci number 2: {}", curr);
-    }
-
-    for i in 3..=n {
-        let next = prev + curr;
-        println!("Fibonacci number {}: {}", i, next);
-        prev = curr;
-        curr = next;
-    }
-}
+// Rust guideline compliant 2026-11-30
 ```
 
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 5. Update (2025-11-28)
-
-Everything was working like a charm then, at one point, I got this message (in red) from Claude Code.
-
-```
-Error: File content (25630 tokens) exceeds maximum allowed tokens (25000).
-Please use offset and limit parameters to read specific portions of the file,
-or use the GrepTool to search for specific content.
-```
-
-I get in touch with the guys in charge of the Pragmatic Rust Guidelines but they say they expect to see the file growing rather than shrinking. So I can't get help from this side.
-
-One thing... May be I could split the document into multiples documents and let Claude discover them as needed. That would be even consistent with the discovery process we discussed before.
-
-First, let's split the original file with a Powershell script. Here is how the directories are organized:
-
-<!-- C:\Users\phili\OneDrive\Documents\Programmation\rust\95_ms_rust_guidelines\ms_skill -->
-
-```
-/.
-│   new-skill.ps1
-├───in
-    all.txt
-    SKILL.md
-```
-
-* The idea is that I drop into the `in` directory the latest version of the guidelines I can get from Github (see `all.txt` on this [page](https://microsoft.github.io/rust-guidelines/agents/index.html)).
-* Then I call the script `new-skill.ps1`.
-* To finish I copy the created directory (`ms-rust` here) into the `%USERPROFILE%/.claude/skill` and i'm done.
-
-Here is the script I use in Feb,2026 (latest version available in the [repo](https://github.com/40tude/ms_rust_skill)):
-
+- [ ] Read Claude's summary. It usually names a few guideline ids (`M-DOCUMENTED-MAGIC` for a named constant, for example) and explains any rule it chose not to apply. During my tests it skipped `M-MIMALLOC-APPS` (use the mimalloc allocator) for a tiny program, and said why.
+- [ ] Run the program:
 
 ```powershell
-param(
-    [string]$InputFile = ''
-)
+cargo run
+```
 
-# Resolve paths relative to script location
-$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
-if (-not $scriptDir) { $scriptDir = Get-Location }
 
-# Editable directories (change here if you want different locations)
-$inDir = Join-Path $scriptDir 'in'
-$outDir = Join-Path $scriptDir 'ms-rust'
 
-# Helper: produce a short relative path for nicer output
-function Get-ShortPath([string]$path) {
-    try {
-        if ($null -ne $path -and $path.StartsWith($scriptDir)) {
-            $rel = $path.Substring($scriptDir.Length)
-            if ($rel.StartsWith('\') -or $rel.StartsWith('/')) { $rel = $rel.Substring(1) }
-            return $rel
+### 3.7 Add the Microsoft lints
+{: .no_toc }
+
+- [ ] In the Claude panel, type:
+
+```text
+/ms-rust:setup-lints
+```
+
+- [ ] Claude adds `[lints.rust]` and `[lints.clippy]` to `Cargo.toml`, copied from Microsoft's list, then runs `cargo clippy` and reports the warnings.
+- [ ] On a fresh project, expect warnings from `clippy::cargo_common_metadata`: `Cargo.toml` has no `description`, `license`, `repository`... Claude explains how to add them, or how to opt out for a private program. It does not fix anything without asking.
+
+
+
+### 3.8 Ask for a review
+{: .no_toc }
+
+- [ ] In the Claude panel, type:
+
+```text
+Review this crate with rust-reviewer.
+```
+
+- [ ] Claude hands the job to the `rust-reviewer` subagent. It reads the guidelines, the code, runs `cargo clippy`, and returns a report: **Must fix**, **Should fix**, **Consider**, each finding with a file, a line, and a guideline id.
+
+
+
+### If something does not work
+{: .no_toc }
+
+- `claude plugin list` does not show `ms-rust@40tude`: run the install command of step 3.3 again and read its error message.
+- The plugin is listed but Claude never calls the skill: open a **new** Claude session (the list of skills is built at startup). In the panel, type `/` and look for `ms-rust:ms-rust` in the list.
+- The skill is called but no guideline file is read: check that you accepted the read permission of step 3.6.
+- Still stuck? Open a [discussion](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"}.
+
+That's it. From now on, every Rust task in every project goes through the guidelines.
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 4. Six months later: update the plugin
+
+Microsoft keeps working on the guidelines. Between February and November 2026, `all.txt` grew from 90 to 136 KB and gained three sections (Correctness, Macros, Project). When a new version comes out, I rebuild the plugin (next section). On your side, here is what to do.
+
+
+
+### Which version do I have?
+{: .no_toc }
+
+Two ways:
+- `claude plugin list` shows `Version: 2026.11.30`.
+- The stamp at the top of the files Claude wrote: `// Rust guideline compliant 2026-11-30`.
+
+The latest date is the one written on Microsoft's [Agents & LLMs page](https://microsoft.github.io/rust-guidelines/agents/index.html){:target="_blank"}, in `all.txt`, and in the [README](https://github.com/40tude/ms_rust_skill){:target="_blank"} of the repo.
+
+
+
+### Update by hand
+{: .no_toc }
+
+- [ ] Refresh the marketplace (download the latest version of the repo):
+
+```powershell
+claude plugin marketplace update 40tude
+```
+
+- [ ] Update the plugin:
+
+```powershell
+claude plugin update ms-rust@40tude
+```
+
+- [ ] Check with `claude plugin list`, then open a new Claude session.
+
+
+
+### Or let Claude Code do it
+{: .no_toc }
+
+Auto-update is on by default for Anthropic's marketplaces, but **off** for third-party ones like `40tude`. To turn it on:
+- [ ] Run `claude` in a terminal (the interactive CLI), then type `/plugin`.
+- [ ] Go to the **Marketplaces** tab, select `40tude`, and enable auto-update.
+
+Claude Code then checks for a new version at startup.
+
+
+
+### What about my existing files?
+{: .no_toc }
+
+Nothing breaks. Files stamped `2026-11-30` stay as they are. The next time Claude modifies one of them, it applies the new rules and updates the date of the stamp. No need to rewrite a whole project.
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 5. Behind the scenes: how I maintain the plugin
+
+This section is for the curious, and for future me. The plugin is not written by hand: a PowerShell 7 script builds it from Microsoft's `all.txt`. Here is the layout of the repo:
+
+```text
+ms_rust_skill/
+│   README.md
+├───.claude-plugin/
+│       marketplace.json              the "40tude" marketplace, lists the plugin
+├───plugins/ms-rust/
+│   ├───.claude-plugin/plugin.json    name, version (the date)
+│   ├───skills/ms-rust/
+│   │       SKILL.md                  generated: rules + index
+│   │       guidelines/*.md           generated: one file per section
+│   ├───skills/setup-lints/
+│   │       SKILL.md
+│   │       lints.toml                generated: Microsoft's lint set, verbatim
+│   └───agents/rust-reviewer.md
+├───tools/
+│       build.ps1                     the build script
+│       SKILL.template.md             template of the generated SKILL.md
+│       all.txt                       the source, versioned with the rest
+└───legacy/                           the 2025-2026 version, for the record
+```
+
+
+
+### The update loop
+{: .no_toc }
+
+When Microsoft publishes a new `all.txt`:
+
+- [ ] Download it and rebuild everything:
+
+```powershell
+./tools/build.ps1 -Download
+```
+
+- [ ] Read the output. A normal run looks like this:
+
+```text
+Guidelines date: 2026-11-30 -> plugin version 2026.11.30
+Wrote lints.toml
+Wrote guidelines/ai.md                         5 ids  ~ 1802 tokens
+...
+Wrote guidelines/libs_ux.md                   14 ids  ~ 6410 tokens
+Wrote SKILL.md (78 lines)
+plugin.json version: 2026.11.30
+Done: 13 guideline files, 90 ids, ~32189 tokens in total.
+√ Validation passed
+```
+
+- [ ] Review the changes with `git diff`. Since `all.txt` is versioned too, the diff shows exactly what Microsoft changed, and how it landed in the plugin.
+- [ ] Test (see below), then commit and push. Users get the new version with the commands of [section 4](#4-six-months-later-update-the-plugin).
+
+
+
+### What the script does
+{: .no_toc }
+
+1. **Reads the date.** It looks for the line `It was last generated on: YYYY-MM-DD` by pattern, not by line number. No date, no build: the script stops instead of shipping an unversioned plugin.
+2. **Extracts the lint set.** The two TOML blocks (`[lints.rust]`, `[lints.clippy]`) are copied verbatim into `lints.toml`, before any cleaning.
+3. **Cleans the prose, never the code.** Links become plain text (Claude cannot follow them), the 5 images become a text description, mdBook tags and anchors go away. Code blocks are copied untouched. This matters, see [section 6](#6-what-i-learned).
+4. **Splits by section.** One file per section, skipping empty ones. File names are stable (`universal.md`, `libs_ux.md`), with no number: when Microsoft inserts a section, nothing shifts.
+5. **Generates `SKILL.md`** from the template: the date, plus the index (title, "Read when", ids) of each file.
+6. **Writes the version** in `plugin.json` and runs `claude plugin validate`.
+
+Here is the heart of step 3, the function that applies a cleaning only outside code blocks:
+
+```powershell
+function Update-Prose([string[]]$Lines, [scriptblock]$Transform) {
+    $out = [System.Collections.Generic.List[string]]::new()
+    $prose = [System.Collections.Generic.List[string]]::new()
+    $inFence = $false
+    foreach ($line in $Lines) {
+        $isFence = $line -match '^\s*(>\s*)*```'
+        if ($inFence) {
+            $out.Add($line)
+            if ($isFence) { $inFence = $false }
+            continue
         }
-    } catch { }
-    return $path
-}
-
-# Determine input path
-if (-not $InputFile) {
-    $inputPath = Join-Path $inDir 'all.txt'
-    if (-not (Test-Path $inputPath)) {
-        Write-Error "Default input file not found: $inputPath"
-        exit 1
-    }
-} else {
-    if (Test-Path $InputFile) {
-        $inputPath = (Resolve-Path -LiteralPath $InputFile).ProviderPath
-    } else {
-        # Try in/ directory and common extensions
-        $candidate = Join-Path $inDir $InputFile
-        if (Test-Path $candidate) { $inputPath = $candidate }
-        else {
-            $found = $false
-            foreach ($ext in @('.txt', '.md')) {
-                $try = $candidate + $ext
-                if (Test-Path $try) { $inputPath = $try; $found = $true; break }
-            }
-            if (-not $found) {
-                Write-Error "Input file not found: tried '$InputFile' and 'in\$InputFile(.txt|.md)'"
-                exit 1
-            }
+        if ($isFence) {
+            if ($prose.Count) { $out.AddRange([string[]]((& $Transform ($prose -join "`n")) -split "`n")); $prose.Clear() }
+            $out.Add($line)
+            $inFence = $true
+            continue
         }
+        $prose.Add($line)
     }
+    if ($prose.Count) { $out.AddRange([string[]]((& $Transform ($prose -join "`n")) -split "`n")) }
+    return , $out.ToArray()
 }
-
-# If out/ exists, clear its contents; otherwise create it
-if (Test-Path $outDir) {
-    try {
-        Get-ChildItem -Path $outDir -Force | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
-    } catch {
-        Write-Warning ("Failed to fully clear {0}: {1}" -f $outDir, $_)
-    }
-} else {
-    New-Item -Path $outDir -ItemType Directory | Out-Null
-}
-
-$content = Get-Content -Raw -LiteralPath $inputPath -ErrorAction Stop
-$lines = [System.Text.RegularExpressions.Regex]::Split($content, "\r?\n")
-
-# Find separator lines that start with three dashes (pattern '^---')
-$sepIndices = @()
-for ($i = 0; $i -lt $lines.Length; $i++) {
-    if ($lines[$i] -match '^---') { $sepIndices += $i }
-}
-
-if ($sepIndices.Count -lt 2) {
-    Write-Host "No section separators ('---') found or only one; nothing to extract."
-    exit 0
-}
-
-$fileCounter = 1
-
-# For each pair of separators, extract the section between them
-for ($k = 0; $k -lt ($sepIndices.Count - 1); $k++) {
-    $startIdx = $sepIndices[$k] + 1
-    $endIdx = $sepIndices[$k + 1] - 1
-    if ($endIdx -lt $startIdx) { continue } # empty section between separators
-
-    $sectionLines = $lines[$startIdx..$endIdx]
-
-    # Find H1 headings inside this section
-    $localH1 = @()
-    for ($j = 0; $j -lt $sectionLines.Length; $j++) {
-        if ($sectionLines[$j] -match '^[ \t]*#\s+') { $localH1 += $j }
-    }
-
-    if ($localH1.Count -eq 0) { continue } # no H1 in this section
-
-    # Use only the first H1 in the section: extract from that H1 to the end of the section
-    if ($localH1.Count -gt 0) {
-        $relStart = $localH1[0]
-        $relEnd = $sectionLines.Length - 1
-
-        $extractLines = $sectionLines[$relStart..$relEnd]
-
-        # Remove any lines that start with '---' (defensive)
-        $extractLines = $extractLines | Where-Object { -not ($_ -match '^---') }
-
-        # Get title from first line
-        $titleLine = $extractLines[0] -replace '^[ \t]*#\s+','' -replace '\s+$',''
-        # Normalize and sanitize filename base:
-        # - lowercase, trim
-        # - replace one-or-more spaces or '/' by a single '_'
-        # - replace any run of other disallowed chars by a single '_'
-        # - trim leading/trailing underscores
-        $filenameBase = $titleLine.Trim().ToLower()
-        $filenameBase = $filenameBase -replace '[\s/]+', '_'
-        $filenameBase = $filenameBase -replace '[^a-z0-9_]+', '_'
-        $filenameBase = $filenameBase.TrimStart('_').TrimEnd('_')
-        if ([string]::IsNullOrWhiteSpace($filenameBase)) { $filenameBase = 'section' }
-
-        $index = $fileCounter.ToString('00')
-        $outName = "${index}_${filenameBase}.md"
-        $outPath = Join-Path $outDir $outName
-
-        # Write file (even if extractLines is empty, write an empty file)
-        if ($extractLines.Count -eq 0) { "" | Out-File -FilePath $outPath -Encoding UTF8 }
-        else { $extractLines | Out-File -FilePath $outPath -Encoding UTF8 }
-
-        $shortOut = Get-ShortPath $outPath
-        Write-Host "Wrote: $shortOut"
-        $fileCounter++
-    }
-}
-
-    $shortOutDir = Get-ShortPath $outDir
-    Write-Host "Done. Generated $(( $fileCounter - 1 )) file(s) in: $shortOutDir"
-
-# Copy SKILL.md from input directory to output directory, if present
-$skillSrc = Join-Path $inDir 'SKILL.md'
-$skillDst = Join-Path $outDir 'SKILL.md'
-if (Test-Path $skillSrc) {
-    try {
-        Copy-Item -LiteralPath $skillSrc -Destination $skillDst -Force -ErrorAction Stop
-        $shortSkillDst = Get-ShortPath $skillDst
-        $shortSkillSrc = Get-ShortPath $skillSrc
-        Write-Host "Copied SKILL.md from: $shortSkillSrc to: $shortSkillDst"
-    } catch {
-        Write-Warning ("Failed to copy SKILL.md from {0} to {1}: {2}" -f (Get-ShortPath $skillSrc), (Get-ShortPath $skillDst), $_)
-    }
-} else {
-    Write-Warning ("Source SKILL.md not found at: {0}" -f (Get-ShortPath $skillSrc))
-}
-
-# Inform the user (US English) — highlighted
-$shortSkillDst2 = Get-ShortPath $skillDst
-Write-Host -ForegroundColor Yellow "Please review and adjust the contents of '$shortSkillDst2' as needed."
-Write-Host -ForegroundColor Green "Once satisfied, copy $shortOutDir/ directory in %USERPROFILE%/.claude/skills/ directory."
-
-```
-
-Here is how to invoke the script : ` .\new-skill.ps1`.
-
-If needed you can pass another filename. By default it looks for "all.txt".
-
-At the end the directories look like this:
-
-```
-.
-│   new-skill.ps1
-├───in
-│       all.txt
-│       SKILL.md
-└───ms-rust
-        01_ai_guidelines.md
-        02_application_guidelines.md
-        03_documentation.md
-        04_ffi_guidelines.md
-        05_library_guidelines.md
-        06_performance_guidelines.md
-        07_safety_guidelines.md
-        08_universal_guidelines.md
-        09_libraries_building_guidelines.md
-        10_libraries_interoperability_guidelines.md
-        11_libraries_resilience_guidelines.md
-        12_libraries_ux_guidelines.md
-        SKILL.md
-
-```
-Here is how it looks in the terminal
-
-<div align="center">
-<img src="./assets/img03.webp" alt="PowerShell running new-skills.ps1: it writes 12 guideline files into ms-rust and copies SKILL.md, then asks to review it" width="600" loading="lazy"/><br/>
-<span>Read the last 2 lines in color. I can't do it for you.</span>
-</div>
-
-At the bottom, in Technicolor, you are asked to review the `SKILL.md` which have been created. This one is much longer than the previous one we had. Indeed it helps Claude Code to decide which document to read. See below my current version (2026-02-16):
-
-
-
-
-
-
-```markdown
----
-name: ms-rust
-description: ALWAYS invoke this skill BEFORE writing or modifying ANY Rust code (.rs files) even for simple Hello World programs. Enforces Microsoft-style Rust development discipline and requires consulting the appropriate guideline files before any coding activity. This skill is MANDATORY for all Rust development.
-context: fork
-user-invocable: false
----
-
-**Current compliance date: 2026-02-16**
-
-# Rust Development Skill
-<!-- The Pragmatic Rust Guidelines are copyrighted (c) by Microsoft Corporation and licensed under the MIT license. -->
-This skill enforces structured, guideline-driven Rust development. It ensures all Rust code strictly follows the appropriate Microsoft-style rules, documentation formats, and quality constraints.
-
-
-
-
-## Mandatory Workflow
-
-**This skill MUST be invoked for ANY Rust action**, including:
-- Creating new `.rs` files (even minimal examples like Hello World)
-- Modifying existing `.rs` files (any change, no matter how small)
-- Reviewing, refactoring, or rewriting Rust code
-
-
-## Which guideline to read and when
-
-Before writing or modifying Rust code, **Claude must load ONLY the guideline files that apply to the requested task**, using segmented reading (`offset` and `limit`) when needed.
-
-> When in doubt about which guidelines apply, load all candidates -- loading an extra file is cheaper than missing a relevant rule.
-
-### Guidelines and when they apply
-
-#### 1. `01_ai_guidelines.md`
-Use when the Rust code involves:
-- AI agents and LLM-driven code generation
-- Making APIs easier for AI systems to use
-- Comprehensive documentation and detailed examples
-- Strong type systems that help AI avoid mistakes
-
-#### 2. `02_application_guidelines.md`
-Use when working on:
-- Application-level error handling with anyhow or eyre
-- CLI tools and desktop applications
-- Performance optimization using mimalloc allocator
-- User-facing features and initialization logic
-
-#### 3. `03_documentation.md`
-Use when:
-- Writing public API documentation and doc comments
-- Creating canonical documentation sections (Examples, Errors, Panics, Safety)
-- Structuring module-level documentation comprehensively
-- Re-exporting items and using #[doc(inline)] annotations
-
-#### 4. `04_ffi_guidelines.md`
-Use when:
-- Loading multiple Rust-based dynamic libraries (DLLs)
-- Creating FFI boundaries and interoperability layers
-- Sharing data between different Rust compilation artifacts
-- Dealing with portable vs non-portable data types across DLL boundaries
-
-#### 5. `05_library_guidelines.md`
-Use when creating or modifying **Rust libraries**, including:
-- Structuring a crate
-- Designing public APIs
-- Dependency decisions
-
-#### 6. `06_performance_guidelines.md`
-Use when:
-- Identifying and profiling hot paths in your code
-- Optimizing for throughput and CPU cycle efficiency
-- Managing allocation patterns and memory usage
-- Implementing yield points in long-running async tasks
-
-#### 7. `07_safety_guidelines.md`
-Use when:
-- Writing unsafe code for novel abstractions, performance, or FFI
-- Ensuring code soundness and preventing undefined behavior
-- Documenting safety requirements and invariants
-- Reviewing unsafe blocks for correctness with Miri
-
-#### 8. `08_universal_guidelines.md`
-Use in **ALL Rust tasks**. This file defines:
-- General Rust best practices applicable to all code
-- Style, naming, and organizational conventions
-- Cross-cutting concerns that apply everywhere
-- Foundational principles for any Rust project
-
-#### 9. `09_libraries_building_guidelines.md`
-Use when:
-- Creating reusable library crates
-- Managing Cargo features and their additivity
-- Building native `-sys` crates for C interoperability
-- Ensuring libraries work out-of-the-box on all platforms
-
-#### 10. `10_libraries_interoperability_guidelines.md`
-Use when:
-- Exposing public APIs and managing external dependencies
-- Designing types for Send/Sync compatibility
-- Avoiding leaking third-party types from public APIs
-- Creating escape hatches for native handle interop
-
-#### 11. `11_libraries_resilience_guidelines.md`
-Use when:
-- Avoiding statics and thread-local state in libraries
-- Making I/O and system calls mockable for testing
-- Preventing glob re-exports and accidental leaks
-- Feature-gating test utilities and mocking functionality
-
-#### 12. `12_libraries_ux_guidelines.md`
-Use when:
-- Designing user-friendly library APIs
-- Managing error types and error handling patterns
-- Creating runtime abstractions and trait-based designs
-- Structuring crate organization and public interfaces
-
-
-## Coding Rules
-
-1. **Load `08_universal_guidelines.md` FIRST, for every Rust task without exception.**
-2. Then load any additional guideline files relevant to the task (see "Which guideline to read and when" above).
-3. Apply the required rules from the relevant guidelines.
-4. Load `03_documentation.md` when you need to write documentation.
-5. Comments must ALWAYS be written in American English, unless the user explicitly requests ‘write comments in French’ or provides another clear instruction specifying a different comment language.
-6. If the file is fully compliant, add a comment: `// Rust guideline compliant {date}` where `{date}` is the **Current compliance date** shown at the top of this document.
----
 ```
 
 
 
+### When the script complains
+{: .no_toc }
+
+The script warns instead of guessing:
+- **`New section '...': add a hint to $ReadWhen`**: Microsoft added a section. The file is generated and listed in the index, but without a "Read when" hint. I add one line to the `$ReadWhen` table at the top of `build.ps1`, then rebuild.
+- **`Image pattern not found`** or **`Images left`**: an image was added or changed. I describe it in text in the `$ImageReplacements` table.
+- **`... is ~N tokens (limit 20000): split it`**: a section became too big for Claude's `Read` tool. Not the case today (the largest is about 6.4k tokens).
 
 
 
+### A fix without a new all.txt
+{: .no_toc }
+
+If I improve the plugin itself (a better hint, a fix in `rust-reviewer`) while Microsoft has not published anything new, the version must still change, otherwise nobody gets the fix:
+
+```powershell
+./tools/build.ps1 -Revision 1     # version 2026.11.30.1
+```
 
 
 
+### Testing before a push
+{: .no_toc }
 
-Once you are happy, copy and paste the `ms-rust` directory in `$env:USERPROFILE/.claude/skills/` and you should be good to go.
+Claude Code can load a plugin straight from a folder, without installing it, with `--plugin-dir`. Combined with `-p` (non-interactive mode), it makes a quick test. I first disable the installed copy, so the two do not compete:
 
+```powershell
+claude plugin disable ms-rust@40tude
+cd $env:TEMP
+cargo new test_plugin
+cd test_plugin
+claude -p "Modify src/main.rs to display the first 10 Fibonacci numbers." --plugin-dir C:\path\to\ms_rust_skill\plugins\ms-rust
+claude plugin enable ms-rust@40tude
+```
 
-<div align="center">
-<img src="./assets/img02.webp" alt="File Explorer on .claude skills ms-rust listing the 12 guideline files and SKILL.md" width="600" loading="lazy"/><br/>
-<!-- <span>Read the last 2 lines in color. I can't do it for you.</span> -->
-</div>
-
-
-
-
-
-
-
+Then I check the same things as in the checklist: the skill is called, `universal.md` is read, the stamp has the new date. Before the first release I ran four scenarios: an edit in an existing project, a new project from an empty folder, `/ms-rust:setup-lints`, and a review with `rust-reviewer`. They cost about 1.70 USD in total.
 
 
 
@@ -790,62 +532,19 @@ Once you are happy, copy and paste the `ms-rust` directory in `$env:USERPROFILE/
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 6. What changed since late 2025
+## 6. What I learned
 
-Since the first version of this post, the skills system in Claude Code has evolved. Here is a summary of the main changes. I am not rewriting the [official doc](https://code.claude.com/docs/en/skills) here. I just want to share what I noticed and what may be useful for our `ms-rust` setup.
+**The stamp is a claim, not a proof.** During the tests, Claude created a small CLI, stamped it `Rust guideline compliant`, and moved on. Then I asked `rust-reviewer` to check that same code. It enabled the Microsoft lints for its check, found two warnings in the tests (`assertions_on_result_states`), and pointed out that the stamp was premature. Fair enough. The stamp says *which* rules Claude tried to follow. The lints (`/ms-rust:setup-lints`) and the reviewer say whether it actually did. Use them.
 
-### Slash commands merged into skills (Jan. 2026)
-{: .no_toc }
+**Reference content runs inline.** My previous version declared `context: fork` in `SKILL.md`, which runs a skill in a separate subagent. Good idea for a task ("go audit this folder"), bad idea for knowledge. The [official doc](https://code.claude.com/docs/en/skills){:target="_blank"} says it plainly: a forked subagent that receives guidelines but no task "returns without meaningful output". The agent writing the code needs the rules in *its* context.
 
-Anthropic merged custom slash commands (`.claude/commands/`) into the skills system. Your old command files still work but skills are now the recommended way. The main benefit is that skills support additional features like supporting files, invocation control, and subagent execution.
+**Shouting is not needed.** The 2025 version used ALWAYS, MANDATORY, CRITICAL everywhere. The current description is calm and precise ("Use BEFORE writing, modifying, refactoring or reviewing any Rust code"), and the skill triggered in every test, including in an empty folder where no `.rs` file existed yet.
 
+**Write rules that last.** Claude does not re-read a skill at every turn. So `SKILL.md` gives *standing* instructions ("these rules apply to every Rust change for the rest of the conversation") rather than one-time steps.
 
-### New frontmatter fields
-{: .no_toc }
-
-The YAML frontmatter in `SKILL.md` now supports several new optional fields. Here are the ones I find most interesting:
-
-| Field | What it does |
-|---|---|
-| `disable-model-invocation` | Set to `true` so only YOU can invoke the skill (not Claude). Useful for deploy-type skills. |
-| `user-invocable` | Set to `false` to hide from the `/` menu. Claude can still use it as background knowledge. |
-| `allowed-tools` | Restrict which tools Claude can use when the skill is active. Ex: `Read, Grep, Glob` |
-| `context` | Set to `fork` to run in an isolated subagent context. |
-| `agent` | Which subagent type to use with `context: fork`. Ex: `Explore`, `Plan` |
-| `argument-hint` | Hint shown during autocomplete. Ex: `[issue-number]` |
-
-For `ms-rust`, the defaults work fine. But good to know they exist if you build other skills.
+**Clean the prose, not the code.** My 2025 script removed `()` to clean up links... everywhere, code included. For months, Claude read examples like `fn main {` and `Result<>`. Nobody noticed, Claude included. Lesson: when a script transforms a document, check that what must not change did not change. The new build counts function calls and `()` in the source and in the output: 144/144, 163/163.
 
 
-### Dynamic features
-{: .no_toc }
-
-Skills now support string substitutions like `$ARGUMENTS` and `$ARGUMENTS[N]` for passing parameters when you invoke them. For example, `/fix-issue 123` can inject `123` into the skill content.
-
-There is also the `` !`command` `` syntax for injecting shell command output before the skill content reaches Claude. Not critical for our `ms-rust` use case, but powerful for task-oriented skills.
-
-
-### Agent Skills open standard
-{: .no_toc }
-
-Claude Code skills now follow the [Agent Skills](https://agentskills.io) open standard. This means skills are portable across multiple AI tools, not just Claude. Not a big deal for day-to-day use but worth knowing if you plan to share your skills.
-
-
-### Where skills live (updated)
-{: .no_toc }
-
-The paths have not changed but the official doc now clearly lists all the levels:
-
-| Location | Path | Applies to |
-|---|---|---|
-| Enterprise | Managed settings | All users in your organization |
-| Personal | `~/.claude/skills/<skill-name>/SKILL.md` | All our projects |
-| Project | `.claude/skills/<skill-name>/SKILL.md` | This project only |
-| Plugin | `<plugin>/skills/<skill-name>/SKILL.md` | Where plugin is enabled |
-
-On Windows, `~` means `%USERPROFILE%` as before. Higher-priority locations win: enterprise > personal > project.
-
-Skills can also be distributed via the [plugin system](https://code.claude.com/docs/en/plugins) now. And Claude Code automatically discovers skills from nested `.claude/skills/` directories when you work inside subdirectories. This supports monorepo setups.
 
 
 
@@ -853,18 +552,37 @@ Skills can also be distributed via the [plugin system](https://code.claude.com/d
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 7. Webliography
-* [GitHub repo](https://github.com/40tude/ms_rust_skill) of this project
-* [all.txt](https://microsoft.github.io/rust-guidelines/agents/index.html), the source of truth
-* [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html) book online
-* [Microsoft rust-guidelines](https://github.com/microsoft/rust-guidelines) repo on GitHub
-* [Rust API Guidelines Checklist](https://rust-lang.github.io/api-guidelines/checklist.html) book online
 
-Claude & skills
-* [Extend Claude with skills](https://code.claude.com/docs/en/skills) on Claude Code Docs
-* [Agent Skills open standard](https://agentskills.io)
-* [Official skills repository](https://github.com/anthropics/skills) by Anthropic
+The plugin
+* [40tude/ms_rust_skill](https://github.com/40tude/ms_rust_skill){:target="_blank"}: the plugin, the build script, the legacy version
+* [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}): how it started, and the bugs of the first version
 
-C++
-* [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+Microsoft
+* [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html){:target="_blank"}: the book online
+* [Agents & LLMs](https://microsoft.github.io/rust-guidelines/agents/index.html){:target="_blank"}: `all.txt`, the source of truth
+* [microsoft/rust-guidelines](https://github.com/microsoft/rust-guidelines){:target="_blank"} on GitHub
 
-You're welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+Claude Code
+* [Extend Claude with skills](https://code.claude.com/docs/en/skills){:target="_blank"}
+* [Plugins](https://code.claude.com/docs/en/plugins){:target="_blank"} and [plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces){:target="_blank"}
+* [Subagents](https://code.claude.com/docs/en/sub-agents){:target="_blank"}
+
+Rust and C++
+* [Rust API Guidelines Checklist](https://rust-lang.github.io/api-guidelines/checklist.html){:target="_blank"}
+* [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines){:target="_blank"}
+
+The talk where the Pragmatic Rust Guidelines are presented (the end of the video):
+
+<figure style="max-width: 560px; margin: auto;">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0;">
+        <iframe loading="lazy"
+        src="https://www.youtube.com/embed/uDtMuS7BExE"
+        title="Talk presenting the Microsoft Pragmatic Rust Guidelines"
+        style="position: absolute; inset: 0; width: 100%; height: 100%;"
+        allowfullscreen>
+        </iframe>
+    </div>
+    <figcaption style="text-align: center;">The Pragmatic Rust Guidelines are presented at the end of the talk.</figcaption>
+</figure>
+
+You're welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
