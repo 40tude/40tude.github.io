@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-07 11:17:43
+last_modified_date : 2026-12-07 12:06:44
 ---
 
 
@@ -34,7 +34,7 @@ Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin w
 * `ms-rust` is a Claude Code plugin built from the Microsoft Pragmatic Rust Guidelines. Before Claude writes or reviews Rust code, it reads the rules that apply to the task.
 * One command installs it: `claude plugin install ms-rust --marketplace 40tude/ms_rust_skill`
 * It also brings `/ms-rust:setup-lints` (the Microsoft lint set in `Cargo.toml`) and `rust-reviewer` (a read-only code reviewer)
-* The plugin version is the date of the guidelines (`2026.11.30`). One command updates it.
+* The plugin version is the date of the guidelines (`2026.11.30`). One command updates it, two commands remove it.
 * Source on [GitHub](https://github.com/40tude/ms_rust_skill){:target="_blank"}. How it all started in 2025: [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})
 * Win11 + VS Code. Should work elsewhere but not tested.
 
@@ -116,7 +116,7 @@ Here is one entry of that index, as Claude sees it:
 
 This is called *progressive disclosure*: the 34k tokens are there, but Claude pays only for the part it needs.
 
-The skill is a **reference** skill: it gives knowledge to the agent that writes the code. So it runs *inline*, in the main conversation. I insist on this point because my first version ran it in a separate subagent (`context: fork`), and that was a mistake: the subagent read the rules, and the agent writing the code never saw them. More on this in [section 6](#6-what-i-learned).
+The skill is a **reference** skill: it gives knowledge to the agent that writes the code. So it runs *inline*, in the main conversation. I insist on this point because my first version ran it in a separate subagent (`context: fork`), and that was a mistake: the subagent read the rules, and the agent writing the code never saw them. More on this in [section 7](#7-what-i-learned).
 
 
 
@@ -182,7 +182,7 @@ irm https://claude.ai/install.ps1 | iex
 
 
 
-### 3.2 Remove an old version (only if you followed the 2025 version of this article)
+### 3.2 Remove an old version of the skill (only if you followed the 2025 version of this article)
 {: .no_toc }
 
 - [ ] Check whether a hand-copied skill exists:
@@ -242,6 +242,15 @@ claude plugin list
 
 The version may be more recent than `2026.11.30`: it is the date of the latest guidelines.
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img34.webp"
+    alt="VS Code terminal showing the output of claude plugin list: ms-rust@40tude, version 2026.11.30, scope user, status enabled, followed by two other plugins"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.4: ms-rust@40tude is installed and enabled. Your list may show other plugins, or none.</figcaption>
+</figure>
+
 
 
 ### 3.5 Create a test project
@@ -269,6 +278,15 @@ code test_ms_rust
 Modify main.rs to display the first 10 Fibonacci numbers.
 ```
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img36_01.webp"
+    alt="VS Code with the default Hello World main.rs on the left and a new Claude Code panel on the right, the prompt Modify main.rs to display the first 10 Fibonacci numbers typed in the input box"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.6: a fresh project, a new Claude session, and the prompt ready to send.</figcaption>
+</figure>
+
 - [ ] Watch the steps Claude displays. In this order, we should see:
     - a call to the skill `ms-rust:ms-rust`,
     - the reading of `guidelines/universal.md`, then one or two other guideline files (`application.md`, `correctness.md`...),
@@ -280,12 +298,34 @@ Modify main.rs to display the first 10 Fibonacci numbers.
 // Rust guideline compliant 2026-11-30
 ```
 
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img36_02.webp"
+    alt="VS Code after the prompt. In the editor, main.rs starts with the comment Rust guideline compliant 2026-11-30, highlighted. In the Claude panel, the steps read: ms-rust:ms-rust skill (highlighted), Read main.rs, Read universal.md, Read Cargo.toml, Write main.rs, then cargo run"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.6: the skill is called first, universal.md is read, and only then is main.rs written. The stamp is on line 1.</figcaption>
+</figure>
+
+
+
 - [ ] Read Claude's summary. It usually names a few guideline ids (`M-DOCUMENTED-MAGIC` for a named constant, for example) and explains any rule it chose not to apply. During my tests it skipped `M-MIMALLOC-APPS` (use the mimalloc allocator) for a tiny program, and said why.
 - [ ] Run the program:
 
 ```powershell
 cargo run
 ```
+
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img36_03.webp"
+    alt="VS Code terminal below the generated main.rs: cargo run prints F(0) = 0 up to F(9) = 34"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.6: cargo run prints the first 10 Fibonacci numbers.</figcaption>
+</figure>
 
 
 
@@ -302,6 +342,18 @@ cargo run
 - [ ] On a fresh project, expect warnings from `clippy::cargo_common_metadata`: `Cargo.toml` has no `description`, `license`, `repository`... Claude explains how to add them, or how to opt out for a private program. It does not fix anything without asking.
 
 
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img37.webp"
+    alt="VS Code after /ms-rust:setup-lints. In the editor, Cargo.toml now holds [lints.rust] and [lints.clippy] sections. In the Claude panel, a summary: lint set added, cargo clippy reports 5 cargo_common_metadata warnings for missing description, license, repository, keywords and categories, nothing fixed, and a question about how to handle them"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.7: the Microsoft lints are in Cargo.toml. Claude reports the 5 metadata warnings and asks before fixing anything.</figcaption>
+</figure>
+
+
+
+
 
 ### 3.8 Ask for a review
 {: .no_toc }
@@ -313,6 +365,15 @@ Review this crate with rust-reviewer.
 ```
 
 - [ ] Claude hands the job to the `rust-reviewer` subagent. It reads the guidelines, the code, runs `cargo clippy`, and returns a report: **Must fix**, **Should fix**, **Consider**, each finding with a file, a line, and a guideline id.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img38.webp"
+    alt="Claude panel showing the review requested with the prompt Review this crate with rust-reviewer (highlighted). The report lists under Should fix the 5 cargo_common_metadata warnings with three ways to clear them, then optional suggestions citing M-MIMALLOC-APPS and M-MSRV, and a note on the overflow limit of the sequence"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Step 3.8: the rust-reviewer report. Each suggestion cites a guideline id (M-MIMALLOC-APPS, M-MSRV) or a lint name.</figcaption>
+</figure>
 
 
 
@@ -335,7 +396,7 @@ That's it. From now on, every Rust task in every project goes through the guidel
 <!-- ###################################################################### -->
 ## 4. Six months later: update the plugin
 
-Microsoft keeps working on the guidelines. Between February and November 2026, `all.txt` grew from 90 to 136 KB and gained three sections (Correctness, Macros, Project). When a new version comes out, I rebuild the plugin (next section). On your side, here is what to do.
+Microsoft keeps working on the guidelines. Between February and November 2026, `all.txt` grew from 90 to 136 KB and gained three sections (Correctness, Macros, Project). When a new version comes out, I rebuild the plugin ([section 6](#6-behind-the-scenes-how-i-maintain-the-plugin)). On your side, here is what to do.
 
 
 
@@ -392,7 +453,78 @@ Nothing breaks. Files stamped `2026-11-30` stay as they are. The next time Claud
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 5. Behind the scenes: how I maintain the plugin
+## 5. Nine months later: remove the plugin
+
+Maybe the rules do not fit your projects. Maybe you found something better. Either way, you are not locked in: the plugin leaves in two commands, and it leaves nothing behind in your code.
+
+
+
+### Just a pause?
+{: .no_toc }
+
+If you only want to see how Claude writes Rust *without* the guidelines, don't uninstall. Disable:
+
+```powershell
+claude plugin disable ms-rust@40tude
+```
+
+Then open a new Claude session. To come back, run `claude plugin enable ms-rust@40tude` and open a new session again.
+
+
+
+### Remove it for good
+{: .no_toc }
+
+- [ ] Uninstall the plugin:
+
+```powershell
+claude plugin uninstall ms-rust@40tude
+```
+
+- [ ] Expected:
+
+```text
+Successfully uninstalled plugin: ms-rust (scope: user)
+```
+
+- [ ] Forget the marketplace (my GitHub repo), so that Claude Code no longer checks it for updates:
+
+```powershell
+claude plugin marketplace remove 40tude
+```
+
+- [ ] Expected:
+
+```text
+Successfully removed marketplace: 40tude
+```
+
+- [ ] Check with `claude plugin list`: `ms-rust@40tude` is gone. Open a new Claude session.
+- [ ] Optional: a copy of the downloaded files may stay on disk. It is no longer used. To delete it:
+
+```powershell
+Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\plugins\cache\40tude"
+```
+
+
+
+### What stays in my projects?
+{: .no_toc }
+
+Only what you accepted along the way, and all of it is plain Rust:
+- the `// Rust guideline compliant 2026-11-30` stamps at the top of the files. They are comments, so the compiler ignores them. Keep them as a trace, or delete them.
+- the `[lints.rust]` and `[lints.clippy]` sections added by `/ms-rust:setup-lints`. They do not depend on the plugin: `cargo clippy` keeps using them. If you don't want them anymore, delete the two sections from `Cargo.toml`.
+
+Changed your mind? The install command of [step 3.3](#33-install-the-plugin) brings everything back.
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 6. Behind the scenes: how I maintain the plugin
 
 This section is for the curious, and for future me. The plugin is not written by hand: a PowerShell 7 script builds it from Microsoft's `all.txt`. Here is the layout of the repo:
 
@@ -454,7 +586,7 @@ Done: 13 guideline files, 90 ids, ~32189 tokens in total.
 
 1. **Reads the date.** It looks for the line `It was last generated on: YYYY-MM-DD` by pattern, not by line number. No date, no build: the script stops instead of shipping an unversioned plugin.
 2. **Extracts the lint set.** The two TOML blocks (`[lints.rust]`, `[lints.clippy]`) are copied verbatim into `lints.toml`, before any cleaning.
-3. **Cleans the prose, never the code.** Links become plain text (Claude cannot follow them), the 5 images become a text description, mdBook tags and anchors go away. Code blocks are copied untouched. This matters, see [section 6](#6-what-i-learned).
+3. **Cleans the prose, never the code.** Links become plain text (Claude cannot follow them), the 5 images become a text description, mdBook tags and anchors go away. Code blocks are copied untouched. This matters, see [section 7](#7-what-i-learned).
 4. **Splits by section.** One file per section, skipping empty ones. File names are stable (`universal.md`, `libs_ux.md`), with no number: when Microsoft inserts a section, nothing shifts.
 5. **Generates `SKILL.md`** from the template: the date, plus the index (title, "Read when", ids) of each file.
 6. **Writes the version** in `plugin.json` and runs `claude plugin validate`.
@@ -532,7 +664,7 @@ Then I check the same things as in the checklist: the skill is called, `universa
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 6. What I learned
+## 7. What I learned
 
 **The stamp is a claim, not a proof.** During the tests, Claude created a small CLI, stamped it `Rust guideline compliant`, and moved on. Then I asked `rust-reviewer` to check that same code. It enabled the Microsoft lints for its check, found two warnings in the tests (`assertions_on_result_states`), and pointed out that the stamp was premature. Fair enough. The stamp says *which* rules Claude tried to follow. The lints (`/ms-rust:setup-lints`) and the reviewer say whether it actually did. Use them.
 
@@ -551,7 +683,7 @@ Then I check the same things as in the checklist: the skill is called, `universa
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 7. Webliography
+## 8. Webliography
 
 The plugin
 * [40tude/ms_rust_skill](https://github.com/40tude/ms_rust_skill){:target="_blank"}: the plugin, the build script, the legacy version
