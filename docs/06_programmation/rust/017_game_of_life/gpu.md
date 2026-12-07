@@ -7,9 +7,9 @@ description: A beginner-friendly guide to exploring GPU backends in Rust using P
 image: docs/06_programmation/rust/017_game_of_life/assets/img00_gpu.webp
 parent: Rust
 #math: mathjax
-nav_order: 421
+nav_order: 425
 date               : 2025-11-02 07:00:00
-last_modified_date : 2025-11-03 11:00:00
+last_modified_date : 2026-12-07 09:06:15
 ---
 
 
