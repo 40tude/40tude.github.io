@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:59:08
+last_modified_date: 2026-12-07 23:26:48
 ---
 
 
@@ -79,7 +79,7 @@ This is obvious but, too often forgotten, note that 4 buttons are at your dispos
 <span>Buttons available on every page</span>
 </div>
 
-Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did you know about `_`? Try them all.
+Press the `Help` button (or `?` on the keyboard) for example. You will learn some shortcuts. Did you know about the `_` keystroke? Try them all.
 
 <div align="center">
 <img src="./assets/img35.webp" alt="rustdoc help dialog with Keyboard Shortcuts and Search Tricks" width="600" loading="lazy"/><br/>
@@ -100,7 +100,7 @@ Press the `Help` button (or `?`) for example. You will learn some shortcuts. Did
 Now:
 1. press `ESC`,
 1. press `?` and **read** again the content of the Help window,
-1. press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️.
+1. press `ESC` to close it then press the `Summary` button (or your new friend `_`) and scroll down the page with the down arrow ⬇️ key.
 
 <div align="center">
 <img src="./assets/img36.webp" alt="Struct Vec page in summary mode: description collapsed, Implementations listing new, with_capacity and from_raw_parts" width="600" loading="lazy"/><br/>
@@ -156,7 +156,7 @@ At the top of the main content area (on the right), again, but it doesn't hurt t
     * Here it is in the module `std::vec`.
     * Click on the word `vec` in `std::vec` at the very top
     * You will land in the module `vec` page which belongs to the `std` crate
-1. The **type or item name** (e.g., `struct Vec<T>`). On the right of the name, the version in which the item was first available (`1.0.0`) and a `Source` link to the actual source code.
+1. The **type or item name** (e.g., `struct Vec<T>`). Below we find the version in which the item was first available (`1.0.0`) and a `Source` link to the actual source code.
 1. **The declaration**: `pub struct Vec<T, A = Global>`. The actual type definition.
 1. **The short description**: one or two sentences saying what the item is for ("A contiguous growable array type...").
 
@@ -227,18 +227,20 @@ In our case it says `Methods from Deref<Target = [T]>` but obviously this is not
 </div>
 
 
-Some types implement the `Deref` trait to behave like another underlying type. When this is the case, the documentation includes a dedicated section listing all methods inherited through dereferencing. These methods are not defined on the type itself but come from the deref target, such as slice methods for `Vec<T>` or string slice methods for `String`. This section is useful when a method cannot be found among the inherent methods, since it may originate from the type’s deref target instead.
+Some types implement the `Deref` trait to behave like another underlying type. When this is the case, the documentation includes a dedicated section listing all methods inherited through dereferencing.
+
+These methods are not defined on the type itself but come from the deref target, such as slice methods for `Vec<T>` or string slice methods for `String`. This section is useful when a method cannot be found among the inherent methods, since it may originate from the type’s deref target instead.
 
 **Marty:** Ok... But in plain English, what is the story that the documentation is telling me here?
 
-**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is expected. Don't you remember what you **read** in [Chap 15 of the TRPL book](https://doc.rust-lang.org/book/ch15-02-deref.html){:target="_blank"} about the implicit deref coercions: "*Deref coercion* converts a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::string::String` is still available in the browser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
+**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is expected. Don't you remember what you **read** in [Chap 15 of the TRPL book](https://doc.rust-lang.org/book/ch15-02-deref.html#using-deref-coercion-in-functions-and-methods){:target="_blank"} about the implicit deref coercions: "*Deref coercion* converts a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::string::String` is still available in the browser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
 
 <div align="center">
 <img src="./assets/img28.webp" alt="len() listed under Methods from Deref to str: returns the length of self in bytes, not chars" width="600" loading="lazy"/><br/>
 <span>Methods from <code>Deref&lt;Target = str&gt;</code> in the <code>String</code> page</span>
 </div>
 
-Don't trust me, check for yourself and run this code in the playground:
+Don't trust me, check for yourself and run this code in the [Rust playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}:
 
 ```rust
 fn main() {
@@ -309,21 +311,27 @@ Now, Marty, do me a favor. Show me how you would trace the deref chain using onl
     I don't know yet what `A` is (more info later) but **reading** the signature of `deref` I understand that for a `Box<String>`, dereferencing gives me a `&String`.
 1. Now I press `/`, type `string`, use the down arrow ⬇️, highlight the line `struct std::string::String`, press `ENTER` to go to the `String` documentation page.
 1. Here I realize I have 2 possibilities.
-    1. As before, I can scroll down the sidebar and look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it
-    <div align="center">
-    <img src="./assets/img32.webp" alt="is_ascii under Methods from Deref to str in the String page sidebar" width="600" loading="lazy"/><br/>
-    <span><code>.is_ascii()</code> in the sidebar of the <code>String</code> page</span>
-    </div>
-    1. Or, I can scroll down the sidebar and look for the section "Trait Implementations" and find `Deref` and click on it. I **read** that `String` implements `Deref<Target = str>`.
-    <div align="center">
-    <img src="./assets/img33.webp" alt="Trait Implementations of String: impl Deref for String with type Target = str" width="600" loading="lazy"/><br/>
-    <span><code>String</code> implements <code>Deref&lt;Target = str&gt;</code></span>
-    </div>
-    On the line `type Target = str` I click on the word `str` (in green) and I land on the `str` documentation page. In the "Methods" section, I find `is_ascii()`
-    <div align="center">
-    <img src="./assets/img41.webp" alt="is_ascii documented as a const fn of str, 1.23.0, with its ASCII and non-ASCII examples" width="600" loading="lazy"/><br/>
-    <span><code>.is_ascii()</code> in the <code>str</code> page</span>
-    </div>
+
+   1. As before, I can scroll down the sidebar and look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it:
+
+      <div align="center">
+      <img src="./assets/img32.webp" alt="is_ascii under Methods from Deref to str in the String page sidebar" width="600" loading="lazy"/><br/>
+      <span><code>.is_ascii()</code> in the sidebar of the <code>String</code> page</span>
+      </div>
+
+   1. Or, I can scroll down the sidebar and look for the section "Trait Implementations" and find `Deref` and click on it. I **read** that `String` implements `Deref<Target = str>`:
+
+      <div align="center">
+      <img src="./assets/img33.webp" alt="Trait Implementations of String: impl Deref for String with type Target = str" width="600" loading="lazy"/><br/>
+      <span><code>String</code> implements <code>Deref&lt;Target = str&gt;</code></span>
+      </div>
+
+      On the line `type Target = str` I click on the word `str` (in green) and I land on the `str` documentation page. In the "Methods" section, I find `is_ascii()`:
+
+      <div align="center">
+      <img src="./assets/img41.webp" alt="is_ascii documented as a const fn of str, 1.23.0, with its ASCII and non-ASCII examples" width="600" loading="lazy"/><br/>
+      <span><code>.is_ascii()</code> in the <code>str</code> page</span>
+      </div>
 
 That's it, and I guess the summary is: `Box<String>` → `String` → `str` → `is_ascii()`.
 
