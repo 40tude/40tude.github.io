@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 112
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 15:51:35
+last_modified_date: 2026-12-08 16:10:33
 ---
 
 
@@ -447,12 +447,14 @@ Here, checking what `.map()` expects plays the same role: we know the destinatio
 | Tool | What It Does | Shortcut |
 |------|--------------|----------|
 | Hover | Shows type info and brief docs | Mouse hover |
-| Go to Definition | Jumps to source/declaration | F12 or Ctrl+Click |
+| Go to Definition | Jumps to source/declaration | `F12` or `CTRL+Click` |
 | Search on docs.rust-lang.org | Find any std item | `/` or `S` |
 | Filter the search by kind | Shorter list of results | `struct: vec`, `fn: iter`... |
 | Help window | Keyboard shortcuts and search tricks | `?` |
 | Summary mode | Collapse all the descriptions of the page | `_` |
 | "Methods from Deref" section | Find inherited methods | Scroll down the sidebar |
+| "Trait Implementations" section | Check that a type implements a trait (`Deref`, `Iterator`...) and read its associated types (`Target`, `Item`) | Scroll down the sidebar |
+| Hover over the next method | Learn what the next call in the chain expects (the trick of the day) | Mouse hover |
 
 * Keep in mind the "left to right" and "right to left" way of reading code.
 
@@ -472,6 +474,10 @@ Here, checking what `.map()` expects plays the same role: we know the destinatio
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Exercises
+
+For each exercise, use only VS Code and the Standard Library documentation, the way Marty did. The Rust Playground is there to check your answers, not to find them.
+
+The solutions are below each exercise, and also in the `ep02_ex*.rs` files of the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"} of the series.
 
 
 
@@ -497,6 +503,16 @@ fn main() {
 3. Does this method take `self`, `&self`, or `&mut self`? What does this mean for `text` after the call?
 
 <!-- **What you'll learn:** Basic navigation, understanding "Methods from Deref" sections, reading simple signatures -->
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. `.to_uppercase()` is not in the "Methods" section of `String`. It appears in `Methods from Deref<Target = str>`: it is defined on `str`. Deref coercion turns our `&String` into a `&str`.
+2. `pub fn to_uppercase(&self) -> String`. It returns a brand new `String`.
+3. It takes `&self`: it only borrows `text`. We can still use `text` after the call.
+
+</details>
+
 
 
 
@@ -532,8 +548,23 @@ fn main() {
    - Verify that the type returned by `.iter()` actually implements that trait
 2. In the `.sum()` signature, what does `Self::Item` mean?
 3. Bonus: Why can we call `.iter()` on a `Vec` when it's actually a slice method?
+4. Bonus: `.iter()` yields `&i32`, yet `.sum()` gives an `i32`. How is that possible? (Hint: check the "Trait Implementations" section of `i32`)
 
 <!-- **What you'll learn:** Following Deref coercions, understanding traits, reading associated types -->
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. The path:
+   - `.iter()` is a slice method, reached through deref coercion. It returns `std::slice::Iter<'_, i32>`.
+   - `.sum()` is defined on the `Iterator` trait (the tooltip starts with `core::iter::traits::iterator::Iterator`).
+   - On the `std::slice::Iter` page, the "Trait Implementations" section shows `impl<'a, T> Iterator for Iter<'a, T>` with `type Item = &'a T`. So our iterator yields `&i32`.
+2. The signature of `.sum()` is `fn sum<S>(self) -> S where Self: Sized, S: Sum<Self::Item>`. `Self::Item` is the type of the items the iterator yields. Here it is `&i32`.
+3. `Vec<T>` implements `Deref<Target = [T]>`. This is why `.iter()` appears in the section `Methods from Deref<Target = [T]>` of the `Vec` page.
+4. `S` is `i32`, because we wrote `let sum: i32`. The constraint `S: Sum<Self::Item>` becomes `i32: Sum<&i32>`. On the `i32` page, the "Trait Implementations" section lists `impl<'a> Sum<&'a i32> for i32`: an `i32` knows how to sum references to `i32`. Without the annotation `: i32`, the compiler could not choose `S`, exactly like `.collect()`.
+
+</details>
+
 
 
 
@@ -572,6 +603,23 @@ fn main() {
 
 <!-- **What you'll learn:** Reading complex signatures, understanding closure traits (FnMut), following type transformations -->
 
+<details markdown="1">
+<summary>Solution</summary>
+
+1. The signature is `fn map<B, F>(self, f: F) -> Map<Self, F> where Self: Sized, F: FnMut(Self::Item) -> B`.
+   - 2 generic parameters: `B` and `F`.
+   - `FnMut(Self::Item) -> B`: `F` is something we can call (a closure), which may modify what it captures, takes one item of the iterator and returns a `B`.
+   - `self` by value: `.map()` consumes the original iterator and stores it inside the `Map` it returns.
+2. The types:
+   - `.iter()` returns `std::slice::Iter<'_, &str>` (`words` is a `Vec<&str>`)
+   - `Self::Item` is `&&str`: a reference to each `&str` of the vector
+   - `B` is `usize`, the return type of `str::len()`. Method calls dereference `w` automatically
+   - `.map()` returns `Map<Iter<'_, &str>, {closure}>`
+3. `.collect()` returns a `B` where `B: FromIterator<Self::Item>`. `B` is chosen by the caller: `Vec<usize>`, `HashSet<usize>`, `VecDeque<usize>`... Nothing in the chain says which one we want, so the annotation `Vec<usize>` on `lengths` gives the answer.
+
+</details>
+
+
 
 
 
@@ -596,10 +644,27 @@ fn main() {
 
 **Tasks:**
 1. Without compiling, use **only the documentation** to explain why this code doesn't compile
-2. Find at least 2 different solutions by navigating the docs (hints: look at `.flatten()`, `.filter_map()`, or pattern matching in the closure)
+2. Find at least 2 different solutions by navigating the docs (hints: look at `.flatten()`, `.filter_map()`, or pattern matching in the closure). Watch out: with some of them, the items are still references (`&i32`) and you will also need `.copied()`. The documentation tells you which ones.
 3. For each solution, explain the type transformations at each step
 
 <!-- **What you'll learn:** Autonomous investigation, solving real problems, mastering documentation navigation -->
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. `data` is a `Vec<Option<i32>>`, so `.iter()` yields `&Option<i32>`. The signature of `.filter()` is `fn filter<P>(self, predicate: P) -> Filter<Self, P> where P: FnMut(&Self::Item) -> bool`: it keeps or drops items but never changes their type. The chain still yields `&Option<i32>`. `.collect()` needs `Vec<i32>: FromIterator<&Option<i32>>`, but on the `Vec` page, "Trait Implementations" only lists `impl<T> FromIterator<T> for Vec<T>`: a `Vec<i32>` is built from `i32` items, nothing else.
+2. Some solutions:
+   - `data.iter().filter_map(|x| *x).collect()`
+   - `data.iter().filter_map(|&x| x).collect()` (the same, with pattern matching in the closure)
+   - `data.iter().flatten().copied().collect()`
+   - `data.into_iter().flatten().collect()` (but `data` can no longer be used afterward)
+3. The transformations:
+   - `.filter_map()` expects `F: FnMut(Self::Item) -> Option<B>`. The closure receives a `&Option<i32>` and returns an `Option<i32>` (`*x` works because `Option<i32>` is `Copy`). `filter_map` keeps the `Some` values and unwraps them: `B` is `i32`.
+   - `.flatten()` requires `Self::Item: IntoIterator`. On the `Option` page, "Trait Implementations" lists `impl<'a, T> IntoIterator for &'a Option<T>` with `type Item = &'a T`. After `.flatten()` we get `&i32`, and `.copied()` turns each `&i32` into an `i32`.
+   - `.into_iter()` on a `Vec<Option<i32>>` yields `Option<i32>`. `impl<T> IntoIterator for Option<T>` has `type Item = T`, so `.flatten()` directly yields `i32`.
+
+</details>
+
 
 
 
@@ -622,5 +687,10 @@ fn main() {
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## To Be Continued
+
+In this episode we built three reflexes:
+* **Read** the tooltip line by line, from the very beginning: module, `impl` block, signature, type substitution.
+* When the return type of a method is obscure, hover over the **next** method in the chain and **read** what it expects.
+* Check the "Trait Implementations" section of a type to confirm it implements a trait and to read its associated types (`Target`, `Item`).
 
 We can navigate the docs and follow a chain of method calls. In [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) we fix a compilation error using the docs, then we tackle generics, `where` clauses and the `Fn` traits.
