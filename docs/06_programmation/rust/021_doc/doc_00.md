@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:10:32
+last_modified_date: 2026-12-08 17:24:19
 ---
 
 
@@ -129,7 +129,11 @@ where
     P: FnOnce(&T) -> bool + Destruct,
     T: Destruct,
 ```
-...and actually hear the story it tells us. Let's dive in.
+...and actually hear the story it tells us.
+
+A word on how the series is organized. Like on ski slopes, colors tell the difficulty: 🟢 Part 1 is easy, 🔵 Part 2 is intermediate, 🔴 Part 3 is difficult. Starting with [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}), each episode ends with **exercises**. Each exercise comes with its solution, folded below it so that we are not tempted to peek too early. Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
+
+Let's dive in.
 
 
 
