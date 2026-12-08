@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 12:15:18
+last_modified_date: 2026-12-08 16:10:32
 ---
 
 
@@ -216,7 +216,7 @@ fn main() {
 ```
 
 Output:
-```
+```text
 Raw numbers: [Some(1), Some(15), Some(25), None, Some(5)]
 Filtered   : [None, Some(15), Some(25), None, None]
 ```
@@ -225,6 +225,9 @@ Filtered   : [None, Some(15), Some(25), None, None]
 <img src="./assets/img01.webp" alt="Rust Playground filtering a vector of Option values with iter, map and filter, output Raw numbers then Filtered" width="600" loading="lazy"/><br/>
 <span>Run the code in Rust Playground</span>
 </div>
+
+{: .note }
+> All the code of the series, including the solutions of the exercises, is also available as a Cargo project on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"}. Each file of the `examples/` folder runs with `cargo run --example <name>`, for example `cargo run --example ep00_main_example`.
 
 
 
