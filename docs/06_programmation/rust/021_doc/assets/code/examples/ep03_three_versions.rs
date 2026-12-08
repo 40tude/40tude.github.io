@@ -1,11 +1,7 @@
-// cargo run --example ep03_heavy_data
+// cargo run --example ep03_three_versions
 
-#[derive(Debug, Clone)]
-struct HeavyData {
-    name: String,
-    value: i32,
-    // Imagine: large arrays, nested structures, etc.
-}
+// Episode 03: three equivalent ways to write the closures of our main example,
+// then the same pattern with Option<String>, which is not Copy.
 
 fn main() {
     let numbers = vec![Some(1), Some(15), Some(25), None, Some(5)];
@@ -64,58 +60,4 @@ fn main() {
     println!();
     println!("Raw Strings: {:?}", my_strings);
     println!("Filtered   : {:?}", filtered);
-
-    //
-    //
-    //
-    // Heavy structures example - filtering without cloning everything
-    let heavy_data = vec![
-        Some(HeavyData {
-            name: "Alice".to_string(),
-            value: 10,
-        }),
-        Some(HeavyData {
-            name: "Bob".to_string(),
-            value: 50,
-        }),
-        None,
-        Some(HeavyData {
-            name: "Charlie".to_string(),
-            value: 100,
-        }),
-        Some(HeavyData {
-            name: "Diana".to_string(),
-            value: 30,
-        }),
-    ];
-
-    // INEFFICIENT: clones all structures just to filter
-    // .iter(): yields &Option<HeavyData>
-    // .map():  opt.clone() creates Option<HeavyData> (clones EVERY structure!)
-    // .filter: checks data.value > 42, but already cloned everything
-    let filtered_cloned: Vec<Option<HeavyData>> = heavy_data
-        .iter()
-        .map(|opt| opt.clone().filter(|data| data.value > 42))
-        .collect();
-    println!();
-    println!("Inefficient (clone all): {:?}", filtered_cloned);
-
-    // EFFICIENT: filter first with references, clone only what passes
-    // .iter():    yields &Option<HeavyData>
-    // .filter():  checks condition on reference, no cloning yet
-    // .map():     only clones items that passed the filter
-    let filtered_smart: Vec<Option<HeavyData>> = heavy_data
-        .iter()
-        .filter(|opt| opt.as_ref().map_or(false, |data| data.value > 42))
-        .map(|opt| opt.clone())
-        .collect();
-    println!("Efficient (filter first): {:?}", filtered_smart);
-
-    // ALTERNATIVE: work with references only (no cloning at all)
-    // Returns Vec<Option<&HeavyData>> instead of owned data
-    let filtered_refs: Vec<Option<&HeavyData>> = heavy_data
-        .iter()
-        .map(|opt| opt.as_ref().filter(|data| data.value > 42))
-        .collect();
-    println!("Zero-clone (references): {:?}", filtered_refs);
 }
