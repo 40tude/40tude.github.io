@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 113
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:59:10
+last_modified_date: 2026-12-08 16:10:34
 ---
 
 
@@ -599,7 +599,7 @@ The Rust compiler is incredibly helpful here. All three work because of:
 
 
 <!-- ###################################################################### -->
-### Exercise 00 - Reading and Understanding a Generic Function Signature
+### Exercise 00: Reading and Understanding a Generic Function Signature
 {: .no_toc }
 
 Consider the code below:
@@ -641,7 +641,7 @@ fn main() {
 
 
 <!-- ###################################################################### -->
-### Exercise 01 - Understanding the Predicate in `Option::filter`
+### Exercise 01: Understanding the Predicate in `Option::filter`
 {: .no_toc }
 
 
@@ -685,7 +685,7 @@ fn main() {
 
 
 <!-- ###################################################################### -->
-### Exercise 02 - Tracking Type Transformations in an Iterator Chain
+### Exercise 02: Tracking Type Transformations in an Iterator Chain
 {: .no_toc }
 
 
