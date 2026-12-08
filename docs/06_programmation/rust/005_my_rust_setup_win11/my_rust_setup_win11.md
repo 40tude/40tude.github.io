@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 10
 date               : 2025-06-02 09:00:00
-last_modified_date : 2026-01-09 19:00:00
+last_modified_date : 2026-12-08 12:00:36
 ---
 
 # Rust on Windows 11, My Complete Setup Guide
@@ -164,7 +164,8 @@ Here is an example:
 ## Debugging code 1/2
 * Install [Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/)
     * This is my preferred option because [I code in C++.]({%link docs/06_programmation/cpp/index.md%}). It comes with everything : compiler, linker, debugger...
-    * Others may install [CodeLLDB VSCode extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb). It only provides a debugger. May be enough if you plan to only use Rust.
+
+* Others may install [CodeLLDB VSCode extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb). It only provides a debugger. May be enough if you plan to only use Rust.
 
 <div align="center">
 <img src="./assets/visual_studio_ build_tools.webp" alt="Visual Studio downloads page, Build Tools for Visual Studio 2022 framed in red" width="900" loading="lazy"/>
