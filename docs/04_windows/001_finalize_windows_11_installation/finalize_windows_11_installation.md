@@ -7,7 +7,7 @@ parent: "Windows"
 nav_order: 3
 #math: mathjax
 date: 2023-11-05 11:44:55
-last_modified_date: 2026-12-08 10:02:42
+last_modified_date: 2026-12-08 10:13:52
 image: docs/04_windows/001_finalize_windows_11_installation/assets/img00.webp
 ---
 
@@ -25,9 +25,9 @@ image: docs/04_windows/001_finalize_windows_11_installation/assets/img00.webp
 
 ## Prelude
 
-First, read this page: [Install Windows 11 with a USB key]({% link docs/04_windows/000_install_windows_11_with_a_usb_key/install_windows_11_with_a_usb_key.md %})
+First, read this page: [Install Windows 11 with a USB key]({% link docs/04_windows/000_install_windows_11_with_a_usb_key/install_windows_11_with_a_usb_key.md %}){:target="_blank"}
 
-* Indeed, below, I assume [Chocolatey](https://chocolatey.org/) is up and running
+* Indeed, below, I assume [Chocolatey](https://chocolatey.org/){:target="_blank"} is up and running
 * [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/){:target="_blank"} ships with Windows 11 (it is part of the "App Installer"), so there is nothing to install. For each software, I give the `choco` command and, when it exists, the `winget` equivalent. Pick **one** of the two, not both.
 * Most of the software installations are done in Windows Terminal using CLI
 
@@ -54,7 +54,7 @@ winget install --id Google.Chrome -e
 
 ### MesloLGM Nerd Font
 
-* <https://www.nerdfonts.com/font-downloads>
+* [https://www.nerdfonts.com/font-downloads](https://www.nerdfonts.com/font-downloads){:target="_blank"}
 
 * Download Meslo, unzip, select the fonts, right click, install
 
@@ -67,6 +67,8 @@ oh-my-posh font install meslo
 * Within Windows Terminal, go to Settings, select MesloLGM Nerd Font
 
 ### Oh My Posh
+
+* [Read this page]({%link docs/04_windows/016_oh_my_posh/Oh_My_Posh.md%}){:target="_blank"} (FR).
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force; Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://ohmyposh.dev/install.ps1'))
@@ -154,9 +156,9 @@ winget install --id Docker.DockerDesktop -e
 
 ### Anaconda
 
-* In 2026, I no longer use Anaconda (too heavy, invasive...). I now use []({%link docs/06_programmation/python/005_uv/uv.md%}){:target="_blank"}UV.
+* In 2026, I no longer use Anaconda (too heavy, invasive...). I now use [uv]({%link docs/06_programmation/python/005_uv/uv.md%}){:target="_blank"}.
 
-* <https://www.anaconda.com/download>
+* [https://www.anaconda.com/download](https://www.anaconda.com/download){:target="_blank"}
 
 * Download, install. Or, from the terminal:
 
@@ -171,7 +173,7 @@ conda update conda
 conda update -n base --all
 ```
 
-* [Read this page]({%link docs/04_windows/002_prompt_anaconda_win_term/prompt_anaconda_win_term.md%}) to add Anaconda Prompt within Windows Terminal
+* [Read this page]({%link docs/04_windows/002_prompt_anaconda_win_term/prompt_anaconda_win_term.md%}){:target="_blank"} to add Anaconda Prompt within Windows Terminal
 
 ### Microsoft 365
 
@@ -193,7 +195,7 @@ winget install --id Pbatard.Rufus -e
 
 * If needed, visit: `C:\ProgramData\chocolatey\bin`
 
-* <https://github.com/pbatard/rufus>
+* [https://github.com/pbatard/rufus](https://github.com/pbatard/rufus){:target="_blank"}
 
 ### Adobe Acrobat Reader DC → Sumatra
 
@@ -210,7 +212,7 @@ winget install --id SumatraPDF.SumatraPDF -e
 
   + If needed, visit: `C:\ProgramData\chocolatey\bin`
 
-  + <https://github.com/sumatrapdfreader/sumatrapdf>
+  + [https://github.com/sumatrapdfreader/sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf){:target="_blank"}
 
 ### Choco survival guide
 
@@ -263,7 +265,7 @@ winget install --id CPUID.CPU-Z -e
 
 Windows Update takes care of Windows. It does **not** take care of the software we installed above. The simplest way not to forget is to add a recurring TODO in your calendar:
 
-* Every month, the day after the second Tuesday ([Patch Tuesday](https://learn.microsoft.com/en-us/windows/deployment/update/release-cycle), the day Microsoft releases its monthly Windows updates)
+* Every month, the day after the second Tuesday ([Patch Tuesday](https://learn.microsoft.com/en-us/windows/deployment/update/release-cycle){:target="_blank"}, the day Microsoft releases its monthly Windows updates)
 * First, let Windows Update do its job and reboot
 * Then, open an admin terminal (`WIN + X, A`) and run:
 
@@ -277,4 +279,4 @@ winget upgrade --all --accept-package-agreements --accept-source-agreements
 ## What is next?
 
 * When possible install software using choco or winget
-* Select [portable version](https://en.wikipedia.org/wiki/Portable_application) of the software when it is available
+* Select [portable version](https://en.wikipedia.org/wiki/Portable_application){:target="_blank"} of the software when it is available
