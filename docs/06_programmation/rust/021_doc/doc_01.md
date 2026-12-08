@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 14:19:02
+last_modified_date: 2026-12-08 14:48:01
 ---
 
 
@@ -147,7 +147,7 @@ The left sidebar acts as a quick-access navigation menu for the entire page. It 
 * **Sections**: Links to general page anchors like the description or examples
 * **Associated Functions**: Inherent functions that do not take `self`, typically constructors such as `new()` or `with_capacity()`
 * **Methods**: Inherent methods, the ones that take `self`, `&self` or `&mut self`. Note that on the page, the Implementations block starts with the `.new()` method while on the left of the page, in the Methods section, the methods are ordered alphabetically.
-* **Methods from Deref<Target = [...]>**: Methods inherited through the `Deref` trait
+* **Methods from `Deref<Target = [...]>`**: Methods inherited through the `Deref` trait
 * **Trait Implementations**: All traits implemented by the type
 * **Auto Trait Implementations**: Auto traits automatically derived by the compiler
 * **Blanket Implementations**: Traits implemented for all types meeting certain bounds
@@ -249,11 +249,13 @@ If you expand `impl<T> Vec<T>` and then `pub const fn new() -> Vec<T>` you see:
 
 
 
-This is one of the most important section of the page. The documentation groups methods and associated items by their **impl blocks**, not strictly alphabetically or by category.
+`Implementations` is one of the most important section of the page. The documentation groups methods and associated items by their **impl blocks**, not strictly alphabetically or by category.
 
 Take your time to visit your new home:
 * Scroll down and visit `impl<T> Vec<T>`. It holds the constructors (`new`, `with_capacity`, `from_raw_parts`...).
-* Then continue and visit `impl<T, A> Vec<T, A>`. It holds the everyday methods (`push`, `pop`, `len`, `insert`...) live here. We should never stop at the first `impl` block and/or use `CTRL+F` when we know the name of the method.
+* Then continue and visit `impl<T, A> Vec<T, A>`. It holds the everyday methods: `push`, `pop`, `len`, `insert` and friends.
+
+We should never stop at the first `impl` block and/or use `CTRL+F` when we know the name of the method.
 
 
 <!-- * **Trait implementations** (`impl<T> SomeTrait for Vec<T>`) – grouped separately from inherent methods
@@ -286,7 +288,7 @@ Take your time to visit your new home:
 
 In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case.
 
-1. Duplicate the tab in your favorite browser (`CTRL+SHIFT+K`),
+1. Duplicate the current tab in your favorite browser (`CTRL+SHIFT+K`),
 1. press `/` (or `s`) to search,
 1. type `string`,
 1. once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String` then press `ENTER`,
@@ -306,7 +308,7 @@ These methods are not defined on the type itself but come from the deref target,
 
 **Marty:** Ok... But in plain English, what is the story that the documentation is telling me here?
 
-**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is expected. Don't you remember what you **read** in [Chap 15 of the TRPL book](https://doc.rust-lang.org/book/ch15-02-deref.html#using-deref-coercion-in-functions-and-methods){:target="_blank"} about the implicit deref coercions: "*Deref coercion* converts a reference to a type that implements the Deref trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::string::String` is still available in the browser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
+**Emmett:** In the second case it tells you that a `&String` can be used where a `&str` is expected. Don't you remember what you **read** in [Chap 15 of the TRPL book](https://doc.rust-lang.org/book/ch15-02-deref.html#using-deref-coercion-in-functions-and-methods){:target="_blank"} about the implicit deref coercions: "*Deref coercion* converts a reference to a type that implements the `Deref` trait into a reference to another type." For example the `String` type does **NOT** have any `.is_ascii()` method but `str` has one. While the tab for `std::string::String` is still available in the browser, scroll down the sidebar. Check that there is no `.is_ascii()` method for `String` but one in the section `Methods from Deref<Target = str>`:
 
 <div align="center">
 <img src="./assets/img28.webp" alt="len() listed under Methods from Deref to str: returns the length of self in bytes, not chars" width="600" loading="lazy"/><br/>
@@ -340,16 +342,21 @@ fn main() {
 
 **Emmett:** No! This is what you *look at* but this is **NOT** what you should **read**. Again, **read** it aloud from the very beginning, and I want to hear you loud and clear.
 
-**Marty:** Ok.. It says... `pub fn is_ascii(&self) -> bool` meaning that `.is_ascii()` takes as first and unique parameter a **reference** to `self`, which means here, a reference to a `str` (`&str`) because we are in the section `Methods from Deref<Target = str>`. At the end it returns a `bool`. Then the text explains "Checks if all characters in this string are within the ASCII range.".
+**Marty:** Ok.. It says... `pub fn is_ascii(&self) -> bool` meaning that `.is_ascii()` takes as first and unique parameter a **reference** to `self`. Here this means a reference to a `str` (`&str`) because we are in the section `Methods from Deref<Target = str>`. At the end it returns a `bool`. Then the text explains "Checks if all characters in this string are within the ASCII range.".
 
 I get it! The key point here is, again, in the method signature which tells us that it is called on a **reference**. So in the code when I write `group_01.is_ascii()`, what actually happens is the following:
 1. First, since `is_ascii()` takes `&self` as its parameter, the method call syntax `group_01.is_ascii()` is essentially equivalent to calling `str::is_ascii(&group_01)`.
-1. But wait, `is_ascii()` is a method on `str`, not on `String` so...
+1. But wait, `is_ascii()` is a method on `str`, **NOT** on `String` so...
 1. Rust's **deref coercion** kicks in. Since `String` implements `Deref<Target = str>`, Rust compiler automatically converts `&String` to `&str` for me. So the call effectively becomes `is_ascii(&group_01_as_str)`.
 1. This implicit conversion explains why I can call `str` methods directly on a `String` without having to explicitly write `.as_str()` or `&*` everywhere.
 
 
 **Emmett:** This is why the section `Methods from Deref<Target = ???>` is so **IMPORTANT**. If looking in the documentation you cannot find the method you need, then first thing first, scroll down to the section `Methods from Deref<Target = ???>`.
+
+
+
+<!-- ###################################################################### -->
+### The deref coercion is transitive
 
 Last point before we come back to the documentation of `std::vec::Vec`. The deref coercion is **transitive**. This means that if `str` had a section `Methods from Deref<Target = Xyz>` (which is not the case) then the methods of the type `Xyz` would have been available for `String` type.
 
@@ -363,6 +370,11 @@ fn main() {
     println!("{} is all ascii? {}", bgroup_01, bgroup_01.is_ascii());
     println!("{} is all ascii? {}", bgroup_02, bgroup_02.is_ascii());
 }
+```
+Expected output:
+```text
+Kool and the Gang is all ascii? true
+Earth Wind & Fire 🦀 is all ascii? false
 ```
 
 Here, `bgroup_01` is a `Box<String>`, yet we can call `is_ascii()` directly on it. Rust, at compile time (**NOT** at runtime) follows the deref chain: `Box<String> → String → str`, and finds `.is_ascii()` on `str`. That's what I call transitivity in action.
