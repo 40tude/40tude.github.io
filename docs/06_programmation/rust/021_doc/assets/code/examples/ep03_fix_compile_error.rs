@@ -1,4 +1,4 @@
-// cargo run --example 02ex
+// cargo run --example ep03_fix_compile_error
 fn main() {
     let words = vec!["hello", "world", "rust"];
 

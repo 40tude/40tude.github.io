@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "draft"
+name = "rust_doc_examples"
 version = "0.1.0"

@@ -1,4 +1,4 @@
-// cargo run --example 01ex
+// cargo run --example ep00_main_example
 
 fn main() {
     let numbers = vec![Some(1), Some(15), Some(25), None, Some(5)];

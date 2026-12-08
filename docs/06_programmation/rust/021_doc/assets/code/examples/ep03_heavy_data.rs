@@ -1,4 +1,4 @@
-// cargo run --example 04ex
+// cargo run --example ep03_heavy_data
 
 #[derive(Debug, Clone)]
 struct HeavyData {
