@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 113
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:51:47
+last_modified_date: 2026-12-08 16:58:14
 ---
 
 
@@ -46,6 +46,15 @@ How to read the Rust std documentation, episode 03: fixing a compilation error w
 <img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
 <span>Great Scott!</span>
 </div>
+
+{: .fortytude-title }
+> A word for true beginners
+>
+> Like on ski slopes, the colors tell the difficulty. Part 1.5 is still a green run 🟢: it shows how to fix a compilation error with the documentation, and you will need this from day one. Read it.
+>
+> Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own functions that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1.5.
+>
+> And if you read Part 2 and get lost along the way, don't panic. This is normal: Rust is a big language, and nobody learns it in one go. Close the tab, have fun, write programs, hit your first walls, then come back. The same lines will make much more sense.
 
 
 <!-- ###################################################################### -->
@@ -174,7 +183,7 @@ There are many `into_iter` because many types can be turned into an iterator. Wh
 Same story as in the tooltip: `fn into_iter(self)` and "The vector cannot be used after calling this." The method lives in the "Trait Implementations" section, inside `impl IntoIterator for Vec<T, A>`: `into_iter()` is not a method of `Vec` itself, it comes from the `IntoIterator` trait.
 
 
-{: .40tude-title }
+{: .fortytude-title }
 > `alloc::` vs `std::` — Don't Panic!
 >
 > When hovering over types like `Vec` or `String` in VS Code, you might see paths starting with `alloc::` (e.g., `alloc::vec::Vec`), while the online documentation shows `std::vec::Vec`. Don't worry, they're the same type!
@@ -288,6 +297,9 @@ One last thing. Look at the `for` loop of your fixed code: `for word in words`. 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 🔵 Part 2: Intermediate — Generics and Trait Bounds
+
+{: .note }
+> Just starting with Rust? It is OK to stop here, write some code and come back later (see the note at the beginning of this episode). Lost in the middle of Part 2? Same advice, no shame.
 
 
 
