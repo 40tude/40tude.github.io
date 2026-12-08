@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:51:48
+last_modified_date: 2026-12-08 17:21:25
 ---
 
 
@@ -66,7 +66,7 @@ How to read the Rust std documentation, episode 04: associated types, lifetimes,
 <!-- ###################################################################### -->
 ## Associated Types vs. Generic Type Parameters
 
-**Marty:** You mentioned `Self::Item` earlier (see "Understanding `where` Clauses" in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%})). How is that different from just using a generic parameter `<T>`?
+**Marty:** You mentioned `Self::Item` earlier (see "Understanding `where` Clauses" in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#understanding-where-clauses)). How is that different from just using a generic parameter `<T>`?
 
 **Emmett:** Great question. Compare these two approaches:
 
@@ -130,7 +130,7 @@ where
     type IntoIter = IntoIter<T, A>
 ```
 
-We met this `impl` block in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}), when Marty looked for `.into_iter()`.
+We met this `impl` block in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#step-1-hover-over-into_iter), when Marty looked for `.into_iter()`.
 
 See those `type Item = T` and `type IntoIter = ...` lines? Those are the associated types being specified.
 
@@ -142,7 +142,7 @@ You can also find them in VS Code. Hover over or go to definition of the trait, 
 </div>
 
 
-Let's look at the [`Iterator` trait](https://doc.rust-lang.org/std/iter/trait.Iterator.html):
+Let's look at the [`Iterator` trait](https://doc.rust-lang.org/std/iter/trait.Iterator.html){:target="_blank"}:
 
 <div align="center">
 <img src="./assets/img11.webp" alt="Rust documentation search for Iterator: std::iter::Iterator, a trait for dealing with iterators, at the top" width="600" loading="lazy"/><br/>
@@ -200,9 +200,9 @@ pub fn iter<'a>(&'a self) -> Iter<'a, T>
 ```
 
 This says:
-- `'a` is a lifetime parameter
-- `&'a self` — we borrow self for lifetime `'a`
-- `Iter<'a, T>` — the iterator is valid for lifetime `'a`
+- `'a`: a lifetime parameter
+- `&'a self`: we borrow self for lifetime `'a`
+- `Iter<'a, T>`: the iterator is valid for lifetime `'a`
 
 In other words: "the iterator lives as long as the borrow of self."
 
@@ -214,7 +214,7 @@ In other words: "the iterator lives as long as the borrow of self."
 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str
 ```
 
-This says "both inputs and the output all share the same lifetime `'a`." The function may return `x` or `y`, so the returned reference is only valid as long as BOTH inputs are valid. In practice, `'a` becomes the shorter of the two lifetimes. Here, elision is impossible: with two references in input, the compiler cannot guess which one the output borrows from, so we must write `'a` ourselves.
+This says "both inputs and the output all share the same lifetime `'a`." The function may return `x` or `y`, so the returned reference is only valid as long as **BOTH** inputs are valid. In practice, `'a` becomes the shorter of the two lifetimes. Here, elision is impossible: with two references in input, the compiler cannot guess which one the output borrows from, so we must write `'a` ourselves.
 
 You'll also see lifetime bounds:
 
@@ -313,9 +313,9 @@ Without `?Sized`, you couldn't pass `&str` because `str` doesn't have a known si
 <!-- ###################################################################### -->
 ## Deref Coercion Deep Dive
 
-**Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%})). Can you explain more?
+**Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}{:target="_blank"})). Can you explain more?
 
-**Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html) is a trait that enables *implicit dereferencing*. Here's how `Vec` implements it:
+**Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html){:target="_blank"} is a trait that enables *implicit dereferencing*. Here's how `Vec` implements it:
 
 ```text
 impl<T, A: Allocator> Deref for Vec<T, A> {
@@ -394,11 +394,11 @@ This means "anything implementing `Copy` must also implement `Clone`." You can't
 
 | Trait | Meaning |
 |-------|---------|
-| [`Send`](https://doc.rust-lang.org/std/marker/trait.Send.html) | Safe to transfer to another thread |
-| [`Sync`](https://doc.rust-lang.org/std/marker/trait.Sync.html) | Safe to share between threads (`&T` is `Send`) |
-| [`Sized`](https://doc.rust-lang.org/std/marker/trait.Sized.html) | Has a known size at compile time |
-| [`Unpin`](https://doc.rust-lang.org/std/marker/trait.Unpin.html) | Can be moved after being pinned (for async) |
-| [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html) | Can be duplicated via simple bit-copy |
+| [`Send`](https://doc.rust-lang.org/std/marker/trait.Send.html){:target="_blank"} | Safe to transfer to another thread |
+| [`Sync`](https://doc.rust-lang.org/std/marker/trait.Sync.html){:target="_blank"} | Safe to share between threads (`&T` is `Send`) |
+| [`Sized`](https://doc.rust-lang.org/std/marker/trait.Sized.html){:target="_blank"} | Has a known size at compile time |
+| [`Unpin`](https://doc.rust-lang.org/std/marker/trait.Unpin.html){:target="_blank"} | Can be moved after being pinned (for async) |
+| [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html){:target="_blank"} | Can be duplicated via simple bit-copy |
 
 `Send`, `Sync` and `Unpin` are *auto traits*: the compiler implements them automatically for a type when all its fields implement them. `Sized` is also handled by the compiler. `Copy` is different: it is never automatic, we opt in with `#[derive(Clone, Copy)]`. In any case, you rarely implement them manually.
 
@@ -937,15 +937,15 @@ The Standard Library docs are incredibly thorough. Once you know how to **read**
 <!-- ###################################################################### -->
 ## Webliography
 
-- [Standard Library documentation home](https://doc.rust-lang.org/std/)
-- [The Rust Reference](https://doc.rust-lang.org/stable/reference/)
-- [The Rust Book — Chapter 10: Generic Types, Traits, and Lifetimes](https://doc.rust-lang.org/book/ch10-00-generics.html)
-- [The Rustonomicon — Advanced Topics](https://doc.rust-lang.org/nomicon/) (when you're ready for deep dives)
-- [Rust by Example](https://doc.rust-lang.org/rust-by-example/) — Learn through code
-- [Rust on Windows 11, My Complete Setup Guide]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%})
-- (beginners) Would you like to check your knowledge with some [flashcards](https://rust-deck-befcc06ba7fa.herokuapp.com/practice)? Works fine on cell phones. It is hosted for free on Heroku and may be slow to startup.
-- Read [Pragmatic programmer](https://amzn.eu/d/05VM572a). It cannot hurt.
-- You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+- [Standard Library documentation home](https://doc.rust-lang.org/std/){:target="_blank"}
+- [The Rust Reference](https://doc.rust-lang.org/stable/reference/){:target="_blank"}
+- [The Rust Book — Chapter 10: Generic Types, Traits, and Lifetimes](https://doc.rust-lang.org/book/ch10-00-generics.html){:target="_blank"}
+- [The Rustonomicon — Advanced Topics](https://doc.rust-lang.org/nomicon/){:target="_blank"} (when you're ready for deep dives)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} — Learn through code
+- [Rust on Windows 11, My Complete Setup Guide]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}){:target="_blank"}
+<!-- - (beginners) Would you like to check your knowledge with some [flashcards](https://rust-deck-befcc06ba7fa.herokuapp.com/practice)? Works fine on cell phones. It is hosted for free on Heroku and may be slow to startup. -->
+- Read [Pragmatic programmer](https://amzn.eu/d/05VM572a){:target="_blank"}. It cannot hurt.
+- You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
 
 Watch "The Rust Standard Library is SO Confusing...Until Now!" by Travis Media, another take on the same topic:
 
