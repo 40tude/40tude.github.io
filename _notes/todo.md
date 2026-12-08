@@ -95,16 +95,7 @@ last_modified_date: 2026-12-03 11:33:19
 
 
 ```text
-Windows (3)
-001_finalize_windows_11_installation : images trop petites ou trop allongées.
-014_raccourcis_powershell_windows_terminal
-023_virtualbox
 
-Snowboard (4)
-07_echauffements_du_mardi_matin
-08_premier_tire_fesses_en_snowboard
-10_le_ollie
-11_le_fakie
 
 Divers (4)
 005_2017_alimentation_sport
@@ -154,6 +145,16 @@ Programmation (19)
   DONE - 010_codingame_setup (images trop petites)
 
 
+Snowboard (4)
+DONE - 07_echauffements_du_mardi_matin
+DONE - 08_premier_tire_fesses_en_snowboard
+DONE - 10_le_ollie
+DONE - 11_le_fakie
+
+Windows (3)
+DONE - 001_finalize_windows_11_installation : images trop petites ou trop allongées.
+DONE - 014_raccourcis_powershell_windows_terminal
+DONE - 023_virtualbox
 
 
 Moto (2)
