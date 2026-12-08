@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 23:28:24
+last_modified_date: 2026-12-08 12:15:18
 ---
 
 
@@ -20,6 +20,9 @@ A survival guide for developers who stare at type signatures and feel lost
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## This is Episode 00
 {: .no_toc .fs-5 }
 
@@ -47,6 +50,7 @@ TODO
 -->
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TL;DR
@@ -82,6 +86,7 @@ TODO
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
@@ -91,6 +96,7 @@ TODO
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Introduction
@@ -107,13 +113,13 @@ The idea here is to fight that bad habit and invest the time needed to learn a n
 
 - **Method calls hide the receiver**: We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
 - **We think in concrete types; docs speak in generics**: Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
-- **Extra type parameters add noise**: That `A` in `Vec<T, A>`? It's the allocator—something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
+- **Extra type parameters add noise**: That `A` in `Vec<T, A>`? It's the allocator, something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
 - **Trait bounds can overwhelm**: Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
 - **Lifetimes appear out of nowhere**: The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
 
 The good news? Once you learn to "speak documentation," these signatures become readable, even helpful. That's what this guide is about: bridging the gap between the Rust you write and the Rust you read in the docs.
 
-And besides, "Great Scott!", the Rust documentation folks didn't spend all that time and energy writing this stuff just for us to ignore it. That'd be like wasting 1.21 gigawatts. **1.21 gigawatts!!!**
+And besides, "Great Scott!", the Rust documentation folks didn't spend all that time and energy writing this stuff just for us to ignore it. That'd be like wasting 1.21 gigawatts. **[1.21 gigawatts](https://www.syfy.com/syfy-wire/what-is-121-gigawatts-anyway-the-science-behind-back-to-the-future){:target="_blank"}!!!**
 
 By the end of this article, we should be able to **read** something like this:
 
@@ -132,10 +138,11 @@ where
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## The Setup
 
 Before we start, let's make sure we're on the same page:
-- You already wrote some code and tried to find your way in the Standard Library documentation. You are not an expert but you are not a beginner either.
+- You already wrote some code and tried to find your way in the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}. You are not an expert but you are not a beginner either.
 - You have **read** at least half of **THE** book, [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html){:target="_blank"} (aka TRPL book).
 
 <div align="center">
@@ -143,9 +150,9 @@ Before we start, let's make sure we're on the same page:
 <span>The Rust Programming Book</span>
 </div>
 
-- You are somewhat frustrated because you tried but, most of the time you don't understand what you see in the Standard Library documentation.
+- You are somewhat frustrated because you tried but, most of the time you don't understand what you see in the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}.
 - You are motivated and ready to **read** a lot knowing that you are investing for the future (walk before run)
-- **OS:** Windows 11 (but the post is OS agnostic)
+- **OS:** Windows 11 (but the episodes are OS-agnostic)
 - **Editor:** VS Code with [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer){:target="_blank"} installed
 - **Rust:** A working installation (run `rustc --version` to check)
 
@@ -164,7 +171,9 @@ Before we start, let's make sure we're on the same page:
 
 
 
-**About Naming Conventions**
+<!-- ###################################################################### -->
+### About Naming Conventions
+
 Before we dive in, let's talk about how Rust names things. This matters because when you're scanning documentation, the capitalization alone tells you what you're looking at:
 
 | Pattern | What It Is | Example |
@@ -235,6 +244,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 🟢 Part 1: Easy - Finding Our Way Around
@@ -328,6 +338,7 @@ This said, since we will use the pages of the documentation extensively, it is *
 
 
 
+<!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## To Be Continued
