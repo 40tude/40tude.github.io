@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 23:28:24
+last_modified_date: 2026-12-09 00:39:24
 ---
 
 
@@ -100,7 +100,7 @@ A survival guide for developers who stare at type signatures and feel lost
 <!-- ###################################################################### -->
 ## Introduction
 
-You know that feeling when you're **reading** someone else's Rust code, you hit a method you don't recognize, you open the docs, and... You're greeted by something that looks like it was written in Klingon?
+You know that feeling when you're **reading** someone else's Rust code, you hit a [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure){:target="_blank"} you don't recognize, you open the docs, and... You're greeted by something that looks like it was written in Klingon?
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00a.webp"
@@ -113,7 +113,7 @@ You know that feeling when you're **reading** someone else's Rust code, you hit 
 
 Yeah, we're going to fix that today.
 
-This guide is a conversation between two developers: **Marty**, who's "speaking" Rust but is constantly frustrated by the documentation, and **Emmett** (aka Doc), a senior developer who's going to show him how to actually **read** those type, module, trait, or function signatures.
+This guide is a conversation between two developers: **Marty**, who's "speaking" Rust but is constantly frustrated by the documentation, and **Emmett** (aka Doc), a senior developer who's going to show him how to actually **read** those type, module, trait, or [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure){:target="_blank"} signatures.
 
 The key word here is **read**. See, too often we (me first) just glance, we skim, we decode the words. More or less like when we were kids staring at a math formula in a textbook. We didn't really *get* what it meant. The formula didn't speak to us, didn't tell us a story. Well actually, it *did* tell its story, but we weren't ready to hear it or appreciate it. So we'd rush past it and cross our fingers that eventually, through sheer repetition, we would somehow survive.
 
