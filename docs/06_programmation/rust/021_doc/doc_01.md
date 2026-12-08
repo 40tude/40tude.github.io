@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 13:44:08
+last_modified_date: 2026-12-08 14:19:02
 ---
 
 
@@ -232,19 +232,28 @@ This section can be expanded or collapsed to quickly access the Implementations 
 ## 4. Implementations Section
 
 <div align="center">
-<img src="./assets/img19.webp" alt="Implementations section of Vec: new and with_capacity with their documentation" width="600" loading="lazy"/><br/>
-<span>Implementations section - The description is collapsed</span>
+<img src="./assets/img18a.webp" alt="Implementations section of Vec: new and with_capacity with their documentation" width="600" loading="lazy"/><br/>
+<span>Implementations section - The 7 implementations are collapsed</span>
 </div>
 
-{: .note }
-> 12/26: Click `Associated Functions` in the sidebar navigation on the left to quickly reach this section.
+If you expand `impl<T> Vec<T>` and then `pub const fn new() -> Vec<T>` you see:
+
+<div align="center">
+<img src="./assets/img19.webp" alt="Implementations section of Vec: new and with_capacity with their documentation" width="600" loading="lazy"/><br/>
+<span>Implementations section - The description of new() is expanded</span>
+</div>
+
+<!-- {: .note }
+> 12/26: Click `Associated Functions` in the sidebar navigation on the left to quiclky reach this section. -->
 
 
 
 
-This is one of the most important parts of the page. The documentation groups methods and associated items by their **impl blocks**, not strictly alphabetically or by category.
+This is one of the most important section of the page. The documentation groups methods and associated items by their **impl blocks**, not strictly alphabetically or by category.
 
-Take your time to visit your new home... Scroll down and find `impl<T> Vec<T>` then continue and find `impl<T, A> Vec<T, A>`... The first one (`impl<T> Vec<T>`) only holds the constructors (`new`, `with_capacity`, `from_raw_parts`...). The everyday methods (`push`, `pop`, `len`, `insert`...) live in `impl<T, A> Vec<T, A>`. Don't stop at the first impl block.
+Take your time to visit your new home:
+* Scroll down and visit `impl<T> Vec<T>`. It holds the constructors (`new`, `with_capacity`, `from_raw_parts`...).
+* Then continue and visit `impl<T, A> Vec<T, A>`. It holds the everyday methods (`push`, `pop`, `len`, `insert`...) live here. We should never stop at the first `impl` block and/or use `CTRL+F` when we know the name of the method.
 
 
 <!-- * **Trait implementations** (`impl<T> SomeTrait for Vec<T>`) – grouped separately from inherent methods
@@ -275,7 +284,15 @@ Take your time to visit your new home... Scroll down and find `impl<T> Vec<T>` t
 <span>Methods from Deref for <code>std::vec::Vec</code></span>
 </div>
 
-In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case. Duplicate the tab in your favorite browser, press `/` (or `s`) to search, type `string`, once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String`, press ENTER, scroll down the sidebar to find the section **Methods from Deref**, it should say: `Methods from Deref<Target = str>`. Don't trust me. Do it and do it now!
+In our case it says `Methods from Deref<Target = [T]>` but obviously this is not always the case.
+
+1. Duplicate the tab in your favorite browser (`CTRL+SHIFT+K`),
+1. press `/` (or `s`) to search,
+1. type `string`,
+1. once the results are displayed, press the down arrow ⬇️, highlight the line `struct std::string::String` then press `ENTER`,
+1. On the left, scroll down the sidebar to find the section **Methods from Deref**, it should say: `Methods from Deref<Target = str>`.
+
+Don't trust me. Do it and do it now!
 
 <div align="center">
 <img src="./assets/img27.webp" alt="Struct String page with the sidebar section Methods from Deref to str: as_ascii, as_bytes, bytes, chars, contains" width="600" loading="lazy"/><br/>
