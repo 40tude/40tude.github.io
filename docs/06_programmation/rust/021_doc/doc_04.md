@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:59:10
+last_modified_date: 2026-12-08 16:10:36
 ---
 
 
@@ -424,7 +424,7 @@ When you see them in bounds, they're usually ensuring thread safety or other gua
 
 
 <!-- ###################################################################### -->
-### Exercise 00 - Associated Types vs Generic Parameters
+### Exercise 00: Associated Types vs Generic Parameters
 {: .no_toc }
 
 
@@ -499,7 +499,7 @@ Specify the associated type, and write a function that uses `Boxed` and retrieve
 
 
 <!-- ###################################################################### -->
-### Exercise 01 - Analyzing a Deref Implementation
+### Exercise 01: Analyzing a Deref Implementation
 {: .no_toc }
 
 
@@ -561,7 +561,7 @@ println!("{}", w.len()); // uses Deref
 
 
 <!-- ###################################################################### -->
-### Exercise 02 - Understanding a Function with Multiple Lifetimes
+### Exercise 02: Understanding a Function with Multiple Lifetimes
 {: .no_toc }
 
 
@@ -623,7 +623,7 @@ fn main() {
 
 
 <!-- ###################################################################### -->
-### Exercise 03 - Reading a Signature Using `?Sized`
+### Exercise 03: Reading a Signature Using `?Sized`
 {: .no_toc }
 
 Consider:
