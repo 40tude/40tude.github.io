@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 17:24:19
+last_modified_date: 2026-12-08 23:28:24
 ---
 
 
@@ -44,11 +44,6 @@ A survival guide for developers who stare at type signatures and feel lost
 
 
 
-<!--
-TODO
-* Comment lire les messages d'erreur du compilateur en lien avec la doc. Quand rustc dit "expected X, found Y", comment naviguer vers la doc pour comprendre le problème.
--->
-
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -56,24 +51,28 @@ TODO
 ## TL;DR
 {: .no_toc }
 
-- **read != look at**: Learn to actually **read** documentation signatures, not just glance at them
-- Once you learn to "speak documentation," every crate (`std`, `tokio`, `axum`, `serde`...) follows the same patterns
+- **read != look at**.Learn how to **read** documentation signatures, not just glance at them
+- Once you learn how to "speak documentation," every crate (`std`, `tokio`, `axum`, `serde`...) follows the same patterns
 - **🟢 Part 1 — Navigation basics:**
   - Use VS Code hover (mouse) and F12 (Go to Definition)
   - Every doc page has the same structure: path, declaration, description, implementations, trait impls
-  - **The trick:** hover over the *next* method in the chain to understand what the *previous* one must return
+  - **The trick:** hover over the **next** method in the chain to understand what the **previous** one must return
   - **Methods from `Deref<Target = ???>`** is your best friend, many methods come from deref coercion
   - Deref coercion is transitive: `Box<String>` → `String` → `str` → `.is_ascii()`
 
 - **🔵 Part 2 — Generics & trait bounds:**
-  - `<T, F, B>` are type parameters (placeholders); `where` clauses constrain them
+  - `<T, F, B>` are type parameters (placeholders) and `where` clauses constrain them
   - `Fn` / `FnMut` / `FnOnce`, closure traits (can call multiple times? can mutate? can consume?)
-  - `Self::Item`, associated type; the type an iterator yields
+  - `Self::Item`, associated type. The type an iterator yields
   - Bounds like `Destruct`, `Sized` can often be ignored for everyday code
 
 - **🔴 Part 3 — Advanced patterns:**
-  - **Associated types** (`type Item`) vs **generics** (`<T>`): associated = one impl per type, generics = multiple impls possible
-  - **Lifetimes** (`'a`, `'_`): "references have scopes"; `'_` = "compiler tracks it", `'static` = "lives forever"
+  - **Associated types** (`type Item`) vs **generics** (`<T>`):
+    - associated = one impl per type
+    - generics = multiple impls possible
+  - **Lifetimes** (`'a`, `'_`): "references have scopes".
+    - `'_` = "compiler tracks it"
+    - `'static` = "lives forever"
   - **`?Sized`**: removes the default `Sized` bound, allows DSTs like `str` or `[T]`
   - **Marker traits** (`Send`, `Sync`, `Copy`, `Unpin`): no methods, just compile-time guarantees
 
@@ -101,19 +100,28 @@ TODO
 <!-- ###################################################################### -->
 ## Introduction
 
-You know that feeling when you're **reading** someone else's Rust code, you hit a method you don't recognize, you open the docs, and... You're greeted by something that looks like it was written in an alien language?
+You know that feeling when you're **reading** someone else's Rust code, you hit a method you don't recognize, you open the docs, and... You're greeted by something that looks like it was written in Klingon?
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00a.webp"
+    alt="A message in Klingon"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>When the documentation doesn't really help.</figcaption>
+</figure>
 
 Yeah, we're going to fix that today.
 
 This guide is a conversation between two developers: **Marty**, who's "speaking" Rust but is constantly frustrated by the documentation, and **Emmett** (aka Doc), a senior developer who's going to show him how to actually **read** those type, module, trait, or function signatures.
 
-The key word here is **read**. See, too often we just glance, we skim, we decode the words—kinda like when we were kids staring at a math formula in a textbook. We didn't really *get* what it meant. The formula didn't speak to us, didn't tell us a story. Well actually, it *did* tell its story, but we weren't ready to hear it or appreciate it. So we'd rush past it and cross our fingers that eventually, through sheer repetition, we'd somehow survive.
+The key word here is **read**. See, too often we (me first) just glance, we skim, we decode the words. More or less like when we were kids staring at a math formula in a textbook. We didn't really *get* what it meant. The formula didn't speak to us, didn't tell us a story. Well actually, it *did* tell its story, but we weren't ready to hear it or appreciate it. So we'd rush past it and cross our fingers that eventually, through sheer repetition, we would somehow survive.
 
 The idea here is to fight that bad habit and invest the time needed to learn a new language: **the language of Rust's Standard Library documentation**. Why? Because there's a real disconnect between the code we write and how it's documented:
 
 - **Method calls hide the receiver**: We write `my_string.is_ascii()`, but the docs show `pub fn is_ascii(&self) -> bool`. That `&self` parameter? It's the thing *before* the dot, but you'd never guess that from looking at the signature.
-- **We think in concrete types; docs speak in generics**: Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice.
-- **Extra type parameters add noise**: That `A` in `Vec<T, A>`? It's the allocator, something most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
+- **We think in concrete types; docs speak in generics**: Our code says `Vec<i32>` or `Option<String>`. The docs say `Vec<T, A>` or `Option<T>`. Mapping one to the other requires a mental translation step that takes practice, lot of practice.
+- **Extra type parameters add noise**: That `A` in `Vec<T, A>`? It's the allocator, something that most of us never touch. But there it is, making the signature look more complex than it needs to be for everyday use.
 - **Trait bounds can overwhelm**: Seeing `where P: FnOnce(&T) -> bool + Destruct` feels like reading a legal contract when all you wanted was "pass a closure that returns true or false."
 - **Lifetimes appear out of nowhere**: The docs show `<'a>` annotations that our code often omits thanks to lifetime elision rules.
 
@@ -131,9 +139,11 @@ where
 ```
 ...and actually hear the story it tells us.
 
-A word on how the series is organized. Like on ski slopes, colors tell the difficulty: 🟢 Part 1 is easy, 🔵 Part 2 is intermediate, 🔴 Part 3 is difficult. Starting with [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}), each episode ends with **exercises**. Each exercise comes with its solution, folded below it so that we are not tempted to peek too early. Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
+A word on how the series is organized. Like on ski slopes, colors tell the difficulty: 🟢 Part 1 is easy, 🔵 Part 2 is intermediate, 🔴 Part 3 is difficult.
 
-Let's dive in.
+Starting with [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}), each episode ends with **exercises**. Each exercise comes with its **solution**, folded below it so that we are not tempted to peek too early (you never saw my wife doing a crossword puzzle). Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
+
+Ok, let's dive in.
 
 
 
@@ -188,9 +198,9 @@ Before we dive in, let's talk about how Rust names things. This matters because 
 | `self` | The current instance (like `this` in other languages) | `fn len(&self)` |
 | `Self` | The current *type* (an alias for the implementing type) | `fn new() -> Self` |
 
-The `self` versus `Self` (lines 4 and 5) distinction trips up many newcomers.
-- When you see `&self` in a method signature, it means “a **reference** to this instance”.
-- When you see `-> Self`, it means “returns the **same type** as the one we're implementing this for”.
+The `self` versus `Self` (lines 4 and 5 hereabove) distinction trips up many newcomers.
+- When you **read** `&self` in a method signature, it means “a **reference** to this instance”.
+- When you **read** `-> Self`, it means “returns the **same type** as the one we're implementing this for”.
 
 For example, in `impl Vec<T>`, a method returning `Self` returns a `Vec<T>`. In `impl String`, that same `Self` means `String`. The actual type depends on context.
 
@@ -231,7 +241,7 @@ Filtered   : [None, Some(15), Some(25), None, None]
 </div>
 
 {: .note }
-> All the code of the series, including the solutions of the exercises, is also available as a Cargo project on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"}. Each file of the `examples/` folder runs with `cargo run --example <name>`, for example `cargo run --example ep00_main_example`.
+> All the code of the series, including the solutions of the exercises, is available as a Cargo project on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"}. Each file of the `examples/` folder runs with `cargo run --example <name>`, for example `cargo run --example ep00_main_example`.
 
 
 
@@ -260,7 +270,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 
 
 
-**Marty:** Okay, I'm looking at this code and I already have questions. What even is `vec!`? Is it a function? Why the exclamation mark? Is it a `not` operator?
+**Marty:** OK, I'm looking at this code and I already have questions. What even is `vec!`? Is it a function? Why the exclamation mark? Is it a `not` operator?
 
 **Emmett:** Great first question! The `!` tells you it's a [macro](https://doc.rust-lang.org/book/ch20-05-macros.html){:target="_blank"}, not a function. In Rust, [macros](https://doc.rust-lang.org/stable/reference/macros.html){:target="_blank"} have that **trailing bang**. Let's find it in the documentation.
 
@@ -270,7 +280,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 
 <div align="center">
 <img src="./assets/img03.webp" alt="VS Code tooltip on vec! in 01ex.rs: the macro_rules definition and its documentation with examples" width="600" loading="lazy"/><br/>
-<span>Getting help in VScode. Again click the images to zoom in and see the tooltip. </span>
+<span>Getting help in VScode. Again click the images to zoom in and <b>read</b> the tooltip.</span>
 </div>
 
 Hover over `vec!` and you'll see a tooltip from rust-analyzer. It'll show you something like:
@@ -281,7 +291,7 @@ macro_rules! vec // matched arm #2
 Creates a [Vec] containing the arguments.
 ```
 
-But let's also learn to use the official documents. Go to [doc.rust-lang.org/std/](https://doc.rust-lang.org/std/){:target="_blank"}, click the Search button and use the search bar at the top. Type in "vec" and you'll see results.
+But let's learn how to use the official documents. Go to [doc.rust-lang.org/std/](https://doc.rust-lang.org/std/){:target="_blank"}, click the `Search` button and use the search bar at the top. Type in "vec" and you'll see results.
 
 Look for `vec` in the `std` module (aka `std::vec`), select the line that says `macro std::vec`.
 
@@ -299,7 +309,7 @@ Look for `vec` in the `std` module (aka `std::vec`), select the line that says `
 </div>
 
 
-**Emmett:** See? Not so scary. Now, let's talk about **reading** the docs page structure, because every page follows the same pattern.
+**Emmett:** See? This is not so scary. Now, let's talk about **reading** the docs page structure, because every page follows the same pattern.
 
 
 
@@ -350,4 +360,4 @@ This said, since we will use the pages of the documentation extensively, it is *
 <!-- ###################################################################### -->
 ## To Be Continued
 
-We know where to look and what the main sections of a documentation page are. In [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}) Emmett takes the time to walk Marty through each section in detail, so that we can feel at home on any doc page.
+We know where to look and what the main sections of a documentation page are. In [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}) Emmett takes the time to walk Marty through each section in detail, so that we can feel "at home" on any doc page.
