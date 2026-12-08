@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 14:48:01
+last_modified_date: 2026-12-08 14:51:59
 ---
 
 
@@ -388,16 +388,16 @@ Now, Marty, do me a favor. Show me how you would trace the deref chain using onl
     <span>Searching for <code>box</code></span>
     </div>
 1. Navigate with the down arrow ⬇️ and highlight the line `struct std::boxed::Box` then press `ENTER` to land on the page `std::boxed::Box`.
-1. I scroll down the sidebar and I look for the section "Trait Implementations" and find `Deref`. I **read** that `Box<T>` implements `impl<T, A> Deref for Box<T, A>`.
+1. First, I look for `is_ascii()` on this page: it is not in "Methods". I also notice that, unlike the `String` page, there is **no** "Methods from Deref" section here. So I scroll down the sidebar to the section "Trait Implementations" and click on `Deref`. I **read** `impl<T, A> Deref for Box<T, A>` and, just below, `type Target = T`.
     <div align="center">
     <img src="./assets/img31.webp" alt="Trait implementation Deref for Box: type Target = T and fn deref returning a reference to T" width="600" loading="lazy"/><br/>
     <span><code>Box&lt;T&gt;</code> implements <code>Deref&lt;Target = T&gt;</code></span>
     </div>
-    I don't know yet what `A` is (more info later) but **reading** the signature of `deref` I understand that for a `Box<String>`, dereferencing gives me a `&String`.
+    I don't know yet what `A` is (more info later). What matters is `type Target = T`: dereferencing a `Box<T>` gives a `T`. In my code, `T` is `String`, so for a `Box<String>` the target is `String`. This is also why there is no "Methods from Deref" section: since `T` can be anything, rustdoc cannot list its methods. The next stop is the `String` page.
 1. Now I press `/`, type `string`, use the down arrow ⬇️, highlight the line `struct std::string::String`, press `ENTER` to go to the `String` documentation page.
-1. Here I realize I have 2 possibilities.
+1. On the `String` page, `is_ascii()` is still not in "Methods". Here I realize I have 2 possibilities.
 
-   1. As before, I can scroll down the sidebar and look for the section `Methods from Deref<Target = str>`, find the `.is_ascii()` method and click on it:
+   1. The shortcut. Because the target of `String` is a concrete type, rustdoc did the work for me: in the sidebar, the section `Methods from Deref<Target = str>` lists `.is_ascii()`. I click on it:
 
       <div align="center">
       <img src="./assets/img32.webp" alt="is_ascii under Methods from Deref to str in the String page sidebar" width="600" loading="lazy"/><br/>
@@ -418,9 +418,21 @@ Now, Marty, do me a favor. Show me how you would trace the deref chain using onl
       <span><code>.is_ascii()</code> in the <code>str</code> page</span>
       </div>
 
-That's it, and I guess the summary is: `Box<String>` → `String` → `str` → `is_ascii()`.
+      This second way is exactly what I did on the `Box` page. It is longer, but it always works, even when there is no "Methods from Deref" section.
 
-Hey Doc, you know what?
+That's it. The chain is `Box<String>` → `String` → `str`, and `is_ascii()` lives on `str`.
+
+**Emmett:** Perfect! Let me write the recipe down, so you can apply it to any type.
+
+{: .note }
+> **How to find where a method comes from**
+> 1. On the page of the type, look for the method in "Methods", then in "Methods from Deref" if this section exists.
+> 2. Not found? In the sidebar, go to "Trait Implementations", click on `Deref` and read the line `type Target = ...`.
+> 3. If the target is generic (`T`), replace it with your concrete type (in `Box<String>`, `T` is `String`).
+> 4. Open the page of the target type and start again at step 1.
+> 5. Stop when you find the method. If the type does not implement `Deref`, the chain ends there.
+
+**Marty:** Hey Doc, you know what?
 1. I feel much more comfortable navigating and **reading** the documentation. I know I must **read** from the beginning, check if the parameters are references or not, click here and there and follow the white rabbit, use the keyboard to navigate quickly... Thank you.
 2. I understand also why you said before that, for you, the section `Methods from Deref<Target = ???>` is so **IMPORTANT**. I guess this is because deref coercion is a key element of the Rust programming language.
 
