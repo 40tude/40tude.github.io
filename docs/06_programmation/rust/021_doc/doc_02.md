@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 112
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 15:21:52
+last_modified_date: 2026-12-08 15:51:35
 ---
 
 
@@ -107,7 +107,7 @@ fn main() {
 ### Step 1: Hover Over `.iter()`
 {: .no_toc }
 
-**Emmett:** Let's use VS Code first. Put your cursor on `.iter()` and hover over it. Alternatively you can right click on `.iter()` then select **F12** (Go to Definition), or click on it and press **F12** directly.
+**Emmett:** Let's use VS Code first. Put your cursor on `.iter()` and hover over it. Alternatively you can right click on `.iter()` then select **F12** (Go to Definition), or click on `.iter()` and press **F12** directly.
 
 <div align="center">
 <img src="./assets/img07.webp" alt="Right-click on .iter() in VS Code with Go to Definition highlighted" width="600" loading="lazy"/><br/>
@@ -251,7 +251,15 @@ In the side bar of the `std::slice::Iter`, I find the `Trait Implementations` se
 
 **Emmett:** Well done Sherlock! This concludes our first investigation. Yes, in our code the iterator returned by `.iter()` yields `&Option<i32>`.
 
-Remember the trick: when the return type of a method is obscure, hover over the **next** method in the chain and **read** what it expects. Here `.map()` told us to look for an `Iterator`, and the `Trait Implementations` section of `Iter` gave us the answer.
+
+{: .fortytude-title }
+> Remember the trick
+>
+> When the return type of a method is obscure, hover over the **next** method in the chain and **read** what it expects.
+>
+> Here `.map()` told us to look for an `Iterator`, and the `Trait Implementations` section of `Iter` gave us the answer.
+
+
 
 Before we move on I would like to emphasize how important the "trick of the day" is, and help you start thinking like a compiler...
 
@@ -281,6 +289,8 @@ numbers.iter().map(|&opt| ...)
 
 We might wonder: does the compiler read left-to-right or right-to-left? The answer is **it performs a sophisticated dance between both directions**, and understanding this can help us debug type errors.
 
+This is a simplified picture. Under the hood, the compiler collects constraints on every type and solves them together. But the picture of two directions is accurate enough to read code and error messages, so let's use it.
+
 
 
 
@@ -294,17 +304,17 @@ We might wonder: does the compiler read left-to-right or right-to-left? The answ
 
 **Phase 1: Left-to-right type propagation (the "what do we have?")**
 
-```rust
+```text
 numbers.iter() -> returns Iter<'_, Option<i32>>
 ```
 
 At this point, the compiler knows:
 - `numbers` is a `Vec<Option<i32>>`
-- `.iter()` on a `Vec<T>` returns `std::slice::Iter<'_, T>`
+- `.iter()` is not defined on `Vec<T>`, but deref coercion gives access to the one defined on the slice `[T]`, which returns `std::slice::Iter<'_, T>`
 - So we have an `Iter<'_, Option<i32>>`
 
 **Phase 2: Right-to-left constraint checking (the "what do we need?")**
-```rust
+```text
 .map(|&opt| ...) <- needs an Iterator
 ```
 Now the compiler checks:
@@ -327,7 +337,7 @@ I like to imagine the compiler having an internal conversation: "I see `.map()` 
 
 Or in flowchart form:
 
-```
+```text
 [.map() needs Iterator] ← checks → [numbers.iter() returns Iter]
               ↑                                    ↑
          "I need this"                      "I provide this"
@@ -355,13 +365,15 @@ let result = numbers.iter().map(|x| x * 2).collect();
 Here's what happens:
 
 1. **Left-to-right**: `numbers.iter()` → `Iter<'_, i32>`
-2. **Left-to-right**: `.map(|x| x * 2)` → `Map<Iter<'_, i32>, Fn>`
-3. **Right-to-left**: `.collect()` ← needs to know what to collect into
-4. **Stalemate!** The compiler can't infer the collection type
+2. **Left-to-right**: `.map(|x| x * 2)` → `Map<Iter<'_, i32>, {closure}>`, an iterator that yields `i32` values
+3. **Right-to-left**: `.collect()` ← needs to know what to collect into. Simplified, its signature is `fn collect<B>(self) -> B where B: FromIterator<Self::Item>`: the return type `B` is chosen by the caller. It could be a `Vec<i32>`, a `HashSet<i32>`, a `VecDeque<i32>`...
+4. **Stalemate!** Nothing on the right side says which one we want, since `result` has no type. The compiler refuses to guess.
 
-The fix requires either:
-- Left-to-right clue: Add type annotation
-- Right-to-left clue: Use **turbofish**: `.collect::<Vec<_>>()`
+The fix is to give the compiler the missing information, in one of two places:
+- On the variable: `let result: Vec<i32> = numbers.iter().map(|x| x * 2).collect();`
+- On the method, with the **turbofish** syntax `::<>`: `let result = numbers.iter().map(|x| x * 2).collect::<Vec<i32>>();`
+
+In both cases `Vec<_>` works too: the compiler already knows the items are `i32`, it only needs to know the collection.
 
 
 
@@ -374,12 +386,12 @@ The fix requires either:
 Understanding this bidirectional analysis helps you:
 
 1. **Decode error messages better**: When Rust says "expected X, found Y", it's often because the left-to-right and right-to-left analyses didn't match up.
-2. **Write clearer code**: Sometimes adding a type annotation "in the middle" helps both directions meet:
+2. **Write clearer code**: Sometimes adding a type annotation at the right place gives the compiler the missing piece, and both directions meet:
    ```rust
    let filtered: Vec<_> = numbers.iter().map(...).collect();
    // The annotation helps `.collect()` know what to produce
    ```
-3. **Appreciate Rust's type inference**: It's not just "guess what I mean" – it's a systematic process of matching constraints.
+3. **Appreciate Rust's type inference**: It's not just "guess what I mean". It's a systematic process of matching constraints.
 
 
 
@@ -405,7 +417,7 @@ Think of it like two people building a bridge from opposite sides of a river:
 
 <div align="center">
 <img src="./assets/img46.webp" alt="Aerial view of a cable-stayed bridge under construction over a river, its deck not yet joined" width="600" loading="lazy"/><br/>
-<!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
+<span>Both halves must meet in the middle. So must the types.</span>
 </div>
 
 
@@ -414,7 +426,9 @@ Think of it like two people building a bridge from opposite sides of a river:
 ### Do you remember the time (MJ, 1992)
 {: .no_toc }
 
-Remember math tests in school? In the problem set there was always one or two questions that were easier than the others. Typically you'd be asked: Verify that `x=42`. That was cool because you knew that as soon as you found that result you could move on to the next question. In fact, what really helped us was that, like here, we already knew the answer. You had to figure it out however you wanted, but you had to find `x=42`. Here, checking what `.map()` expects plays a similar role. We then know the result. All we have to do is figure out how we want (deref coercion) to get there. Anyway, you get the idea...
+Remember math tests in school? In the problem set there were always one or two questions easier than the others. Typically: "Show that $$x = 42$$." That was cool because we already knew the answer. We could get there however we wanted, but we knew where we had to land, and as soon as we got there we could move on to the next question.
+
+Here, checking what `.map()` expects plays the same role: we know the destination is an `Iterator`. All we have to do is find a path from `numbers` to it: deref coercion from `Vec` to slice, `.iter()` on the slice, then the `Iterator` implementation of `Iter`. Anyway, you get the idea...
 
 
 
