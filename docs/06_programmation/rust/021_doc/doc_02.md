@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 112
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-07 18:59:09
+last_modified_date: 2026-12-08 15:21:52
 ---
 
 
@@ -35,6 +35,7 @@ How to read the Rust std documentation, episode 02: what does iter() return, how
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## TL;DR
 {: .no_toc }
 
@@ -49,6 +50,7 @@ How to read the Rust std documentation, episode 02: what does iter() return, how
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
@@ -59,12 +61,30 @@ How to read the Rust std documentation, episode 02: what does iter() return, how
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 🟢 Part 1 (continued): Our First Investigation
 
-<!-- ###################################################################### -->
-### Our First Investigation: What Does `.iter()` Returns?
-{: .no_toc }
 
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## What Does `.iter()` Return?
+
+<!-- ###################################################################### -->
+### The Question
+{: .no_toc }
 
 **Marty:** Alright, in the code we have `numbers.iter()`. What does that return? How do I find out?
 
@@ -82,6 +102,10 @@ fn main() {
     println!("Filtered   : {:?}", filtered);
 }
 ```
+
+<!-- ###################################################################### -->
+### Step 1: Hover Over `.iter()`
+{: .no_toc }
 
 **Emmett:** Let's use VS Code first. Put your cursor on `.iter()` and hover over it. Alternatively you can right click on `.iter()` then select **F12** (Go to Definition), or click on it and press **F12** directly.
 
@@ -101,6 +125,9 @@ fn main() {
 It says... `pub const fn iter(&self) -> Iter<'_, T>`. It is always the same thing. It doesn't help at all. What is the `Iter<'_, T>`?
 
 
+<!-- ###################################################################### -->
+### Step 2: Read the Tooltip, Line by Line
+{: .no_toc }
 
 **Emmett:** No! Again, **read** the content! Do **NOT** look at it. Say it aloud from the very beginning, trust me this helps.
 
@@ -116,7 +143,7 @@ It says... `pub const fn iter(&self) -> Iter<'_, T>`. It is always the same thin
     * Module location: The method `.iter()` which will be invoked is defined in the module `core::slice`. The Rust Standard Library's slice implementation.
 * Line 2: `impl<T> [T]`
     * Implementation block. This is an implementation of methods for the slice `[]` containing things of type `T`, aka `[T]`.
-    * **Read** it as: "implementation of generic type parameter `T` for slice of `T`". This means the `.iter()` method is defined on the slice type itself, not on `Vec!`.
+    * **Read** it as: "implementation of generic type parameter `T` for slice of `T`". This means the `.iter()` method is defined on the slice type itself, not on `Vec`.
 * Line 3: `pub const fn iter(&self) -> Iter<'_, T>`
     * This is the method signature
     * `pub`: publicly accessible
@@ -133,11 +160,14 @@ The story told in these four lines is as follows: "This is the `iter()` method f
 
 **Marty:** And this is exactly what usually happens. It doesn't help at all because at the end of the day the question remains: What is `Iter<'_, T>`?
 
-**Emmett:** I disagree, you've made progress since now you know that the `.iter()` is **NOT** applied over a vector but over a slice and you understand that you will get `Iter<'_, Option<i32>>`. Not that bad I you realize that, so far, you just moved the mouse over `.iter()`.
+**Emmett:** I disagree, you've made progress since now you know that the `.iter()` is **NOT** applied over a vector but over a slice and you understand that you will get `Iter<'_, Option<i32>>`. Not that bad if you realize that, so far, you just moved the mouse over `.iter()`.
 
 
+<!-- ###################################################################### -->
+### Step 3: The Trick of the Day, Read the Next Method
+{: .no_toc }
 
-**Marty:** Ok... But, sorry to insist, what is `Iter<'_, T>` and what I'm suppose to do now?
+**Marty:** Ok... But, sorry to insist, what is `Iter<'_, T>` and what am I supposed to do now?
 
 **Emmett:** Here is <span style="color:orange"><b>THE trick of the day</b></span>. Move the cursor over `.map()` and **read** the tooltip.
 
@@ -149,7 +179,7 @@ The story told in these four lines is as follows: "This is the `iter()` method f
 
 **Marty:** Your wish is my command. I **read**
 
-* **Line 1:** `core::iter::traits::iterator::Iterator`. This tells us we're looking at documentation for the `map` method from the `Iterator`. At this point, I'm not sure to know what is an `Iterator`. However I know it is one of the core element of the Rust language since it is available "before" (or outside) the `std` crate... Anyway, the full path shows it's in the core library, under iter, then traits, then iterator. On the Standard Library documentation home page, `core` is at the same level than `std`. Theses are 2 different beasts.
+* **Line 1:** `core::iter::traits::iterator::Iterator`. This tells us we're looking at documentation for the `map` method from the `Iterator`. At this point, I'm not sure I know what an `Iterator` is. However I know it is one of the core elements of the Rust language since it is available "before" (or outside) the `std` crate... Anyway, the full path shows it's in the core library, under iter, then traits, then iterator. On the Standard Library documentation home page, `core` is at the same level as `std`. These are 2 different beasts.
 
 <div align="center">
 <img src="./assets/img40.webp" alt="Home page of the Rust core library documentation, Crate core 1.91.1" width="600" loading="lazy"/><br/>
@@ -193,9 +223,13 @@ At this point, the rest looks to me like Klingon.
 -->
 
 
+<!-- ###################################################################### -->
+### Step 4: Check What `Iter` Yields
+{: .no_toc }
+
 **Emmett:** That's OK. What do you keep in mind? What `.map()` expects to act on?
 
-**Marty:** I understand `.map()` act on a iterator. According to the text it even transforms one iterator into another one. Ah OK, I get it. Since `.map()` expect an `Iterator` I need to check that the `Iter<'_, Option<i32>>` implement the Iterator trait and if so, **read** what it yields.
+**Marty:** I understand `.map()` acts on an iterator. According to the text it even transforms one iterator into another one. Ah OK, I get it. Since `.map()` expects an `Iterator` I need to check that the `Iter<'_, Option<i32>>` implements the `Iterator` trait and if so, **read** what it yields.
 
 So I go on the page with the Standard Library documentation, press `/`, type `Iter`, select the `std::slice::Iter`, press `ENTER`
 
@@ -205,7 +239,7 @@ So I go on the page with the Standard Library documentation, press `/`, type `It
 </div>
 
 
-In the side bar of the `std::slice::Iter`, I find the `Trait Implementations` section. Tadaa! The struct implement the `Iterator` trait and the type of the item it iterates over is `&a' T`. So in my case it will return `&Option<i32>`.
+In the side bar of the `std::slice::Iter`, I find the `Trait Implementations` section. Tadaa! The struct implements the `Iterator` trait and the type of the item it iterates over is `&'a T`. So in my case it will return `&Option<i32>`.
 
 <div align="center">
 <img src="./assets/img39.webp" alt="Trait Implementations of slice Iter: impl Iterator for Iter with type Item = &'a T framed in green" width="600" loading="lazy"/><br/>
@@ -215,14 +249,30 @@ In the side bar of the `std::slice::Iter`, I find the `Trait Implementations` se
 
 
 
-**Emmett:** Well done Sherlock! This concludes our first investigation. Yes, in our code `.iter()` yields `&Option<i32>`.
+**Emmett:** Well done Sherlock! This concludes our first investigation. Yes, in our code the iterator returned by `.iter()` yields `&Option<i32>`.
 
-Before we move on I would like to emphasis how important the "trick of the day" is important and help you start thinking like a compiler...
+Remember the trick: when the return type of a method is obscure, hover over the **next** method in the chain and **read** what it expects. Here `.map()` told us to look for an `Iterator`, and the `Trait Implementations` section of `Iter` gave us the answer.
+
+Before we move on I would like to emphasize how important the "trick of the day" is, and help you start thinking like a compiler...
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <!-- ###################################################################### -->
-### How the Rust Compiler Reads Our Code: A Dance Between Both Directions
-{: .no_toc }
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## How the Rust Compiler Reads Our Code: A Dance Between Both Directions
 
 When we look at a chain of method calls like:
 ```rust
@@ -231,7 +281,15 @@ numbers.iter().map(|&opt| ...)
 
 We might wonder: does the compiler read left-to-right or right-to-left? The answer is **it performs a sophisticated dance between both directions**, and understanding this can help us debug type errors.
 
-#### **The Two-Phase Analysis**
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+### The Two-Phase Analysis
 {: .no_toc }
 
 **Phase 1: Left-to-right type propagation (the "what do we have?")**
@@ -261,7 +319,8 @@ Now the compiler checks:
 
 
 
-#### **A Mental Model for Compiler Thinking**
+<!-- ###################################################################### -->
+### A Mental Model for Compiler Thinking
 {: .no_toc }
 
 I like to imagine the compiler having an internal conversation: "I see `.map()` being called. `.map()` requires an `Iterator`. Let me check what's to the left... Ah, it's `numbers.iter()` which returns `Iter`. Does `Iter` implement `Iterator`? *Checks trait implementations* Yes! Perfect match."
@@ -281,7 +340,8 @@ Or in flowchart form:
 
 
 
-#### **A Concrete Example of This Dance**
+<!-- ###################################################################### -->
+### A Concrete Example of This Dance
 {: .no_toc }
 
 Consider this slightly problematic code:
@@ -307,7 +367,8 @@ The fix requires either:
 
 
 
-#### **Why This Matters for Learning**
+<!-- ###################################################################### -->
+### Why This Matters for Learning
 {: .no_toc }
 
 Understanding this bidirectional analysis helps you:
@@ -322,7 +383,17 @@ Understanding this bidirectional analysis helps you:
 
 
 
-#### **Visual Metaphor**
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+### Visual Metaphor
 {: .no_toc }
 
 Think of it like two people building a bridge from opposite sides of a river:
@@ -339,7 +410,8 @@ Think of it like two people building a bridge from opposite sides of a river:
 
 
 
-#### **Do you remember the time (MJ, 1992)**
+<!-- ###################################################################### -->
+### Do you remember the time (MJ, 1992)
 {: .no_toc }
 
 Remember math tests in school? In the problem set there was always one or two questions that were easier than the others. Typically you'd be asked: Verify that `x=42`. That was cool because you knew that as soon as you found that result you could move on to the next question. In fact, what really helped us was that, like here, we already knew the answer. You had to figure it out however you wanted, but you had to find `x=42`. Here, checking what `.map()` expects plays a similar role. We then know the result. All we have to do is figure out how we want (deref coercion) to get there. Anyway, you get the idea...
@@ -354,8 +426,9 @@ Remember math tests in school? In the problem set there was always one or two qu
 
 
 <!-- ###################################################################### -->
-### Quick Reference: Your Toolbox So Far
-{: .no_toc }
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Quick Reference: Your Toolbox So Far
 
 | Tool | What It Does | Shortcut |
 |------|--------------|----------|
@@ -370,8 +443,27 @@ Remember math tests in school? In the problem set there was always one or two qu
 * Keep in mind the "left to right" and "right to left" way of reading code.
 
 
+
+
+
+
+
+
+
+
+
+
+
 <!-- ###################################################################### -->
-### Exercise 00 — Basic Navigation
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Exercises
+
+
+
+
+<!-- ###################################################################### -->
+### Exercise 00: Basic Navigation
 {: .no_toc }
 
 <!-- **Objective:** Get comfortable with basic documentation navigation -->
@@ -393,8 +485,19 @@ fn main() {
 <!-- **What you'll learn:** Basic navigation, understanding "Methods from Deref" sections, reading simple signatures -->
 
 
+
+
+
+
+
+
+
+
+
+
+
 <!-- ###################################################################### -->
-### Exercise 01 — Following Deref Chains and Traits
+### Exercise 01: Following Deref Chains and Traits
 {: .no_toc }
 
 <!-- **Objective:** Follow Deref chains and understand traits -->
@@ -419,8 +522,12 @@ fn main() {
 <!-- **What you'll learn:** Following Deref coercions, understanding traits, reading associated types -->
 
 
+
+
+
+
 <!-- ###################################################################### -->
-### Exercise 02 — Complex Signatures with Where Clauses
+### Exercise 02: Complex Signatures with Where Clauses
 {: .no_toc }
 
 <!-- **Objective:** Dissect complex signatures with where clauses and closures -->
@@ -452,8 +559,12 @@ fn main() {
 <!-- **What you'll learn:** Reading complex signatures, understanding closure traits (FnMut), following type transformations -->
 
 
+
+
+
+
 <!-- ###################################################################### -->
-### Exercise 03 — Autonomous Investigation (Bonus)
+### Exercise 03: Autonomous Investigation (Bonus)
 {: .no_toc }
 
 <!-- **Objective:** Put everything together with autonomous investigation -->
