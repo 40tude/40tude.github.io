@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 113
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:23:25
+last_modified_date: 2026-12-08 16:51:47
 ---
 
 
@@ -40,6 +40,7 @@ How to read the Rust std documentation, episode 03: fixing a compilation error w
 
 - In [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) we investigated `.iter()`, saw how the compiler reads our code, and practiced navigation
 - Now we fix a compilation error using the docs, then we read generic signatures: `<T, F, B>`, `where` clauses, `Fn` / `FnMut` / `FnOnce`
+- The signature tells you everything
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
@@ -105,7 +106,7 @@ note: `std::iter::IntoIterator::into_iter` takes ownership of the receiver `self
 
 I don't get it. Why is `words` "moved"? I just wanted to iterate over it!
 
-**Emmett:** This is a perfect opportunity to use the Standard Library documentation to understand what's happening. Let's be methodical and **read** the error from the top, like a tooltip:
+**Emmett:** This is a perfect opportunity to use the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} to understand what's happening. Let's be methodical and **read** the error from the top, like a tooltip:
 * Line 2: `words` is a `Vec<&str>`, and a `Vec` is not `Copy`. Keep this in mind: a value that is not `Copy` is **moved**, not copied, when we give it away.
 * Line 5: `words` is "moved due to this method call". The culprit is `.into_iter()`.
 * Line 12: we try to use `words` after the move.
@@ -142,7 +143,7 @@ T = &str, A = Global
 
 **Marty:** It says `fn into_iter(self)`. Oh! It takes `self`, not `&self`. That means...
 
-**Emmett:** Exactly! It takes **ownership** of `self`. When you call `words.into_iter()`, you're giving away ownership of `words`. After that line, `words` no longer exists — it has been consumed to create the iterator.
+**Emmett:** Exactly! It takes **ownership** of `self`. When you call `words.into_iter()`, you're giving away ownership of `words`. After that line, `words` no longer exists. It has been consumed to create the iterator.
 
 **Marty:** So that's why I can't use `words` in the `for` loop later. It's gone!
 
@@ -156,7 +157,7 @@ T = &str, A = Global
 
 **Emmett:** Can you show me how you would find the method `.into_iter()` in the Standard Library documentation?
 
-**Marty:** In the browser, on any tab where a page of the Standard Library is displayed, I press `/`, enter `into_iter`. Wow! It’s packed tonight at the club entrance.
+**Marty:** In the browser, on any tab where a page of the [Standard Library](https://doc.rust-lang.org/std/){:target="_blank"} is displayed, I press `/`, enter `into_iter`. Wow! It’s packed tonight at the club entrance.
 
 <div align="center">
 <img src="./assets/img48.webp" alt="Rust documentation search for into_iter: many IntoIter structs and into_iter methods, std::vec::Vec::into_iter highlighted" width="600" loading="lazy"/><br/>
@@ -173,15 +174,15 @@ There are many `into_iter` because many types can be turned into an iterator. Wh
 Same story as in the tooltip: `fn into_iter(self)` and "The vector cannot be used after calling this." The method lives in the "Trait Implementations" section, inside `impl IntoIterator for Vec<T, A>`: `into_iter()` is not a method of `Vec` itself, it comes from the `IntoIterator` trait.
 
 
-{: .warning-title }
+{: .40tude-title }
 > `alloc::` vs `std::` — Don't Panic!
 >
-> When hovering over types like `Vec` or `String` in VS Code, you might see paths starting with `alloc::` (e.g., `alloc::vec::Vec`), while the online documentation shows `std::vec::Vec`. Don't worry — they're the same type!
+> When hovering over types like `Vec` or `String` in VS Code, you might see paths starting with `alloc::` (e.g., `alloc::vec::Vec`), while the online documentation shows `std::vec::Vec`. Don't worry, they're the same type!
 >
 > Rust's standard library is organized in layers:
-> - **`core`** — Minimal, no memory allocation (primitives, `Option`, `Result`, `Iterator`...)
-> - **`alloc`** — Adds heap allocation (`Vec`, `String`, `Box`...)
-> - **`std`** — Full standard library, re-exports everything from `core` and `alloc`
+> - **`core`**: Minimal, no memory allocation (primitives, `Option`, `Result`, `Iterator`...)
+> - **`alloc`**: Adds heap allocation (`Vec`, `String`, `Box`...)
+> - **`std`**: Full standard library, re-exports everything from `core` and `alloc`
 >
 > VS Code shows the *source location* (`alloc::`), while the docs show the *public API path* (`std::`). When searching the documentation, always use `std::`. Both refer to exactly the same code.
 
@@ -197,7 +198,7 @@ Same story as in the tooltip: `fn into_iter(self)` and "The vector cannot be use
 
 **Emmett:** Now, let's find an alternative. You want to iterate over the vector **without** consuming it. What method did we use earlier in this guide?
 
-**Marty:** We used `.iter()`! Let me check its signature in the documentation. I'll go to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/), search for `Vec`, and look for the `iter` method.
+**Marty:** We used `.iter()`! Let me check its signature in the documentation. I'll go to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, search for `Vec`, and look for the `iter` method.
 
 <div align="center">
 <img src="./assets/img50.webp" alt="iter found in the Vec sidebar: pub fn iter(&self), returns an iterator over the slice, with an example" width="600" loading="lazy"/><br/>
@@ -257,7 +258,7 @@ Original: rust
 | `.iter()` | `fn iter(&self)` | **Borrows** the collection, yields references |
 | `.iter_mut()` | `fn iter_mut(&mut self)` | **Mutably borrows**, yields mutable references |
 
-The key insight is that **the signature tells you everything**. When you see `self` — ownership is transferred. When you see `&self` — it's just a borrow. When you see `&mut self` — it's a mutable borrow.
+The key insight is that **the signature tells you everything**. When you see `self`, ownership is transferred. When you see `&self` it's just a borrow. When you see `&mut self` it's a mutable borrow.
 
 **Marty:** So every time I get a "use of moved value" error, I should check whether the method I'm calling takes `self` or `&self`?
 
@@ -267,7 +268,7 @@ One last thing. Look at the `for` loop of your fixed code: `for word in words`. 
 
 **Marty:** This is actually really helpful. The error message suddenly makes much more sense when I understand the method signatures.
 
-**Emmett:** That's the power of **reading** the Standard Library documentation. The compiler and the docs work together — the compiler tells you something's wrong, and the docs explain the underlying design that caused it. Once you connect those dots, Rust becomes much less mysterious.
+**Emmett:** That's the power of **reading** the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}. The compiler and the docs work together: the compiler tells you something's wrong, and the docs explain the underlying design that caused it. Once you connect those dots, Rust becomes much less mysterious.
 
 
 
@@ -354,7 +355,7 @@ Note that `.map()` computes nothing yet. It only builds a new iterator. The clos
 
 **Marty:** What are `B` and `F`? Like, what do those letters mean?
 
-**Emmett:** They're **generic type parameters** — placeholders for actual types. The letters are conventional:
+**Emmett:** They're **generic type parameters**, placeholders for actual types. The letters are conventional:
 - `T` = "Type" (the main/default generic)
 - `B` = often "B" as in "the type we're mapping *to*" (think: A → B)
 - `F` = "Function" (for closures/function parameters)
@@ -535,7 +536,7 @@ where
 ### Docs vs Source Code
 {: .no_toc }
 
-On the Standard Library documentation web page I search for `filter`. There are many of them, so I restrict the results to the crate `core`, since the tooltip starts with `core::option::Option`. (`std` re-exports `Option`, so `std::option::Option::filter` would land on the same page.)
+On the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} web page I search for `filter`. There are many of them, so I restrict the results to the crate `core`, since the tooltip starts with `core::option::Option`. (`std` re-exports `Option`, so `std::option::Option::filter` would land on the same page.)
 
 <div align="center">
 <img src="./assets/img44.webp" alt="Rust core library search for filter, search scope set to core and framed in green, Option::filter highlighted" width="600" loading="lazy"/><br/>
@@ -696,7 +697,7 @@ These three versions, and more, are in `ep03_three_versions.rs` in the [Cargo pr
 <!-- ###################################################################### -->
 ## Exercises
 
-For each exercise, use only VS Code and the Standard Library documentation, the way Marty did. The Rust Playground is there to check your answers, not to find them.
+For each exercise, use only VS Code and the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}, the way Marty did. The Rust Playground is there to check your answers, not to find them.
 
 The solutions are below each exercise, and also in the `ep03_ex*.rs` files of the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"} of the series.
 
@@ -926,7 +927,7 @@ fn main() {
 ```
 **Tasks:**
 1. Copy, paste and run the code in Rust Playground.
-2. **Read** the Standard Library documentation of `Option::as_ref()` and `Option::map_or()`.
+2. **Read** the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} of `Option::as_ref()` and `Option::map_or()`.
 3. For each of the 3 ways, name the type of the data at each step of the pipeline.
 4. Why is the first one less efficient than the other two?
 5. Look carefully at the output. Do the 3 ways really give the same result?
