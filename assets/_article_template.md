@@ -16,7 +16,7 @@ parent: "TODO: Add category"
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-06 19:24:41
+last_modified_date: 2026-12-09 17:51:10
 ---
 
 
@@ -175,4 +175,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ## Webliography
 
 * [Link to a web page](https://cleonis.nl/physics/phys256/energy_position_equation.php){:target="_blank"}
-* [Link to a page of the site]({%link docs/03_maths/013_gauss_forme_integrale_differentielle/gauss_forme_integrale_et_differentielle.md%})
+* [Link to a page of the site]({%link docs/03_maths/013_gauss_forme_integrale_differentielle/gauss_forme_integrale_et_differentielle.md%}){:target="_blank"}
