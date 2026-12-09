@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 10
 date               : 2025-06-02 09:00:00
-last_modified_date : 2026-12-09 11:28:29
+last_modified_date : 2026-12-09 12:25:21
 ---
 
 # Rust on Windows 11, My Complete Setup Guide
@@ -735,11 +735,11 @@ Make sure the current configuration is still `Debug`
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## Effective OneDrive Support
+## Working Efficiently with OneDrive
 
-Is your `Documents` folder in OneDrive? On Windows 11 it often is, even if you never asked for it. Look at the path in File Explorer: if it reads `C:\Users\<you>\OneDrive\Documents\...` and you create your Rust projects there, this section is for you.
+Is your `Documents` folder in OneDrive? On Windows 11 it is often the case. Look at the path in File Explorer: if it reads `C:\Users\<you>\OneDrive\Documents\...` and you create your Rust projects there, this section is for you.
 
-Every `cargo build` fills a `target/` folder with **thousands of small files**. To give you an idea, one of my projects, with its debug and release builds, had a `target/` folder of 3.8 GB and more than 5,000 files. OneDrive tries to upload every one of them, again at every build. The PC slows down (on mine, a simple right-click in File Explorer ended up taking 10 seconds), and the cloud storage fills up with files that `cargo` can recreate in a minute.
+Every `cargo build` fills a `target/` folder with **thousands of small files**. To give you an idea, one of my projects, with its debug and release builds, had a `target/` folder of 3.8 GB and more than 5,000 files. OneDrive tries to upload every one of them, again at every build and this is not a good idea.
 
 The fix fits in one small file per project, `.cargo/config.toml`, which tells cargo to build somewhere OneDrive does not watch:
 
