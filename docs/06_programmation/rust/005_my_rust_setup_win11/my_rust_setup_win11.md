@@ -3,7 +3,7 @@ layout: default
 lang: en-US
 title: "Rust on Windows 11, My Complete Setup Guide"
 description: "My complete Rust setup on Windows 11: rustup, VS Code and rust-analyzer, linting, inlay hints, debugging, release builds, and keeping target out of OneDrive."
-image: docs/06_programmation/rust/005_my_rust_setup_win11/assets/rust_analyzer.webp
+image: docs/06_programmation/rust/005_my_rust_setup_win11/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 10
