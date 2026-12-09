@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-09 22:53:43
+last_modified_date: 2026-12-09 22:54:57
 ---
 
 <!--
@@ -616,6 +616,13 @@ qwen3.5:9b    6488c96fa5fa    8.9 GB    28%/72% CPU/GPU    4096       4 minutes 
 ```
 We can see that the context is "only" `4k`. Do you remember the output of the `ollama show qwen2.5:3b` showing a `context length` of `32k`? Now you understand why I said I was confused.
 
+{: .note }
+> Two different numbers hide behind the word "context":
+> * The `context length` displayed by `ollama show` is the **maximum** context the model was trained to handle (`32k` for `qwen2.5:3b`).
+> * The `CONTEXT` column displayed by `ollama ps` is the context Ollama **actually allocates** when it loads the model (parameter `num_ctx`).
+>
+> By default, Ollama picks the allocated context according to the VRAM of the GPU: `4k` under 24 GB, `32k` between 24 and 48 GB, `256k` above. With the 8 GB of my RTX, I get `4k`. This is way too small for a coding agent: the Ollama documentation recommends at least `64k` for "agents, and coding tools". The catch is that a larger context requires more memory, which is why the model will spill over to the CPU even more.
+
 Ok... I stay in the current folder (`$env:tmp/delete_me` in my case) and I run the following commands:
 
 ```powershell
@@ -643,7 +650,7 @@ gemma4:e4b               c6eb396dbd59    9.6 GB    8 hours ago
 qwen2.5:3b               357c53fb659c    1.9 GB    2 days ago
 ```
 
-Let's double check. In terminal 1 I run:
+Let's double-check. In terminal 1 I run:
 
 ```powershell
 ollama run qwen3.5-9b-64k
@@ -657,6 +664,15 @@ NAME                     ID              SIZE     PROCESSOR          CONTEXT    
 qwen3.5-9b-64k:latest    b7b9afeaf023    12 GB    36%/64% CPU/GPU    65536      3 minutes from now
 ```
 We are good to go because the context seems to be effectively 64k. Let's see if this helps.
+
+{: .note }
+> The Modelfile is not the only way to change the context. Ollama offers several options:
+> * **In an interactive session** (`ollama run`), type `/set parameter num_ctx 65536`. This only lasts for the current session.
+> * **For all the models**, set the environment variable `OLLAMA_CONTEXT_LENGTH` (for example to `65536`) in the Windows settings, then quit and restart Ollama.
+> * **In the Ollama app**, use the context length slider in the settings.
+> * **Through the API**, pass `"options": { "num_ctx": 65536 }` in the request.
+>
+> I chose the Modelfile because it creates a model with its own name. This is convenient with `ollama launch`: we just select `qwen3.5-9b-64k` and the 64k context comes with it, without changing anything for the other models.
 
 
 <!-- ###################################################################### -->
@@ -736,6 +752,7 @@ We will see how it goes but the next step should be to check the context of `gem
 * [Unsloth: gemma4](https://unsloth.ai/docs/models/gemma-4){:target="_blank"}
 * [Ollama: Claude Code integration](https://docs.ollama.com/integrations/claude-code){:target="_blank"}
 * [Ollama: gemma4 models](https://ollama.com/library/gemma4){:target="_blank"}
+* [Ollama: context length](https://docs.ollama.com/context-length){:target="_blank"}
 * [Ollama FAQ: how to specify the context window size](https://docs.ollama.com/faq){:target="_blank"}
 
 
