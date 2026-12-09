@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-09 22:49:06
+last_modified_date: 2026-12-09 22:53:43
 ---
 
 <!--
@@ -29,8 +29,6 @@ last_modified_date: 2026-12-09 22:49:06
 * le réglage de contexte dans l'app Windows.
 
 5. Des données que tu as mais que tu n'exploites pas. Le passage à 64k fait monter la mémoire de 8.9 GB à 12 GB, et la répartition CPU/GPU passe de 28/72 à 36/64. C'est le coût du KV cache, et ça mérite une phrase d'explication. De même, aucune mesure de vitesse n'apparaît (tokens/s via ollama run --verbose), alors que c'est central pour une boucle qui doit tourner toute la nuit.
-
-6. La config matérielle n'est jamais écrite dans le texte. Sans le GPU et la VRAM, le lecteur ne peut pas transposer à sa machine. De plus, l'image img07 a encore alt="Describe the image here" et la légende « I'm a legend ».
 
 7. Le choix du modèle n'est pas justifié. Claude recommande 26B A4B, et tu choisis e4b « après discussion avec ChatGPT » sans dire pourquoi.
 
@@ -476,6 +474,18 @@ Launch the Ollama app and select the `gemma4:e4b` model in the drop-down list (b
 <!-- ###################################################################### -->
 ## Using gemma4 with Claude Code
 
+How can Claude Code, which normally talks to Anthropic's servers, use a model running on our PC? The trick is that Ollama exposes an **Anthropic-compatible API** (`/v1/messages`) on `http://localhost:11434`. Claude Code only needs to send its requests there instead of to Anthropic. The command `ollama launch` takes care of the plumbing for us.
+
+{: .note }
+> If we want to do it by hand, we can set the environment variables ourselves, then start Claude Code with the model of our choice (the token is required but ignored by the local server):
+> ```powershell
+> $env:ANTHROPIC_AUTH_TOKEN = "ollama"
+> $env:ANTHROPIC_API_KEY = ""
+> $env:ANTHROPIC_BASE_URL = "http://localhost:11434"
+> claude --model gemma4:e4b
+> ```
+> See the [Ollama documentation](https://docs.ollama.com/integrations/claude-code){:target="_blank"} for more details.
+
 * Open VSCode in an empty directory
 * Open a terminal and run:
 
@@ -724,6 +734,7 @@ We will see how it goes but the next step should be to check the context of `gem
 ## Webliography
 
 * [Unsloth: gemma4](https://unsloth.ai/docs/models/gemma-4){:target="_blank"}
+* [Ollama: Claude Code integration](https://docs.ollama.com/integrations/claude-code){:target="_blank"}
 * [Ollama: gemma4 models](https://ollama.com/library/gemma4){:target="_blank"}
 * [Ollama FAQ: how to specify the context window size](https://docs.ollama.com/faq){:target="_blank"}
 
