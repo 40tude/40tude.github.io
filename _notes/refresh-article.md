@@ -1,0 +1,85 @@
+# Skill refresh-article
+
+Skill Claude Code qui met un ancien article au goût du jour : il aligne la forme sur `assets/_article_template.md`, corrige la langue, commite et donne un avis. Créé le 2026-12-09.
+
+## Table des matières
+
+- [Utilisation](#utilisation)
+- [Ce que fait le skill](#ce-que-fait-le-skill)
+- [Ce qu'il ne fait pas](#ce-quil-ne-fait-pas)
+- [Fichiers](#fichiers)
+- [Améliorer le skill](#améliorer-le-skill)
+- [Pourquoi un skill et pas un agent](#pourquoi-un-skill-et-pas-un-agent)
+- [Historique des passages](#historique-des-passages)
+
+
+## Utilisation
+
+Dans Claude Code, depuis la racine du dépôt :
+
+```text
+/refresh-article docs/03_maths/004_equation_de_bernoulli/004_equation_de_bernoulli.md
+```
+
+Ou simplement : "mets à jour l'article X". Un article par passage, un commit par article (`docs(<scope>): refresh to article template`). Rien n'est poussé : je relis le diff, puis je pousse.
+
+
+## Ce que fait le skill
+
+* **Front matter** : complète les clés du template (`published`, `author`, `lang`, `twitter.card`...), dans l'ordre du template. Ne touche jamais `date` ni `last_modified_date`.
+* **Titre et chapeau** : `# {{ page.title }}` + `{{ page.description }}` en `.lead`.
+* **Séparateurs** : 3 lignes `<!-- ### -->` avant `##`, 1 ligne avant `###`, 1 ligne `<!-- --- -->` avant `####`. Ajoute `{: .no_toc }` sous `###` et plus. Fait par `scripts/separators.py`.
+* **Images** : bloc `<figure>` du snippet `fig` (`max-width: 100%`), légende `<figcaption>` toujours présente, `alt` vérifié. La première image (hero) n'est pas lazy, toutes les autres oui.
+* **Vidéos** : bloc `<figure>` + `<div>` du snippet `vid`, `loading="lazy"`. Une vidéo placée trop tôt est signalée, pas déplacée.
+* **Liens** : `{:target="_blank"}` partout (externes et `{%link%}`), sauf ancres internes.
+* **Langue** : orthographe, grammaire, typographie, sans changer le ton. Maths : `\ln`, `\cdot`, `\mathrm{d}t`.
+* **Avis final** dans le chat : forces, faiblesses, pistes (TL;DR, conclusion, longueur, série...).
+
+
+## Ce qu'il ne fait pas
+
+* N'ajoute pas de section absente (TL;DR, TOC, conclusion, prologue) : il les suggère dans l'avis.
+* Ne réécrit pas de paragraphe sans demander.
+* Ne convertit pas les `.png` en `.webp` (le choix de qualité me revient) : il les signale.
+* Ne renomme pas les sections (une section "Liens" reste "Liens").
+* Ne pousse pas.
+
+
+## Fichiers
+
+```text
+.claude/skills/refresh-article/
+    SKILL.md            déroulé d'un passage (lire, éditer, vérifier, commiter, avis)
+    checklist.md        toutes les règles appliquées, avec les blocs de référence
+    lessons.md          erreurs des passages précédents + questions ouvertes
+    scripts/
+        separators.py   pose les séparateurs et les {: .no_toc } (idempotent)
+```
+
+Le skill renvoie vers les sources existantes au lieu de les recopier : `assets/_article_template.md`, `CLAUDE.md`, `_notes/edition.md` (vidéo, image, liens, front matter) et `tools/alt_text/INSTRUCTIONS.md` (rédaction des `alt`).
+
+Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\snippets\markdown.json`). Le snippet `img` (ancien format `<div align="center">`) est à supprimer.
+
+
+## Améliorer le skill
+
+* À la fin de chaque passage, Claude propose au plus deux leçons. Je dis oui ou non.
+* Une leçon acceptée va dans `lessons.md`. Si elle revient, elle devient une règle dans `checklist.md`.
+* Une nouvelle règle de mise en forme (nouveau snippet, nouveau choix de style) : la mettre d'abord dans le template ou dans `edition.md`, puis dans `checklist.md`.
+* Les questions ouvertes en haut de `lessons.md` attendent ma réponse.
+
+
+## Pourquoi un skill et pas un agent
+
+* Un skill tourne dans la conversation : je peux valider ou corriger en cours de route, et discuter de l'avis à la fin.
+* Un agent tourne isolé et ne rend qu'un rapport : pratique pour traiter beaucoup d'articles d'un coup, mais il commiterait sans contrôle.
+* Piste pour plus tard : un agent en lecture seule qui classe les articles par "dette" (pas de `lang`, ancien format d'image, liens sans `target`...) pour choisir le prochain article à traiter.
+
+
+## Historique des passages
+
+| Date | Article | Commit | Remarques |
+|---|---|---|---|
+| 2026-12-09 | bernoulli | `f522d0f9` | Erreur corrigée : `dy` dans l'exemple, `u = 1/h` au lieu de `1/y`. Lien Verhulst mort remplacé par Wikipédia. |
+| 2026-12-09 | rust-fp | `11890807` | Erreur corrigée : boucle démarrant à `len()-2`, "greater than or equal". `book_cover.png` à convertir. |
+| 2026-12-09 | pourcentages | `4141af8d` | 25 images converties en `<figure>`. Intégrales sans `dt`, "Surface Rouge" au lieu de "Verte", `S_{10-3}`. |
