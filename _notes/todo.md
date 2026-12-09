@@ -50,6 +50,10 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
+* Relire ollama et enlver banner "under construction"
+* Ajouter sur HOME
+  * un lien sur une page avec les 20 derniers articles rédigés
+  * un lien sur une page avec les 20 derniers articles modifiés (PAS SÛR)
 * Voir ces histoires de MàJ du thème et la comparaison de certains fichiers (just-the-docs.js).
   * Comment on fait la MàJ? Quelle est la version de Just the docs, celle que j'utilise...
   * Voir exploitation.md
