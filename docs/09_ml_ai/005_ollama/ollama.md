@@ -13,8 +13,33 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-09 22:34:32
+last_modified_date: 2026-12-09 22:49:06
 ---
+
+<!--
+1. Le test de Gemma 4 n'est pas équitable. Il a tourné avec le contexte par défaut de 4k, et le texte conclut « Not yet usable ». Or la section suivante montre que le vrai coupable était le contexte, pas le modèle. Le prompt système de Claude Code avec ses outils dépasse à lui seul largement 4k tokens. Deux options : relancer gemma4:e4b en 64k avant de conclure, ou au moins nuancer la phrase en disant que le problème venait probablement du contexte.
+
+2. Le titre promet plus que le contenu. Le titre dit « From Ollama Setup to Gemma 4 and Context Tuning », mais c'est Qwen 3.5 qui réussit, et le réglage du contexte n'est jamais appliqué à Gemma 4.
+
+3. « I'm not sure to understand the context length » : c'est le moment d'expliquer. La valeur affichée par ollama show est le maximum que le modèle supporte. Celle d'Ollama (num_ctx) est ce qu'il alloue réellement. Les versions récentes d'Ollama choisissent cette valeur selon la VRAM disponible, d'où les 4096. Je te conseille de vérifier ce point dans la doc d'Ollama avant de l'écrire. Ça mérite un encadré {: .note }.
+
+4. Il existe des alternatives au Modelfile qu'il serait utile de citer :
+* /set parameter num_ctx 65536 dans la session interactive ;
+* la variable $env:OLLAMA_CONTEXT_LENGTH ;
+* le réglage de contexte dans l'app Windows.
+
+5. Des données que tu as mais que tu n'exploites pas. Le passage à 64k fait monter la mémoire de 8.9 GB à 12 GB, et la répartition CPU/GPU passe de 28/72 à 36/64. C'est le coût du KV cache, et ça mérite une phrase d'explication. De même, aucune mesure de vitesse n'apparaît (tokens/s via ollama run --verbose), alors que c'est central pour une boucle qui doit tourner toute la nuit.
+
+6. La config matérielle n'est jamais écrite dans le texte. Sans le GPU et la VRAM, le lecteur ne peut pas transposer à sa machine. De plus, l'image img07 a encore alt="Describe the image here" et la légende « I'm a legend ».
+
+7. Le choix du modèle n'est pas justifié. Claude recommande 26B A4B, et tu choisis e4b « après discussion avec ChatGPT » sans dire pourquoi.
+
+8. Il manque une phrase sur le mécanisme. Le lecteur ne sait pas comment Claude Code parle à Ollama (via une API compatible Anthropic).
+
+9. Le conseil Ethernet est étrange s'il reste seul. Il suffit de préciser qu'il s'agit d'un téléchargement d'environ 10 GB.
+
+-->
+
 
 
 
@@ -296,7 +321,6 @@ Under Windows 11, you can try the commands below to get information about RAM, V
 ```powershell
 Start-Process dxdiag -ArgumentList '/t', "$env:TEMP\dxdiag.txt" -Wait
 Select-String "Display Memory|Card name" "$env:TEMP\dxdiag.txt"
-nvidia-smi --query-gpu=name,memory.total --format=csv
 Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
 Get-CimInstance Win32_PhysicalMemory | Select-Object Manufacturer, Capacity, Speed, MemoryType
 (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB
@@ -305,12 +329,35 @@ Get-CimInstance Win32_PhysicalMemory | Select-Object Manufacturer, Capacity, Spe
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img07.webp"
-    alt="Describe the image here"
+    alt="PowerShell output of dxdiag and Get-CimInstance: Intel Iris Xe and NVIDIA RTX 3070 Ti Laptop GPU, i7-12700H with 14 cores, 2 x 16 GB of RAM"
     style="width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>Hardware configuration reported by dxdiag and Get-CimInstance</figcaption>
 </figure>
+
+So my laptop has an Intel i7-12700H (14 cores, 20 threads), 32 GB of RAM and two GPUs: the integrated Intel Iris Xe and a discrete NVIDIA GeForce RTX 3070 Ti Laptop GPU. The latter is the one Ollama uses.
+
+{: .warning }
+> dxdiag reports 24 GB of "Display Memory" for the RTX. Don't be fooled: this is the dedicated VRAM **plus** the system RAM Windows can share with the GPU. What matters for Ollama is the **dedicated VRAM**, because a model that does not fit in it is partly offloaded to the CPU, and runs slower.
+
+To get the real amount of VRAM, use `nvidia-smi`:
+
+```powershell
+nvidia-smi
+```
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img07a.webp"
+    alt="nvidia-smi output: NVIDIA GeForce RTX 3070 Ti Laptop GPU with 8192 MiB of dedicated memory, no running process"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>nvidia-smi shows the dedicated VRAM: 8 GB</figcaption>
+</figure>
+
+Here, the RTX has 8 GB of VRAM (`8192MiB` in the `Memory-Usage` column). Keep this number in mind: a model larger than 8 GB will not fit entirely on the GPU, and we will see the consequences later with `ollama ps`.
 
 
 
