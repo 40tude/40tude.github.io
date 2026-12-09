@@ -126,6 +126,9 @@ Canonical block (VS Code snippet `vid`):
 </figure>
 ```
 
+* Every `<iframe>` must carry `loading="lazy"` (perf tests of 2026-12-02: an eager embed loads
+  ~1 MB of YouTube JS). Its position among the attributes does not matter: do not reorder a
+  block that already has it.
 * Any `<iframe>` with fixed `width`/`height`, or a bare YouTube link presented as a video,
   becomes this block. Keep the video ID and the `start` time.
 * `title` = what the video is (accessibility), `figcaption` = why it is there.

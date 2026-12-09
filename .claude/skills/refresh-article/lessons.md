@@ -5,11 +5,12 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Open questions
 
-* 2026-12-09: video blocks already in the `vid` shape but with `loading` before `src` were left
-  as is (same rendering). Reorder or not?
+(none)
 
 ## Lessons
 
+* 2026-12-09 (author): `loading="lazy"` is mandatory on every iframe and on every image except
+  the hero (perf tests). Attribute order is irrelevant. Now in checklist sections 4 and 5.
 * 2026-12-09 (author): `{:target="_blank"}` on every link, internal ones included. Template
   Webliography updated accordingly.
 * 2026-12-09 (author): when the alts were written recently after viewing each image, captions
