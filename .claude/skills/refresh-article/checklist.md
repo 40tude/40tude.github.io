@@ -1,0 +1,161 @@
+# refresh-article checklist
+
+Every rule applied by the skill. Add a rule here when a lesson in `lessons.md` proves general.
+
+## 1. Front matter
+
+Key order of the template, missing keys added, existing values kept:
+
+```yaml
+---
+published: true
+author: 40tude
+lang: fr            # or en-US: follow the prose of the article
+layout: default
+title: "..."
+description: "..."
+image: docs/<category>/<article>/assets/<hero>.webp
+twitter:
+  card: summary_large_image
+parent: "..."
+#nav_order: 2       # keep as found (commented or not)
+math: mathjax       # only if the article contains $$...$$
+date:               2012-06-17 17:37:16
+last_modified_date: 2022-11-26 18:59:20
+---
+```
+
+* `published: true` unless the article is already `false` (then leave it).
+* `lang`: `fr` or `en-US`, from the prose.
+* `description`: one line, 70 to 160 characters, no `<` or `>` (jekyll-seo-tag strips them).
+  Improve it only if it is missing, empty, too short or wrong.
+* `image`: full path from the repo root, must exist. If missing, use the first image of the
+  article. If there is no image at all, leave the key out and say so in the report.
+* Never touch `date` or `last_modified_date`. Never add `last_modified_at`.
+* Other keys found (`permalink`, `nav_order`, `has_children`...): keep them, after `parent`.
+* Fix typography in `title` (French capital accents: "Équations", not "Equations").
+
+## 2. Title and lead
+
+```markdown
+# {{ page.title }}
+{: .no_toc }
+
+{{ page.description }}
+{: .lead }
+```
+
+* A literal `# Title` is replaced by `# {{ page.title }}` once `title:` says the same thing.
+* A lead paragraph that already exists and differs from the description: keep it as text, add
+  the `{{ page.description }}` lead above it only if it reads well; otherwise ask.
+
+## 3. Separators and headings
+
+Right before each heading, after two or three blank lines:
+
+```markdown
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Level 2
+
+<!-- ###################################################################### -->
+### Level 3
+{: .no_toc }
+
+<!-- ---------------------------------------------------------------------- -->
+#### Level 4
+{: .no_toc }
+```
+
+* Each line is `<!-- ` + 70 `#` (or `-`) + ` -->`.
+* `{: .no_toc }` under every `###` and deeper, TOC or not.
+* No trailing colon in a heading.
+* Do not rename sections (a "Liens" section stays "Liens").
+
+## 4. Images
+
+Canonical block (VS Code snippet `fig`):
+
+```html
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="..."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>...</figcaption>
+</figure>
+```
+
+* Convert the old `<div align="center"><img ... width="N"/><br/><span>...</span></div>` format:
+  `width="N"` becomes `max-width: Npx` on `<figure>` (900 px if no width), the `<span>` or the
+  sentence right under the image becomes the `<figcaption>`.
+* Convert Markdown images `![alt](path)` to the same block.
+* `style` on `<img>`: `max-width: 100%`, never `width: 100%` (see `_notes/edition.md`).
+* **Hero** = first image of the article when it sits before the first `##` or inside the TL;DR
+  (that is where the template puts it): no `loading="lazy"`. Every other image has it. An
+  article whose first image is far down has no hero: all images lazy.
+* `image:` may differ from the hero (pourcentages uses a chart for OG): keep the author's
+  choice, just check the file exists.
+* `alt`: rules of `tools/alt_text/INSTRUCTIONS.md` section 2 (look at the image, article
+  language, 60 to 200 chars, plain text, no "Image of"). Fix it if wrong or vague.
+* `<figcaption>`: always present, in the article language, short, says why the image is there.
+  Never a copy of the alt.
+* Image files: `.webp` expected. A `.png`/`.jpg` is reported, not converted (the conversion
+  needs the author's choice of quality).
+
+## 5. Videos
+
+Canonical block (VS Code snippet `vid`):
+
+```html
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/<ID>?start=0"
+    loading="lazy"
+    title="..."
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
+</div>
+<figcaption style="text-align: center;">
+    ...
+</figcaption>
+</figure>
+```
+
+* Any `<iframe>` with fixed `width`/`height`, or a bare YouTube link presented as a video,
+  becomes this block. Keep the video ID and the `start` time.
+* `title` = what the video is (accessibility), `figcaption` = why it is there.
+* An embed before ~1,000 words of text: report it, do not move it.
+
+## 6. Links
+
+* Every link gets `{:target="_blank"}`: external URLs and internal `{%link ...%}` links alike
+  (snippet `lnk`, `_notes/edition.md`). Exceptions: same-page anchors `(#...)` and footnotes.
+* Internal links between articles: `{%link docs/...md%}`, never a raw relative `.md` link.
+* `http://` URLs: switch to `https://` when the site supports it.
+* Dead link or URL shortener: replace with the obvious canonical page (Wikipedia, official
+  doc) when there is one; otherwise report it.
+* Strip Chrome text fragments `#:~:text=...` from URLs: they are long, fragile, and their
+  parentheses break the Markdown link.
+* When adding the target with a regex, remember `{% link ... %}` contains spaces: check
+  internal links by hand afterward (`grep '](' | grep -v target`).
+
+## 7. Language
+
+* Follow the article language (`lang`). Fix spelling, grammar, typography. Keep the voice.
+* French: "réécrire" (not "ré-écrire"), "quoi qu'il en soit", capital accents (É, À), spaces
+  before `: ; ! ?` as the author types them (regular space). Words in
+  `.vscode/ltex.dictionary.fr.txt` are intentional.
+* Math written as plain text in a sentence (`yn` for y to the n) goes into `$$...$$`.
+* In math: `\ln`, `\sin`, `\exp` rather than `ln`, `sin`; `\cdot` rather than `*` for a product
+  (only inside `$$...$$`: `*` outside is Markdown).
+* Integrals carry their `\, \mathrm{d}t`.
+* Stray non-breaking spaces (U+00A0) left by the WordPress import, inside formulas or between
+  words, become regular spaces. They show up in the diff as lines that look unchanged.
+* Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
+  variable, wrong side of an equation).
+* No en dash or em dash added by the skill.
