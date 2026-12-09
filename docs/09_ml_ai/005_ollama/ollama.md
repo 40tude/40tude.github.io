@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-09 22:54:57
+last_modified_date: 2026-12-09 23:02:59
 ---
 
 <!--
@@ -21,20 +21,11 @@ last_modified_date: 2026-12-09 22:54:57
 
 2. Le titre promet plus que le contenu. Le titre dit « From Ollama Setup to Gemma 4 and Context Tuning », mais c'est Qwen 3.5 qui réussit, et le réglage du contexte n'est jamais appliqué à Gemma 4.
 
-3. « I'm not sure to understand the context length » : c'est le moment d'expliquer. La valeur affichée par ollama show est le maximum que le modèle supporte. Celle d'Ollama (num_ctx) est ce qu'il alloue réellement. Les versions récentes d'Ollama choisissent cette valeur selon la VRAM disponible, d'où les 4096. Je te conseille de vérifier ce point dans la doc d'Ollama avant de l'écrire. Ça mérite un encadré {: .note }.
-
-4. Il existe des alternatives au Modelfile qu'il serait utile de citer :
-* /set parameter num_ctx 65536 dans la session interactive ;
-* la variable $env:OLLAMA_CONTEXT_LENGTH ;
-* le réglage de contexte dans l'app Windows.
 
 5. Des données que tu as mais que tu n'exploites pas. Le passage à 64k fait monter la mémoire de 8.9 GB à 12 GB, et la répartition CPU/GPU passe de 28/72 à 36/64. C'est le coût du KV cache, et ça mérite une phrase d'explication. De même, aucune mesure de vitesse n'apparaît (tokens/s via ollama run --verbose), alors que c'est central pour une boucle qui doit tourner toute la nuit.
 
-7. Le choix du modèle n'est pas justifié. Claude recommande 26B A4B, et tu choisis e4b « après discussion avec ChatGPT » sans dire pourquoi.
 
-8. Il manque une phrase sur le mécanisme. Le lecteur ne sait pas comment Claude Code parle à Ollama (via une API compatible Anthropic).
 
-9. Le conseil Ethernet est étrange s'il reste seul. Il suffit de préciser qu'il s'agit d'un téléchargement d'environ 10 GB.
 
 -->
 
@@ -384,7 +375,11 @@ Given the hardware configuration described above, which gemma4 model would you r
 </figure>
 
 
-After discussing with ChatGPT and double-checking [this page](https://ollama.com/library/gemma4){:target="_blank"}, I decided to give `gemma4:e4b` a try.
+After discussing with ChatGPT and double-checking [this page](https://ollama.com/library/gemma4){:target="_blank"}, I decided to give `gemma4:e4b` a try: as Claude says at the bottom of its answer, it should fit in the VRAM and run fast, which is what I want for a first test.
+
+Double-checking was not a luxury:
+* The command suggested by Claude (`ollama run gemma4:27b-instruct-q4_K_M`) does not work: there is no such tag in the Ollama library. The tag of the 26B A4B model is `gemma4:26b`.
+* Claude announces about 3-4 GB of VRAM for E4B, but we will see that `ollama list` reports 9.6 GB. The "E" stands for "effective": about 4B parameters are active during the computation, but the full model (embeddings, vision and audio parts...) is larger. So it may not fit entirely in the 8 GB of VRAM after all.
 
 
 
@@ -424,7 +419,7 @@ Once the model is successfully downloaded, let's try a prompt:
 </figure>
 
 
-Let's check the state of the GPU while the model is working. I tried different options but I was not able to display Compute/CUDA on the discrete GPU using task manager (CTRL+SHIFT+ESC). So I propose to open a second terminal and run this command:
+Let's check the state of the GPU while the model is working. I tried different options, but I was not able to display Compute/CUDA on the discrete GPU using task manager (CTRL+SHIFT+ESC). So I propose to open a second terminal and run this command:
 
 ```powershell
 nvidia-smi --query-gpu=utilization.gpu --format=csv -l 1
@@ -740,7 +735,7 @@ We learned a lot, and at the end of the day we have a setup we can improve. Reme
 * decide whether the latest version of the code is better or not
 * repeat the loop
 
-We will see how it goes but the next step should be to check the context of `gemma4:26b`, extend it if needed and work on the loop. Stay tuned!
+We will see how it goes, but the next step should be to check the context of `gemma4:26b`, extend it if needed and work on the loop. Stay tuned!
 
 
 
