@@ -31,7 +31,7 @@ form is aligned on the current template, and its language errors are fixed.
    and `{: .no_toc }`, images, videos, links, language.
    * Separators: run `uv run python .claude/skills/refresh-article/scripts/separators.py <article>`
      (idempotent) instead of placing them by hand.
-   * Many repetitive edits (long article): a throwaway Python script in `temp/` with a list of
+   * Many repetitive edits (long article): a throwaway Python script in `$env:TEMP` with a list of
      `(old, new)` pairs that each must match exactly once. Delete it after the commit.
    * Never add a section the article does not have (TL;DR, TOC, prologue, conclusion...).
      Suggest it in the opinion instead.
