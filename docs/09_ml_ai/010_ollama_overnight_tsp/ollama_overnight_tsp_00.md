@@ -4,8 +4,8 @@ author: 40tude
 # lang: fr
 lang: en-US
 layout: default
-title: "An Overnight Loop with Gemma 4: a Local LLM Improves a Traveling Salesman Solver While I Sleep"
-description: "A Python loop asks Gemma 4, running locally with Ollama, to improve a Traveling Salesman solver all night: prompt, safe evaluation, results and cost."
+title: "An Overnight Loop with Gemma 4 - 00"
+description: "A Python loop asks Gemma 4, running locally with Ollama, to improve a Traveling Salesman solver: safe evaluation, prompt, test runs and a checklist."
 image: docs/09_ml_ai/010_ollama_overnight_tsp/assets/img00.webp
 twitter:
   card: summary_large_image
@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 08:26:10
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 09:39:00
+last_modified_date: 2026-12-10 18:18:53
 ---
 
 
@@ -28,6 +28,16 @@ last_modified_date: 2026-12-10 09:39:00
 {: .lead }
 
 
+## This is Episode 00
+{: .no_toc .fs-5 }
+
+
+
+{: .note }
+> This post is a series in **2 episodes**, the sequel of [Running Local LLMs on Windows 11]({%link docs/09_ml_ai/005_ollama/ollama.md%}).
+>
+> * [Episode 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%}) **(you are here)**: The problem, the loop, the safe evaluation, the prompt, the test runs, and a step-by-step checklist to run it at home.
+> * [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}): The long run, what went wrong (luck, dead code, obsession), version 2 of the loop, and the night.
 
 
 
@@ -44,21 +54,21 @@ last_modified_date: 2026-12-10 09:39:00
 ## TL;DR
 {: .no_toc }
 
-* This is part 2 of [Running Local LLMs on Windows 11]({%link docs/09_ml_ai/005_ollama/ollama.md%}). The goal stays the same: let a local model iterate on code all night, without burning a Claude Pro quota.
+* This is the sequel of [Running Local LLMs on Windows 11]({%link docs/09_ml_ai/005_ollama/ollama.md%}). The goal stays the same: let a local model iterate on code all night, without burning a Claude Pro quota.
 * The problem: the **Traveling Salesman Problem** (TSP) on 500 fixed cities. The model writes a `solve(cities)` function, a script measures the length of the tour. Shorter is better.
 * No Claude Code this time. A 300-line Python script talks to the **Ollama API** directly: it builds a short prompt, gets the code back, runs it in a separate process with a timeout, keeps it if it is better, and starts again. Each iteration starts from a fresh prompt, so the context never fills up.
 * In the test runs, `gemma4:e4b` went from 265,437 to 17,072 in 10 iterations (-93.6%), but half of its first attempts were too slow. The prompt had to be fixed three times, and each fix teaches something about small models.
-* The night: TODO_NIGHT_ITERATIONS iterations, from 265,437 to TODO_NIGHT_BEST, for about TODO_NIGHT_WH Wh of GPU energy (TODO_NIGHT_COST EUR).
+* At the end, a step-by-step checklist to run the loop on your own PC. The long run, and what it taught us, are in [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}).
 
 
 <!-- The first img is NOT lazy (otherwise see the `fig` code snippet) -->
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img00.webp"
-    alt="TODO PLACEHOLDER hero image: a laptop working at night while its owner sleeps"
+    alt="Overnight code loop: a PC shows a TSP tour and a length curve from 265,437 to 17,072 while its owner sleeps, prompt, generate, evaluate, measure"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>TODO PLACEHOLDER: hero image</figcaption>
+<figcaption>While I sleep, Gemma 4 improves a Traveling Salesman solver</figcaption>
 </figure>
 
 
@@ -101,7 +111,7 @@ Remember the initial goal. I wanted a local model to work on some code all night
 * decide whether the latest version is better or not
 * repeat the loop
 
-In this second part, we build this loop for real, we run it all night, and we look at what happened in the morning. Along the way, we will need to:
+In this episode, we build this loop for real and test it on short runs. At the end, a checklist lets you run it at home. The long run, and what it taught us, are in [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}). Along the way, we will need to:
 
 * pick a problem where "better" can be measured by a script, without a human,
 * run code written by a model without putting the PC at risk,
@@ -295,7 +305,7 @@ Bonus: since each iteration starts from a fresh prompt, there is nothing to comp
 <!-- ###################################################################### -->
 ## The building blocks
 
-All the code is in the [`assets/tsp/`](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp){:target="_blank"} folder of this article. Everything uses the Python standard library only, except the plots (matplotlib). Below are the important parts, simplified and commented. The files themselves are commented too.
+All the code is in the [`assets/tsp/`](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp){:target="_blank"} folder of this article. Everything uses the Python standard library only, except the plots (matplotlib). Below are the important parts, simplified and commented. The files themselves are commented too. They are now in version 2: same structure, plus three additions explained in [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}). The excerpts below show version 1, which is simpler to read.
 
 | File               | Role                                                               |
 |--------------------|--------------------------------------------------------------------|
@@ -456,11 +466,11 @@ uv run test_evaluate.py
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img03.webp"
-    alt="TODO PLACEHOLDER terminal output of test_evaluate.py: 19 cases, each with its status, all PASS"
+    alt="PowerShell running test_evaluate.py: 19 broken solvers, each rejected with the expected status (invalid, error, timeout) and message, 19/19 passed"
     style="width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>TODO PLACEHOLDER: the 19 test cases pass</figcaption>
+<figcaption>The 19 test cases pass: each broken solver gets the expected verdict</figcaption>
 </figure>
 
 Each case gets the expected verdict. The infinite loop takes 12 s (a 2-second limit is used for the test, plus the 10 s of grace), the others a fraction of a second.
@@ -630,7 +640,7 @@ $$E \approx \sum_i P_i \, \Delta t$$
 The script uses the trapezoidal rule (the average of two consecutive samples times the time between them), which is the same idea, slightly more accurate. It gives joules, divided by 3,600 to get watt-hours.
 
 {: .note }
-> Only the GPU is measured. The CPU, the screen and the disk also consume power, so the real cost of the night is higher. Consider the numbers below as a lower bound.
+> Only the GPU is measured. The CPU, the screen and the disk also consume power, so the real cost of the night is higher. Consider the energy numbers as a lower bound.
 
 
 
@@ -723,160 +733,147 @@ Fix: when the length is exactly the same as the best, the history now says "the 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## The night
+## Your turn: run the loop on your PC, step by step
 
-### Launch
+Everything below is done in a PowerShell terminal. Take the steps in order: each one checks something the next one needs. Count about 30 minutes for steps 1 to 7 (without the download of the model), then one night for step 8.
+
+### 1. Check the GPU
 {: .no_toc }
 
-Before going to bed:
+```powershell
+nvidia-smi
+```
 
-* the laptop is on AC power,
-* sleep is disabled (I use the Awake utility of PowerToys; changing the power settings of Windows works too),
-* Ollama is running.
+You should see the name of your NVIDIA card, its driver version and its memory (8 GB or more is comfortable for `gemma4:e4b`). If the command is not found, either there is no NVIDIA GPU, or its driver is missing. The loop still works without it, but the model runs on the CPU: count several minutes per iteration instead of about 45 seconds, and the GPU power is not measured.
+
+### 2. Install Ollama and the model
+{: .no_toc }
+
+If it is not done yet, install Ollama as explained in the [first part]({%link docs/09_ml_ai/005_ollama/ollama.md%}), then download the model (about 10 GB):
 
 ```powershell
-cd docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp
+ollama pull gemma4:e4b
+```
+
+Check that the server answers:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:11434/api/version
+```
+
+You should get a version number, like `0.40.21`. If you get an error, start the Ollama application and try again.
+
+### 3. Install uv
+{: .no_toc }
+
+```powershell
+uv --version
+```
+
+If the command is not found:
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+Close and reopen the terminal, then check again. `uv` downloads the right version of Python by itself the first time: you do not need to install Python.
+
+### 4. Download the scripts
+{: .no_toc }
+
+In a folder of your choice (not inside OneDrive if you can avoid it: OneDrive likes to sync files while they are being written):
+
+```powershell
+$base = "https://raw.githubusercontent.com/40tude/40tude.github.io/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp"
+New-Item -ItemType Directory tsp | Out-Null
+Set-Location tsp
+"cities.json", "evaluate.py", "loop.py", "make_cities.py", "plot.py", "runner.py",
+"seed_solver.py", "test_evaluate.py", "tsp_common.py" |
+    ForEach-Object { Invoke-WebRequest "$base/$_" -OutFile $_ }
+Get-ChildItem
+```
+
+You should see the 9 files. `cities.json` contains my 500 cities: keep it, so that your lengths can be compared with mine.
+
+{: .note }
+> These files are **version 2** of the loop. Same structure as what we saw above, plus three additions that came out of the first long run: each candidate is run 3 times, the code that never ran is reported to the model, and a warning is added when the model goes in circles. Everything is explained in [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}).
+
+### 5. Test the evaluator
+{: .no_toc }
+
+```powershell
+uv run test_evaluate.py
+```
+
+It takes about 30 seconds. The last line must be `26/26 passed`: the 19 broken solvers we saw above, plus 7 checks of version 2. If a case fails, do not go further: the loop would run on a faulty judge.
+
+### 6. A short run
+{: .no_toc }
+
+```powershell
+uv run loop.py --iterations 10
+```
+
+About 10 minutes. The first line gives the run folder (`runs\<date_time>`), then one line per iteration:
+
+```text
+17:59:25 | iter 003 | length 19,741 +/- 0 (1 statement never ran in any run) | best 19,741 (-92.6% vs start) | NEW BEST | gen 10 s, 1572 tok, prompt 623 tok
+```
+
+What to check:
+
+* **At least one `NEW BEST`.** The length should drop from 265,437 to about 18,000 to 21,000.
+* **Timeouts are normal at the beginning.** In my runs, the first iterations often produce several of them: the model learns the time budget from the history. If *all* 10 iterations are timeouts, look at one attempt in `runs\<date_time>\attempts\`.
+* **The generation time (`gen`).** With my GPU, 10 to 40 s. If it is several minutes, the model probably runs on the CPU (step 1), or does not fit in the VRAM: close the other applications that use the GPU.
+* **No `API error`.** Otherwise, Ollama stopped: back to step 2.
+
+### 7. Prepare the PC for the night
+{: .no_toc }
+
+The loop is ready. The PC must be ready too:
+
+* **Plug in the right power supply.** On a laptop, this matters a lot: with a 130 W USB-C charger instead of its 300 W power brick, my GPU was twice as slow (the story is in Episode 01).
+* **Disable sleep.** I use the Awake utility of [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/awake){:target="_blank"} ("Keep awake indefinitely"). Changing the power settings of Windows works too.
+* **Pause Windows Update** (Settings > Windows Update > Pause updates), so that no restart happens at 3 am.
+* **Close what uses the GPU**: games, video, a browser with many tabs.
+* **Use a standalone terminal** (Windows Terminal), not the one inside VS Code: if VS Code closes or updates, the loop stops with it.
+
+### 8. The night
+{: .no_toc }
+
+```powershell
 uv run loop.py --hours 8
 ```
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img
-    src="./assets/img04.webp"
-    alt="TODO PLACEHOLDER terminal showing the first iterations of the night run of loop.py"
-    style="width: 100%; height: auto;"
-    loading="lazy"
-/>
-<figcaption>TODO PLACEHOLDER: the loop is running, good night</figcaption>
-</figure>
+Note the run folder name. The loop stops by itself after 8 hours and prints a summary. If it is stopped before (Ctrl+C, power cut, reboot...), nothing is lost: everything is written at each iteration, and the run can continue where it stopped:
 
-### The morning
+```powershell
+uv run loop.py --resume runs\<date_time> --hours 4
+```
+
+### 9. In the morning
 {: .no_toc }
 
-TODO: write this section with the real results. Planned content:
+```powershell
+uv run plot.py runs\<date_time> --at 02:00 --price 0.20
+```
 
-* the summary displayed by the script (number of iterations, statuses, improvements, tokens, energy),
-* the curve of the length, full and zoomed,
-* the tours at the start, at midnight and in the morning,
-* the ideas that brought the improvements (from `log.jsonl`), and the ideas that failed,
-* the best code: what does it do, and is it readable?
+`--at` chooses the time of the middle snapshot of the tours, `--price` the price of a kWh in your contract. The figures (`length.webp`, `length_zoom.webp`, `tours.webp`) and `summary.txt` go in `runs\<date_time>\plots\`.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img
-    src="./assets/img05.webp"
-    alt="TODO PLACEHOLDER tour length versus iteration for the whole night, log scale"
-    style="width: 100%; height: auto;"
-    loading="lazy"
-/>
-<figcaption>TODO PLACEHOLDER: the length of the tour during the night</figcaption>
-</figure>
+Then, before celebrating, read `best.py`. Episode 01 explains why.
 
-The first good idea divides the length by 15, so on this curve the rest of the night looks flat. Let's zoom in:
-
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img
-    src="./assets/img06.webp"
-    alt="TODO PLACEHOLDER tour length versus iteration, zoomed on the end of the night"
-    style="width: 100%; height: auto;"
-    loading="lazy"
-/>
-<figcaption>TODO PLACEHOLDER: the same curve, zoomed after the first big drop</figcaption>
-</figure>
-
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img
-    src="./assets/img07.webp"
-    alt="TODO PLACEHOLDER three tours side by side: at the start, at midnight and in the morning"
-    style="width: 100%; height: auto;"
-    loading="lazy"
-/>
-<figcaption>TODO PLACEHOLDER: the best tour at the start, at midnight and in the morning</figcaption>
-</figure>
-
-### A word of caution about luck
+### If something goes wrong
 {: .no_toc }
 
-Most solvers of the night use randomness (random starting cities, random perturbations). Run the same code twice, and you get two different lengths. Since each attempt is evaluated only once, an attempt can be accepted because it was lucky, not because it is better. TODO: rerun the best code of the night 10 times and give the average and the spread.
+| Symptom                                           | Probable cause and fix                                                                 |
+|---------------------------------------------------|----------------------------------------------------------------------------------------|
+| `API error ... (retry in 30 s)` in a loop         | Ollama is not running: start it. The loop retries by itself.                           |
+| `WARNING: the prompt nearly fills num_ctx`        | The best code became very long. Restart with `--resume ... --num-ctx 32768` if your VRAM allows it. |
+| Every iteration takes several minutes             | The model runs on the CPU, or another application uses the GPU.                        |
+| `GPU energy` missing in the summary               | `nvidia-smi` was not found: no NVIDIA GPU, or no driver. The loop works anyway.        |
+| `test_evaluate.py` fails on the timeout cases     | The PC is very busy: close the heavy applications and run it again.                    |
 
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## How much did the night cost?
-
-During the test runs, the GPU drew about 33 W on average: 5 Wh for a 9-minute run. Over 8 hours, this gives about 270 Wh, that is less than 0.06 EUR at 0.20 EUR/kWh.
-
-TODO: replace with the real numbers of the night (`summary.txt`), and the price of my contract.
-
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img
-    src="./assets/img08.webp"
-    alt="TODO PLACEHOLDER summary of the night displayed by plot.py: duration, iterations, statuses, gain, tokens, GPU energy and cost"
-    style="width: 100%; height: auto;"
-    loading="lazy"
-/>
-<figcaption>TODO PLACEHOLDER: the summary of the night</figcaption>
-</figure>
-
-The comparison with a subscription is not entirely fair: a frontier model would probably have found a better tour in a handful of iterations. But that's not the point. The point is that the loop can run every night, on any problem with a score, for the price of a few cents of electricity, and without touching the quota I keep for my daytime work.
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## Reproduce the experiment on your PC
-
-1. Install Ollama and download the model, as in the [first part]({%link docs/09_ml_ai/005_ollama/ollama.md%}):
-
-    ```powershell
-    ollama pull gemma4:e4b
-    ```
-
-2. Download the folder of the scripts. In a terminal, in a folder of your choice:
-
-    ```powershell
-    $base = "https://raw.githubusercontent.com/40tude/40tude.github.io/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp"
-    New-Item -ItemType Directory tsp | Out-Null
-    Set-Location tsp
-    "cities.json", "evaluate.py", "loop.py", "make_cities.py", "plot.py", "runner.py",
-    "seed_solver.py", "test_evaluate.py", "tsp_common.py" |
-        ForEach-Object { Invoke-WebRequest "$base/$_" -OutFile $_ }
-    ```
-
-3. Check the evaluator (about 30 seconds):
-
-    ```powershell
-    uv run test_evaluate.py
-    ```
-
-4. A short run, to check that everything works (about 10 minutes):
-
-    ```powershell
-    uv run loop.py --iterations 10
-    ```
-
-    The results go in `runs/<date_time>/`: `log.txt`, `log.jsonl`, `power.csv`, `best.py`, and the `attempts/` folder with every attempt, its raw answer (`.response.md`, thinking included) and, for the new bests, the tour (`.tour.json`).
-
-5. The night:
-
-    ```powershell
-    uv run loop.py --hours 8
-    ```
-
-    If the loop is stopped (Ctrl+C, reboot...), it can resume where it stopped: `uv run loop.py --resume runs/<date_time> --hours 4`.
-
-6. In the morning, the figures:
-
-    ```powershell
-    uv run plot.py runs/<date_time> --at 00:00 --price 0.20
-    ```
-
-    `--at` sets the time of the middle snapshot, `--price` the price of a kWh. The figures and `summary.txt` go in `runs/<date_time>/plots/`.
-
-Other options of `loop.py`: `--model` to try another model, `--temperature`, `--history` (number of attempts shown in the prompt), `--num-ctx`. If you try it with another model or another GPU, I would be glad to see your curves.
+Other options of `loop.py`: `--model` to try another model, `--temperature`, `--history` (number of attempts shown in the prompt), `--evals` (runs per candidate, 1 to get the behavior of version 1). If you try it with another model or another GPU, I would be glad to see your curves.
 
 
 
@@ -886,18 +883,12 @@ Other options of `loop.py`: `--model` to try another model, `--temperature`, `--
 <!-- ###################################################################### -->
 ## Conclusion
 
-TODO: adjust with the results of the night.
+We started part 1 with a question: can a local model iterate on code all night? We now have the tool to answer it. The agent (Claude Code) turned out to be useless here: a 300-line Python script does its job, with a prompt 13 times shorter, and without any context problem. **The model proposes, a script measures, the script decides.**
 
-We started part 1 with a question: can a local model iterate on code all night? The answer is yes, but not the way I imagined. The agent (Claude Code) turned out to be useless here: a 300-line Python script does its job, with a prompt 13 times shorter, and without any context problem.
+The test runs already taught us a lot. The model writes correct algorithms easily, but it does not plan: it does not estimate how long its code will take, and it repeats an idea that just failed. Each sentence added to the prompt to compensate is a small lesson on how to work with small models: feedback must say what to fix, not only what went wrong.
 
-The most surprising lesson came from the test runs. The model writes correct algorithms easily, but it does not plan: it does not estimate how long its code will take, and it repeats an idea that just failed. Each sentence added to the prompt to compensate is a small lesson on how to work with small models: feedback must say what to fix, not only what went wrong.
+After 10 minutes, the best tour was at 17,072, within 8% of the theoretical estimate. So what happens after hours? I expected a slow but steady descent. That's not what happened. The loop found a record that was mostly luck, a solver whose best half never ran, and a model that proposed the same idea 90 times in a row. All of this, and the version 2 of the loop that came out of it, is in [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}).
 
-Next steps:
-
-* Evaluate each new best several times, to stop rewarding luck.
-* Give `gemma4:26b` a chance: slower, it does not fit in 8 GB of VRAM, but maybe it plans better.
-* Compare with the Claude Code version of the loop (`ollama launch claude --model gemma4-e4b-64k --yes -- -p "..."`) to measure the price of the agent.
-* Apply the loop to another problem with a score: the code changes, the loop does not.
 
 
 
@@ -908,6 +899,8 @@ Next steps:
 ## Webliography
 
 * [Part 1: Running Local LLMs on Windows 11]({%link docs/09_ml_ai/005_ollama/ollama.md%})
+* [Episode 01: the long run and version 2 of the loop]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%})
+* [PowerToys Awake](https://learn.microsoft.com/en-us/windows/powertoys/awake){:target="_blank"}
 * [The scripts of this article on GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp){:target="_blank"}
 * [Ollama: API reference](https://docs.ollama.com/api){:target="_blank"}
 * [Google DeepMind: AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/){:target="_blank"}
