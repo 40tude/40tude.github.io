@@ -48,6 +48,16 @@ RUNNER = HERE / "runner.py"
 TIME_LIMIT = 30.0  # seconds allowed to solve(), as stated in the prompt
 GRACE = 10.0  # extra seconds before the hard kill (interpreter start, slow import...)
 
+# The Python that runs the candidates. Not always sys.executable: when uv runs
+# a script with a PEP 723 header, sys.executable is the python.exe of a
+# temporary virtual environment, and on Windows that python.exe is only a
+# launcher that starts the real interpreter as a *second* process. On a
+# timeout we would kill the launcher, while the real interpreter, stuck in the
+# candidate's infinite loop, keeps running and keeps its files open. Seen on
+# the first night of version 2: the loop crashed at iteration 4. The runner
+# needs the standard library only, so the base interpreter is enough.
+PYTHON = getattr(sys, "_base_executable", None) or sys.executable
+
 
 def evaluate(candidate: Path, time_limit: float = TIME_LIMIT, cities_file: Path = CITIES_FILE) -> dict:
     """Return a dict with at least `status`:
@@ -61,11 +71,14 @@ def evaluate(candidate: Path, time_limit: float = TIME_LIMIT, cities_file: Path 
     cities = load_cities(cities_file)
     t0 = time.perf_counter()
 
-    with tempfile.TemporaryDirectory(prefix="tsp_eval_") as work:
+    # ignore_cleanup_errors: if a file of the throwaway folder is still locked
+    # (antivirus scan, slow process exit...), leave it in %TEMP% rather than
+    # crash a loop that must run all night.
+    with tempfile.TemporaryDirectory(prefix="tsp_eval_", ignore_cleanup_errors=True) as work:
         result_file = Path(work) / "result.json"
         stderr_file = Path(work) / "stderr.txt"
         # -B: no __pycache__ folder next to the attempts.
-        cmd = [sys.executable, "-I", "-B", str(RUNNER), str(candidate), str(cities_file), str(result_file)]
+        cmd = [PYTHON, "-I", "-B", str(RUNNER), str(candidate), str(cities_file), str(result_file)]
         try:
             # stdout is thrown away: a candidate printing in a hot loop must not
             # fill a pipe and block. stderr goes to a file, read only on a crash.

@@ -70,8 +70,13 @@ SEED_SOLVER = HERE / "seed_solver.py"
 # Where each run gets its folder. In the blog repository, <article>/raw_assets
 # exists and is git-ignored: the runs go there, out of the published assets.
 # Anywhere else (a reader who downloaded this folder), they go in ./runs.
-_RAW_ASSETS = HERE.parents[1] / "raw_assets"
-RUNS_ROOT = _RAW_ASSETS / "tsp_runs" if _RAW_ASSETS.is_dir() else HERE / "runs"
+# .parent.parent and not .parents[1]: the latter raises IndexError when the
+# folder sits at the root of a drive (C:\tsp), the former just gives C:\.
+# The "assets" check makes sure we only do this in the blog layout
+# (<article>/assets/tsp), never in a random folder of a reader.
+_RAW_ASSETS = HERE.parent.parent / "raw_assets"
+RUNS_ROOT = (_RAW_ASSETS / "tsp_runs" if HERE.parent.name == "assets" and _RAW_ASSETS.is_dir()
+             else HERE / "runs")
 
 # 127.0.0.1, never localhost: on Windows localhost tries ::1 first, Ollama only
 # listens on IPv4, and every request would lose ~2 s before falling back.

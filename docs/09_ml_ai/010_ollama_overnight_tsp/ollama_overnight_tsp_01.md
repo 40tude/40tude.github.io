@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 19:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 18:18:53
+last_modified_date: 2026-12-10 23:51:49
 ---
 
 
@@ -481,7 +481,7 @@ This is what it would have said at iteration 129 of the long run (the measure is
 ### Testing version 2
 {: .no_toc }
 
-`test_evaluate.py` gets 7 new checks: the mean and the spread of 3 runs of a random solver, a solver whose code all ran, a solver with a function never called and a phase that never starts, a solver that crashes in exactly one of its three runs, and three tests of the repetition detection (two rephrasings are similar, two different ideas are not, and no false alarm). 26/26.
+`test_evaluate.py` gets 8 new checks: the mean and the spread of 3 runs of a random solver, a solver whose code all ran, a solver with a function never called and a phase that never starts, three infinite loops in parallel (the story of this one is below), a solver that crashes in exactly one of its three runs, and three tests of the repetition detection (two rephrasings are similar, two different ideas are not, and no false alarm). 27/27.
 
 Then a 10-minute run:
 
@@ -506,6 +506,15 @@ Then a 10-minute run:
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## The night, at last
+
+### False start
+{: .no_toc }
+
+At 11:36 pm, I launched the night. At 11:39 pm, the loop crashed at iteration 4, with a `PermissionError`: impossible to delete a `stderr.txt` file in the throwaway folder, "used by another process".
+
+The culprit was a change made a few hours earlier. To make sure that `uv` picks Python 3.12 or newer, I had added a PEP 723 header to the scripts. With this header, `uv` runs the script in a temporary virtual environment, and on Windows, the `python.exe` of a virtual environment is only a **launcher**: it starts the real interpreter as a second process. Iteration 4 contained an infinite loop. At the timeout, the evaluator killed the launcher... and the real interpreter, stuck in the loop, kept running, with its files open.
+
+The fix is two lines: run the candidates with the real interpreter (`sys._base_executable`), and let the cleanup of the throwaway folder ignore a locked file instead of crashing. Plus a regression test: three infinite loops in parallel. A good reminder that the 10-minute test run is not optional, even for a "harmless" change. Then I launched the night again.
 
 TODO: launch screenshot (img08), results of the 8-hour night with version 2: summary, curves (img09, img10), tours (img11), number of repetition warnings and what followed them, dead code of the best, luck test of the best (10 reruns), comparison with the long run of version 1.
 

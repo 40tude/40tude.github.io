@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 08:26:10
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 21:58:42
+last_modified_date: 2026-12-10 23:51:49
 ---
 
 
@@ -825,7 +825,7 @@ You should see the 9 files. `cities.json` contains my 500 cities: keep it, so th
 uv run test_evaluate.py
 ```
 
-It takes about 30 seconds. The last line must be `26/26 passed`: the 19 broken solvers we saw above, plus 7 checks of version 2. If a case fails, do not go further: the loop would run on a faulty judge.
+It takes less than a minute. The last line must be `27/27 passed`: the 19 broken solvers we saw above, plus 8 checks of version 2. If a case fails, do not go further: the loop would run on a faulty judge.
 
 ### 6. A short run
 {: .no_toc }

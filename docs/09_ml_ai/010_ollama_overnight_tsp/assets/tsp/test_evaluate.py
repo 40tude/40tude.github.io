@@ -138,6 +138,13 @@ def version2_checks() -> tuple[int, int]:
         checks.append(("dead code found", r["status"] == "ok" and "4 statements never ran" in dead
                        and "tour.reverse()" in dead, dead[:70]))
 
+        # Regression: 3 infinite loops in parallel. Under `uv run`, the first
+        # night of version 2 crashed here (a launcher process was killed, not
+        # the real interpreter, which kept its files locked).
+        r = evaluate_many(write("loop.py", "def solve(cities):\n    while True: pass\n"), runs=3, time_limit=2.0)
+        checks.append(("3 infinite loops", r["status"] == "timeout" and "(3 of 3 runs failed)" in r["error"],
+                       (r.get("error") or "")[-60:]))
+
         r = evaluate_many(write("flaky.py", FLAKY_SOLVER), runs=3)
         checks.append(("flaky, 1 of 3 fails", r["status"] == "error" and "(1 of 3 runs failed)" in r["error"],
                        (r.get("error") or "").splitlines()[-1][:70]))
