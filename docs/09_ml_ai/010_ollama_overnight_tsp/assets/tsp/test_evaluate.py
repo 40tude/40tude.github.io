@@ -1,3 +1,11 @@
+# /// script
+# requires-python = ">=3.12"
+# ///
+# Inline script metadata (PEP 723), read by `uv run`. No dependency: only the
+# Python version. Version 2 measures the code that never ran with
+# sys.monitoring, which appeared in Python 3.12. Without this line, uv would
+# take any Python it finds, and on 3.10 or 3.11 that measure would silently
+# be missing. With it, uv picks (or downloads) a Python 3.12 or newer.
 """Check the evaluator against the ways a model's code can go wrong.
 
 Run: uv run test_evaluate.py

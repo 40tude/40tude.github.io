@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 08:26:10
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 21:50:06
+last_modified_date: 2026-12-10 21:58:42
 ---
 
 
@@ -134,11 +134,30 @@ I am not the first one to have this idea. In May 2025, Google DeepMind presented
 ollama pull gemma4:e4b
 ```
 
-* `uv`, to run Python scripts without installing anything by hand. If it is not installed yet:
+* `uv`, to run Python scripts without installing anything by hand (see the note below). If it is not installed yet:
 
 ```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
+
+{: .note }
+> **What does `uv run` do, exactly?** If you are used to `python -m venv`, `pip install` and `requirements.txt`, the commands of this article may look like magic: no virtual environment, no installation, and yet everything runs. Here is what happens when we type `uv run loop.py`:
+>
+> 1. **uv looks for a project.** It searches for a `pyproject.toml` in the current folder and its parents. Our scripts have none: uv switches to *script mode*. No `.venv` folder is created next to the scripts.
+> 2. **uv reads the header of the script.** Since 2024, Python has a standard (PEP 723) to write the needs of a script in a comment block at its top. The scripts of this article start with:
+>
+>    ```python
+>    # /// script
+>    # requires-python = ">=3.12"
+>    # ///
+>    ```
+>
+>    `plot.py` also declares `dependencies = ["matplotlib"]`.
+> 3. **uv finds a matching Python.** One it installed earlier, or one already on the PC. If none is recent enough, it downloads one (in a few seconds, once and for all). You do not need to install Python yourself.
+> 4. **uv installs the dependencies, if any.** For `plot.py`, it creates an environment with matplotlib in its own cache (`%LOCALAPPDATA%\uv\cache`), not in our folder. The next time, it reuses it. The other scripts use the standard library only: nothing to install.
+> 5. **uv runs the script** with this Python.
+>
+> Without uv, it works too: install Python 3.12 or newer, run `pip install matplotlib` (for `plot.py` only), and replace `uv run` with `python` in all the commands. Python 3.12 is a real requirement: version 2 of the loop uses `sys.monitoring`, which appeared in this version.
 
 * An NVIDIA GPU is better (mine is an RTX 3070 Ti Laptop GPU with 8 GB of VRAM). Without one, the loop still works, but the model runs on the CPU and each iteration takes much longer.
 * Some Python: lists, functions, `for` loops. Everything else is explained on the way.
@@ -776,7 +795,7 @@ If the command is not found:
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-Close and reopen the terminal, then check again. `uv` downloads the right version of Python by itself the first time: you do not need to install Python.
+Close and reopen the terminal, then check again. `uv` downloads the right version of Python by itself the first time: you do not need to install Python (how it works is explained in the note of the [Prerequisites](#prerequisites)).
 
 ### 4. Download the scripts
 {: .no_toc }
