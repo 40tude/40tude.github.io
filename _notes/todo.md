@@ -50,7 +50,7 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-
+* A la fin de sa tache, le skill refresh article rédige une issue sur github
 * Ajouter sur HOME
   * un lien sur une page avec les 20 derniers articles rédigés
   * un lien sur une page avec les 20 derniers articles modifiés (PAS SÛR)
