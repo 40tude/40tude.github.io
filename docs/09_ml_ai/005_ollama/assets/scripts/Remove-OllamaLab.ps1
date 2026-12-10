@@ -100,6 +100,17 @@ function Uninstall-Ollama {
             Remove-Item -Recurse -Force $dir -Confirm:$false
         }
     }
+
+    # 4. The installer adds the app folder to the user PATH, the uninstaller leaves it there
+    $userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
+    if ($userPath) {
+        $entries = $userPath -split ';' | Where-Object { $_ }
+        $kept = $entries | Where-Object { $_.TrimEnd('\') -ne $AppDir }
+        if (@($kept).Count -ne @($entries).Count) {
+            Write-Host "Removing $AppDir from the user PATH"
+            [Environment]::SetEnvironmentVariable('Path', ($kept -join ';'), 'User')
+        }
+    }
 }
 
 # ---------------------------------------------------------------------------
