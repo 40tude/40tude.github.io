@@ -4,7 +4,7 @@ author: 40tude
 lang: en-US
 layout: default
 title: "Running Local LLMs on Windows 11: From Ollama Setup to Gemma 4 and Context Tuning"
-description: "Running local LLMs on Windows 11 with Ollama: Gemma 4 vs Qwen, and how to work around real-world limits like context size in a dev workflow."
+description: "Run local LLMs on Windows 11 with Ollama and use them in Claude Code: VRAM, context length, and a Gemma 4 vs Qwen 3.5 benchmark."
 image: docs/09_ml_ai/005_ollama/assets/img00.webp
 twitter:
   card: summary_large_image
@@ -13,21 +13,9 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-09 23:02:59
+last_modified_date: 2026-12-10 01:11:48
 ---
 
-<!--
-1. Le test de Gemma 4 n'est pas équitable. Il a tourné avec le contexte par défaut de 4k, et le texte conclut « Not yet usable ». Or la section suivante montre que le vrai coupable était le contexte, pas le modèle. Le prompt système de Claude Code avec ses outils dépasse à lui seul largement 4k tokens. Deux options : relancer gemma4:e4b en 64k avant de conclure, ou au moins nuancer la phrase en disant que le problème venait probablement du contexte.
-
-2. Le titre promet plus que le contenu. Le titre dit « From Ollama Setup to Gemma 4 and Context Tuning », mais c'est Qwen 3.5 qui réussit, et le réglage du contexte n'est jamais appliqué à Gemma 4.
-
-
-5. Des données que tu as mais que tu n'exploites pas. Le passage à 64k fait monter la mémoire de 8.9 GB à 12 GB, et la répartition CPU/GPU passe de 28/72 à 36/64. C'est le coût du KV cache, et ça mérite une phrase d'explication. De même, aucune mesure de vitesse n'apparaît (tokens/s via ollama run --verbose), alors que c'est central pour une boucle qui doit tourner toute la nuit.
-
-
-
-
--->
 
 
 
@@ -42,7 +30,6 @@ last_modified_date: 2026-12-09 23:02:59
 
 
 
-<h2 align="center"><span style="color:orange"><b> 🚧 This post is under construction 🚧</b></span></h2>
 
 
 
@@ -52,13 +39,14 @@ last_modified_date: 2026-12-09 23:02:59
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-<!--
 ## TL;DR
 {: .no_toc }
 
-* Point 1
-* Point 2
- -->
+* Ollama makes running LLMs locally on Windows 11 almost trivial: one command to install it, one command to download and run a model.
+* What matters is the **dedicated VRAM** reported by `nvidia-smi` (8 GB here), not the "Display Memory" reported by dxdiag.
+* By default, Ollama allocates a **4k context** on GPUs with less than 24 GB of VRAM. This is far too small for Claude Code, whose system prompt and tools alone take about 26k tokens.
+* With a Modelfile (`PARAMETER num_ctx 65536`), we create 64k variants of the models. Then Claude Code driven by a local model can write a file, remember it and run it.
+* On my RTX 3070 Ti Laptop GPU, `gemma4:e4b` with a 64k context fits in VRAM and generates about 86 tokens/s, 6 times faster than `qwen3.5:9b`, which also thinks for minutes before answering.
 
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
@@ -81,10 +69,10 @@ last_modified_date: 2026-12-09 23:02:59
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-<!-- ## Table of Contents
+## Table of Contents
 {: .no_toc .text-delta}
 - TOC
-{:toc} -->
+{:toc}
 
 
 
@@ -379,7 +367,7 @@ After discussing with ChatGPT and double-checking [this page](https://ollama.com
 
 Double-checking was not a luxury:
 * The command suggested by Claude (`ollama run gemma4:27b-instruct-q4_K_M`) does not work: there is no such tag in the Ollama library. The tag of the 26B A4B model is `gemma4:26b`.
-* Claude announces about 3-4 GB of VRAM for E4B, but we will see that `ollama list` reports 9.6 GB. The "E" stands for "effective": about 4B parameters are active during the computation, but the full model (embeddings, vision and audio parts...) is larger. So it may not fit entirely in the 8 GB of VRAM after all.
+* Claude announces about 3-4 GB of VRAM for E4B, but we will see that `ollama list` reports 9.6 GB. Don't panic: this is the size of the files on disk. The "E" stands for "effective": about 4B parameters are active during the computation, but the full model (embeddings, vision and audio parts...) is larger. Once loaded, `gemma4:e4b` uses about 5 GB of VRAM and runs 100% on the GPU (see the benchmark at the end of the article).
 
 
 
@@ -560,7 +548,7 @@ Can you save the script in the current directory in odd.py
 
 Then things get weird and **not usable**. Indeed, as far as I understand, the context of Claude Code (system prompt, tools...) is too large and the context of the model is too small. The model doesn't even remember the code it generated a few seconds before. It doesn't know how to save a file, it does not use the Claude Code tools to save it...
 
-I also did some tests with `gemma4:26b`. Same kind of problems/bugs... Not yet usable from my point of view.
+I also did some tests with `gemma4:26b`. Same kind of problems/bugs... Not usable from my point of view, at least in this configuration. Keep Gemma 4 in mind, we will give it a second chance later.
 
 This is unfortunate because I wanted to run the model all night to improve some code. To do that, I would need the ability to:
 
@@ -609,6 +597,10 @@ ollama ps
 NAME          ID              SIZE      PROCESSOR          CONTEXT    UNTIL
 qwen3.5:9b    6488c96fa5fa    8.9 GB    28%/72% CPU/GPU    4096       4 minutes from now
 ```
+
+{: .note }
+> The measurements of this section were taken in April 2026. Since then, `qwen3.5:9b` has been updated (new ID, 5.6 GB, 100% on the GPU with a 4k context). See the benchmark at the end of the article for up-to-date numbers.
+
 We can see that the context is "only" `4k`. Do you remember the output of the `ollama show qwen2.5:3b` showing a `context length` of `32k`? Now you understand why I said I was confused.
 
 {: .note }
@@ -660,6 +652,8 @@ qwen3.5-9b-64k:latest    b7b9afeaf023    12 GB    36%/64% CPU/GPU    65536      
 ```
 We are good to go because the context seems to be effectively 64k. Let's see if this helps.
 
+Note the cost of the extra context: the model goes from 8.9 GB to 12 GB, and the part running on the CPU from 28% to 36%. Indeed, Ollama has to reserve memory for the **KV cache**, where the model keeps track of every token of the context. The larger the context, the larger the cache, and the less room is left for the model on the GPU.
+
 {: .note }
 > The Modelfile is not the only way to change the context. Ollama offers several options:
 > * **In an interactive session** (`ollama run`), type `/set parameter num_ctx 65536`. This only lasts for the current session.
@@ -673,7 +667,7 @@ We are good to go because the context seems to be effectively 64k. Let's see if 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## Using our 64k context model with Claude in VSCode
+## Using our 64k context model with Claude Code in VSCode
 
 
 * I stay in the same directory
@@ -699,7 +693,7 @@ ollama launch claude --model qwen3.5-9b-64k
 
 Now I use this prompt: `In the current directory, create a Python script odd.py which print the 10 first odd numbers`
 
-Once this is done, since I want to see if the model follows the instructions of my `CLAUDE.md` I ask it to run the script with this prompt: `Can you run it?`. See below:
+Once this is done, since I want to see if the model follows the instructions of my `CLAUDE.md`, I ask it to run the script with this prompt: `Can you run it?`. See below:
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
@@ -712,6 +706,176 @@ Once this is done, since I want to see if the model follows the instructions of 
 </figure>
 
 Cool... It seems that with a 64k context, the model is able to save the file, it remembers what it did (in the second prompt I just said "can you run it" without mentioning the script whatsoever) and it follows the instructions of my `CLAUDE.md` (it uses `uv` to run the script). So it seems context length is something we should keep an eye on.
+
+So what about Gemma 4? Now that we know the culprit, let's give it a second chance.
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Back to Gemma 4, with a 64k context
+
+Same recipe as for Qwen: a Modelfile, a new model, and we launch Claude Code with it.
+
+```powershell
+@"
+FROM gemma4:e4b
+PARAMETER num_ctx 65536
+"@ | Set-Content -Path Modelfile -Encoding UTF8
+
+ollama create gemma4-e4b-64k -f Modelfile
+ollama launch claude --model gemma4-e4b-64k
+```
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img24.webp"
+    alt="Claude Code started with the gemma4-e4b-64k model"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Claude Code started with the gemma4-e4b-64k model</figcaption>
+</figure>
+
+I use this first prompt:
+
+```text
+Write a Python function that returns the first 10 odd numbers. Answer with the code only.
+```
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img25.webp"
+    alt="First prompt sent to gemma4-e4b-64k in Claude Code"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>First prompt sent to gemma4-e4b-64k in Claude Code</figcaption>
+</figure>
+
+After about 30 seconds, here is the answer:
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img26.webp"
+    alt="gemma4-e4b-64k answers with a Python function, the status line shows 26.6k input tokens"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The answer, and 26.6k tokens already consumed</figcaption>
+</figure>
+
+The code is correct, but look at the status line at the bottom: `26.6k in`. For a one-line prompt! This is the system prompt and the description of the tools Claude Code sends with every request. Now we have the explanation of the failure with the default context: 26.6k tokens is more than 6 times the 4k Ollama allocates by default. With 4k, the model could not even read its instructions, let alone remember what it did a few seconds before.
+
+Then, as with Qwen, I simply ask:
+
+```text
+Can you run it?
+```
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img27.webp"
+    alt="gemma4-e4b-64k saves the function in a temp directory before running it"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The model saves the function in a file before running it</figcaption>
+</figure>
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img28.webp"
+    alt="gemma4-e4b-64k runs the script with uv and displays the first 10 odd numbers"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The script runs with uv and displays the first 10 odd numbers</figcaption>
+</figure>
+
+It works! The model remembers the function, saves it in a file, runs it with `uv` and displays `[1, 3, 5, 7, 9, 11, 13, 15, 17, 19]`. It took 2 min 36 s, and 2 of the 3 shell commands failed before the model found the right one. But it recovered by itself, which is reassuring for a loop that must run without me.
+
+Even better, it follows the instructions of my global `CLAUDE.md`. At that time, the file said that scratch files go in a `temp/` folder at the root of the current project. The model was working in a subfolder of my blog repository, so it created a `temp/` folder at the root of the repository:
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img29.webp"
+    alt="The temp folder created by the model at the root of the repository"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The temp/ folder created by the model, as instructed by my CLAUDE.md</figcaption>
+</figure>
+
+The model followed the rule to the letter, but it forgot the next one: "delete what you created once the task is done". The file is still there. Since then, I changed my `CLAUDE.md`: scratch files now go in `$env:TEMP`, so that no model clutters my projects with `temp/` folders I may never see.
+
+One last thing. Look at the bottom right of the previous screenshots: "11% until auto-compact". After two trivial prompts, the 64k context is almost full, and Claude Code will soon have to summarize (compact) the conversation. This is something to keep in mind for a loop that must run all night.
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Qwen 3.5 vs Gemma 4: a quick benchmark
+
+To compare the two models on the same basis, I send them the same prompt, with the default context (4k) and with a 64k context. The `--verbose` flag makes Ollama display statistics at the end of the answer, including the generation speed (`eval rate`):
+
+```powershell
+ollama run gemma4-e4b-64k --verbose "Write a Python function that returns the first 10 odd numbers. Answer with the code only."
+```
+
+Right after each run, while the model is still loaded, I note the output of `ollama ps` and the VRAM used:
+
+```powershell
+ollama ps
+nvidia-smi --query-gpu=memory.used --format=csv
+```
+
+Here are the results (Ollama 0.40.21, December 2026):
+
+| Model            | Context | PROCESSOR       | VRAM used | Speed       | Tokens generated | Generation time |
+|------------------|--------:|-----------------|----------:|------------:|-----------------:|----------------:|
+| `qwen3.5:9b`     | 4k      | 100% GPU        | 6.5 GB    | 15.0 tok/s  | 2,580            | 2 min 52 s      |
+| `qwen3.5-9b-64k` | 64k     | 36%/64% CPU/GPU | 6.6 GB    | 14.1 tok/s  | 3,862            | 4 min 34 s      |
+| `gemma4:e4b`     | 4k      | 100% GPU        | 4.9 GB    | 89.4 tok/s  | 57               | 0.6 s           |
+| `gemma4-e4b-64k` | 64k     | 100% GPU        | 5.9 GB    | 85.9 tok/s  | 275              | 3.2 s           |
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img22.webp"
+    alt="Task manager showing the RTX 3070 Ti Laptop GPU at 42% with 6.4 GB of dedicated memory used during the benchmark"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The GPU during the benchmark</figcaption>
+</figure>
+
+What do we learn?
+
+* **Gemma 4 E4B fits in the GPU, even with a 64k context.** The 64k context only costs 1 GB of extra VRAM. For Qwen, the same context costs about 3 GB (5.6 GB vs 8.7 GB in `ollama ps`) and pushes part of the model to the CPU.
+* **Spilling over to the CPU costs less than expected.** Qwen goes from 15.0 to 14.1 tokens/s.
+* **Gemma 4 is about 6 times faster** per token on my laptop.
+* **The real cost of Qwen 3.5 is its thinking.** It produces 2,600 to 3,900 tokens of "Thinking..." to write a 2-line function, that is 3 to 4.5 minutes per answer. Gemma 4 answers in a few seconds. For a loop that runs all night, this makes a huge difference.
+
+{: .warning }
+> For `gemma4:e4b`, the `SIZE` column of `ollama ps` displays about 400 MB, which is obviously wrong. Trust `nvidia-smi` instead.
+
+### Reproduce the benchmark on your PC
+{: .no_toc }
+
+I packaged everything in two PowerShell 7 scripts, available on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/005_ollama/assets/scripts){:target="_blank"}:
+
+* `Install-OllamaLab.ps1` installs Ollama (if needed) and the two models, creates their 64k variants with a Modelfile, then benchmarks the four models through the Ollama API. The results are saved in a log file and a CSV file.
+* `Remove-OllamaLab.ps1` removes what the first script added, and only that: if Ollama and some models were already on your PC, they are kept.
+
+The README of the folder is a step-by-step checklist: download the scripts, run them, play with the models, clean up. You do not even need to have read this article to follow it. If you do try it, I would be glad to see your numbers, especially on another GPU.
+
+
+
+
 
 
 
@@ -726,7 +890,9 @@ Cool... It seems that with a 64k context, the model is able to save the file, it
 <!-- ###################################################################### -->
 ## Conclusion
 
-We learned a lot, and at the end of the day we have a setup we can improve. Remember, I wanted to run a model in a loop all night. I needed the ability to:
+We learned a lot. Installing Ollama and running a model takes a few minutes, but making the model *useful* in a dev workflow requires understanding two numbers: the dedicated VRAM of the GPU and the context length allocated by Ollama. With 8 GB of VRAM, Ollama allocates a 4k context by default, while Claude Code needs more than 26k tokens before we even type a prompt. Once the context is extended to 64k with a Modelfile, everything changes.
+
+Remember, I wanted to run a model in a loop all night. I needed the ability to:
 
 * generate code
 * save it
@@ -735,7 +901,13 @@ We learned a lot, and at the end of the day we have a setup we can improve. Reme
 * decide whether the latest version of the code is better or not
 * repeat the loop
 
-We will see how it goes, but the next step should be to check the context of `gemma4:26b`, extend it if needed and work on the loop. Stay tuned!
+With `gemma4:e4b` and a 64k context, the first three items work, and the model is fast enough to iterate. The next steps:
+
+* Deal with the context, which fills up quickly. Rather than a single endless conversation, each iteration of the loop could start a fresh, non-interactive Claude Code session (`ollama launch claude --model gemma4-e4b-64k --yes -- -p "..."`).
+* Give `gemma4:26b` a second chance with a 64k context. It does not fit in 8 GB of VRAM, but as a MoE model, only 4B parameters work for each token.
+* Write the loop itself.
+
+Stay tuned!
 
 
 
