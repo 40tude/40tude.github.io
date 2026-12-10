@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-10 01:11:48
+last_modified_date: 2026-12-10 01:40:39
 ---
 
 
@@ -819,29 +819,100 @@ One last thing. Look at the bottom right of the previous screenshots: "11% until
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## Qwen 3.5 vs Gemma 4: a quick benchmark
+## Qwen 3.5 vs Gemma 4: an automated benchmark
 
-To compare the two models on the same basis, I send them the same prompt, with the default context (4k) and with a 64k context. The `--verbose` flag makes Ollama display statistics at the end of the answer, including the generation speed (`eval rate`):
+So far, we have tried the models one prompt at a time. To compare Qwen 3.5 and Gemma 4 on the same basis, let's send them the same prompt, with the default context (4k) and with a 64k context, and measure what happens.
+
+### By hand
+{: .no_toc }
+
+The `--verbose` flag makes Ollama display statistics at the end of the answer, including the generation speed (`eval rate`):
 
 ```powershell
 ollama run gemma4-e4b-64k --verbose "Write a Python function that returns the first 10 odd numbers. Answer with the code only."
 ```
 
-Right after each run, while the model is still loaded, I note the output of `ollama ps` and the VRAM used:
+Right after the answer, while the model is still loaded, we note the output of `ollama ps` (CPU/GPU split, context) and the VRAM used:
 
 ```powershell
 ollama ps
 nvidia-smi --query-gpu=memory.used --format=csv
 ```
 
-Here are the results (Ollama 0.40.21, December 2026):
+This works, but it is tedious. Four models, and for each one: unload the previous model so that each test starts with an empty GPU, run the prompt, wait (minutes for Qwen), copy the numbers, start again. And if we want to replay the test tomorrow, on another PC, or with another prompt, we have to do it all over again. Time to automate.
 
-| Model            | Context | PROCESSOR       | VRAM used | Speed       | Tokens generated | Generation time |
-|------------------|--------:|-----------------|----------:|------------:|-----------------:|----------------:|
-| `qwen3.5:9b`     | 4k      | 100% GPU        | 6.5 GB    | 15.0 tok/s  | 2,580            | 2 min 52 s      |
-| `qwen3.5-9b-64k` | 64k     | 36%/64% CPU/GPU | 6.6 GB    | 14.1 tok/s  | 3,862            | 4 min 34 s      |
-| `gemma4:e4b`     | 4k      | 100% GPU        | 4.9 GB    | 89.4 tok/s  | 57               | 0.6 s           |
-| `gemma4-e4b-64k` | 64k     | 100% GPU        | 5.9 GB    | 85.9 tok/s  | 275              | 3.2 s           |
+### Automating the benchmark
+{: .no_toc }
+
+I wrote a PowerShell 7 script, `Install-OllamaLab.ps1`, which does everything from scratch:
+
+1. it checks the free disk space and looks for an NVIDIA GPU,
+2. it installs Ollama if it is missing,
+3. it downloads `qwen3.5:9b` and `gemma4:e4b`,
+4. it creates their 64k variants with a Modelfile, exactly as we did by hand,
+5. it sends the same prompt to the four models and saves the results in a log file and a CSV file.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img30.webp"
+    alt="Install-OllamaLab.ps1 checks the PC, installs Ollama and downloads the models"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Install-OllamaLab.ps1 checks the PC, installs Ollama and downloads the models</figcaption>
+</figure>
+
+With a good connection (118 MB/s here, Ethernet cable plugged in), the whole thing takes about 6 minutes, most of them spent downloading the models and waiting for Qwen to think.
+
+Rather than reading the output of `ollama run`, the script talks to the **Ollama API**, the same one Claude Code uses. Here is the idea, in a few lines we can try in a terminal:
+
+```powershell
+$body = @{
+    model  = "gemma4-e4b-64k"
+    prompt = "Write a Python function that returns the first 10 odd numbers. Answer with the code only."
+    stream = $false
+} | ConvertTo-Json
+$r = Invoke-RestMethod -Method Post http://127.0.0.1:11434/api/generate -Body $body -ContentType "application/json"
+$r.response                                   # the answer
+$r.eval_count                                 # number of tokens generated (thinking included)
+$r.eval_count / ($r.eval_duration / 1e9)      # tokens per second (durations are in nanoseconds)
+$r.thinking.Length                            # length of the thinking, in characters
+```
+
+Then `/api/ps` describes the loaded model. Its `size_vram` field divided by `size` gives the part of the model on the GPU, and `context_length` the allocated context:
+
+```powershell
+(Invoke-RestMethod http://127.0.0.1:11434/api/ps).models | Select-Object name, size, size_vram, context_length
+```
+
+The API has three advantages over the command line: the numbers are exact (no text to parse), the thinking is separated from the answer, and we can unload a model on demand (a request with `keep_alive = 0`) so that each test starts with an empty GPU.
+
+{: .note }
+> Notice the `127.0.0.1` rather than `localhost`. Under Windows, `localhost` is first resolved as `::1` (IPv6), but Ollama only listens on IPv4. Each request then loses 2 seconds before falling back to IPv4. I learned it the hard way: the first version of the script waited for the server with a 2-second timeout... and never saw it.
+
+### Results
+{: .no_toc }
+
+At the end, the script displays a summary:
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img31.webp"
+    alt="Summary displayed by Install-OllamaLab.ps1: context, CPU/GPU split, VRAM, speed and tokens generated by the four models"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The summary displayed by the script</figcaption>
+</figure>
+
+I ran the benchmark twice, the first time by hand on December 9, the second time with the script on December 10 (Ollama 0.40.21, RTX 3070 Ti Laptop GPU with 8 GB of VRAM). Here are the two runs side by side:
+
+| Model            | Context | PROCESSOR       | VRAM used | Speed (tok/s) <br> run 1 / run 2 | Tokens generated <br> run 1 / run 2 | Generation time <br> run 1 / run 2 |
+|------------------|--------:|-----------------|----------:|------------------:|---------------------:|------------------------:|
+| `qwen3.5:9b`     | 4k      | 100% GPU        | 6.5 GB    | 15.0 / 14.6       | 2,580 / 2,748        | 2 min 52 s / 3 min 08 s |
+| `qwen3.5-9b-64k` | 64k     | 36%/64% CPU/GPU | 6.6 GB    | 14.1 / 14.4       | 3,862 / 1,571        | 4 min 34 s / 1 min 49 s |
+| `gemma4:e4b`     | 4k      | 100% GPU        | 4.8 GB    | 89.4 / 90.8       | 57 / 51              | 0.6 s / 0.6 s           |
+| `gemma4-e4b-64k` | 64k     | 100% GPU        | 5.9 GB    | 85.9 / 104.4      | 275 / 72             | 3.2 s / 0.7 s           |
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
@@ -853,23 +924,25 @@ Here are the results (Ollama 0.40.21, December 2026):
 <figcaption>The GPU during the benchmark</figcaption>
 </figure>
 
-What do we learn?
+### What do we learn?
+{: .no_toc }
 
-* **Gemma 4 E4B fits in the GPU, even with a 64k context.** The 64k context only costs 1 GB of extra VRAM. For Qwen, the same context costs about 3 GB (5.6 GB vs 8.7 GB in `ollama ps`) and pushes part of the model to the CPU.
-* **Spilling over to the CPU costs less than expected.** Qwen goes from 15.0 to 14.1 tokens/s.
-* **Gemma 4 is about 6 times faster** per token on my laptop.
-* **The real cost of Qwen 3.5 is its thinking.** It produces 2,600 to 3,900 tokens of "Thinking..." to write a 2-line function, that is 3 to 4.5 minutes per answer. Gemma 4 answers in a few seconds. For a loop that runs all night, this makes a huge difference.
+* **Gemma 4 E4B fits in the GPU, even with a 64k context.** The 64k context only costs about 1 GB of extra VRAM. For Qwen, the same context costs about 3 GB (5.6 GB vs 8.7 GB in `ollama ps`) and pushes part of the model to the CPU.
+* **Spilling over to the CPU costs less than expected.** Qwen keeps about 14-15 tokens/s with or without the 64k context.
+* **Gemma 4 is about 6 times faster** per token on my laptop (90-104 tokens/s vs 14-15).
+* **The real cost of Qwen 3.5 is its thinking.** It produces 1,500 to 3,900 tokens of "Thinking..." to write a 2-line function, that is 2 to 4.5 minutes per answer. Gemma 4 answers in a few seconds. For a loop that runs all night, this makes a huge difference.
+* **The speed is stable, the thinking is not.** From one run to the next, the speed in tokens/s barely moves. But on the same prompt, `qwen3.5-9b-64k` thought 2.5 times less on the second run, and its generation time dropped from 4 min 34 s to 1 min 49 s. Lesson: to compare models, look at the tokens/s, and never trust the duration of a single run.
 
 {: .warning }
-> For `gemma4:e4b`, the `SIZE` column of `ollama ps` displays about 400 MB, which is obviously wrong. Trust `nvidia-smi` instead.
+> For `gemma4:e4b`, the `SIZE` column of `ollama ps` (and the `size` field of the API) displays about 400 MB, which is obviously wrong. Trust `nvidia-smi` instead. This is why the VRAM column of the table above comes from `nvidia-smi`.
 
 ### Reproduce the benchmark on your PC
 {: .no_toc }
 
-I packaged everything in two PowerShell 7 scripts, available on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/005_ollama/assets/scripts){:target="_blank"}:
+The scripts are available on [GitHub](https://github.com/40tude/40tude.github.io/tree/master/docs/09_ml_ai/005_ollama/assets/scripts){:target="_blank"}:
 
-* `Install-OllamaLab.ps1` installs Ollama (if needed) and the two models, creates their 64k variants with a Modelfile, then benchmarks the four models through the Ollama API. The results are saved in a log file and a CSV file.
-* `Remove-OllamaLab.ps1` removes what the first script added, and only that: if Ollama and some models were already on your PC, they are kept.
+* `Install-OllamaLab.ps1` does everything described above. It accepts other models (`-Models`), another context size (`-ContextSize`) or another prompt (`-Prompt`), and `-BenchOnly` replays the benchmark without installing anything.
+* `Remove-OllamaLab.ps1` removes what the first script added, and only that. Indeed, `Install-OllamaLab.ps1` records in a small JSON file whether it installed Ollama and which models it downloaded or created. If Ollama and some models were already on your PC, they are kept.
 
 The README of the folder is a step-by-step checklist: download the scripts, run them, play with the models, clean up. You do not even need to have read this article to follow it. If you do try it, I would be glad to see your numbers, especially on another GPU.
 
