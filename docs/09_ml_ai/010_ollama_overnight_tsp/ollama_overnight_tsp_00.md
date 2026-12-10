@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 08:26:10
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 18:18:53
+last_modified_date: 2026-12-10 21:50:06
 ---
 
 
@@ -217,7 +217,7 @@ def nearest_neighbor(cities):
     return tour
 ```
 
-**2-opt.** Look at the tour on the right of the figure above: it is full of crossings. Now, a tour with two edges that cross can always be shortened. Take the edges A-D and B-E below. If we replace them with A-B and D-E, the crossing disappears and the tour gets shorter (in a triangle, one side is always shorter than the sum of the other two). In practice, this means reversing the order of the cities between the two edges.
+**2-opt.** Look again at the tour in file order, on the right of the figure with the 500 cities: it is full of crossings. Now, a tour with two edges that cross can always be shortened. In the figure below, the tour on the left has a single crossing, between the edges A-D and B-E. If we replace them with A-B and D-E, the crossing disappears and the tour gets shorter (in a triangle, one side is always shorter than the sum of the other two). In practice, this means reversing the order of the cities between the two edges.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
@@ -694,7 +694,7 @@ def solve(cities):
     return best_tour
 ```
 
-Can you see the problem? If the check happens at 24 s, it says "go on", and the 2-opt that follows ends around 34 s. Too late. The function `two_opt_local_search()` itself must know the deadline and stop in the middle of its work. This is a classic mistake for humans too.
+Can you see the problem? If the check happens at 24 s, it says "go on", and the 2-opt that follows ends around 34 s. Too late. The function `two_opt_search()` itself must know the deadline and stop in the middle of its work. Oops.
 
 Fix: one more sentence in the rules, "Checking only the outer loop is not enough [...] pass the deadline to helper functions and check it inside their loops too".
 
@@ -781,9 +781,10 @@ Close and reopen the terminal, then check again. `uv` downloads the right versio
 ### 4. Download the scripts
 {: .no_toc }
 
-In a folder of your choice (not inside OneDrive if you can avoid it: OneDrive likes to sync files while they are being written):
+In a folder of your choice. For a first try, the temporary folder of Windows (`$env:TEMP`) is fine, but it may be cleaned up some day: move the run folders you want to keep. Avoid a folder synced by OneDrive: it tends to sync files while they are being written, and a run writes files all night long (see [OneDrive and Dev Projects]({%link docs/04_windows/030_onedrive_and_dev_projects/onedrive_and_dev_projects.md%}) for the details).
 
 ```powershell
+Set-Location $env:TEMP                  # or any folder of your choice
 $base = "https://raw.githubusercontent.com/40tude/40tude.github.io/master/docs/09_ml_ai/010_ollama_overnight_tsp/assets/tsp"
 New-Item -ItemType Directory tsp | Out-Null
 Set-Location tsp
