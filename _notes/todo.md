@@ -50,7 +50,7 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
-* Relire ollama et enlver banner "under construction"
+
 * Ajouter sur HOME
   * un lien sur une page avec les 20 derniers articles rédigés
   * un lien sur une page avec les 20 derniers articles modifiés (PAS SÛR)
@@ -209,6 +209,9 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ## DONE
+* Relire ollama et enlever la banner "under construction"
+  * faire un bench automatisé 
+  * faire un test ou le modele tournectoute la nuit pour optimiser un truc
 * Revoir l'article ms-rust et la méthodologie
 * Découper les articles Rust qui sont trop longs à lire
 
