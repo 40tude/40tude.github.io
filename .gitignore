@@ -103,3 +103,7 @@ temp/
 # See https://app.jedha.co/course/docker-reminders-l/docker-compose-l
 # *.env
 # *.pyc
+
+# Ollama lab scripts: local results and state
+docs/09_ml_ai/005_ollama/assets/scripts/results/
+docs/09_ml_ai/005_ollama/assets/scripts/ollama-lab-state.json
