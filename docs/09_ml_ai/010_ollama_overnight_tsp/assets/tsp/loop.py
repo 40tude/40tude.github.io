@@ -39,8 +39,11 @@ from tsp_common import load_cities
 
 HERE = Path(__file__).resolve().parent
 SEED_SOLVER = HERE / "seed_solver.py"
-# Run outputs stay out of the published assets: <article>/raw_assets is git-ignored.
-RUNS_ROOT = HERE.parents[1] / "raw_assets" / "tsp_runs"
+# Where each run gets its folder. In the blog repository, <article>/raw_assets
+# exists and is git-ignored: the runs go there, out of the published assets.
+# Anywhere else (a reader who downloaded this folder), they go in ./runs.
+_RAW_ASSETS = HERE.parents[1] / "raw_assets"
+RUNS_ROOT = _RAW_ASSETS / "tsp_runs" if _RAW_ASSETS.is_dir() else HERE / "runs"
 
 # 127.0.0.1, never localhost: on Windows localhost tries ::1 first, Ollama only
 # listens on IPv4, and every request would lose ~2 s before falling back.
@@ -203,6 +206,7 @@ def main() -> None:
     parser.add_argument("--iterations", type=int, help="stop after this many model calls")
     parser.add_argument("--hours", type=float, help="stop after this many hours")
     parser.add_argument("--resume", type=Path, help="run folder to continue")
+    parser.add_argument("--runs-dir", type=Path, default=RUNS_ROOT, help=f"parent of the run folders (default {RUNS_ROOT})")
     parser.add_argument("--history", type=int, default=8, help="attempts shown in the prompt")
     parser.add_argument("--temperature", type=float, default=0.8)
     # The default context is only 4k tokens on an 8 GB GPU; best code + history can exceed it.
@@ -219,7 +223,7 @@ def main() -> None:
         run_dir = args.resume.resolve()
         records = [json.loads(line) for line in (run_dir / "log.jsonl").read_text(encoding="utf-8").splitlines() if line]
     else:
-        run_dir = RUNS_ROOT / datetime.now().strftime("%Y%m%d_%H%M%S")
+        run_dir = args.runs_dir / datetime.now().strftime("%Y%m%d_%H%M%S")
         (run_dir / "attempts").mkdir(parents=True)
         records = []
         (run_dir / "config.json").write_text(json.dumps(

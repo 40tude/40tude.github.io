@@ -8,9 +8,10 @@
     uv run plot.py <run folder> --at 00:00 --price 0.20
 
 Writes into <run folder>/plots/:
-  length.webp   tour length vs iteration (every valid attempt + the best so far)
-  tours.webp    the best tour at the start, at --at (default: mid-run) and at the end
-  summary.txt   counts, gain, GPU energy and its cost
+  length.webp       tour length vs iteration (every valid attempt + the best so far)
+  length_zoom.webp  the same, zoomed on the end of the run (after the big first drop)
+  tours.webp        the best tour at the start, at --at (default: mid-run) and at the end
+  summary.txt       counts, gain, GPU energy and its cost
 
 The inline block above lets uv install matplotlib in a throwaway environment:
 the solver and the loop stay standard library only.
@@ -40,8 +41,19 @@ def best_at(records: list[dict], t: float) -> dict:
     return accepted[-1] if accepted else records[0]
 
 
-def plot_length(records: list[dict], out: Path, log_scale: bool) -> None:
+def plot_length(records: list[dict], out: Path, log_scale: bool, zoom: bool = False) -> None:
+    """Length vs iteration. zoom=True: linear axis close to the final best.
+
+    Why a zoom: the first good idea (nearest neighbor + 2-opt) divides the
+    length by ~15, so on the full curve the rest of the night looks flat.
+    """
     fig, ax = plt.subplots(figsize=(10, 5.5), dpi=120)
+    final = records[-1]["best"]
+    if zoom:
+        # Keep the records after the big drop, and show 2% below to 25% above the final best.
+        records = [r for r in records if r["best"] < 1.25 * final]
+        log_scale = False
+        ax.set_ylim(0.98 * final, 1.25 * final)
     ok = [r for r in records if r["status"] == "ok"]
     ax.scatter([r["iter"] for r in ok], [r["length"] for r in ok], s=10, color=ATTEMPT_COLOR,
                alpha=0.6, label="valid attempt")
@@ -52,7 +64,7 @@ def plot_length(records: list[dict], out: Path, log_scale: bool) -> None:
         ax.set_yscale("log")
     ax.set_xlabel("iteration")
     ax.set_ylabel("tour length")
-    ax.set_title(f"Tour length over {records[-1]['iter']} iterations")
+    ax.set_title(f"Tour length over {records[-1]['iter']} iterations" + (" (zoom)" if zoom else ""))
     ax.grid(alpha=0.3)
     ax.legend()
     fig.tight_layout()
@@ -93,6 +105,7 @@ def main() -> None:
     out_dir.mkdir(exist_ok=True)
 
     plot_length(records, out_dir / "length.webp", log_scale=not args.linear)
+    plot_length(records, out_dir / "length_zoom.webp", log_scale=False, zoom=True)
 
     t_start, t_end = records[0]["time"], records[-1]["time"]
     if args.at:
