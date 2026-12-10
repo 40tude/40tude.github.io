@@ -10,15 +10,28 @@ Safety: we execute code written by a model. Each candidate runs
 This is not a sandbox (the code could still read or delete files), but the
 task is pure computation, the model is local and nothing asks it to touch the
 disk or the network. Read the attempts if in doubt: they are all kept.
+
+Version 2: several runs per candidate, and dead code.
+    In the first long run, the best solver scored 17,831 once, then
+    18,106 to 18,361 (mean 18,239) on 10 reruns: it was a lucky draw, and the
+    model spent 3 hours trying to beat luck. Now evaluate_many() runs each
+    candidate 3 times, in parallel, and the loop compares the *mean* lengths.
+    A solver that crashes in one run out of three is rejected too: we want
+    code that works every time, not once.
+    It also turns the lines that never ran (reported by runner.py) into a short
+    text for the prompt: "lines 214-275 never ran: `while ...`".
 """
 
 import json
+import statistics
 import subprocess
 import sys
 import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from runner import function_lines
 from tsp_common import CITIES_FILE, check_tour, load_cities, tour_length
 
 HERE = Path(__file__).resolve().parent
@@ -88,12 +101,93 @@ def evaluate(candidate: Path, time_limit: float = TIME_LIMIT, cities_file: Path 
         return {"status": "invalid", "error": problem, "seconds": seconds, "wall": wall}
 
     return {"status": "ok", "length": tour_length(cities, tour), "seconds": seconds,
-            "wall": wall, "tour": tour}
+            "wall": wall, "tour": tour, "unexecuted": result.get("unexecuted")}
+
+
+# ----------------------------------------------------------------------- version 2
+
+# When the runs disagree, report the most serious failure first.
+_SEVERITY = {"error": 0, "timeout": 1, "invalid": 2}
+
+
+def evaluate_many(candidate: Path, runs: int = 3, time_limit: float = TIME_LIMIT,
+                  cities_file: Path = CITIES_FILE) -> dict:
+    """Evaluate `candidate` `runs` times in parallel and merge the results.
+
+    Why in parallel: one run takes up to 30 s, three in a row would triple the
+    time of an iteration. The laptop has many cores and the solvers are
+    single-threaded Python, so three processes side by side cost almost the
+    same wall time as one.
+
+    Same keys as evaluate(), plus:
+      lengths    the length of each run (ok only)
+      spread     their standard deviation, 0 for a single run
+      dead_code  short text on the lines that never ran in any run, or None
+    `length` is the mean, `seconds` the slowest run, `tour` the shortest one.
+    """
+    with ThreadPoolExecutor(max_workers=runs) as pool:
+        results = list(pool.map(lambda _: evaluate(candidate, time_limit, cities_file), range(runs)))
+
+    failed = [r for r in results if r["status"] != "ok"]
+    if failed:
+        worst = min(failed, key=lambda r: _SEVERITY.get(r["status"], 0))
+        if runs > 1:
+            # "1 of 3" tells the model its code is flaky, not always broken. At the end,
+            # because the history and the log only keep the last line of an error.
+            worst = {**worst, "error": f"{worst.get('error', '')} ({len(failed)} of {runs} runs failed)".strip()}
+        return worst
+
+    lengths = [r["length"] for r in results]
+    best_run = min(results, key=lambda r: r["length"])
+    # A line counts as dead only if it ran in none of the runs: a branch that
+    # depends on randomness may legitimately run in one run and not another.
+    dead = None
+    if all(r.get("unexecuted") is not None for r in results):
+        dead = set(results[0]["unexecuted"]).intersection(*(r["unexecuted"] for r in results[1:]))
+    return {"status": "ok", "length": statistics.mean(lengths), "lengths": lengths,
+            "spread": statistics.stdev(lengths) if runs > 1 else 0.0,
+            "seconds": max(r["seconds"] for r in results), "wall": max(r["wall"] for r in results),
+            "tour": best_run["tour"], "dead_code": describe_dead_code(candidate, dead)}
+
+
+def describe_dead_code(candidate: Path, lines: set[int] | None, max_blocks: int = 3) -> str | None:
+    """Turn a set of line numbers into a short text for the model.
+
+    Consecutive lines are grouped into blocks; only the biggest blocks are
+    shown, each with its first line of code, because the model does not see
+    line numbers in the prompt: `while time.perf_counter() - t0 < 25:` speaks
+    to it, "line 214" does not. Lines that hold no instruction (blank lines,
+    comments, `else:`, docstrings...) never report themselves, so they do not
+    break a block.
+    """
+    if not lines:
+        return None
+    text = Path(candidate).read_text(encoding="utf-8")
+    source = text.splitlines()
+    executable = function_lines(compile(text, str(candidate), "exec"))
+
+    blocks: list[list[int]] = []
+    for n in sorted(lines):
+        # Same block if no executed line lies between the previous dead line and this one.
+        if blocks and all(k not in executable for k in range(blocks[-1][-1] + 1, n)):
+            blocks[-1].append(n)
+        else:
+            blocks.append([n])
+    blocks.sort(key=len, reverse=True)
+    parts = []
+    for b in blocks[:max_blocks]:
+        first = source[b[0] - 1].strip()[:70]
+        span = f"line {b[0]}" if len(b) == 1 else f"lines {b[0]}-{b[-1]}"
+        parts.append(f"{span} ({len(b)} statement{'s' * (len(b) > 1)}, starting with `{first}`)")
+    rest = len(blocks) - max_blocks
+    more = f", and {rest} smaller block{'s' * (rest > 1)}" if rest > 0 else ""
+    total = sum(len(b) for b in blocks)
+    return f"{total} statement{'s' * (total > 1)} never ran in any run: " + "; ".join(parts) + more
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("usage: uv run evaluate.py <candidate.py>")
-    r = evaluate(Path(sys.argv[1]))
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("usage: uv run evaluate.py <candidate.py> [runs]")
+    r = evaluate_many(Path(sys.argv[1]), runs=int(sys.argv[2]) if len(sys.argv) == 3 else 3)
     r.pop("tour", None)  # 500 integers are not useful on screen
     print(json.dumps(r, indent=2))

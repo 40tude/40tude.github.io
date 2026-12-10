@@ -18,6 +18,26 @@ run, measure, decide) and the model only writes code. Every iteration starts
 from a fresh, short prompt: nothing to compact, nothing to saturate.
 
 Standard library only (urllib for the API), so `uv run loop.py` needs no setup.
+
+Version 2, after the first long run (4.5 h, 347 iterations, see part 2 of the
+article). Three problems showed up, each one gets a fix:
+
+  1. Luck. The best solver scored 17,831 once, but 18,239 on average over 10
+     reruns: the model then spent 3 hours trying to beat a lucky draw.
+     Fix: each candidate runs 3 times (--evals), in parallel, and we compare
+     mean lengths. See evaluate_many() in evaluate.py.
+  2. Dead code. The best solver had 100 lines that never ran (a bug kept its
+     2-opt busy until the deadline). We only measured the length, so neither
+     we nor the model could see it.
+     Fix: runner.py records which lines ran, and the prompt lists the blocks
+     of the current best that never ran. See DEAD_CODE_NOTE below.
+  3. Obsession. The model proposed the same idea 90 times in a row, then
+     another one ~120 times, despite "Do not resubmit an idea that failed".
+     Fix: when the last ideas look alike, the prompt gets an explicit warning
+     and the temperature goes up for that call. See repeated_idea() below.
+
+`uv run loop.py --evals 1` gives back the behavior of version 1, except for
+the two notes above.
 """
 
 import argparse
@@ -34,7 +54,7 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
-from evaluate import TIME_LIMIT, evaluate
+from evaluate import TIME_LIMIT, evaluate_many
 from tsp_common import load_cities
 
 HERE = Path(__file__).resolve().parent
@@ -72,19 +92,41 @@ Return the visiting order: a list of {n} int indices, each city exactly once. Th
 - No file, network or subprocess access. No need to print anything.
 - Return the complete file (imports, helpers and solve), not a diff.
 
-## Current best: length {best_length:,.1f}, solve() took {best_seconds:.1f} s
+## Current best: length {best_length:,.1f} ({runs_note}), solve() took up to {best_seconds:.1f} s
 ```python
 {best_code}
 ```
+{dead_code_note}
 
 ## Last attempts (oldest first)
 {history}
-
+{repeat_warning}
 ## Task
 Improve the current best. The current best already uses {best_seconds:.1f} s of the {limit:.0f} s:
 anything you add must fit in the remaining time. Do not resubmit an idea that failed above
 unless you fix the cause of the failure. Explain your idea in one or two sentences,
 then give the complete file.
+"""
+
+# Version 2 (fix 2): what the prompt says about the lines of the best that never ran.
+# The second sentence matters: in the first long run, the dead code came from
+# a phase that ate the whole time budget, so we point the model to that cause.
+DEAD_CODE_NOTE = """
+Coverage of the current best in {runs} run(s): {dead_code}.
+Code that never runs is useless: make it run (does an earlier loop use all the time, or never end?) or remove it.
+"""
+ALL_CODE_RAN = "\nCoverage of the current best: every statement ran at least once.\n"
+
+# Version 2 (fix 3): the warning added when the model goes in circles.
+# Plain "do not repeat" was in the prompt all along and did not work, so this
+# one is specific: it quotes the idea, gives the count, and asks the model to
+# justify the difference in its first sentence (a small model follows a
+# concrete instruction better than a general rule).
+REPEAT_WARNING = """
+## Warning: you are going in circles
+Your recent ideas are variations of this one: "{idea}"
+Since the last improvement, it was tried {count} times and never beat the best. Do NOT propose it again.
+Choose a clearly different direction, and say in your first sentence how it differs from this idea.
 """
 
 
@@ -142,7 +184,14 @@ def format_history(history: list[dict]) -> str:
                            "(did the new part get any time to run?)")
             else:
                 verdict = "rejected: longer than the best"
-            outcome = f"length {h['length']:,.1f} in {h['seconds']:.1f} s, {verdict}"
+            # Version 2: with several runs, show the spread too. A model that sees
+            # "18,029 +/- 177" learns that a 50-unit difference means nothing.
+            spread = f" +/- {h['spread']:,.0f}" if h.get("spread") else ""
+            outcome = f"length {h['length']:,.1f}{spread} in {h['seconds']:.1f} s, {verdict}"
+            if h.get("dead_code") and not h["accepted"]:
+                # Version 2: a rejected attempt whose new part never ran is the
+                # most common silent failure. Short version, the prompt is not a log.
+                outcome += f" ({h['dead_code'][:160]})"
         else:
             # The last line of a traceback is usually enough to understand it.
             error = (h.get("error") or "").strip().splitlines()
@@ -150,6 +199,54 @@ def format_history(history: list[dict]) -> str:
         idea = f" Idea: {h['idea'][:150]}" if h.get("idea") else ""
         lines.append(f"- #{h['iter']}: {outcome}.{idea}")
     return "\n".join(lines)
+
+
+# ----------------------------------------------------------------------- version 2: repeated ideas
+
+# Frequent words that say nothing about the idea itself.
+STOP_WORDS = set("will with that this from into instead which their there these those than then more "
+                 "most uses using use the and for current solver solve tour tours improve better "
+                 "significantly drastically function code".split())
+
+
+def idea_words(idea: str) -> set[str]:
+    """Words of 4 letters or more, lowercase, without the stop words."""
+    return {w for w in re.findall(r"[a-z][a-z\-]{3,}", (idea or "").lower()) if w not in STOP_WORDS}
+
+
+def similar(a: str, b: str, threshold: float = 0.3) -> bool:
+    """Do two ideas look alike? Jaccard index of their word sets: shared words / all words.
+
+    Crude, but enough: the model rephrases the same idea with mostly the same
+    words ("refactor two_opt_optimization from Best Improvement to First
+    Improvement"). On the log of the first long run, two rephrasings of the
+    same idea score about 0.4, two different ideas below 0.1.
+    """
+    wa, wb = idea_words(a), idea_words(b)
+    return bool(wa and wb) and len(wa & wb) / len(wa | wb) >= threshold
+
+
+def repeated_idea(records: list[dict], window: int, min_count: int) -> tuple[str, int] | None:
+    """If the latest idea looks like at least `min_count` of the last `window`
+    ones, return (that idea, how many attempts since the last improvement look
+    like it). Otherwise None.
+
+    Why "since the last improvement": that is the number that hurts. In the
+    first long run it would have said 90, not just "4 of the last 8".
+    """
+    attempts = [r for r in records[1:] if r.get("idea")]
+    if not attempts:
+        return None
+    latest = attempts[-1]["idea"]
+    recent = attempts[-window:]
+    if sum(similar(r["idea"], latest) for r in recent) < min_count:
+        return None
+    since_best = []
+    for r in reversed(attempts):
+        if r.get("accepted"):
+            break
+        since_best.append(r)
+    return latest, sum(similar(r["idea"], latest) for r in since_best)
 
 
 class PowerSampler(threading.Thread):
@@ -213,6 +310,14 @@ def main() -> None:
     parser.add_argument("--num-ctx", type=int, default=16384)
     # Cap on generated tokens (thinking included): a runaway answer costs at most ~1 min.
     parser.add_argument("--num-predict", type=int, default=6000)
+    # Version 2 (fix 1): runs per candidate. 3 is a compromise: enough to see
+    # the spread of a random solver, few enough to run side by side.
+    parser.add_argument("--evals", type=int, default=3, help="runs per candidate, in parallel; lengths are averaged")
+    # Version 2 (fix 3): repetition detection and the temperature used when it fires.
+    parser.add_argument("--repeat-min", type=int, default=4,
+                        help="warn when the latest idea looks like this many of the last --history ones")
+    parser.add_argument("--explore-temperature", type=float, default=1.1,
+                        help="temperature for the call that follows a repetition warning")
     args = parser.parse_args()
 
     cities = load_cities()
@@ -227,8 +332,10 @@ def main() -> None:
         (run_dir / "attempts").mkdir(parents=True)
         records = []
         (run_dir / "config.json").write_text(json.dumps(
-            {"model": args.model, "options": options, "time_limit": TIME_LIMIT, "history": args.history,
-             "cities": len(cities), "system_prompt": SYSTEM_PROMPT, "prompt_template": PROMPT_TEMPLATE},
+            {"version": 2, "model": args.model, "options": options, "time_limit": TIME_LIMIT, "history": args.history,
+             "evals": args.evals, "repeat_min": args.repeat_min, "explore_temperature": args.explore_temperature,
+             "cities": len(cities), "system_prompt": SYSTEM_PROMPT, "prompt_template": PROMPT_TEMPLATE,
+             "dead_code_note": DEAD_CODE_NOTE, "repeat_warning": REPEAT_WARNING},
             indent=2), encoding="utf-8")
 
     log_txt = open(run_dir / "log.txt", "a", encoding="utf-8")
@@ -246,7 +353,7 @@ def main() -> None:
     # curve shows the whole journey, not just the end.
     if not records:
         shutil.copy(SEED_SOLVER, run_dir / "attempts" / "0000.py")
-        r = evaluate(run_dir / "attempts" / "0000.py")
+        r = evaluate_many(run_dir / "attempts" / "0000.py", runs=1)  # deterministic: one run is enough
         if r["status"] != "ok":
             raise SystemExit(f"the seed solver fails: {r}")
         (run_dir / "attempts" / "0000.tour.json").write_text(json.dumps(r["tour"]), encoding="utf-8")
@@ -259,6 +366,7 @@ def main() -> None:
     start_length = records[0]["length"]
     best = max((r for r in records if r.get("accepted")), key=lambda r: r["iter"])
     best_length, best_seconds = best["length"], best["seconds"]
+    best_spread, best_dead = best.get("spread") or 0.0, best.get("dead_code")  # absent in version 1 logs
     best_code = (run_dir / "best.py").read_text(encoding="utf-8")
     iteration = records[-1]["iter"]
 
@@ -291,15 +399,31 @@ def main() -> None:
             calls += 1
             tag = f"{iteration:04d}"
 
+            # Version 2: the extra parts of the prompt (all empty when there is nothing to say).
+            runs_note = (f"mean of {args.evals} runs, spread +/- {best_spread:,.0f}" if args.evals > 1
+                         else "one run")
+            if best_dead:
+                dead_code_note = DEAD_CODE_NOTE.format(runs=args.evals, dead_code=best_dead)
+            elif iteration > 1:  # the seed solver has no coverage worth mentioning
+                dead_code_note = ALL_CODE_RAN
+            else:
+                dead_code_note = ""
+            repeat = repeated_idea(records, args.history, args.repeat_min)
+            repeat_warning = REPEAT_WARNING.format(idea=repeat[0][:200], count=repeat[1]) if repeat else ""
+
             prompt = PROMPT_TEMPLATE.format(
                 n=len(cities), limit=TIME_LIMIT, budget=TIME_LIMIT - 5, best_length=best_length,
-                best_seconds=best_seconds, best_code=best_code.strip(),
-                history=format_history(records[1:][-args.history:]))
+                runs_note=runs_note, best_seconds=best_seconds, best_code=best_code.strip(),
+                dead_code_note=dead_code_note, history=format_history(records[1:][-args.history:]),
+                repeat_warning=repeat_warning)
+            # A higher temperature makes less likely words more likely: a cheap way
+            # to push the model off its favorite idea, only when it is stuck on it.
+            call_options = {**options, "temperature": args.explore_temperature} if repeat else options
 
             # 1-2. ask the model
             t0 = time.time()
             try:
-                answer = ask_ollama(args.model, prompt, options)
+                answer = ask_ollama(args.model, prompt, call_options)
             except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
                 # Ollama restarting, driver hiccup...: wait and try again rather than die.
                 record = {"iter": iteration, "time": time.time(), "status": "api_error", "accepted": False,
@@ -326,7 +450,7 @@ def main() -> None:
                 r = {"status": "no_change", "error": "the code is identical to the current best"}
             else:
                 (run_dir / "attempts" / f"{tag}.py").write_text(code, encoding="utf-8")
-                r = evaluate(run_dir / "attempts" / f"{tag}.py")
+                r = evaluate_many(run_dir / "attempts" / f"{tag}.py", runs=args.evals)
                 if stop["requested"] and "KeyboardInterrupt" in (r.get("error") or ""):
                     # Ctrl+C reaches the child too: not the model's fault, keep it out of the history.
                     r = {"status": "interrupted", "error": "stopped by the user during the evaluation"}
@@ -335,6 +459,7 @@ def main() -> None:
             accepted = r["status"] == "ok" and r["length"] < best_length
             if accepted:
                 best_length, best_seconds, best_code = r["length"], r["seconds"], code
+                best_spread, best_dead = r["spread"], r["dead_code"]
                 (run_dir / "best.py").write_text(code, encoding="utf-8")
                 # The tour itself is kept only for new bests: the plots need them, not the others.
                 (run_dir / "attempts" / f"{tag}.tour.json").write_text(json.dumps(r["tour"]), encoding="utf-8")
@@ -342,18 +467,25 @@ def main() -> None:
             # 5. log
             record = {"iter": iteration, "time": time.time(), "status": r["status"], "accepted": accepted,
                       "length": r.get("length"), "seconds": r.get("seconds"), "error": r.get("error"),
-                      "best": best_length, "idea": idea, **stats}
+                      "best": best_length, "idea": idea, **stats,
+                      # Version 2 fields: per-run lengths, their spread, dead code, and
+                      # whether this call got the repetition warning (and which temperature).
+                      "lengths": r.get("lengths"), "spread": r.get("spread"), "dead_code": r.get("dead_code"),
+                      "repeat_warning": repeat[1] if repeat else None, "temperature": call_options["temperature"]}
             records.append(record)
             gain = (best_length / start_length - 1) * 100
             if r["status"] == "ok":
                 verdict = ("NEW BEST" if accepted else
                            "rejected: same length" if same_length(r["length"], best_length) else "rejected: worse")
-                what = f"length {r['length']:,.0f}"
+                what = f"length {r['length']:,.0f}" + (f" +/- {r['spread']:,.0f}" if r.get("spread") else "")
+                if r.get("dead_code"):
+                    what += f" ({r['dead_code'].split(':')[0]})"  # e.g. "(61 statements never ran in any run)"
             else:
                 verdict = f"rejected: {(r.get('error') or '').strip().splitlines()[-1][:60] if r.get('error') else ''}"
                 what = r["status"]
+            warned = f" | REPEAT x{repeat[1]}, T={call_options['temperature']}" if repeat else ""
             log(record, f"{now()} | iter {tag[1:]} | {what} | best {best_length:,.0f} ({gain:+.1f}% vs start) | "
-                        f"{verdict} | gen {gen_seconds:.0f} s, {stats['eval_count']} tok, "
+                        f"{verdict}{warned} | gen {gen_seconds:.0f} s, {stats['eval_count']} tok, "
                         f"prompt {stats['prompt_eval_count']} tok")
             if stats["prompt_eval_count"] and stats["prompt_eval_count"] > 0.9 * args.num_ctx:
                 print(f"{now()} | WARNING: the prompt nearly fills num_ctx, Ollama may truncate it", flush=True)
