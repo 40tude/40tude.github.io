@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 19:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-10 23:51:49
+last_modified_date: 2026-12-11 07:59:19
 ---
 
 
@@ -59,7 +59,8 @@ last_modified_date: 2026-12-10 23:51:49
 * Side lesson: on a laptop, the power supply matters. With the 300 W brick instead of a 130 W USB-C charger, the GPU generates twice as many tokens per second.
 * Reading the best code: 100 lines that never ran, and a record that was mostly luck (17,831 once, 18,239 on average over 10 reruns).
 * Version 2 of the loop: each candidate runs 3 times, the model is told which lines of its code never ran, and gets a warning when it goes in circles.
-* The night: TODO.
+* The night: 680 iterations in 8 hours, 459 Wh. The real result, 17,350, was reached after 5 minutes. The rest of the night only found lucky draws of the same solver (17,210 in the log, 17,350 on average over 10 reruns).
+* What version 2 fixed: the dead code is gone and luck is smaller. What it did not: the alarm went off 216 times and broke each series, not the obsession. And the best solver runs a simulated annealing that does nothing.
 
 
 <!-- The first img is NOT lazy (otherwise see the `fig` code snippet) -->
@@ -516,7 +517,197 @@ The culprit was a change made a few hours earlier. To make sure that `uv` picks 
 
 The fix is two lines: run the candidates with the real interpreter (`sys._base_executable`), and let the cleanup of the throwaway folder ignore a locked file instead of crashing. Plus a regression test: three infinite loops in parallel. A good reminder that the 10-minute test run is not optional, even for a "harmless" change. Then I launched the night again.
 
-TODO: launch screenshot (img08), results of the 8-hour night with version 2: summary, curves (img09, img10), tours (img11), number of repetition warnings and what followed them, dead code of the best, luck test of the best (10 reruns), comparison with the long run of version 1.
+### The results
+{: .no_toc }
+
+At 11:47 pm, the second launch, with the same command as before and 8 hours this time:
+
+```powershell
+uv run loop.py --hours 8
+```
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img08.webp"
+    alt="Windows Terminal running loop.py for 8 hours: seed solver at 265,437, new bests at 20,286, 17,622, 17,404 and 17,350 in the first five minutes, each line showing the mean length, its spread and the number of statements that never ran, and the first REPEAT x4, T=1.1 at iteration 17"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The night begins: four new bests in five minutes, and the first warning at iteration 17</figcaption>
+</figure>
+
+The lines are longer than in version 1: each one now shows the mean of the 3 runs, its spread ("+/- 90"), the number of statements that never ran, and, when the alarm goes off, "REPEAT x4, T=1.1". At 7:47 am, the loop stopped by itself:
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img09.webp"
+    alt="End of the night in Windows Terminal: iterations 655 to 680, all rejected, many with REPEAT warnings counting up to x146, then the summary: 680 model calls in 8.00 h, 7 improvements, best 17,209.8, GPU energy 459 Wh"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>7:47 am: 680 model calls, 7 improvements, best 17,210, 459 Wh</figcaption>
+</figure>
+
+```powershell
+uv run plot.py ../../raw_assets/tsp_runs/20261210_234659 --at 03:00
+```
+
+```text
+run            20261210_234659
+duration       8.00 h, 680 model calls (85/h)
+statuses       ok 607, error 49, timeout 16, invalid 8
+improvements   7
+length         265,436.7 -> 17,209.8 (-93.5%)
+tokens         2,016,507 generated
+GPU energy     459 Wh, 0.092 EUR at 0.2 EUR/kWh (GPU only: a lower bound for the laptop)
+```
+
+Side by side with the long run of version 1:
+
+| | Long run (version 1) | Night (version 2) |
+|---|---|---|
+| Duration | 4.5 h | 8 h |
+| Model calls | 347 (77 per hour) | 680 (85 per hour) |
+| Timeouts | 23 (6.6%) | 16 (2.4%) |
+| Errors and invalid tours | 20 (5.8%) | 57 (8.4%) |
+| New bests | 7 | 7 |
+| Best length | 17,831 (one run) | 17,210 (mean of 3 runs) |
+| GPU energy | 257 Wh | 459 Wh |
+
+Fewer timeouts, even though each candidate now has 3 chances to go over the limit. The model did learn the time budget from the history, as hoped after the 10-minute test. More errors, though: 18 of them are the same bug (`UnboundLocalError: cannot access local variable 'T'`), in 18 rewrites of the same simulated annealing, from iteration 364 to iteration 675. The history shows the error every time, the model makes it again.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img10.webp"
+    alt="Tour length versus iteration over 680 iterations, log scale: a vertical drop from 265,437 to about 17,400 in the first iterations, then a flat best-so-far line; gray dots are the valid attempts, most of them just above the line, a few up to 370,000"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The length of the tour during the night, log scale</figcaption>
+</figure>
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img11.webp"
+    alt="Zoom on the tour length between 17,000 and 21,500: a drop to 17,350 at iteration 8, a plateau until iteration 295, three small steps down to 17,210 at iteration 346, then attempts between 17,200 and 21,500 that never beat it"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The same curve, zoomed: a fast start, three small steps around iteration 300, and two long plateaus</figcaption>
+</figure>
+
+The shape is the same as during the long run, with different numbers:
+
+1. **Iterations 1 to 8: the textbook path, in 5 minutes.** Nearest neighbor + 2-opt (20,286), iterated local search (17,622), best improvement 2-opt (17,404), segment reversal as perturbation (17,350). At 11:52 pm, the night is already better than the 4.5 hours of the long run.
+2. **Iterations 9 to 294: the first plateau.** 286 iterations, 3 hours and 20 minutes, without any progress.
+3. **Iterations 295 to 346: three small steps in 36 minutes.** Multi-start (17,278), simulated annealing (17,245), distance matrix (17,210). That is 0.8% better than at 11:52 pm. Or is it? Keep these three steps in mind, we come back to them with the luck test.
+4. **Iterations 347 to 680: the second plateau.** 334 iterations, 4 hours, without any progress.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img
+    src="./assets/img12.webp"
+    alt="Three tours of the 500 cities side by side: the file order at 23:47 (265,437, a mess of crossing lines), the best at 03:00 (iteration 8, 17,350) and the best at 07:47 (iteration 346, 17,210); the last two are clean loops without crossings and look almost the same"
+    style="width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The best tour at the start, at 3:00 am and at the end: the last two are hard to tell apart</figcaption>
+</figure>
+
+### Did the alarm work?
+{: .no_toc }
+
+The alarm went off **216 times**, at about one call out of three. The first time at iteration 17, the last time at iteration 680.
+
+Does the model obey? For one call, yes. Without a warning, the new idea looks like the previous one (Jaccard index above 0.3) 23% of the time. Right after a warning, only 6% of the time (12 out of 216). The model reads "Do NOT propose it again", and does something else.
+
+But only for one call. At the next one, the warning is gone from the prompt, and the favorite idea comes back. Over the whole night, 70 to 80% of the ideas talk about "first improvement" or "best improvement", the obsession of the long run. The counter of the warning shows it: x10 at iteration 339, x41 at iteration 656, x146 at iteration 670. The alarm breaks a series, not a habit.
+
+And the calls with a warning are not better ones. With a temperature of 1.1, the model dares more, and misses more: the median length of their valid tours is 18,412, against 17,587 for the other calls. Out of 216 warned calls, a single one was accepted as a new best (iteration 339, the switch to simulated annealing). Out of 464 normal calls, 6 were.
+
+{: .note }
+> The detection works. The cure is too weak: a warning that lasts one call is a slap on the wrist. A next version could keep a list of banned ideas in the prompt for, say, the next 20 calls. But let's not fool ourselves: an 8-attempt history is a very short memory, and a small model comes back to what it knows best.
+
+### Dead code, almost gone
+{: .no_toc }
+
+Here, the fix did its job. The best of the long run carried 61 statements that never ran. During the night, the median valid attempt has 2, and the best has 2 as well:
+
+```text
+2 statements never ran in any run: lines 210-211 (2 statements, starting with `best_length_global = current_length`)
+```
+
+Here they are, in the branch of the simulated annealing that accepts a *worse* tour:
+
+```python
+else:
+    # Accept worse solution probabilistically
+    probability = math.exp(-delta_L / T)
+    if random.random() < probability:
+        current_length = optimized_length
+        current_tour = optimized_tour
+
+        # Update global best only if the new state is globally better
+        if current_length < best_length_global:     # a worse tour cannot be the best
+            best_length_global = current_length     # line 210: never runs, and never will
+            best_tour_global = optimized_tour       # line 211
+```
+
+These two lines are harmless: they can't run by construction. The coverage says *that* a line never ran, not *why*. Sometimes it points at a bug, as in the long run. Sometimes it points at a useless line, as here.
+
+### What the best code really does
+{: .no_toc }
+
+Its idea says "pre-calculate a distance matrix". Its docstring says "Simulated Annealing over Local Search (SA-LS)". The coverage says that nearly all the code runs. So everything is fine? Let's measure, as in the long run. I counted the turns of the main loop and recorded the change of length at each one (the variable `delta_L`):
+
+```text
+iterations of the annealing loop: 347 in 25 s
+first one ends at 2.7 s: delta_L = -3,544
+then: 345 times delta_L = 0, once delta_L = -18
+```
+
+The beginning is good: nearest neighbor from a random city, then a best improvement 2-opt that reaches its local optimum in 2.7 seconds (with the distance matrix, the scan of the 125,000 pairs of edges is a table lookup instead of two square roots).
+
+And then, nothing happens for 22 seconds. Here is why. At each turn, the "perturbation" reverses a random segment of the tour. But reversing a segment is *exactly* one 2-opt move. So the 2-opt that follows looks for the best move... and finds the one that reverses the segment back. The tour comes back to the same local optimum, `delta_L` is 0, the annealing accepts it ($$e^{0} = 1$$), and the next turn starts again from the same place. 345 times.
+
+So the real solver of the night is: **one nearest neighbor from a random city, then a 2-opt**. Exactly like the best code of the long run, except that this time the 2-opt is correct. The simulated annealing is a placebo, and the coverage can't see it: its lines *do* run, they just don't change anything.
+
+The placebo is older than the annealing. The solver of iteration 8 (17,350, at 11:52 pm) already had the same "perturbation", undone at each turn by the same 2-opt. The only difference: its nearest neighbor always starts from city 0. Same code, same cities, same tour: this is why its 3 runs gave exactly 17,350 (spread 0 in the log).
+
+{: .note }
+> This is a classic of the textbooks, by the way: the standard perturbation of an iterated local search is the "double bridge", which cuts the tour in 4 pieces and swaps two of them. A 2-opt cannot undo it in one move. A segment reversal, it undoes right away.
+
+### The luck test
+{: .no_toc }
+
+Same test as for the long run: the best code of the night, 10 more runs, same 500 cities.
+
+```text
+17,277.0   17,739.3   17,522.0   17,388.8   17,072.1
+17,202.5   17,387.4   17,365.8   17,217.1   17,328.7
+
+mean 17,350.1, standard deviation 184.6, min 17,072.1, max 17,739.3
+```
+
+Mean: **17,350**. The exact score of iteration 8, the deterministic solver of 11:52 pm.
+
+Now everything falls into place. The solver of iteration 8 starts from city 0, which happens to be an average starting city. The later solvers start from a random city, which gives 17,350 *on average*, sometimes 17,072, sometimes 17,739. Then, among the hundreds of candidates of the night that boil down to "nearest neighbor + 2-opt", some drew three good starting cities at once. Iteration 346 got 17,283, 17,072 and 17,275: mean 17,210, accepted.
+
+So the three small steps of iterations 295 to 346 are not progress. They are luck again, only less luck than during the long run. A mean of 3 runs varies $$\sqrt{3}$$ times less than one run, here $$185 / \sqrt{3} \approx 107$$. 17,210 is 1.3 of these standard deviations below the true level: a draw that happens about one time in ten. With hundreds of candidates of the same kind, it was bound to happen. The record of the long run was 4.6 standard deviations below its level: version 2 turned a big stroke of luck into a small one. It did not remove luck.
+
+The real result of the night is therefore: **17,350, reached at iteration 8, after 5 minutes.** The 7 hours and 55 minutes that followed did not improve the solver.
+
+{: .warning }
+> Comparing means is not enough when we compare hundreds of candidates. The best of many means is still the luckiest one. A stricter loop would ask for a margin (accept only if the mean is better by, say, 2 standard deviations of the mean), or would run a candidate that looks like a winner 10 more times before accepting it.
+
+### Version 1 against version 2
+{: .no_toc }
+
+Is version 2 better? Here is what we can say, and what we can't.
+
+* **The score.** The true level of the best solver went from 18,239 (long run) to 17,350 (night), 4.9% shorter. But the night got there in 5 minutes, at iteration 8. One run of each is not a comparison: another run of version 1 could have found the same solver just as fast. Why does "nearest neighbor + 2-opt" give 17,350 here and 18,239 in the long run? Not the same 2-opt (best improvement here, first improvement there), not the same starting cities: I did not dig further.
+* **Luck.** Reduced, not removed. The numbers in the log are closer to the truth (17,210 against 17,350, instead of 17,831 against 18,239), but the loop still accepted lucky draws.
+* **Dead code.** Fixed: 2 statements instead of 61, and they are harmless. But the coverage cannot see code that runs for nothing, like the placebo annealing.
+* **Obsession.** Detected 216 times, cured for one call each time. Not fixed.
 
 
 
@@ -526,14 +717,16 @@ TODO: launch screenshot (img08), results of the 8-hour night with version 2: sum
 <!-- ###################################################################### -->
 ## Conclusion
 
-TODO: adjust with the results of the night.
+The loop works: more than 1,000 solvers written, tested and measured in two long runs, unattended, for about 15 cents of GPU energy. But the night did not bring what I hoped for. Its real result was there after 5 minutes, and the 8 hours only polished the luck of the draw.
 
-The loop works: 347 solvers written, tested and measured in 4.5 hours, unattended, for a few cents. But the first long run also showed its limits, and they were on *our* side. Measuring one number, once, is not enough. A record can be luck. A solver can carry 100 lines that never run. And a small model, left alone with a short memory, can propose the same idea 90 times in a row.
+Both long runs showed the same limits, and they are on *our* side as much as on the model's. Measuring one number, once, is not enough. A record can be luck, and even a mean of 3 runs can be lucky when we compare hundreds of candidates. A solver can carry 100 lines that never run, or run a loop that changes nothing. And a small model, left alone with a short memory, comes back to its favorite idea, even when we tell it 216 times to stop.
 
-None of the three fixes of version 2 is specific to the TSP: run each candidate several times, tell the model which parts of its code never ran, and raise an alarm when it goes in circles. They would help with any problem that has a score. The lesson of Episode 00 still holds, and gets stronger: feedback must say what to fix. "Do not repeat yourself" is a rule; "you tried this 47 times, say how your next idea differs" is a clue.
+None of the three fixes of version 2 is specific to the TSP: run each candidate several times, tell the model which parts of its code never ran, and raise an alarm when it goes in circles. Two of them did their job, the third one only half of it. The lesson of Episode 00 still holds: feedback must say what to fix. And a new one: the loop only learns what we measure. We measured the length and the coverage, so the model was free to write a placebo annealing that looked good on both.
 
 Next steps:
 
+* Accept a candidate only if it beats the best by a margin, or confirm it with 10 more runs before accepting it.
+* Keep a list of banned ideas in the prompt for 20 calls, instead of a warning that lasts one call.
 * Give `gemma4:26b` a chance: slower, it does not fit in 8 GB of VRAM, but maybe it plans better.
 * Compare with the Claude Code version of the loop (`ollama launch claude --model gemma4-e4b-64k --yes -- -p "..."`) to measure the price of the agent.
 * Apply the loop to another problem with a score: the code changes, the loop does not.
