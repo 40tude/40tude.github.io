@@ -1,6 +1,6 @@
 ---
 name: refresh-article
-description: Bring an existing 40tude.fr article up to the current article template (front matter, title and lead, image and video blocks, links, section separators, language), commit it, then give an opinion on the article. Use when the user asks to refresh, update, modernize or "mettre au gout du jour" an article of the site, or types /refresh-article <path>.
+description: Bring an existing 40tude.fr article up to the current article template (front matter, title and lead, image and video blocks, links, section separators, language), commit it, then record follow-ups and an opinion in a GitHub issue. Use when the user asks to refresh, update, modernize or "mettre au gout du jour" an article of the site, or types /refresh-article <path>.
 argument-hint: <path/to/article.md>
 ---
 
@@ -47,21 +47,52 @@ form is aligned on the current template, and its language errors are fixed.
    Scope = short article name already used in `git log` for that file (check with
    `git log --oneline -5 -- <article>`). The pre-commit hook bumps `last_modified_date` and
    may add a thumbnail (`THUMB ...`): that is expected. Never push.
-7. **Report** in the chat (French), see "Report" below.
-8. **Improve the skill.** Propose at most two lessons from this run (a rule missed, a rule that
+7. **Follow-up issue.** Draft the GitHub issue (see "Follow-up issue" below), show it in the
+   chat, and create it only after the user says OK. No follow-up to record: no issue.
+8. **Report** in the chat (French), see "Report" below.
+9. **Improve the skill.** Propose at most two lessons from this run (a rule missed, a rule that
    was wrong, a new case). Write them to `lessons.md` or `checklist.md` only after the user
    agrees. A lesson that keeps coming back becomes a checklist rule.
+10. **Log the run** in the history table of `_notes/refresh-article.md` (date, scope, commit,
+    issue, one-line remark).
+
+## Follow-up issue
+
+The repo is public: factual tone, no gratuitous judgment. One issue per article, US English.
+
+* Title: `refresh(<scope>): follow-ups`
+* Label: `refresh` (create it once with `gh label create refresh --color 0e8a16
+  --description "Follow-ups from the refresh-article skill"` if missing). Add `series-split`
+  or `content-outdated` when relevant (same creation rule).
+* Create with `gh issue create --title ... --label refresh --body-file <file>`, the body file
+  in `$env:TEMP\40tude_refresh\`, deleted afterward.
+* Body:
+
+```markdown
+Article: `docs/<path>/<article>.md`
+Refresh commit: <sha>
+
+## Done
+- Short bullets grouped by area, plus the content fixes worth knowing (wrong formula...).
+
+## Follow-ups
+- [ ] One actionable item per box (add a TL;DR, convert img.png to webp, split into a series...)
+
+## Flagged, not changed
+- Doubtful content, dated data, dead links without replacement, early embeds.
+
+## Opinion
+- A few frank bullets: strengths, weaknesses, how a reader sees it today.
+```
+
+* A later commit that completes the follow-ups closes it with `Closes #<n>` in the commit
+  body (the 50-char title rule stays).
 
 ## Report
 
-Short, telegraphic, in French:
+Short, telegraphic, in French, in the chat:
 
-* **Fait** : what changed, grouped by checklist area, plus each language or content fix worth
-  mentioning (not every comma).
-* **Signalé, non modifié** : doubtful content, early video embeds, broken or dead links that
-  had no obvious replacement, oversized images.
-* **Avis** : the article as a reader would see it today. Strengths, weaknesses, what would make
-  it better (missing TL;DR or conclusion, outdated content, length vs ~3,000 words, a
-  diagram that would help, a series split). Be frank, a few bullets.
-* **Leçons proposées** : the step 8 proposals.
+* Three lines: what was done, the content errors fixed, the main follow-up.
+* Link to the issue (or the draft if not yet created).
+* **Leçons proposées** : the step 9 proposals.
 * Commit hash.
