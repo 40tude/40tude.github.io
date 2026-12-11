@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-10 01:40:39
+last_modified_date: 2026-12-11 08:12:33
 ---
 
 
@@ -980,7 +980,8 @@ With `gemma4:e4b` and a 64k context, the first three items work, and the model i
 * Give `gemma4:26b` a second chance with a 64k context. It does not fit in 8 GB of VRAM, but as a MoE model, only 4B parameters work for each token.
 * Write the loop itself.
 
-Stay tuned!
+{: .new }
+> The loop is written, and it ran all night. See [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%}) (the loop, the test runs and a step-by-step checklist) and [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}) (the long run, version 2 of the loop and the night).
 
 
 
@@ -989,6 +990,8 @@ Stay tuned!
 <!-- ###################################################################### -->
 ## Webliography
 
+* [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%})
+* [An Overnight Loop with Gemma 4 - 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%})
 * [Unsloth: gemma4](https://unsloth.ai/docs/models/gemma-4){:target="_blank"}
 * [Ollama: Claude Code integration](https://docs.ollama.com/integrations/claude-code){:target="_blank"}
 * [Ollama: gemma4 models](https://ollama.com/library/gemma4){:target="_blank"}
