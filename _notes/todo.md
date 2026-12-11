@@ -50,6 +50,9 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## TODO
+* Passer le contenu de TODO.md (ce fichier) en autant d'issue que nécessaires
+  * Comment traiter les idée de billets ou les idée tout court. Des issues aussi ou bien y a de meilleures pratiques ?
+* Modifier le skill refresh-article pour qu'à la fin il crée une issue par article avec son avis, les chaoses à faire etc.
 * A la fin de sa tache, le skill refresh article rédige une issue sur github
 * Relire Ollama et enlever la banner "under construction"
 * Ajouter sur HOME
@@ -212,8 +215,13 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ## DONE
+* Sécurité - Vérifier que la chaîne de certificats de 40tude.fr ne contient pas de clé ECDSA P-256 (Apple bloquera les CA P-256 au 15 mars 2027, d'après la veille crypto)
+  * Fait le 2026-12-11 : chaîne 100 % RSA. Feuille `www.40tude.fr` RSA 2048 (Let's Encrypt YR1, expire le 10/03/2027), intermédiaire YR1 RSA 2048, ISRG Root YR RSA 4096 (signée par ISRG Root X1).
+  * GitHub Pages renouvelle le certificat tous les ~3 mois, le type de clé peut changer : revérifier vers mars 2027.
+  * Commande : `"" | openssl s_client -connect www.40tude.fr:443 -servername www.40tude.fr -showcerts`, puis `openssl x509 -noout -text` sur chaque certificat. Chercher `NIST CURVE: P-256` ou `prime256v1` (`rsaEncryption` = OK). Ou dans Edge : cadenas > certificat > Détails > Clé publique.
+
 * Relire ollama et enlever la banner "under construction"
-  * faire un bench automatisé 
+  * faire un bench automatisé
   * faire un test ou le modele tournectoute la nuit pour optimiser un truc
 * Revoir l'article ms-rust et la méthodologie
 * Découper les articles Rust qui sont trop longs à lire
