@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-07 12:28:19
+last_modified_date : 2026-12-11 16:28:56
 ---
 
 
@@ -35,6 +35,7 @@ Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin w
 * One command installs it: `claude plugin install ms-rust --marketplace 40tude/ms_rust_skill`
 * It also brings `/ms-rust:setup-lints` (the Microsoft lint set in `Cargo.toml`) and `rust-reviewer` (a read-only code reviewer)
 * The plugin version is the date of the guidelines (`2026.11.30`). One command updates it, two commands remove it.
+* A daily GitHub Action watches Microsoft's `all.txt` and opens a pull request when the guidelines change
 * Source on [GitHub](https://github.com/40tude/ms_rust_skill){:target="_blank"}. How it all started in 2025: [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})
 * Win11 + VS Code. Should work elsewhere but not tested.
 
@@ -549,12 +550,14 @@ ms_rust_skill/
 └───legacy/                           the 2025-2026 version, for the record
 ```
 
+The tree above omits one folder: `.github/workflows/`. It holds the robot that watches Microsoft for me. It gets its own subsection below, right after the update loop.
+
 
 
 ### The update loop
 {: .no_toc }
 
-When Microsoft publishes a new `all.txt`:
+When Microsoft publishes a new `all.txt`, a pull request usually shows up on its own (see [the next subsection](#watching-alltxt-with-a-github-action)), with steps 1 and 2 already done. Here is the full loop, by hand:
 
 - [ ] Download it and rebuild everything:
 
@@ -578,6 +581,135 @@ Done: 13 guideline files, 90 ids, ~32189 tokens in total.
 
 - [ ] Review the changes with `git diff`. Since `all.txt` is versioned too, the diff shows exactly what Microsoft changed, and how it landed in the plugin.
 - [ ] Test (see below), then commit and push. Users get the new version with the commands of [section 4](#4-six-months-later-update-the-plugin).
+
+
+
+### Watching all.txt with a GitHub Action
+{: .no_toc }
+
+The loop above has a weak spot: its first line. "When Microsoft publishes a new `all.txt`"... how do I know? Microsoft sends no notification, and their repo has no releases, so the GitHub "Watch > Releases" button never fires. Worse, `all.txt` is not even stored in their repo: a script builds it each time they publish the book. Checking the page by hand every week? I know myself, I would forget after a month.
+
+So I handed the job to a robot: a **GitHub Action**. I had never written one for a real need, so here is the walkthrough I would have liked to read.
+
+**What a GitHub Action is.** GitHub lends us a brand-new virtual machine (a **runner**, here an Ubuntu), runs the commands we describe, then throws the machine away. The description lives in a YAML file in the `.github/workflows/` folder of the repo. As soon as the file is pushed, GitHub picks it up. On a public repo, it is free.
+
+I had actually used one before, without paying much attention. My GitHub profile page shows a stats card, and that card is an SVG regenerated every night by a workflow in the [40tude/40tude](https://github.com/40tude/40tude){:target="_blank"} repo: start at 03:17 UTC, clone the repo, run a Python script that redraws the SVG, commit it if it changed. Same skeleton here, with one difference: the stats card can go straight to `main`, a new version of the guidelines cannot. A human (me) must read it first. So instead of committing, the robot opens a **pull request**, and GitHub emails me about it.
+
+**The vocabulary**, in the order it appears in the file:
+- **Workflow**: the whole YAML file, here `check-upstream.yml`.
+- **Trigger** (`on:`): what starts the workflow. Here, two triggers: `schedule`, a timer in cron syntax, and `workflow_dispatch`, which adds a "Run workflow" button in the **Actions** tab of the repo. Very handy to test without waiting for tomorrow.
+- **Permissions**: each run receives a temporary key, the `GITHUB_TOKEN`, valid on this repo only. By default it can only read. The workflow asks for exactly what it needs: push a branch, open a pull request.
+- **Job**: a group of steps running on the same machine. One is enough here.
+- **Step**: one action. Either a shell command (`run:`), or a ready-made brick published by someone else (`uses:`).
+
+**The date trap.** Before the file itself, one subtlety. The obvious test is "is Microsoft's `all.txt` different from mine?". It does not work. Remember the line `It was last generated on: 2026-11-30`? It is not the date of the last change in the guidelines, it is the date of the last *publication of the book*. Microsoft republishes on every push to their repo: a typo fixed in their README, a CI tweak... and `all.txt` gets a new date while not a single rule changed. Comparing the raw files would raise false alarms. So the workflow compares the files **without the date line**:
+
+| What changed at Microsoft | Content without the date | Result |
+|---|---|---|
+| README, CI, book style | identical | nothing, no email |
+| A guideline | different | rebuild, pull request |
+
+The date is not thrown away, though. It is ignored only to *decide* whether to act. When there is something to do, `build.ps1` reads it as usual, and it becomes the new plugin version.
+
+**The workflow.** Here is the file, with fewer comments than the [real one](https://github.com/40tude/ms_rust_skill/blob/main/.github/workflows/check-upstream.yml){:target="_blank"}:
+
+{% raw %}
+```yaml
+name: Check upstream all.txt
+
+on:
+  schedule:
+    - cron: "17 6 * * *"        # every day, 06:17 UTC
+  workflow_dispatch:            # "Run workflow" button
+
+permissions:
+  contents: write               # push a branch
+  pull-requests: write          # open a pull request
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Compare with upstream
+        id: compare
+        run: |
+          url=https://microsoft.github.io/rust-guidelines/agents/all.txt
+          curl -fsSL "$url" -o "$RUNNER_TEMP/all.txt"
+          strip() { grep -v '^It was last generated on:' "$1"; }
+          if diff -q --strip-trailing-cr <(strip tools/all.txt) <(strip "$RUNNER_TEMP/all.txt") > /dev/null; then
+            echo "Guidelines unchanged."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            date=$(grep -oP 'It was last generated on:\s*\K\d{4}-\d{2}-\d{2}' "$RUNNER_TEMP/all.txt")
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "date=$date" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild plugin
+        if: steps.compare.outputs.changed == 'true'
+        run: |
+          cp "$RUNNER_TEMP/all.txt" tools/all.txt
+          pwsh -NoProfile -File tools/build.ps1 2>&1 | tee "$RUNNER_TEMP/build.log"
+
+      - name: Write PR body
+        if: steps.compare.outputs.changed == 'true'
+        run: |
+          # checklist + build log -> $RUNNER_TEMP/pr-body.md (see the real file)
+
+      - name: Open or update pull request
+        if: steps.compare.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: upstream/all-txt
+          title: "Rebuild from all.txt of ${{ steps.compare.outputs.date }}"
+          commit-message: "feat: rebuild from all.txt of ${{ steps.compare.outputs.date }}"
+          body-path: ${{ runner.temp }}/pr-body.md
+          labels: upstream-update
+          assignees: 40tude
+```
+{% endraw %}
+
+Let's read it from top to bottom:
+
+1. **`cron: "17 6 * * *"`**: five fields, minute, hour, day of month, month, day of week, always in UTC. So 06:17 every day. Why 17 and not 00? Many workflows in the world start on the hour, and GitHub then delays them. An odd minute avoids the rush. The stats card uses the same trick.
+2. **Checkout**: the runner starts empty. `actions/checkout` is the official brick that clones our repo into it. The `@v7` pins its major version.
+3. **Compare with upstream**: plain bash. `curl` downloads `all.txt` into `$RUNNER_TEMP`, a scratch folder of the runner, outside the repo. The small `strip` function removes the date line, `diff -q` compares (`--strip-trailing-cr` ignores Windows vs Linux line endings). The interesting part is `$GITHUB_OUTPUT`: writing `changed=true` into it is **how a step passes a value to the next ones**. They read it back as `steps.compare.outputs.changed`, thanks to the `id: compare` of the step.
+4. **`if:` on the next steps**: when the guidelines did not change, the three last steps are skipped (grayed out in the Actions tab), and the run ends green, silently. That is the case most days.
+5. **Rebuild plugin**: PowerShell 7 is preinstalled on GitHub's Ubuntu runners, so `build.ps1` runs as is. I copy the file just compared rather than calling `-Download`: we build exactly what we compared, no second download. `tee` shows the output in the log *and* saves it for the pull request. The final `claude plugin validate` of the script is skipped on its own, since Claude Code is not installed on the runner. Validation happens later, on my machine.
+6. **Write PR body**: prepares the description of the pull request: a checklist (read the warnings, review the diff, validate and test) plus the build log in a foldable block.
+7. **Open or update pull request**: [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request){:target="_blank"} is a widely used brick that creates the branch, commits, pushes, and opens the pull request. The branch name is fixed (`upstream/all-txt`): if a pull request from a previous run is still open, it is **updated** instead of opening a new one every morning. `assignees` makes sure GitHub emails me.
+
+**Two emails, zero code.** GitHub sends an email when a pull request is assigned to me: that is the "new guidelines" alert. And if the workflow fails one day (say Microsoft changes the format and `build.ps1` stops with "No 'It was last generated on' line"), GitHub emails too: failed scheduled runs are reported to the person who set them up. Both cases are covered without writing a single line of mail code.
+
+**One-time setup.** By default, GitHub forbids workflows from opening pull requests. The switch is in the repo settings: *Settings > Actions > General > Allow GitHub Actions to create and approve pull requests*. The label `upstream-update` must also exist (*Issues > Labels*, or `gh label create`).
+
+**How I tested it.** First a manual run with the "Run workflow" button: green, "Guidelines unchanged.", expected since my `all.txt` was up to date. That proves the no-news path, not the interesting one. To trigger a pull request without waiting for Microsoft, I created a throwaway branch, `test/upstream-check`, added a fake line at the end of its `tools/all.txt`, and started the workflow *on that branch*:
+
+```powershell
+gh workflow run check-upstream.yml --ref test/upstream-check
+```
+
+The workflow saw a difference, rebuilt, and opened a pull request **into the test branch**, not into `main`. The email arrived. Then I closed the pull request and deleted both branches.
+
+That test taught me one more thing. The pull request modified a single file: `tools/all.txt` (the fake line was gone). Every generated file was byte-identical to the one built on my Windows machine. Good news: on a real update, the diff will show Microsoft's changes, not noise caused by Linux vs Windows.
+
+**When the email arrives**, the update loop shrinks. I fetch the branch of the pull request, then validate and test:
+
+```powershell
+gh pr checkout <number>
+claude plugin validate .
+```
+
+Then the tests of the next subsections, and I merge the pull request on GitHub. Nothing is ever merged automatically.
+
+{: .warning }
+> **The 60-day rule.** On a public repo, GitHub pauses scheduled workflows after 60 days without activity (no commit, no merged pull request). It sends a warning email first. A quiet repo that waits for Microsoft is exactly that case. To resume: **Actions** tab, "Check upstream all.txt", **Enable workflow**. It is written in the README, because I will forget.
 
 
 
@@ -676,6 +808,8 @@ Then I check the same things as in the checklist: the skill is called, `universa
 
 **Clean the prose, not the code.** My 2025 script removed `()` to clean up links... everywhere, code included. For months, Claude read examples like `fn main {` and `Result<>`. Nobody noticed, Claude included. Lesson: when a script transforms a document, check that what must not change did not change. The new build counts function calls and `()` in the source and in the output: 144/144, 163/163.
 
+**Compare the content, not the stamp.** My first idea for the robot was "alert me when `all.txt` changes". But its date changes every time Microsoft republishes the book, even for a typo in their README. A version stamp tells *when* a file was produced, not *whether* its content changed. To detect a real change, compare without the stamp, then use the stamp to name the new version.
+
 
 
 
@@ -693,6 +827,12 @@ Microsoft
 * [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html){:target="_blank"}: the book online
 * [Agents & LLMs](https://microsoft.github.io/rust-guidelines/agents/index.html){:target="_blank"}: `all.txt`, the source of truth
 * [microsoft/rust-guidelines](https://github.com/microsoft/rust-guidelines){:target="_blank"} on GitHub
+
+GitHub Actions
+* [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions){:target="_blank"}: the vocabulary (workflow, job, step, runner)
+* [check-upstream.yml](https://github.com/40tude/ms_rust_skill/blob/main/.github/workflows/check-upstream.yml){:target="_blank"}: the workflow of this article, fully commented
+* [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request){:target="_blank"}: the brick that opens the pull request
+* [40tude/40tude](https://github.com/40tude/40tude){:target="_blank"}: another daily workflow, the stats card of my GitHub profile
 
 Claude Code
 * [Extend Claude with skills](https://code.claude.com/docs/en/skills){:target="_blank"}
