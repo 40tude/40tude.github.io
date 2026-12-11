@@ -16,7 +16,7 @@ In `_notes/`, in French, not published (Jekyll skips `_` folders):
 - `_notes/edition.md`: editing cheat sheet. Read the relevant section before unusual edits.
 - `_notes/exploitation.md`: site operations (GitHub Actions warnings, local build, perf, SEO).
 - `_notes/securite.md`: security, Dependabot alerts and PRs, `npm audit` / `bundle-audit` checks.
-- `_notes/todo.md`: post ideas, TODO, DONE.
+- `_notes/todo.md`: personal notes and old DONE list. Post ideas and site TODOs live in GitHub issues (labels `idea`, `site`, `seo`, `perf`, `content`, `refresh`; dated reminders as milestones).
 
 ## Language
 - Article text follows the article: its `lang` front matter and existing prose (most `en-US`, some `fr`). This overrides the global "US English artifacts" rule for article content.

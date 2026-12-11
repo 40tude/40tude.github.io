@@ -12,7 +12,7 @@ Les notes de travail sont dans `_notes/`. Jekyll ignore les dossiers qui commenc
 |------------------------------------------------|------------------------------------------------------------------------------------|
 | [_notes/edition.md](_notes/edition.md)         | Aide-mémoire d'écriture : new-post, callouts, liens, front matter, équations, Liquid, notebooks Python |
 | [_notes/exploitation.md](_notes/exploitation.md) | Faire vivre le site : Dependabot, warnings GitHub Actions, SEO, communication     |
-| [_notes/todo.md](_notes/todo.md)               | Idées de billets, TODO, DONE                                                       |
+| [_notes/todo.md](_notes/todo.md)               | Notes perso et ancien DONE (idées et TODO : issues GitHub)                         |
 
 ---
 
