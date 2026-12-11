@@ -51,6 +51,7 @@ La numérotation permet plus ou moins de fixer un ordre de priorité/facilité
 <!-- ###################################################################### -->
 ## TODO
 * A la fin de sa tache, le skill refresh article rédige une issue sur github
+* Relire Ollama et enlever la banner "under construction"
 * Ajouter sur HOME
   * un lien sur une page avec les 20 derniers articles rédigés
   * un lien sur une page avec les 20 derniers articles modifiés (PAS SÛR)
@@ -192,6 +193,8 @@ DONE - 015_moins_par_moins_egale_plus : sa seule image, negative2.webp, est trop
 
 <!-- ###################################################################### -->
 ### Voir Claude/WIN/Lenteur clic droit Explorer Windows 11
+* Créer un skill `refresh-article`
+* Revoir CLAUDE.md
 * L'article : `docs/04_windows/030_onedrive_and_dev_projects`
   * les images (attention aux fichiers personnels visibles), les pistes Node/.NET/CMake/Jekyll à vérifier, puis published: true.
 * Les migrations au fil de l'eau, avec prompt_python.md ou prompt_rust.md. Les prochains candidats côté Python sont py-flashcards-2, qui a encore un .venv dans OneDrive, et claude_docker.

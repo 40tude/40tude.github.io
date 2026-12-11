@@ -70,3 +70,4 @@ shoes
 Gooffy
 Regular
 Ollie
+Ollama

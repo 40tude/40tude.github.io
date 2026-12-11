@@ -1,7 +1,7 @@
 # 40tude.fr blog
 
 Personal blog, Jekyll + Just the Docs theme, hosted on GitHub Pages (www.40tude.fr).
-Push to `master` = publish. Never commit or push unless asked.
+Push to `master` = publish.
 
 ## Commits
 - Format: `<type>(<scope>): <summary>`, English, imperative, lowercase, no period, max 50 chars incl. scope.
@@ -10,7 +10,9 @@ Push to `master` = publish. Never commit or push unless asked.
 - Name the article and the area: `docs(errors-02): proofread conclusion`, `fix(nmap): typos`, `docs(attention): publish 03_00 and 03_01`. Never `Review`, `Idem`, `Edit`.
 - One commit per article; split unrelated articles into separate commits.
 - Details and examples: `_notes/exploitation.md`, section Git-Commit.
-Author's notes (French), in `_notes/` (not published, Jekyll skips `_` folders):
+
+## Author's notes
+In `_notes/`, in French, not published (Jekyll skips `_` folders):
 - `_notes/edition.md`: editing cheat sheet. Read the relevant section before unusual edits.
 - `_notes/exploitation.md`: site operations (GitHub Actions warnings, local build, perf, SEO).
 - `_notes/securite.md`: security, Dependabot alerts and PRs, `npm audit` / `bundle-audit` checks.
@@ -19,7 +21,7 @@ Author's notes (French), in `_notes/` (not published, Jekyll skips `_` folders):
 ## Language
 - Article text follows the article: its `lang` front matter and existing prose (most `en-US`, some `fr`). This overrides the global "US English artifacts" rule for article content.
 - Keep the author's voice and tone. Review = targeted fixes, not rewrites. Propose before rewriting a whole section.
-- Spelling, grammar, and typography (incl. FR spacing rules) are checked by LTeX+ in VS Code. Custom words: `.vscode/ltex.dictionary.fr.txt`.
+- The author also runs LTeX+ in VS Code, but fix any spelling, grammar, or typography error you spot (incl. FR spacing rules). Words listed in `.vscode/ltex.dictionary.fr.txt` are intentional: don't "fix" them.
 
 ## Writing style
 - Conversational, pedagogical, direct. Explain the "why", not just the "how".
@@ -32,7 +34,6 @@ Author's notes (French), in `_notes/` (not published, Jekyll skips `_` folders):
 ## Code blocks
 - Code, comments, identifiers, and CLI output: always US English, whatever the article language.
 - Commands: PowerShell unless the article targets Linux.
-- Always a language tag (`powershell`, `rust`, `python`, `text`...).
 
 ## Layout
 ```text
@@ -50,12 +51,11 @@ _notes/                             author's notes, not published
 - Target ~3,000 words per article; suggest a series beyond that. Count with `words2read <file.md>` (installed in `~\.cargo\bin`, see README).
 
 ## Front matter
-- Never edit `last_modified_date`: the pre-commit hook `tools/hooks/pre-commit` sets it (`core.hooksPath = tools/hooks`).
-  - Exception built into the hook: if the only changed lines of an existing article are `description:`, `lang:` or `image:` lines, or lines where only an `alt="..."` value changed, the date is kept. Bulk metadata fixes are safe; any other change, even one character of body text, bumps the date. Keep `description` on one line.
-- Never add `last_modified_at`: `_plugins/last_modified_at.rb` copies `last_modified_date` into it at build time for jekyll-seo-tag's JSON-LD `dateModified`. Details: `_notes/exploitation.md`, section SEO.
-- Never change `date` of an existing article.
-- `image`: full path from repo root (`docs/.../assets/img00.webp`). Also used for Open Graph and as the home page thumbnail (`index.md`). Must point to an existing file: update it when renaming the hero image.
 - `published: false` hides a draft.
+- `image`: full path from repo root (`docs/.../assets/img00.webp`). Also used for Open Graph and as the home page thumbnail (`index.md`). Must point to an existing file: update it when renaming the hero image.
+- Never edit `last_modified_date`: the pre-commit hook `tools/hooks/pre-commit` sets it. Changes limited to `description:`, `lang:`, `image:` or `alt="..."` keep the date; anything else bumps it. Keep `description` on one line.
+- Never change `date` of an existing article.
+- Never add `last_modified_at`: `_plugins/last_modified_at.rb` generates it at build time from `last_modified_date`.
 
 ## Markdown / kramdown rules
 - Internal links: `[text]({%link docs/<path>/<file>.md%})`, optional `#anchor`. Never raw relative `.md` links between articles.

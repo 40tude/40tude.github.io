@@ -608,8 +608,9 @@ const fs = require('fs');
 const hooks = eval(fs.readFileSync(process.argv[2], 'utf8'));
 hooks.onWillParseMarkdown(fs.readFileSync(process.argv[3], 'utf8')).then(o => console.log(o));
 '@
-Set-Content ./temp/test_parser.js $js
-node ./temp/test_parser.js ./.crossnote/parser.js ./docs/03_maths/022_interets_composes/interets_composes.md
+Set-Content "$env:TEMP\test_parser.js" $js
+node "$env:TEMP\test_parser.js" ./.crossnote/parser.js ./docs/03_maths/022_interets_composes/interets_composes.md
+Remove-Item "$env:TEMP\test_parser.js"
 ```
 
 Limites connues :

@@ -1,1 +1,4 @@
 VSCode
+Ollama
+Qwen
+Xe
