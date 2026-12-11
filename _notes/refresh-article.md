@@ -23,6 +23,8 @@ Dans Claude Code, depuis la racine du dépôt :
 
 Ou simplement : "mets à jour l'article X". Un article par passage, un commit par article (`docs(<scope>): refresh to article template`). Rien n'est poussé : je relis le diff, puis je pousse.
 
+Les suites à donner sont dans les issues : `gh issue list --label refresh`. Un commit qui les traite ferme l'issue avec `Closes #<n>` dans le corps du message. Labels complémentaires : `series-split`, `content-outdated`.
+
 
 ## Ce que fait le skill
 
@@ -33,7 +35,7 @@ Ou simplement : "mets à jour l'article X". Un article par passage, un commit pa
 * **Vidéos** : bloc `<figure>` + `<div>` du snippet `vid`, `loading="lazy"`. Une vidéo placée trop tôt est signalée, pas déplacée.
 * **Liens** : `{:target="_blank"}` partout (externes et `{%link%}`), sauf ancres internes.
 * **Langue** : orthographe, grammaire, typographie, sans changer le ton. Maths : `\ln`, `\cdot`, `\mathrm{d}t`.
-* **Avis final** dans le chat : forces, faiblesses, pistes (TL;DR, conclusion, longueur, série...).
+* **Issue GitHub** (une par article, en anglais, label `refresh`) : ce qui a été fait, les suites à donner en cases à cocher, les points signalés et l'avis. Claude montre le brouillon et ne crée l'issue qu'après mon OK. Dans le chat, juste un résumé et le lien.
 
 
 ## Ce qu'il ne fait pas
@@ -78,8 +80,8 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 
 ## Historique des passages
 
-| Date | Article | Commit | Remarques |
-|---|---|---|---|
-| 2026-12-09 | bernoulli | `f522d0f9` | Erreur corrigée : `dy` dans l'exemple, `u = 1/h` au lieu de `1/y`. Lien Verhulst mort remplacé par Wikipédia. |
-| 2026-12-09 | rust-fp | `11890807` | Erreur corrigée : boucle démarrant à `len()-2`, "greater than or equal". `book_cover.png` à convertir. |
-| 2026-12-09 | pourcentages | `4141af8d` | 25 images converties en `<figure>`. Intégrales sans `dt`, "Surface Rouge" au lieu de "Verte", `S_{10-3}`. |
+| Date | Article | Commit | Issue | Remarques |
+|---|---|---|---|---|
+| 2026-12-09 | bernoulli | `f522d0f9` | #43 | Erreur corrigée : `dy` dans l'exemple, `u = 1/h` au lieu de `1/y`. Lien Verhulst mort remplacé par Wikipédia. |
+| 2026-12-09 | rust-fp | `11890807` | #44 | Erreur corrigée : boucle démarrant à `len()-2`, "greater than or equal". `book_cover.png` à convertir. |
+| 2026-12-09 | pourcentages | `4141af8d` | #45 | 25 images converties en `<figure>`. Intégrales sans `dt`, "Surface Rouge" au lieu de "Verte", `S_{10-3}`. |
