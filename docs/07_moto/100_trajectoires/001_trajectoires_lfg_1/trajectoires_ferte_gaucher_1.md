@@ -7,7 +7,7 @@ parent: "Trajectoires de quelques circuits"
 nav_order: 1
 #math: mathjax
 date: 2023-05-15 18:21:41
-last_modified_date: 2026-12-12 14:57:49
+last_modified_date: 2026-12-12 17:44:06
 ---
 
 # {{ page.title }}
@@ -18,12 +18,12 @@ last_modified_date: 2026-12-12 14:57:49
 
 
 ## Mises à jour
-* Suite roulage du 10 juin 2023
+* Suite roulage du [10 juin 2023]({%link docs/07_moto/rsv4_sur_circuit/026_roulage_du_10_06_23_lfg/roulage_du_10_06_23_lfg.md%}){:target="_blank"}
 * Billet initial 22 mai 2023
 
 
 ## Introduction
-Les 13 et 14 mai 2023 j'étais, une fois n'est pas coutume, sur [le circuit de la Ferté Gaucher](https://www.circuitslfg.fr/). Le samedi c'était un [stage de pilotage moto]({%link docs/07_moto/rsv4_sur_circuit/022_stage_du_13_05_23_lfg/stage_du_13_05_23_lfg.md%}){:target="_blank"} d'une journée et le dimanche un roulage classique. Le 14, j'ai eu l'occasion d'aller faire le tour du circuit à pied entre midi et deux. J'en ai profité pour prendre des photos et, un peu comme je l'ai déjà fait pour le [Vigeant]({%link docs/07_moto/100_trajectoires/003_le_vigeant_1/le_vigeant_1.md%}), je vous propose de faire une présentation du circuit.
+Les 13 et 14 mai 2023 j'étais, une fois n'est pas coutume, sur [le circuit de la Ferté Gaucher](https://www.circuitslfg.fr/). Le samedi c'était un [stage de pilotage moto]({%link docs/07_moto/rsv4_sur_circuit/022_stage_du_13_05_23_lfg/stage_du_13_05_23_lfg.md%}){:target="_blank"} d'une journée et le dimanche un [roulage classique]({%link docs/07_moto/rsv4_sur_circuit/023_roulage_du_14_05_23_lfg/roulage_du_14_05_23_lfg.md%}){:target="_blank"}. Le 14, j'ai eu l'occasion d'aller faire le tour du circuit à pied entre midi et deux. J'en ai profité pour prendre des photos et, un peu comme je l'ai déjà fait pour le [Vigeant]({%link docs/07_moto/100_trajectoires/003_le_vigeant_1/le_vigeant_1.md%}), je vous propose de faire une présentation du circuit.
 
 Ici il n'y aura que 2 épisodes. La division du circuit se fera entre les deux bypass qui coupent le circuit en 2 plus petits. Le "rapide" de 2 km au sud et le "technique" de 1.6 km au nord. Pour rappel, voilà ce à quoi ressemble le circuit. Il tourne à gauche, il y a pas mal de grip et par temps sec on peut rouler sur les bandes blanches et les vibreurs (même moi je le fait, c'est dire...). Ci-dessous le sud est en bas et le nord en haut. Si vous ne connaissez pas du tout le circuit, cliquez sur l'image ci-dessous. Les bypass sont autour du spot N°6.
 
