@@ -7,7 +7,7 @@ parent: "Trajectoires de quelques circuits"
 nav_order: 3
 #math: mathjax
 date: 2022-06-06 15:07:52
-last_modified_date: 2026-12-12 14:57:51
+last_modified_date: 2026-12-12 17:44:07
 ---
 
 
@@ -202,7 +202,7 @@ On est sorti mi-piste puis on arrive à la hauteur du PMSA en étant 3/4 piste �
 
 ### La remarque de Gregg
 
-Non, je ne connais pas personnellement Gregg Black et non il ne participe pas officiellement à la rédaction de ce billet mais il est le bienvenu. Quoiqu'il en soit, lors du roulage Box23 des 27 et 28 mai 2023, le matin, il a animé un atelier "position".
+Non, je ne connais pas personnellement Gregg Black et non il ne participe pas officiellement à la rédaction de ce billet mais il est le bienvenu. Quoiqu'il en soit, lors du [roulage Box23 des 27 et 28 mai 2023]({%link docs/07_moto/rsv4_sur_circuit/024_roulage_des_27_28_05_23_le_vigeant/roulage_des_27_28_05_23_le_vigeant.md%}){:target="_blank"}, le matin, il a animé un atelier "position".
 
 À un moment, on s'y est mis à plusieurs, on a ligoté sur une chaise et on lui à mis une lampe dans les yeux 😁 Du coup on a pu le faire parler des rapports qu'il utilise dans certaines sections du circuit. J'indique simplement ici ce qu'il nous a dit. Après, bien sûr, il faut avoir le niveau pour pouvoir mettre en application...
 "Je rentre en 3 dans le double droit avant la ligne droite pour avoir beaucoup de vitesse et ne pas être trop ralenti par de frein moteur de la 2".
