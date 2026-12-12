@@ -234,7 +234,7 @@ J'ai un peu honte mais bon, on est là pour partager les expériences et se dire
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img17.webp"
-    alt="Extrémité du bras oscillant côté disque, avec la cale d'axe de roue et la réglette graduée de tension de chaîne."
+    alt="Extrémité du bras oscillant côté disque, avec la cale d'axe de roue remise dans le bon sens et la réglette graduée de tension de chaîne."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
@@ -243,7 +243,7 @@ J'ai un peu honte mais bon, on est là pour partager les expériences et se dire
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img18.webp"
-    alt="Cale d'axe de roue côté couronne, à placer verticalement et sans jeu contre le bras oscillant."
+    alt="Cale d'axe de roue côté couronne, remise dans le bon sens : verticale et sans jeu contre le bras oscillant."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
