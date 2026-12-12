@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 0
 date:               2021-12-28 12:43:48
-last_modified_date: 2026-12-12 15:33:39
+last_modified_date: 2026-12-12 15:34:41
 ---
 
 # {{ page.title }}
@@ -35,6 +35,14 @@ Cela fait 3 ans que je tourne avec [Kawette sur circuit]({%link docs/07_moto/zx6
 * Passer à une moto un peu plus moderne : shifter up et down, drive by wire, embrayage anti-dribble, calculateur et assistances, etc.
 * En fait, c'est simple, ce que je veux, c'est une R1. J'adore le son du moteur crossplane le soir au fond des bois. C'est une Yam donc il n'y a pas de problème. C'est une Yam donc il y a une énorme communauté, des pièces à foison, des polys, des forums, des manuels d'entretien au format pdf, gratuits et disponibles en ligne... En plus, c'est ce sur quoi roulent les instructeurs lors des stages DRRS et quand on sait piloter, nom de Zeus, ça envoie.
 * ...
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Ce que j'ai regardé
 
 Ensuite, afin de faire un point sur l'état de l'art et confirmer le choix de la R1, je commence à faire quelques vérifications sur YouTube. Par exemple j'ai regardé ça :
 
@@ -108,6 +116,14 @@ Et puis encore ça :
 
 Dans la seconde vidéo, j'ai, entre autres, apporté une attention particulière aux remarques de la toute fin de vidéo où il parle des suspensions numériques comparées aux suspensions analogiques sur circuit et où il indique dans quoi il investirait son propre argent. J'avais entendu une remarque similaire des mecs de HighSide à propos de la R1M et de la R1 et où pour la différence de prix ils préféraient acheter une R1 et lui coller des Öhlins de haut vol.
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## La short list
+
 À ce stade, dans ma short list il ne reste plus que la R1 et la RSV4 toutes les deux en suspensions analogiques. Petite vérification des nouveautés du salon EICMA 2021. A priori il n'y aura pas de nouveau modèle de R1 ni de RSV4 en 2022 (côté Piaggio il y aura une version noire et or que je ne trouve pas particulièrement belle d'ailleurs, mais bon, rien de bien révolutionnaire).
 
 On est première semaine de décembre 2021. Petit coup de téléphone chez [Rosny Yam](https://www.rosnyyam.com/){:target="_blank"} pour connaître les délais de livraison. On ne m'annonce rien avant fin mars 2022 à cause du COVID, la pénurie des composants, patati, patata. "Mais bon pas de problème je me renseigne plus précisément et je reviens vers vous par mail...".
@@ -126,6 +142,14 @@ Bref, à ce stade de ma réflexion je me fais un peu peur vis-à-vis de la méca
 
 Là-dessus je pars en déplacement pro une semaine à l'étranger et quand je reviens la RSV4 Factory d'occasion de Paris Nord Moto est partie. Y a une R1 que j'avais repérée sur LBC, dans l'Est de la France qui est partie aussi. Toujours pas de nouvelle du commercial de Rosny Yam...
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## La commande
+
 Finalement, voilà le modèle que j'ai commandé le 23/12/2021 chez Paris Nord Moto 😉
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
@@ -137,6 +161,14 @@ Finalement, voilà le modèle que j'ai commandé le 23/12/2021 chez Paris Nord M
 <figcaption>Commandée le 23/12/2021.</figcaption>
 </figure>
 
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Le programme
 
 Normalement je vais la chercher demain. Elle est neuve et full stock. Pas une option, pas une pièce en plus... Voilà le programme des jours, semaines et mois à venir :
 
@@ -177,6 +209,14 @@ La vidéo ci-dessous me parait emblématique de ce que j'essaie de faire passer.
 </div>
 <figcaption style="text-align: center;">Une GSX-R1000R à Donington Park.</figcaption>
 </figure>
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Conclusion
 
 Bref, en cette fin 2021, je me dis que tant que les trajectoires ne sont pas au top je vais éviter d'investir dans des trucs qui ne font pas baisser le chrono de manière **significative**.
 
