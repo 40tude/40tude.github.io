@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 13
 date:               2022-06-09 09:00:00
-last_modified_date: 2026-12-12 14:40:16
+last_modified_date: 2026-12-12 14:54:44
 ---
 
 # {{ page.title }}
@@ -267,7 +267,7 @@ Sauf erreur de ma part c'est à ce moment que j'ai eu des soucis d'électronique
 
 Ça l'a fait 2 ou 3 fois. Je retrouvais à chaque fois de la puissance et je repartais mais bon, à un moment, dans la ligne droite des stands tout a carrément coupé. Je me suis mis sur le bord de la piste, j'ai éteint puis rallumé et bien sûr la moto a redémarré... Pas cool.
 
-De retour à la maison, j'ai emmené la moto chez St Maur Moto (site disparu depuis). Ils ont pris le temps de regarder mais bon, je comprends, pas facile de trouver un truc d'autant plus que le boitier de diagnostic n'indique pas grand-chose. Ils ont fait une mise à jour de la cartographie. Depuis je n'ai plus jamais eu de soucis.
+De retour à la maison, j'ai emmené la moto chez [St Maur Motos](https://www.saintmaurmotos.fr/){:target="_blank"}. Ils ont pris le temps de regarder mais bon, je comprends, pas facile de trouver un truc d'autant plus que le boitier de diagnostic n'indique pas grand-chose. Ils ont fait une mise à jour de la cartographie. Depuis je n'ai plus jamais eu de soucis.
 
 
 
