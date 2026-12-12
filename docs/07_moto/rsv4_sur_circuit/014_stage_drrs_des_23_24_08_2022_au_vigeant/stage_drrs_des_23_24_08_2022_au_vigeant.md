@@ -5,13 +5,13 @@ lang: fr
 layout: default
 title: "Stage DRRS des 23 & 24/08/2022 au Vigeant"
 description: "Deux jours de stage DRRS au Vigeant sous 35 °C : jugulaire réparée, notes en vrac sur le bras intérieur, le regard, les chutes et la chaleur."
-image: docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_05_2022_au_vigeant/assets/img00.webp
+image: docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_08_2022_au_vigeant/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "RSV4 sur circuit"
 nav_order: 14
 date:               2022-08-25 21:03:30
-last_modified_date: 2026-12-12 14:40:17
+last_modified_date: 2026-12-12 14:56:54
 ---
 
 # {{ page.title }}

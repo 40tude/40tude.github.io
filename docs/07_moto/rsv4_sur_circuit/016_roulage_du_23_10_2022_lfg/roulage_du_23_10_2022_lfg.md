@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 16
 date:               2022-10-23 23:15:00
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 14:56:54
 ---
 
 # {{ page.title }}
@@ -312,7 +312,7 @@ Comme nous n'étions pas nombreux et on a donc pu bénéficier d'une faible dens
 
 Bon alors ?
 
-En fait, il s'est passé ce qui s'était passé au Vigeant [la dernière fois]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_05_2022_au_vigeant/stage_drrs_des_23_24_05_2022_au_vigeant.md%}){:target="_blank"}. Alors que d'habitude je pose le genou gauche, là c'est le droit que je posais. Typiquement je le posais au 4, 9 et 14. Je sens que pour les autres virages à droite je n'étais pas loin. En revanche pour les gauches... Je ne sais pas. En plus, encore une fois, ce sont dans les virages à gauche, que d'habitude, j'ai une meilleure position et que je pose le genou.
+En fait, il s'est passé ce qui s'était passé au Vigeant [la dernière fois]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_08_2022_au_vigeant/stage_drrs_des_23_24_08_2022_au_vigeant.md%}){:target="_blank"}. Alors que d'habitude je pose le genou gauche, là c'est le droit que je posais. Typiquement je le posais au 4, 9 et 14. Je sens que pour les autres virages à droite je n'étais pas loin. En revanche pour les gauches... Je ne sais pas. En plus, encore une fois, ce sont dans les virages à gauche, que d'habitude, j'ai une meilleure position et que je pose le genou.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img18.webp"

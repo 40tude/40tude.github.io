@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 30
 date:               2023-08-31 10:54:16
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 14:56:54
 ---
 
 # {{ page.title }}
@@ -354,7 +354,7 @@ Il y a un seul truc à noter sur la photo ci-dessous. Dorénavant, avant de coll
 À la fin de notre avant dernière séance (16H15, par-là), à la suite d'un problème mécanique, une moto a laissé beaucoup d'huile sur la piste après le pif-paf qui est au bout de la parabolique.
 Comme dans le même tour, ou celui d'avant, j'avais coupé le pif-paf en faisant un peu de moto cross, j'étais sorti en me disant qu'il fallait que je me calme et que je me reconcentre afin d'assurer dans la dernière session. Coup de pot car je crois que ce n'est pas moins de 3 motos qui sont parties au tas lorsqu'elles sont arrivées sur la portion de circuit en question.
 Franchement je comprends qu'on puisse être colère. C'est la faute à pas de chance mais bon, tu ne demandes rien à personne, il n'y a pas d'accrochage, tu ne tentes pas un truc improbable mais tu te retrouves malgré tout par terre avec beaucoup de frais sur la moto (dans mon cas la moto est complètement stock ou presque et la moindre vis coûte la peau des yeux... J'en parle [sur cette page]({%link docs/07_moto/rsv4_sur_circuit/027_preparation_roulages_s2_2023/preparation_roulages_s2_2023.md%}){:target="_blank"} par exemple).
-Comme les opérations de nettoyage prenaient pas mal de temps et que l'horloge tournait la piste a carrément été fermée. De toute façon je n'avais pas envie d'inaugurer la piste avec de l'absorbant dessus. Lire ou relire sur cette page ce qui s'était passé lors de la 1ere session, [le lendemain d'une casse moteur]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_05_2022_au_vigeant/stage_drrs_des_23_24_05_2022_au_vigeant.md%}){:target="_blank"} au Vigeant.
+Comme les opérations de nettoyage prenaient pas mal de temps et que l'horloge tournait la piste a carrément été fermée. De toute façon je n'avais pas envie d'inaugurer la piste avec de l'absorbant dessus. Lire ou relire sur cette page ce qui s'était passé lors de la 1ere session, [le lendemain d'une casse moteur]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_08_2022_au_vigeant/stage_drrs_des_23_24_08_2022_au_vigeant.md%}){:target="_blank"} au Vigeant.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img21.webp"
