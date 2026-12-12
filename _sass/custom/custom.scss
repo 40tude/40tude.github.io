@@ -365,3 +365,70 @@ blockquote.highlight-title > p:first-child {
     font-size: 0.9375rem !important;
   }
 }
+
+// -----------------------------------------------------------------------------
+// Sub-categories: make them stand out from plain articles.
+// A sub-category is a page with children (an index.md with pages whose
+// `parent` is its title). Top-level categories (Maths, Motos...) are already
+// distinct, so only the nested levels are styled.
+// - Sidebar: the theme adds a .nav-list-expander button to an item that has
+//   children; :has() picks those items, no HTML change needed.
+// - Index pages: the children list comes from
+//   _includes/components/children_nav.html (site override of the theme file),
+//   which splits it into .children-sections and .children-articles.
+// The folder icon is an inline SVG used as a mask, so it takes the link color.
+// Outline folder (stroke only, Lucide "folder", ISC license): a filled one
+// looked too heavy next to the text.
+// -----------------------------------------------------------------------------
+$folder-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/%3E%3C/svg%3E");
+
+@mixin folder-icon($size) {
+  content: "";
+  display: inline-block;
+  width: $size;
+  height: $size;
+  margin-right: 0.4em;
+  vertical-align: -0.1em;
+  background-color: currentColor;
+  mask: $folder-icon no-repeat center / contain;
+  -webkit-mask: $folder-icon no-repeat center / contain;
+}
+
+.site-nav .nav-list .nav-list .nav-list-item:has(> .nav-list-expander) > .nav-list-link {
+  font-weight: 600;
+
+  &::before {
+    @include folder-icon(0.95em);
+    opacity: 0.8;
+  }
+}
+
+.main-content .children-sections {
+  list-style: none;
+  padding-left: 0;
+
+  > li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid $border-color;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  a::before {
+    @include folder-icon(1em);
+    opacity: 0.85;
+  }
+
+  .children-count {
+    flex-shrink: 0;
+    color: $grey-dk-000;
+    font-size: 0.875em;
+    white-space: nowrap;
+  }
+}

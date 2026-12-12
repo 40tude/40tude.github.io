@@ -1,0 +1,140 @@
+{%- comment -%}
+  40tude: site override of the Just the Docs 0.12.0 file of the same name
+  (gems/just-the-docs-0.12.0/_includes/components/children_nav.html).
+  Only the rendering at the end changes (sections + article counts).
+  When upgrading Just the Docs, diff the theme file against this one and
+  carry over its changes.
+{%- endcomment -%}
+{%- comment -%}
+  Include as: {%- include components/children_nav.html -%}
+  Depends on: page, site, nav_breadcrumbs.
+  Results in: HTML for the children-navigation component.
+  Includes: components/nav/sorted.html, toc_heading_custom.html.
+  Overwrites:
+    nav_ancestor_links, nav_top_node_titles, nav_child_candidates, nav_children,
+    nav_child, nav_child_ok, nav_child_ancestor, nav_sorted.
+{%- endcomment -%}
+
+{%- comment -%}
+  Whether a page has any children is checked efficiently by inspecting the cached
+  site_nav. If the page has no children, nav_children is set to an empty array;
+  otherwise nav_children is left unset. (The site_nav is rendered the first time
+  it is included, and that may overwrite various variables.)
+{%- endcomment -%}
+
+{%- if page.has_children == false -%}
+  {%- assign nav_children = "" | split: "" -%}
+{%- else -%}
+
+  {%- capture site_nav -%}
+  {%- include_cached components/site_nav.html all=true -%}
+  {%- endcapture -%}
+
+  {%- assign nav_children = nil -%}
+
+  {%- capture nav_list_link -%}
+  <a href="{{ page.url | relative_url }}" class="nav-list-link">
+  {%- endcapture -%}
+
+  {%- capture nav_list_simple -%}
+  <ul class="nav-list">
+  {%- endcapture -%}
+
+  {%- assign nav_child_start = site_nav
+        | split: nav_list_link | last
+        | split: "</a>" | slice: 1 | first -%}
+
+  {%- assign nav_child_test = nav_child_start 
+        | remove_first: nav_list_simple | prepend: nav_list_simple -%}
+    
+  {%- if nav_child_start != nav_child_test -%}
+    {%- assign nav_children = "" | split: "" -%}
+  {%- endif -%}
+
+{%- endif -%}
+
+{%- unless nav_children -%}
+
+  {%- comment -%}
+    The layout is assumed to include components/breadcrumbs.html before this file,
+    otherwise it needs to be included here.
+  {%- endcomment -%}
+
+  {%- assign nav_ancestors = "" | split: "" -%}
+  {%- for nav_link in nav_breadcrumbs -%}
+    {%- assign nav_title = nav_link | split: ">" | slice: 1 | first | append: ">" | remove: "</a>" -%}
+    {%- assign nav_ancestors = nav_ancestors | push: nav_title -%}
+  {%- endfor -%}
+
+  {%- assign nav_parenthood = site[page.collection] | default: site.html_pages
+    | where_exp: "item", "item.title != nil" | group_by: "parent" -%}
+
+  {%- assign nav_top_nodes = nav_parenthood
+      | where_exp: "item", "item.name == ''" | map: "items" | first -%}
+
+  {% assign nav_top_node_titles = nav_top_nodes | map: "title" -%}
+
+  {%- include components/nav/children.html node=page ancestors=nav_ancestors all=true -%}
+
+{%- endunless -%}
+
+{%- if nav_children.size >= 1 -%}
+
+  {%- if page.child_nav_order == 'desc' or page.child_nav_order == 'reversed' -%}
+    {%- assign nav_children = nav_children | reverse -%}
+  {%- endif -%}
+
+  {%- comment -%}
+    40tude: split the children into sub-categories (pages that have children
+    of their own) and plain articles, and show how many articles each
+    sub-category holds, sub-sub-categories included. Styled in
+    _sass/custom/custom.scss (.children-sections).
+  {%- endcomment -%}
+  {%- assign nav_sections = "" | split: "" -%}
+  {%- assign nav_articles = "" | split: "" -%}
+  {%- for nav_child in nav_children -%}
+    {%- assign nav_grandchildren = site.html_pages | where: "parent", nav_child.title -%}
+    {%- if nav_grandchildren.size >= 1 -%}
+      {%- assign nav_sections = nav_sections | push: nav_child -%}
+    {%- else -%}
+      {%- assign nav_articles = nav_articles | push: nav_child -%}
+    {%- endif -%}
+  {%- endfor -%}
+
+<hr>
+{%- if nav_sections.size >= 1 %}
+<h2 class="text-delta">Sections</h2>
+<ul class="children-sections">
+  {%- for nav_child in nav_sections -%}
+    {%- if nav_child.name == "index.md" -%}
+      {%- assign nav_dir = nav_child.path | split: "/" | pop | join: "/" | append: "/" -%}
+      {%- assign nav_count = site.html_pages
+            | where_exp: "p", "p.path contains nav_dir"
+            | where_exp: "p", "p.name != 'index.md'"
+            | where_exp: "p", "p.title != nil" | size -%}
+    {%- else -%}
+      {%- assign nav_count = site.html_pages | where: "parent", nav_child.title | size -%}
+    {%- endif %}
+  <li>
+    <a href="{{ nav_child.url | relative_url }}">{{ nav_child.title }}</a>
+    <span class="children-count">{{ nav_count }} {% if nav_count == 1 %}article{% else %}articles{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- if nav_articles.size >= 1 %}
+{%- if nav_sections.size >= 1 %}
+<h2 class="text-delta">Articles</h2>
+{%- else %}
+{% include toc_heading_custom.html %}
+{%- endif %}
+<ul class="children-articles">
+  {% for nav_child in nav_articles %}
+  <li>
+    <a href="{{ nav_child.url | relative_url }}">{{ nav_child.title }}</a>{% if nav_child.summary %} - {{ nav_child.summary }}{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{%- endif %}
+
+{%- endif -%}
