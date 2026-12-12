@@ -12,7 +12,7 @@ parent: "Rust"
 nav_order: 160
 #math: mathjax
 date               : 2025-06-05 09:00:00
-last_modified_date : 2026-12-12 17:58:48
+last_modified_date : 2026-12-12 18:11:51
 ---
 
 # {{ page.title }}
@@ -72,14 +72,6 @@ fn main() {
 ## 2. `filter`
 
 Keeps elements matching a condition.
-
-<!-- ```rust
-fn main() {
-    let numbers = vec![1, 2, 3, 4];
-    let even: Vec<_> = numbers.iter().filter(|x| *x % 2 == 0).collect();
-    println!("{:?}", even); // [2, 4]
-}
-``` -->
 
 ```rust
 fn main() {
@@ -491,6 +483,43 @@ Found 11 outliers among 100 measurements (11.00%)
 
 ```
 
+#### Why is the third version slower?
+{: .no_toc }
+
+First, let's rule out the usual suspects:
+* It is **not** the `assert!()`. In the bench, the three functions start with the same `if nums.is_empty() { return false; }` test.
+* It is **not** the bounds checking either. We could think that `nums[i]` in the first two versions costs a check at each iteration while `.iter()` does not. In fact the compiler proves that `i` is always smaller than `nums.len()` and removes the checks.
+* It is **not** "functional programming is slow". The second version uses `.fold()` too and runs as fast as the `for` loop.
+
+To find the real reason, the only way is to look at the assembly code generated in release mode (`cargo rustc --release -- --emit asm`). The 3 functions are compiled the same way: the loop is unrolled 4 times (4 cells per turn). The difference lies in what happens for each cell.
+
+With the `for` loop (the range version is almost identical), the compiler keeps a single counter. It reads `nums[i]` directly with this counter:
+
+```nasm
+lea  rdx, [r8 + 3]                      ; i
+mov  r9, qword ptr [rcx + 8*r8 + 24]    ; nums[i]
+add  r9, rdx                            ; i + nums[i]
+cmp  r9, rax                            ; >= destination?
+jb   .next
+mov  rax, rdx                           ; destination = i
+```
+
+With `.iter().enumerate().rev()`, we stack 3 adapters. The slice iterator walks a **pointer** backward, `.enumerate()` maintains its own **counter**, and `.rev()` asks `.enumerate()` to compute the index from the end. The compiler does not manage to merge the pointer and the counter, so it keeps both alive and rebuilds the index of each cell in 2 steps:
+
+```nasm
+lea  r11, [rdx + r9]                    ; rebuild i...
+add  r11, -2                            ; ...in 2 steps
+mov  rsi, qword ptr [rax + 8*r9 - 16]   ; *ptr
+add  rsi, r11                           ; i + num
+cmp  rsi, r8                            ; >= destination?
+jb   .next
+mov  r8, r11                            ; destination = i
+```
+
+One more instruction per cell, plus 2 variables (instead of one) to update at the end of each turn. On such a tiny loop body this is significant. The code says the same thing, but the compiler does not generate the same machine code.
+
+Last point: I ran the bench again at the end of 2026 with rustc 1.100. The first 2 versions did not move (about 2.15 µs) while the third went down to 2.95 µs. The gap is now 1.4x instead of 2x. In other words, this kind of difference depends on the compiler version. Conclusion: the "elegant" version is usually as fast as the loop, sometimes not. Again, the only thing we can do is **measure**, and measure again after a compiler update.
+
 
 
 
@@ -523,4 +552,4 @@ Once you gain some confidence with these Top 10 functions, you should be well-eq
 * Ten functions are enough to start: `map`, `filter`, `fold`, `reduce`, `for_each`, `chain`, `zip`, `flatten`, `filter_map` and `any` / `all`.
 * The main benefit is not shorter code but **no mutation**: the intention is easier to read and the state is easier to reason about.
 * `.fold()` is the Swiss army knife: as soon as a `for` loop updates a single variable, think about it.
-* Do not assume anything about performance: the iterative version and the `.fold()` on a range run at the same speed, while another, equally "functional" version is 2 times slower. **Measure**.
+* Do not assume anything about performance: the iterative version and the `.fold()` on a range run at the same speed, while another, equally "functional" version is up to 2 times slower. **Measure**.
