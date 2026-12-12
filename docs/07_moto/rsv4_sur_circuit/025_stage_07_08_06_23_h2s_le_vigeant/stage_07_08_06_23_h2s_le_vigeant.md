@@ -3,18 +3,22 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Stage 07 & 08 06 23 - H2S - Le Vigeant"
+title: "Stage des 07 & 08/06/2023 - H2S - Le Vigeant"
+description: "Stage H2S de deux jours au Vigeant : PMSA le long de la ligne blanche, roues orientées au point de corde, slalom, pif-paf et suivi des pressions des pneus."
 image: docs/07_moto/rsv4_sur_circuit/025_stage_07_08_06_23_h2s_le_vigeant/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "RSV4 sur circuit"
 nav_order: 25
 date:               2023-06-08 23:10:32
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 15:17:27
 ---
 
 # {{ page.title }}
 {: .no_toc }
+
+{{ page.description }}
+{: .lead }
 
 
 
@@ -24,9 +28,9 @@ last_modified_date: 2026-12-12 09:01:12
 <!-- ###################################################################### -->
 ## Introduction
 
-J'avais fait un roulage avec H2S au Vigeant l'année dernière. Cela ne ce n'était pas bien passé. J'étais rentré de Corée, j'étais complètement décalé du point de vue des horaires, je n'avais pas la forme et en plus la météo n'était franchement pas tip-top. Le [compte rendu de l'époque]({%link docs/07_moto/rsv4_sur_circuit/013_stage_h2s_des_08_09_06_2022_au_vigeant/stage_h2s_des_08_09_06_2022_au_vigeant.md%}){:target="_blank"} est sur cette page.
+J'avais fait un roulage avec H2S au Vigeant l'année dernière. Cela ne s'était pas bien passé. J'étais rentré de Corée, j'étais complètement décalé du point de vue des horaires, je n'avais pas la forme et en plus la météo n'était franchement pas tip-top. Le [compte rendu de l'époque]({%link docs/07_moto/rsv4_sur_circuit/013_stage_h2s_des_08_09_06_2022_au_vigeant/stage_h2s_des_08_09_06_2022_au_vigeant.md%}){:target="_blank"} est sur cette page.
 
-Cette année, pas de décalage horaire, la météo semble correcte... Bon, ben, y a plus qu'à... Ah sinon, je commence ce CR en avance de phase et je vais essayer de le rédiger en cours de stage. Pour le reste je vais tenter de systématiser la prise de note sur le téléphone histoire de ne rien oublier. Bon, on verra ce que cela va donner.
+Cette année, pas de décalage horaire, la météo semble correcte... Bon, ben, y a plus qu'à... Ah sinon, je commence ce CR en avance de phase et je vais essayer de le rédiger en cours de stage. Pour le reste je vais tenter de systématiser la prise de notes sur le téléphone histoire de ne rien oublier. Bon, on verra ce que cela va donner.
 
 
 
@@ -36,53 +40,53 @@ Cette année, pas de décalage horaire, la météo semble correcte... Bon, ben, 
 <!-- ###################################################################### -->
 ## Prévisions France météo
 
-On va être honnête et reconnaitre, que pour une fois, ils ne se sont pas complètement plantés.
+On va être honnête et reconnaître que, pour une fois, ils ne se sont pas complètement plantés.
 
 Prévision du 31 mai
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt=""
+    alt="Capture de Météo-France du 31 mai pour Le Vigeant : risque d'orages le mercredi 7 juin, avec 17 à 26 degrés."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Prévision du 31 mai.</figcaption>
 </figure>
 
 
 Prévision du 02 juin
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
-    alt=""
+    alt="Capture de Météo-France du 2 juin pour Le Vigeant : jeudi 8 juin ensoleillé toute la journée, jusqu'à 28 degrés."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Prévision du 2 juin.</figcaption>
 </figure>
 
 
 Prévision du 05 juin
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
-    alt=""
+    alt="Capture de Météo-France du 5 juin pour Le Vigeant : éclaircies le jeudi 8 juin, 19 degrés le matin et 26 l'après-midi."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Prévision du 5 juin.</figcaption>
 </figure>
 
 
 Prévision du 06 juin
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img03.webp"
-    alt=""
+    alt="Capture de Météo-France du 6 juin pour Le Vigeant : éclaircies le jeudi 8 juin, jusqu'à 29 degrés l'après-midi."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Prévision du 6 juin.</figcaption>
 </figure>
 
 
@@ -95,40 +99,40 @@ Prévision du 06 juin
 
 Je démonte le bas de carénage. Aucune trace d'huile ou autre. Le souci semble définitivement réglé, c'est normal mais bon, on va dire que c'est bien.
 
-Lors du [roulage à la Ferté Gaucher]({%link docs/07_moto/rsv4_sur_circuit/023_roulage_du_14_05_23_lfg/roulage_du_14_05_23_lfg.md%}){:target="_blank"}, début mai, j'avais perdu une des 3 vis de la contre tôle du pot d'échappement. J'en ai commandé 3 (on ne peut pas les commander à l'unité) et j'ai aussi commandé 3 vis (même raison) pour fixer l'arrière du bas de carénage (elle aussi est partie toute seule). C'est carrément du vol. J'ai payé 48.56 € pour 6 malheureuses vis qui ne sont même pas en titane mais en fer à ferrer les ânes. C'est honteux.
+Lors du [roulage à La Ferté-Gaucher]({%link docs/07_moto/rsv4_sur_circuit/023_roulage_du_14_05_23_lfg/roulage_du_14_05_23_lfg.md%}){:target="_blank"}, début mai, j'avais perdu une des 3 vis de la contre-tôle du pot d'échappement. J'en ai commandé 3 (on ne peut pas les commander à l'unité) et j'ai aussi commandé 3 vis (même raison) pour fixer l'arrière du bas de carénage (elle aussi est partie toute seule). C'est carrément du vol. J'ai payé 48.56 € pour 6 malheureuses vis qui ne sont même pas en titane mais en fer à ferrer les ânes. C'est honteux.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img04.webp"
-    alt=""
+    alt="Petits sachets plastique Aprilia contenant les vis d'origine commandées, posés sur une table."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>6 vis à prix d'or.</figcaption>
 </figure>
 
 
-J'aurai pu les commander ailleurs mais je voulais retrouver des pièces d'origine. Franchement Mr Aprilia, ce n'est pas honnête de pratiquer de tels tarifs. J'ai remplacé les 2 vis.
+J'aurais pu les commander ailleurs mais je voulais retrouver des pièces d'origine. Franchement Mr Aprilia, ce n'est pas honnête de pratiquer de tels tarifs. J'ai remplacé les 2 vis.
 
 J'ai un peu de temps, j'en profite pour aller voir l'état dans lequel se trouve le pignon de sortie de boîte. Ce n'est pas très difficile et les [instructions à suivre]({%link docs/07_moto/rsv4_sur_circuit/010_changement_couronne_et_psb/changement_couronne_et_psb.md%}){:target="_blank"} sont sur cette page. Je m'attendais à plus de graisse que ça. En revanche je suis un peu déçu de trouver des traces de rouille sur le pignon. De même, je trouve que l'état de la tige du shifter laisse à désirer. Je n'ai pas pris de photos sur le moment mais on dirait qu'elle est oxydée. Bizarre...
 
 Un bon coup d'essence désaromatisée, un coup de soufflette et le tour est joué.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img05.webp"
-    alt=""
+    alt="Pignon de sortie de boîte du RSV4, carter retiré, avec la chaîne grasse et quelques traces de rouille."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le pignon de sortie de boîte.</figcaption>
 </figure>
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img06.webp"
-    alt=""
+    alt="Pignon de sortie de boîte nettoyé à l'essence désaromatisée, chaîne et tige du shifter visibles autour."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Après nettoyage.</figcaption>
 </figure>
 
 
@@ -136,25 +140,25 @@ Je démonte un des étriers de frein pour mesurer les plaquettes. Les [instructi
 
 Bizarrement ce sont les pneus qui m'ont pris plus de temps. Quand je regarde le pneu AR voilà ce que je vois.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img07.webp"
-    alt=""
+    alt="Pneu arrière vu de près, l'avant de la rainure est plus haut que l'arrière, signe d'un rebond trop lent."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le pneu arrière avant le stage.</figcaption>
 </figure>
 
 
 Faut remarquer que l'avant de la rainure est plus haut que l'arrière. Le rebond est donc trop lent. J'enlève 2 clics. C'est un peu la misère car la molette n'est pas du tout facile à atteindre.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img08.webp"
-    alt=""
+    alt="Schéma Sachs de l'amortisseur arrière tiré du manuel, avec les repères numérotés des réglages et les cotes A et B."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>L'amortisseur arrière Sachs.</figcaption>
 </figure>
 
 
@@ -162,17 +166,17 @@ Si besoin, relire cette page à propos de la [lecture des pneus]({%link docs/07_
 
 En ce qui concerne l'avant, voilà ce que je vois.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img09.webp"
-    alt=""
+    alt="Pneu avant chargé de gomme accumulée à l'arrière de la rainure transversale, signe possible de sous-gonflage."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le pneu avant avant le stage.</figcaption>
 </figure>
 
 
-Difficile à dire si la gomme à l'arrière de la rainure transversale est due à un problème de rebond (trop rapide du coup) ou à de la collecte de gomme. Je ne change rien. Enfin, je pense que toute cette gomme accumulée sur le pneu est le signe que le pneu est sous gonflé...
+Difficile à dire si la gomme à l'arrière de la rainure transversale est due à un problème de rebond (trop rapide du coup) ou à de la collecte de gomme. Je ne change rien. Enfin, je pense que toute cette gomme accumulée sur le pneu est le signe que le pneu est sous-gonflé...
 
 J'effectue une recherche dans mes mails et je retrouve un message de Pirelli à propos du SuperCorsa SC. Voilà ce qu'ils disaient à l'époque :
 
@@ -206,15 +210,15 @@ Si je veux retrouver 2.1 et 1.8, lors du stage, comme je n'aurai toujours pas le
 <!-- ###################################################################### -->
 ## La veille
 
-Record battu. À 7H15 tout est chargé. Je vais partir dans la matinée afin d'arriver de bonne heure et de pouvoir aller courir autour du circuit en fin d'après-midi. Motivé le garçon moi je dis. On sent qu'il a envie 😊.
+Record battu. À 7 h 15 tout est chargé. Je vais partir dans la matinée afin d'arriver de bonne heure et de pouvoir aller courir autour du circuit en fin d'après-midi. Motivé le garçon moi je dis. On sent qu'il a envie 😊.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img10.webp"
-    alt=""
+    alt="RSV4 sanglé sur sa remorque orange attelée au Duster, garé dans la rue de bon matin, prêt à partir."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Tout est chargé à 7 h 15.</figcaption>
 </figure>
 
 
@@ -222,11 +226,11 @@ Quand j'arrive le camion H2S est déjà là. Je suis le second sur l'aire plane,
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img11.webp"
-    alt=""
+    alt="Grand camion de l'école H2S Yamaha Racing garé derrière le grillage du paddock du Vigeant."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le camion H2S est déjà là.</figcaption>
 </figure>
 
 
@@ -234,22 +238,22 @@ L'installation est rapide.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img12.webp"
-    alt=""
+    alt="Barnum bleu monté sur l'aire plane avec la remorque orange dessous, la voiture garée à côté."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Installation rapide.</figcaption>
 </figure>
 
 
-Je vais faire les formalités administratives. À priori il manque la Responsabilité Civile. Je suis certains qu'on ne m'a rien demandé lors de l'inscription. Bon, je vais leur envoyer par mail tout à l'heure.
+Je vais faire les formalités administratives. A priori il manque la Responsabilité Civile. Je suis certain qu'on ne m'a rien demandé lors de l'inscription. Bon, je vais leur envoyer par mail tout à l'heure.
 
 
 <!-- ---------------------------------------------------------------------- -->
 #### Note
 {: .no_toc }
 
-Pensez à venir avec une RC et/ou à être sûr de l'avoir envoyé.
+Pensez à venir avec une RC et/ou à être sûr de l'avoir envoyée.
 
 Je laisse la moto dans un des box H2S et je lui colle ses stickers. Un pour le numéro, un autre pour le groupe (je suis en intermédiaire) et un dernier à mettre à gauche qui sert pour les chronos. Je pense que sur un stage ça ne vaut pas le coup mais bon ça permet, le cas échéant, de réorganiser les groupes. En roulage classique le principe est vraiment bien et plus "léger" qu'un transpondeur.
 
@@ -262,31 +266,31 @@ Je crois que dorénavant je vais emmener du scotch bleu à peinture. L'idée c'e
 
 Quand je suis arrivé au box, un des gars m'a dit que la moto fumait un peu, je ne me suis pas inquiété plus que ça...
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img13.webp"
-    alt=""
+    alt="Avant du RSV4 dans un box H2S, bulle ornée du numéro 2 et du sticker du groupe, chaises bleues autour."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Les stickers sont posés.</figcaption>
 </figure>
 
 
 Allez, je m'équipe et je vais faire un tour du circuit en courant. Il fait chaud, bien chaud... Sous cette chaleur, un tour c'est bien...
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img14.webp"
-    alt=""
+    alt="Capture Garmin d'un tour du circuit du Vigeant en courant : 3,93 km en 23 min 52 s, avec la trace sur la carte."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Un tour de circuit à pied.</figcaption>
 </figure>
 
 
-J'aurai pu refaire un tour en marchand et prendre d'autres photos mais je n'ai pas envie d'aller dîner trop tard et je dois envoyer la RC par mail. Allez à la douche.
+J'aurais pu refaire un tour en marchant et prendre d'autres photos mais je n'ai pas envie d'aller dîner trop tard et je dois envoyer la RC par mail. Allez à la douche.
 
-Bonne nouvelle, j'ai trouvé un nouveau restaurant. [Restaurant de la Châtellenie](https://www.lachatellenie.fr/restaurant-hotel-availles-limouzine-vallee-vienne-charente){:target="_blank"}, 1 rue du commerce à Availles-Limouzine (05 49 84 31 31). C'est à 10 minutes du circuit.
+Bonne nouvelle, j'ai trouvé un nouveau restaurant. [Restaurant de la Châtellenie](https://www.lachatellenie.fr/restaurant-hotel-availles-limouzine-vallee-vienne-charente){:target="_blank"}, 1 rue du Commerce à Availles-Limouzine (05 49 84 31 31). C'est à 10 minutes du circuit.
 
 Je rentre de bonne heure, je marche un peu et je vais me coucher pour être en forme demain matin.
 
@@ -298,57 +302,57 @@ Je rentre de bonne heure, je marche un peu et je vais me coucher pour être en f
 <!-- ###################################################################### -->
 ## Le 07 juin
 
-Levé 06H30, petit déjeuner à 07H00, je suis sur l'aire plane à 07H30. Toujours pareil, toujours magique, ça s'est rempli pendant la nuit. Ça fait penser aux champignons après une averse...
+Levé 6 h 30, petit déjeuner à 7 h, je suis sur l'aire plane à 7 h 30. Toujours pareil, toujours magique, ça s'est rempli pendant la nuit. Ça fait penser aux champignons après une averse...
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img15.webp"
-    alt=""
+    alt="Aire plane au petit matin avec un fourgon Citroën, des camping-cars et un barnum bleu abritant des motos."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>L'aire plane à 7 h 30.</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img16.webp"
-    alt=""
+    alt="Aire plane presque pleine sous un ciel bleu, voitures et barnums rouges installés pendant la nuit."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Rempli pendant la nuit.</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img17.webp"
-    alt=""
+    alt="Camion et drapeaux Yamaha et H2S devant les stands, avec un Bibendum Michelin gonflable."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le stand H2S.</figcaption>
 </figure>
 
 
 J'anticipe la chaleur et la gestion de l'ombre en installant un des côtés du barnum. Sinon, deux grosses innovations... J'emporte dorénavant une pendule. Franchement c'est trop bien. J'ai été idiot de ne pas l'avoir fait avant. C'est celle de l'atelier, j'ai fait un trou pour passer un zip (et donc, oui, il ne faudra pas oublier le zip dans la [check-list]({%link docs/07_moto/003_checklist_roulage/checklist_roulage.md%}){:target="_blank"}).
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img18.webp"
-    alt=""
+    alt="Pendule d'atelier suspendue sous le barnum par un zip, avec une voiture au coffre ouvert en arrière-plan."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>La pendule sous le barnum.</figcaption>
 </figure>
 
 
-Avant de venir j'ai acheté un fauteuil chez Decathlon (50€). Le truc c'est que par rapport au siège de pêcheur que j'utilisais avant, celui-là possède un dossier qui s'incline. Je peux donc poser ma tête et reposer mon cou... Le luxe suprême... Je ne sais pas si je vais me relever à 14H00 cet après-midi. Au niveau de l'encombrement, une fois plié il fait la même taille que la table. C'est impeccable pour le rangement dans la voiture.
+Avant de venir j'ai acheté un fauteuil chez Decathlon (50 €). Le truc c'est que par rapport au siège de pêcheur que j'utilisais avant, celui-là possède un dossier qui s'incline. Je peux donc poser ma tête et reposer mon cou... Le luxe suprême... Je ne sais pas si je vais me relever à 14 h cet après-midi. Au niveau de l'encombrement, une fois plié il fait la même taille que la table. C'est impeccable pour le rangement dans la voiture.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img19.webp"
-    alt=""
+    alt="RSV4 sous le barnum à côté du nouveau fauteuil pliant inclinable, d'une petite table et d'un ventilateur."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le nouveau fauteuil.</figcaption>
 </figure>
 
 
@@ -362,11 +366,11 @@ Allez, il va être temps d'assister au briefing général qui ouvre le bal...
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img20.webp"
-    alt=""
+    alt="Stand H2S devant les box, barnums Yamaha bleus, quads et motos alignés sous le soleil."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Direction le briefing.</figcaption>
 </figure>
 
 
@@ -374,32 +378,32 @@ Allez, il va être temps d'assister au briefing général qui ouvre le bal...
 ### Agenda de la journée
 {: .no_toc }
 
-Bizarrement il n'y a pas de programme distribué/affiché. J'ai posé la question et on m'a répondu que c'était les instructeurs qui allaient gérer... Bizarre. Quoiqu'il en soit, aujourd'hui on a 5 roulages. Deux le matin et trois l'après-midi. La piste est occupée de 9H00 à 12H30 puis de 14H00 à 17H30. Ensuite de 18H00 à 20H00 il y aura des voitures sur la piste (donc pas possible d'aller faire un tour à pied).
+Bizarrement il n'y a pas de programme distribué/affiché. J'ai posé la question et on m'a répondu que c'était les instructeurs qui allaient gérer... Bizarre. Quoi qu'il en soit, aujourd'hui on a 5 roulages. Deux le matin et trois l'après-midi. La piste est occupée de 9 h à 12 h 30 puis de 14 h à 17 h 30. Ensuite de 18 h à 20 h il y aura des voitures sur la piste (donc pas possible d'aller faire un tour à pied).
 
-En fait sur ce stage, j'ai fait l'effort d'aller à toutes les sessions en salle avec mon téléphone et à prendre des notes avec le stylet. Franchement je ne regrette vraiment pas. Je vais continuer à le faire car alors que j'écris ce billet, cela permet de bien se remettre les idées en place, de se rappeler d'autres points etc. En plus je peux faire des dessins, prendre des photos etc.
+En fait sur ce stage, j'ai fait l'effort d'aller à toutes les sessions en salle avec mon téléphone et de prendre des notes avec le stylet. Franchement je ne regrette vraiment pas. Je vais continuer à le faire car alors que j'écris ce billet, cela permet de bien se remettre les idées en place, de se rappeler d'autres points etc. En plus je peux faire des dessins, prendre des photos etc.
 
-| 9H00 - 9H30 | Réunion générale en combine pour pas perdre de temps. Les rouges prennent la piste à 9H30 pour 20 minutes. |
+| 9 h - 9 h 30 | Réunion générale en combine pour pas perdre de temps. Les rouges prennent la piste à 9 h 30 pour 20 minutes. |
 | --- | --- |
-| 9H30 - 9H50 | Pas de session théorique. On commence la journée avec un roulage libre |
-| 9H50 - 10H10 | Premier Roulage de notre groupe |
+| 9 h 30 - 9 h 50 | Pas de session théorique. On commence la journée avec un roulage libre |
+| 9 h 50 - 10 h 10 | Premier Roulage de notre groupe |
 |  | Debrief Premier Roulage |
-|  | Etude du Second Virage |
+|  | Étude du Second Virage |
 |  | Roulage Second Virage |
 |  | Debrief Second Virage |
 |  | Pause déjeuner. |
-|  | Etude du Dernier Virage |
+|  | Étude du Dernier Virage |
 |  | Roulage Dernier Virage |
 |  | Debrief Dernier Virage |
-|  | Etude Freinage |
+|  | Étude Freinage |
 |  | Roulage Freinage |
 |  | Debrief Freinage |
-|  | Etude du Trop tard |
+|  | Étude du Trop tard |
 |  | Roulage Trop Tard |
 |  | Debrief vidéo du Trop Tard |
-| 18H00 | Apéro près du camion pour ceux qui veulent |
-| 20H00 | Grillades au restaurant pour ceux qui veulent |
+| 18 h | Apéro près du camion pour ceux qui veulent |
+| 20 h | Grillades au restaurant pour ceux qui veulent |
 
-Chaque session pratique est donc entourée d'une session de préparation et d'une session de debriefing vidéo. Chaque session aborde un point technique différent et se met en oeuvre à un endroit particulier du circuit.
+Chaque session pratique est donc entourée d'une session de préparation et d'une session de debriefing vidéo. Chaque session aborde un point technique différent et se met en œuvre à un endroit particulier du circuit.
 
 
 <!-- ###################################################################### -->
@@ -410,38 +414,38 @@ Hyper classique. Présentation de l'équipe, rappel sur les consignes de sécuri
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img21.webp"
-    alt=""
+    alt="Salle de briefing climatisée avec un écran, une table nappée Yamaha et l'équipe H2S en tenue bleue."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>La salle de briefing.</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img22.webp"
-    alt=""
+    alt="Équipe d'instructeurs H2S debout devant la table Yamaha Racing pendant la présentation du stage."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>L'équipe H2S.</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img23.webp"
-    alt=""
+    alt="Stagiaires en combinaison de cuir assis serrés dans la salle pendant le briefing général."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Les stagiaires attentifs.</figcaption>
 </figure>
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img24.webp"
-    alt=""
+    alt="Trois instructeurs adossés au mur de la salle, l'un porte des chaussettes au drapeau américain."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Les instructeurs.</figcaption>
 </figure>
 
 
@@ -472,7 +476,7 @@ On en prend un peu plein la tête 🥴.
 
 * Manque de vitesse dans les mises sur l'angle...
 
-* Bienvenu dans le groupe des intermédiaires...
+* Bienvenue dans le groupe des intermédiaires...
 
 * Vous savez ce qu'il faut faire mais vous ne le faites pas et/ou vous ne le faites pas bien et/ou en tout cas, vous ne le faites pas systématiquement.
 
@@ -480,16 +484,16 @@ On décortique un "tour parfait" à l'aide d'une vidéo. H2S est bien équipé c
 
 
 <!-- ###################################################################### -->
-### Etude du Second Virage
+### Étude du Second Virage
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img25.webp"
-    alt=""
+    alt="Plan du virage 2 du Vigeant avec la trajectoire en rouge, les points de corde en orange et le numéro des virages."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le virage 2.</figcaption>
 </figure>
 
 
@@ -501,17 +505,17 @@ Il faut accélérer franchement et le cas échéant, passer la 3 dans le petit b
 
 Pourquoi **"il faut arriver au PMSA en longeant la ligne blanche"** ? Séquence explications à l'aide du superbe crobar ci-dessous... Le 1 est en bas, on ne le voit pas. Avec la trajectoire rouge on est sorti large du 1, sur le vibreur tout à gauche et on a visé le PMSA. On trace une diagonale, on traverse la piste et au PMSA il faut faire pivoter la moto d'un angle Beta. Si maintenant on est sur la trajectoire verte, on est sorti comme on veut du 1 mais on a fait l'effort de se rabattre le long de la ligne AVANT le PMSA. Du coup, il faut faire pivoter la moto d'un angle Alpha qui est beaucoup plus petit. À vitesse d'exécution identique on mettra donc moins de temps à mettre la moto sur l'angle si on suit la trajectoire verte plutôt que la rouge.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img26.webp"
-    alt=""
+    alt="Croquis à main levée de l'entrée du virage 2 : trajectoires rouge et verte, angles alpha et bêta, PMSA et PC."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Arriver au PMSA en longeant la ligne.</figcaption>
 </figure>
 
 
-On peut imaginer qu'un pilote qui est rapide lors de la mise sur l'angle sorte sur le vibreur du 1, arrive mi-piste au PMSA du 2, claque la moto et rejoigne le PC du 2. Du coup il parcoure une distance moins longue, mais bon pour l'instant, on va se la jouer "académique" et suivre ce qu'on nous dit.
+On peut imaginer qu'un pilote qui est rapide lors de la mise sur l'angle sorte sur le vibreur du 1, arrive mi-piste au PMSA du 2, claque la moto et rejoigne le PC du 2. Du coup il parcourt une distance moins longue, mais bon pour l'instant, on va se la jouer "académique" et suivre ce qu'on nous dit.
 
 Il faut vraiment attendre et atteindre le PMSA. On ne fait pas la mise sur l'angle un ou deux mètres avant. Non, non c'est au PMSA. Point.
 
@@ -537,7 +541,7 @@ Lors du prochain roulage
 
 * Sortir mi-piste du virage précédent si besoin.
 
-Ensuite, à la sortie du 2, même principe. On se débrouille comme on veut mais il faut être en train de longer la bande blanche quand on arrive au PMSA du Trop Vite (virage 3). Du coup, en sortie du 2 il faut peut-être rester 1/2 ou 2/3 piste et éviter d'aller chercher le vibreur extérieur. Faut garder la tête en bas, contre braquer en [tirant sur le bracelet intérieur]({%link docs/07_moto/001_notes_pilotage/007_contre_braquage_en_sortie_de_virage/contre_braquage_en_sortie_de_virage.md%}){:target="_blank"} etc. Sinon, on n'aura pas le temps de revenir à gauche et de longer le PMSA. Le truc c'est que le PMSA du 3 est très important car c'est le point d'entrée du double droit (le Trop Vite) qui conditionne la longue ligne droite. Il faut accélérer jusqu'au PMSA du 3, ne pas freiner mais couper quand on fait passer la moto sur l'angle. Mais bon, j'anticipe un peu...
+Ensuite, à la sortie du 2, même principe. On se débrouille comme on veut mais il faut être en train de longer la bande blanche quand on arrive au PMSA du Trop Vite (virage 3). Du coup, en sortie du 2 il faut peut-être rester 1/2 ou 2/3 piste et éviter d'aller chercher le vibreur extérieur. Faut garder la tête en bas, contre-braquer en [tirant sur le bracelet intérieur]({%link docs/07_moto/001_notes_pilotage/007_contre_braquage_en_sortie_de_virage/contre_braquage_en_sortie_de_virage.md%}){:target="_blank"} etc. Sinon, on n'aura pas le temps de revenir à gauche et de longer le PMSA. Le truc c'est que le PMSA du 3 est très important car c'est le point d'entrée du double droit (le Trop Vite) qui conditionne la longue ligne droite. Il faut accélérer jusqu'au PMSA du 3, ne pas freiner mais couper quand on fait passer la moto sur l'angle. Mais bon, j'anticipe un peu...
 
 
 <!-- ---------------------------------------------------------------------- -->
@@ -552,42 +556,41 @@ Ensuite, à la sortie du 2, même principe. On se débrouille comme on veut mais
 
 * **Relève, accélère, freine, plaque... Faut mettre du rythme**
 
-Je le redis pour que ça rentre bien... "Au point de corde, les roues de la moto sont orientées dans la bonne direction". Cela veut dire que si on fait un arrêt sur image quand la moto est au point de corde, si on la redresse et si on met 100% gaz elle part vers le point de sortie et pas vers le bac à gravier.
+Je le redis pour que ça rentre bien... "Au point de corde, les roues de la moto sont orientées dans la bonne direction". Cela veut dire que si on fait un arrêt sur image quand la moto est au point de corde, si on la redresse et si on met 100 % gaz elle part vers le point de sortie et pas vers le bac à gravier.
 
-Il faut donc faire pivoter la moto bien avant le PC (au point de pivot, le bout du V, pendant la phase neutre). On commence à enrouler les gaz avant le PC. Idéalement on doit être 100% gaz au PC (idéalement...). C'est safe car la moto va dans la bonne direction et qu'elle se relève. Le genou était au sol AVANT le PC, quand on faisait pivoter la moto. Au PC, on a plus le genou au sol, on est en train de relever la moto [en tirant sur le bracelet intérieur]({%link docs/07_moto/001_notes_pilotage/007_contre_braquage_en_sortie_de_virage/contre_braquage_en_sortie_de_virage.md%}){:target="_blank"} et on accélère fort.
+Il faut donc faire pivoter la moto bien avant le PC (au point de pivot, le bout du V, pendant la phase neutre). On commence à enrouler les gaz avant le PC. Idéalement on doit être 100 % gaz au PC (idéalement...). C'est safe car la moto va dans la bonne direction et qu'elle se relève. Le genou était au sol AVANT le PC, quand on faisait pivoter la moto. Au PC, on n'a plus le genou au sol, on est en train de relever la moto [en tirant sur le bracelet intérieur]({%link docs/07_moto/001_notes_pilotage/007_contre_braquage_en_sortie_de_virage/contre_braquage_en_sortie_de_virage.md%}){:target="_blank"} et on accélère fort.
 
-Séquence explications avec un crobar. On arrive par la gauche et on sort à droite. Avec la ligne rouge, quand la moto est à la corde, ses roues montrent la direction du bac à gravier. Ce n'est pas bon. Avec la bleue, le point de corde est plus loin et surtout les roues sont dans la direction du PS. Imagine qu'on arrête le temps. On prend la moto "verte", on la met verticale sur ses 2 roues et on met 100% gaz. Ensuite on remet le temps en route. Qu'est-ce qui va se passer ? La moto va sortir comme une balle vers le PS. C'est ça qu'il faut chercher à reproduire. On s'enfonce dans le virage, on a un point de pivot très loin qui nous permet d'arriver au PC avec de l'angle mais des roues dans la bonne direction et de plus en plus de gaz.
+Séquence explications avec un crobar. On arrive par la gauche et on sort à droite. Avec la ligne rouge, quand la moto est à la corde, ses roues montrent la direction du bac à gravier. Ce n'est pas bon. Avec la bleue, le point de corde est plus loin et surtout les roues sont dans la direction du PS. Imagine qu'on arrête le temps. On prend la moto "verte", on la met verticale sur ses 2 roues et on met 100 % gaz. Ensuite on remet le temps en route. Qu'est-ce qui va se passer ? La moto va sortir comme une balle vers le PS. C'est ça qu'il faut chercher à reproduire. On s'enfonce dans le virage, on a un point de pivot très loin qui nous permet d'arriver au PC avec de l'angle mais des roues dans la bonne direction et de plus en plus de gaz.
 
 Une autre façon de voir les choses, c'est de tracer la trajectoire en parcourant le circuit à l'envers. Avec ton crayon, tu pars du PS, tu traces une ligne vers le PC, tu continues à remonter jusqu'au point de pivot et tu rejoins le PMSA.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img27.webp"
-    alt=""
+    alt="Croquis d'un virage avec point de pivot PV et point de corde PC, trajectoire rouge trop serrée et bleue plus profonde."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Les roues dans la bonne direction au PC.</figcaption>
 </figure>
 
 
-Ci-dessus la trajectoire rouge est une trajectoire "de l'espace", un peu improbable. OK, mais ce serait exactement le même problème si le pilote s'était jeté trop tôt à la corde et longeait l'intérieur du virage pendant 3H à 2 à l'heure. Là, à chaque seconde ses roues ne sont pas dans la bonne direction. Il ne peut que mettre un filet de gaz pour compenser le survirage de la moto et attendre que ses roues soient dans la bonne direction pour ouvrir. Il ne peut même pas commencer à enrouler car sinon il va s'écarter de la corde, il devra mettre plus d'angle pour compenser et ça, gaz et angle en même temps, c'est une source d'ennuis.
+Ci-dessus la trajectoire rouge est une trajectoire "de l'espace", un peu improbable. OK, mais ce serait exactement le même problème si le pilote s'était jeté trop tôt à la corde et longeait l'intérieur du virage pendant 3 h à 2 à l'heure. Là, à chaque seconde ses roues ne sont pas dans la bonne direction. Il ne peut que mettre un filet de gaz pour compenser le survirage de la moto et attendre que ses roues soient dans la bonne direction pour ouvrir. Il ne peut même pas commencer à enrouler car sinon il va s'écarter de la corde, il devra mettre plus d'angle pour compenser et ça, gaz et angle en même temps, c'est une source d'ennuis.
 
-Je crois que dans mon cas, comme je ne vais pas au PMSA au millimètre près et que ma mise sur l'angle est lente, j'ai toujours le genou au sol au PC (la moto est donc toujours en train de tourner). En plus, je soupçonne après coup, que c'est un truc que je cherche à faire : "le genou au sol au niveau du cône du PC". Dorénavant, il faut vraiment que j'ai l'impression de "perdre du temps" pour aller chercher le point de pivot PV, ne plus chercher à avoir le genou au sol au PC et m'assurer que les roues sont bien orientées quand j'arrive au PC.
+Je crois que dans mon cas, comme je ne vais pas au PMSA au millimètre près et que ma mise sur l'angle est lente, j'ai toujours le genou au sol au PC (la moto est donc toujours en train de tourner). En plus, je soupçonne après coup, que c'est un truc que je cherche à faire : "le genou au sol au niveau du cône du PC". Dorénavant, il faut vraiment que j'aie l'impression de "perdre du temps" pour aller chercher le point de pivot PV, ne plus chercher à avoir le genou au sol au PC et m'assurer que les roues sont bien orientées quand j'arrive au PC.
 
-Le cas échéant, on peut voir ou revoir cette vidéo (si besoin mets les sous-titres et la vitesse de lecture à 75%)
+Le cas échéant, on peut voir ou revoir cette vidéo (si besoin mets les sous-titres et la vitesse de lecture à 75 %)
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
     src="https://www.youtube.com/embed/aPuPZeclfxY?start=252"
     loading="lazy"
-    title="Vidéo YouTube"
+    title="[1/2] How to ride FAST on track? How to IMPROVE your LAPTIMES? - Part 1: Braking, cornering, lines"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">
-</figcaption>
+<figcaption style="text-align: center;">Freinage, virages et trajectoires, en anglais.</figcaption>
 </figure>
 
 
@@ -595,14 +598,14 @@ Le cas échéant, on peut voir ou revoir cette vidéo (si besoin mets les sous-t
 ### Roulage du Second Virage
 {: .no_toc }
 
-Je suis content. Moi qui ne pose pratiquement jamais le genou là, je le pose en sortie du 1 et au Buisson. Deux virages à droite. Bizarrement ce sont aussi des virages où on est obligé d'aller assez loin avant de faire pivoter la moto. Y aurait-il une relation de cause à effet avec les explications précédentes ? [Mystère...](https://youtube.com/clip/UgkxemCfCqPlRPv2FB5ptWMH7IfobuPV6iF-?feature=share9){:target="_blank"}
+Je suis content. Moi qui ne pose pratiquement jamais le genou là, je le pose en sortie du 1 et au Buisson. Deux virages à droite. Bizarrement ce sont aussi des virages où on est obligé d'aller assez loin avant de faire pivoter la moto. Y aurait-il une relation de cause à effet avec les explications précédentes ? [Mystère...](https://youtube.com/clip/UgkxemCfCqPlRPv2FB5ptWMH7IfobuPV6iF-){:target="_blank"}
 
 
 <!-- ---------------------------------------------------------------------- -->
-#### Ce que je n'ai pas fait et que j'aurai dû faire
+#### Ce que je n'ai pas fait et que j'aurais dû faire
 {: .no_toc }
 
-À la réflexion, de retour devant l'écran du PC je me dis que lors des sessions de roulages, j'aurai dû lever le pied sur le reste du circuit (pas rouler à 2 à l'heure et se mettre sur un faux rythme non plus) et mettre le paquet (en concentration, en vitesse d'exécution...) sur LA partie du circuit où se déroulait l'exercice. De toute façon lors des sessions de mise en pratique, ce n'est pas là qu'on va faire claquer une pendule. Du coup ce n'est peut-être pas utile de tout donner sur un freinage à un bout du circuit si c'est pour arriver en apnée, crevé, déconcentré sur la zone de l'exercice où on est sensé travailler le Pif-Paf. Je pense que je vais faire ça lors du prochain stage. Par exemple, se préparer pendant 2/3 du circuit et être 100% focus pendant l'autre 1/3, là où se trouve la zone de l'exercice.
+À la réflexion, de retour devant l'écran du PC je me dis que lors des sessions de roulages, j'aurais dû lever le pied sur le reste du circuit (pas rouler à 2 à l'heure et se mettre sur un faux rythme non plus) et mettre le paquet (en concentration, en vitesse d'exécution...) sur LA partie du circuit où se déroulait l'exercice. De toute façon lors des sessions de mise en pratique, ce n'est pas là qu'on va faire claquer une pendule. Du coup ce n'est peut-être pas utile de tout donner sur un freinage à un bout du circuit si c'est pour arriver en apnée, crevé, déconcentré sur la zone de l'exercice où on est censé travailler le Pif-Paf. Je pense que je vais faire ça lors du prochain stage. Par exemple, se préparer pendant 2/3 du circuit et être 100 % focus pendant l'autre 1/3, là où se trouve la zone de l'exercice.
 
 
 <!-- ###################################################################### -->
@@ -638,16 +641,16 @@ Sinon je ne change pas une formule qui gagne. Asperge, sardines et filet de maqu
 
 
 <!-- ###################################################################### -->
-### Etude du Dernier Virage
+### Étude du Dernier Virage
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img28.webp"
-    alt=""
+    alt="Plan du dernier virage du Vigeant avant la ligne droite des stands, trajectoire en rouge et points de corde en orange."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le dernier virage.</figcaption>
 </figure>
 
 
@@ -659,7 +662,7 @@ C'est un virage lent mais dont la qualité de sortie conditionne la vitesse au b
 
 * La fesse droite est sortie et restera sortie jusqu'au bout de la ligne droite des stands.
 
-* À l'avant dernier virage, on déclenche au niveau des vibreurs gris et on lèche les freins
+* À l'avant-dernier virage, on déclenche au niveau des vibreurs gris et on lèche les freins
 
 * En compétition ils ne freinent pas, ils coupent juste avant de faire la mise sur l'angle.
 
@@ -685,7 +688,7 @@ C'est un virage lent mais dont la qualité de sortie conditionne la vitesse au b
 
 * Le genou est au sol au moment où on croise la ligne blanche qui traverse la piste.
 
-* Evitez de bouger sur la moto quand vous êtes dans le virage.
+* Évitez de bouger sur la moto quand vous êtes dans le virage.
 
 * Décalez votre tête de l'axe de la moto (pliez le coude, tournez les épaules, tendez et posez le bras sur le réservoir).
 
@@ -695,16 +698,16 @@ C'est un virage lent mais dont la qualité de sortie conditionne la vitesse au b
 
 
 <!-- ###################################################################### -->
-### Etude Freinage
+### Étude Freinage
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img29.webp"
-    alt=""
+    alt="Plan de la ligne droite du fond se terminant au pif-paf, avec la trajectoire tracée en rouge."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le freinage du pif-paf.</figcaption>
 </figure>
 
 
@@ -754,16 +757,16 @@ On fait l'exercice au freinage du pif-paf qui se trouve au bout de la ligne droi
 
 
 <!-- ###################################################################### -->
-### Etude du Trop tard
+### Étude du Trop tard
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img30.webp"
-    alt=""
+    alt="Plan du virage Trop Tard du Vigeant avec sa trajectoire en rouge et son point de corde en orange."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le Trop Tard.</figcaption>
 </figure>
 
 
@@ -788,7 +791,7 @@ Dans les virages lents je me dis :
 
 * Relâche les freins
 
-* Met là sur l'angle avec la vitesse que tu as à ce moment
+* Mets-la sur l'angle avec la vitesse que tu as à ce moment
 
 * Rien ne peut arriver car tu n'as ni frein ni gaz
 
@@ -822,13 +825,13 @@ Pourquoi je me dis ça ? Tout simplement parce que sinon, je fais du freinage d�
 
 * Au PC vos roues sont dans la bonne direction, vous êtes en train de relever la moto et vous êtes gaz, gros gaz. C'est "safe" car les roues sont dans la bonne direction et que la moto se relève de plus en plus.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img31.webp"
-    alt=""
+    alt="Croquis du Trop Tard : PMSA à l'extérieur, angle maximum jusqu'à mi-piste, PC, et trajectoires rouge et bleue."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Angle max sur la première moitié.</figcaption>
 </figure>
 
 
@@ -842,11 +845,11 @@ Ah, sinon au restaurant j'ai vu ça sur le parking. Sympa...
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img32.webp"
-    alt=""
+    alt="Roadster ancien rouge bordeaux aux roues à rayons chromées, garé sur le gravier du parking du restaurant."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Vu sur le parking.</figcaption>
 </figure>
 
 
@@ -857,41 +860,41 @@ Ah, sinon au restaurant j'ai vu ça sur le parking. Sympa...
 <!-- ###################################################################### -->
 ## Le 08 juin
 
-Allez, copier-coller de la veille... Levé 06H30, petit déjeuner à 07H00, je suis sur l'aire plane à 07H30. Ça va être une belle journée.
+Allez, copier-coller de la veille... Levé 6 h 30, petit déjeuner à 7 h, je suis sur l'aire plane à 7 h 30. Ça va être une belle journée.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img33.webp"
-    alt=""
+    alt="Lever de soleil sur la pelouse et une allée bordée de cyprès, au bord de l'aire plane du Vigeant."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le 8 juin au matin.</figcaption>
 </figure>
 
 
-On a 6 roulages aujourd'hui. Trois le matin et trois l'après midi
+On a 6 roulages aujourd'hui. Trois le matin et trois l'après-midi.
 
 
 <!-- ###################################################################### -->
 ### Agenda de la journée
 {: .no_toc }
 
-| 8H45 | Photo de groupe |
+| 8 h 45 | Photo de groupe |
 | --- | --- |
-| 9H00 | Etude Slalom |
+| 9 h | Étude Slalom |
 |  | Session Slalom (démo de Lucien) |
 |  | Debrief vidéo du Slalom |
-|  | Etude Pif-Paf |
+|  | Étude Pif-Paf |
 |  | Roulage Pif-Paf |
 |  | Debrief vidéo Pif-Paf |
-|  | Etude du Buisson |
+|  | Étude du Buisson |
 |  | Roulage du Buisson |
 |  | Debrief vidéo du Buisson |
 |  | Pause de déjeuner |
-|  | Etude du virage #1 |
+|  | Étude du virage #1 |
 |  | Roulage du virage #1 (30' dont démo de Lucien et mesure de vitesse de passage) |
 |  | Debrief du virage #1 |
-|  | Etude du Trop Vite |
+|  | Étude du Trop Vite |
 |  | Roulage du Trop Vite |
 |  | Debrief vidéo du Trop Vite |
 |  | Pas de point particulier |
@@ -899,16 +902,16 @@ On a 6 roulages aujourd'hui. Trois le matin et trois l'après midi
 
 
 <!-- ###################################################################### -->
-### Etude Slalom
+### Étude Slalom
 {: .no_toc }
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img34.webp"
-    alt=""
+    alt="Instructeur H2S en casquette Yamaha assis sur une R1 bleue numéro 1, expliquant le slalom avec les mains."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Explications sur la R1.</figcaption>
 </figure>
 
 
@@ -921,7 +924,7 @@ Le truc c'est d'éviter de déstabiliser la moto en voulant tout faire à la for
 #### Remarque
 {: .no_toc }
 
-On a beau me dire ce que l'on veut, je reste persuadé que pour faire pivoter "rapidement" la moto entre chaque cône on contrebraque. Le mot clé c'est "rapidement". Je pense que ceux qui arrivent à bien faire l'exercice sont ceux qui contrebraquent sans s'en rendre compte quand ils abaissent le haut du corps, mettent je genoux au sol etc. J'aimerai vraiment mettre un système d'acquisition de données sur la colonne de direction pour mesurer tout ça...
+On a beau me dire ce que l'on veut, je reste persuadé que pour faire pivoter "rapidement" la moto entre chaque cône on contrebraque. Le mot clé c'est "rapidement". Je pense que ceux qui arrivent à bien faire l'exercice sont ceux qui contrebraquent sans s'en rendre compte quand ils abaissent le haut du corps, mettent le genou au sol etc. J'aimerais vraiment mettre un système d'acquisition de données sur la colonne de direction pour mesurer tout ça...
 
 
 <!-- ###################################################################### -->
@@ -930,11 +933,11 @@ On a beau me dire ce que l'on veut, je reste persuadé que pour faire pivoter "r
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img35.webp"
-    alt=""
+    alt="Pilote sur la piste au loin pendant l'exercice du slalom, cônes posés sur le bitume au premier plan."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>La session slalom.</figcaption>
 </figure>
 
 
@@ -952,39 +955,39 @@ Dans le schéma ci-dessous, dans l'ordre j'ai :
 
 * Tracé la trajectoire verte en pointillés qui passe par les flèches bleues. Je suis "obligé" d'utiliser toute la largeur de piste si je veux avoir le temps de faire pivoter la moto dans la direction que je souhaite avant de rejoindre le cône. Eh oui, là, en effet, on lui fait faire presque un 180° donc ça va prendre du temps.
 
-* Les points noirs sont des points de pivot. C'est là que je fais pivoter la moto. Je suis en phase neutre, c'est là que j'aurai dû avoir le genou au sol à chaque fois😡
+* Les points noirs sont des points de pivot. C'est là que je fais pivoter la moto. Je suis en phase neutre, c'est là que j'aurais dû avoir le genou au sol à chaque fois 😡
 
 * Après avoir pivoté, j'accélère pour relever la moto au niveau du cône et je coupe après l'avoir dépassé avant d'attaquer le prochain point de pivot. Faut du rythme, de la coordination, de la mobilité. C'est tellement facile à écrire...
 
-* **Important** : quand on passe d'un côté à l'autre de la moto, le mouvement doit partir des jambes et du bassin PAS de la tête et des bras. Sur la vidéo cela se voit très bien. Le gars à la tête déjà de l'autre côté alors que le bas du corps n'a pas encore bougé. Ça veut dire qu'il fait tout le boulot avec les bras. Non, non ce n'est pas ce que l'on veut. Il faut utiliser les genoux et alléger les fesses pour faire passer la viande d'un côté à l'autre. Quand les fesses sont arrivées à bon port, on ouvre le genou, on ramène le buste, on ouvre les épaules, on tend le bras extérieur, on plie l'autre, on baisse la tête... Trop facile, on l'a déjà fait 2 millions de fois... Je ne comprends même pas pourquoi on fait l'exercice du slalom...
+* **Important** : quand on passe d'un côté à l'autre de la moto, le mouvement doit partir des jambes et du bassin PAS de la tête et des bras. Sur la vidéo cela se voit très bien. Le gars a la tête déjà de l'autre côté alors que le bas du corps n'a pas encore bougé. Ça veut dire qu'il fait tout le boulot avec les bras. Non, non ce n'est pas ce que l'on veut. Il faut utiliser les genoux et alléger les fesses pour faire passer la viande d'un côté à l'autre. Quand les fesses sont arrivées à bon port, on ouvre le genou, on ramène le buste, on ouvre les épaules, on tend le bras extérieur, on plie l'autre, on baisse la tête... Trop facile, on l'a déjà fait 2 millions de fois... Je ne comprends même pas pourquoi on fait l'exercice du slalom...
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img36.webp"
-    alt=""
+    alt="Croquis du slalom entre deux lignes blanches : cônes, flèches bleues de direction et trajectoire verte en pointillés."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le slalom vu d'en haut.</figcaption>
 </figure>
 
 
 <!-- ###################################################################### -->
-### Etude du Pif-Paf
+### Étude du Pif-Paf
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img37.webp"
-    alt=""
+    alt="Plan du pif-paf du Vigeant avec ses deux virages enchaînés et la trajectoire tracée en rouge."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le pif-paf.</figcaption>
 </figure>
 
 
 * Là, les gars ça va être du gâteau. Lors du slalom il y avait 8 cônes, ici il n'y en a plus que 2.
 
-* Il faut sortir quart ou tier de piste au Pif
+* Il faut sortir quart ou tiers de piste au Pif
 
 * Il faut sacrifier le Pif pour sauver le Paf
 
@@ -1003,7 +1006,7 @@ Si besoin on peut relire cette [page à propos du Pif-Paf]({%link docs/07_moto/0
 ### Roulage du Pif-Paf
 {: .no_toc }
 
-* Ça vaut ce que cela vaut mais à la sortie du Pif, pour éviter d'aller me jeter trop rapidement à la corde du Paf, je fais l'effort de regarder la fin du vibreur intérieur du Pif. Ça ne dure pas longtemps (1/10 de seconde peut être) mais ça m'aide à rester large à l'entrée du Paf. À tester à l'occasion...
+* Ça vaut ce que cela vaut mais à la sortie du Pif, pour éviter d'aller me jeter trop rapidement à la corde du Paf, je fais l'effort de regarder la fin du vibreur intérieur du Pif. Ça ne dure pas longtemps (1/10 de seconde peut-être) mais ça m'aide à rester large à l'entrée du Paf. À tester à l'occasion...
 
 
 <!-- ###################################################################### -->
@@ -1025,7 +1028,7 @@ Si besoin on peut relire cette [page à propos du Pif-Paf]({%link docs/07_moto/0
 #### En ce qui me concerne
 {: .no_toc }
 
-* Tu fais ton mouvement à droite (Paf) en 2 temps car la moto est trop lente à ce moment là
+* Tu fais ton mouvement à droite (Paf) en 2 temps car la moto est trop lente à ce moment-là
 
 * Accélère plus entre le Pif et le Paf afin que la position de la moto sur la piste soit en accord avec ta vitesse d'exécution
 
@@ -1033,30 +1036,30 @@ Si besoin on peut relire cette [page à propos du Pif-Paf]({%link docs/07_moto/0
 
 
 <!-- ###################################################################### -->
-### Etude du Buisson
+### Étude du Buisson
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img38.webp"
-    alt=""
+    alt="Plan du S du Sanglier, aussi appelé le Buisson, avec la trajectoire en rouge et deux points de corde."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le Buisson.</figcaption>
 </figure>
 
 
-* Vous devez faire en sorte d'être capable de redresser la moto et de mettre 100% gaz au second point de corde sans qu'elle aille dans le bac. C'est ça votre objectif.
+* Vous devez faire en sorte d'être capable de redresser la moto et de mettre 100 % gaz au second point de corde sans qu'elle aille dans le bac. C'est ça votre objectif.
 
 * Faut couper au début du 1er vibreur et être gaz au second PC
 
-* Passez à 1m du premier PC
+* Passez à 1 m du premier PC
 
 * Gardez les freins jusqu'au premier PC
 
 * Vrai freinage dégressif entre le 1er PC et le PV
 
-* Filet de gaz avant le PV qui est très profond (**Attention,** là j'ai un doute. C'est dans mon téléphone c'est pour ça que je le remet. Je suis au Vigeant en août. Je vais vérifier et je viendrai corriger le cas échéant)
+* Filet de gaz avant le PV qui est très profond (**Attention,** là j'ai un doute. C'est dans mon téléphone c'est pour ça que je le remets. Je suis au Vigeant en août. Je vais vérifier et je viendrai corriger le cas échéant)
 
 * Pensez à bien engager et à bien ouvrir les épaules au point de pivot (PV)
 
@@ -1064,7 +1067,7 @@ Si besoin on peut relire cette [page à propos du Pif-Paf]({%link docs/07_moto/0
 
 * Commencez à enrouler après le PV et avant le PC 2
 
-* Le second PC c'est l'avant dernier vibreur blanc
+* Le second PC c'est l'avant-dernier vibreur blanc
 
 * Gaz en grand au second PC. Toujours pareil... Normalement c'est sans risque car les roues de la moto sont bien orientées vers la sortie et la moto en train de se relever
 
@@ -1080,7 +1083,7 @@ Si besoin on peut relire cette [page à propos du Pif-Paf]({%link docs/07_moto/0
 ### Debrief vidéo du Buisson
 {: .no_toc }
 
-* Commencez à enrouler plus tôt alors que vous êtes sur l'angle. Cela va ancrer la roue arrière. Ça va aussi remettre la moto dans sa répartition des masses idéale (40% du poids à l'AV et 60% à l'AR).
+* Commencez à enrouler plus tôt alors que vous êtes sur l'angle. Cela va ancrer la roue arrière. Ça va aussi remettre la moto dans sa répartition des masses idéale (40 % du poids à l'AV et 60 % à l'AR).
 
 * Vous devez remettre du gaz sur tous les bouts de droite. Par exemple le double droit (3) avant la ligne droite
 
@@ -1104,20 +1107,20 @@ Je suis allé au restaurant de l'aire plane.
 
 
 <!-- ###################################################################### -->
-### Etude du virage #1
+### Étude du virage #1
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img39.webp"
-    alt=""
+    alt="Plan du virage 1 Arnaud Biet du Vigeant en bout de ligne droite, avec la trajectoire et deux points de corde."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le virage 1.</figcaption>
 </figure>
 
 
-* Pil poil entre le panneau 100m (à droite) et le panneau flèche (à gauche), on fait un changement de direction, pas une mise sur l'angle.
+* Pile poil entre le panneau 100 m (à droite) et le panneau flèche (à gauche), on fait un changement de direction, pas une mise sur l'angle.
 
 * On peut continuer à freiner fort car on a peu d'angle
 
@@ -1131,7 +1134,7 @@ Je suis allé au restaurant de l'aire plane.
 
 * On en rentre une au PV (je n'y arrive pas)
 
-* Il faut enrouler juste après PV (10-25%)
+* Il faut enrouler juste après PV (10-25 %)
 
 * Accélération au PC2, roues dans la direction du bout du vibreur
 
@@ -1142,7 +1145,7 @@ Je suis allé au restaurant de l'aire plane.
 ### Roulage du virage #1 (30' dont démo de Lucien et mesure des vitesses de passage)
 {: .no_toc }
 
-On a laissé les motos le long de la piste et Lucien à fait 2 ou 3 passages. C'était vraiment bien. J'ai noté les efforts qu'il faisait pour garder la tête basse en sortie de virage afin de ramener très vite la moto vers le milieu de piste. Je suis passé à 80 km/h devant les cellules. Ce matin je passais à 83. Lucien, lui, passe à 100 km/h. J'ai encore un peu de travail...
+On a laissé les motos le long de la piste et Lucien a fait 2 ou 3 passages. C'était vraiment bien. J'ai noté les efforts qu'il faisait pour garder la tête basse en sortie de virage afin de ramener très vite la moto vers le milieu de piste. Je suis passé à 80 km/h devant les cellules. Ce matin je passais à 83. Lucien, lui, passe à 100 km/h. J'ai encore un peu de travail...
 
 
 <!-- ###################################################################### -->
@@ -1165,20 +1168,20 @@ On a laissé les motos le long de la piste et Lucien à fait 2 ou 3 passages. C'
 
 
 <!-- ###################################################################### -->
-### Etude du Trop Vite
+### Étude du Trop Vite
 {: .no_toc }
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img40.webp"
-    alt=""
+    alt="Plan du double droit Trop Vite qui mène à la longue ligne droite, trajectoire en rouge et points de corde."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le Trop Vite.</figcaption>
 </figure>
 
 
-* Je vous le redis : dès qu'on est sur un PC on doit pouvoir relever la moto et mettre 100% gaz car ses roues sont dans la bonne direction. Au second PC de ce double virage vos roues doivent donc être bien orientées pour pouvoir être 100% gaz le plus tôt possible et avoir la vitesse max en bout de ligne droite.
+* Je vous le redis : dès qu'on est sur un PC on doit pouvoir relever la moto et mettre 100 % gaz car ses roues sont dans la bonne direction. Au second PC de ce double virage vos roues doivent donc être bien orientées pour pouvoir être 100 % gaz le plus tôt possible et avoir la vitesse max en bout de ligne droite.
 
 * La moto doit être parallèle et collée à la ligne blanche avant d'arriver au PMSA du 3
 
@@ -1223,7 +1226,7 @@ Je commençais sérieusement à tirer la langue 🥴.
 <!-- ###################################################################### -->
 ## Roulage libre
 
-Je continue à tirer la langue. J'ai plus de 5 heures de route pour remonter à la [Ferté Gaucher]({%link docs/07_moto/rsv4_sur_circuit/026_roulage_du_10_06_23_lfg/roulage_du_10_06_23_lfg.md%}){:target="_blank"}... Comme en plus il y a eu pas mal de cartons dans la dernière session je trouve plus prudent d'aller plier les gaules et de rentrer gentiment.
+Je continue à tirer la langue. J'ai plus de 5 heures de route pour remonter à [La Ferté-Gaucher]({%link docs/07_moto/rsv4_sur_circuit/026_roulage_du_10_06_23_lfg/roulage_du_10_06_23_lfg.md%}){:target="_blank"}... Comme en plus il y a eu pas mal de cartons dans la dernière session je trouve plus prudent d'aller plier les gaules et de rentrer gentiment.
 
 
 
@@ -1235,7 +1238,7 @@ Je continue à tirer la langue. J'ai plus de 5 heures de route pour remonter à 
 
 Ça, c'est le tableau des pressions qui est disponible sur la porte du camion de H2S. S'il n'y a que les pressions à chaud je propose :
 
-* D'enlever 200 gr
+* D'enlever 200 g
 
 * Sur un pneu dont on fait la pression à l'ombre
 
@@ -1247,11 +1250,11 @@ Je ne suis pas trop d'accord avec les pressions recommandées pour les Pirelli S
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img41.webp"
-    alt=""
+    alt="Tableau H2S des pressions de pneus préconisées par manufacturier, à froid et à chaud, affiché sur le camion."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Les pressions recommandées.</figcaption>
 </figure>
 
 
@@ -1259,11 +1262,11 @@ Voilà les informations collectées le premier jour :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img42.webp"
-    alt=""
+    alt="Tableau de relevés du premier jour : heure, température extérieure, températures et pressions avant et après session."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Relevés du premier jour.</figcaption>
 </figure>
 
 
@@ -1271,11 +1274,11 @@ Puis celles collectées le second :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img43.webp"
-    alt=""
+    alt="Tableau de relevés du second jour avec les températures et pressions des pneus avant et après chaque session."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Relevés du second jour.</figcaption>
 </figure>
 
 
@@ -1289,79 +1292,79 @@ Les objectifs principaux en sortie de piste sont :
 
 Pour le reste, il ne faut pas hésiter à relire cette page à propos de [la lecture des pneus]({%link docs/07_moto/006_lecture_des_pneus/lecture_des_pneus.md%}){:target="_blank"}.
 
-Le truc c'est qu'à erreur de mesure de température identique, on passe de 22°C le matin à 35°C l'après-midi. Et ça, c'est la température de l'air, pas la température du bitume en plein cagnard. En tout cas tout évolue et il faut régulièrement enlever de l'air dans les pneus alors que la journée avance et que la température monte.
+Le truc c'est qu'à erreur de mesure de température identique, on passe de 22 °C le matin à 35 °C l'après-midi. Et ça, c'est la température de l'air, pas la température du bitume en plein cagnard. En tout cas tout évolue et il faut régulièrement enlever de l'air dans les pneus alors que la journée avance et que la température monte.
 
 Ah oui, un truc tout bête. Il faut s'arranger pour que, avant session, les températures et pressions soient mesurées toujours à l'ombre (ou toujours au soleil) et faire attention aussi à ce qu'il n'y ait pas une roue à l'ombre et l'autre au soleil sinon il va être difficile de pouvoir tirer des conclusions un jour.
 
 Sur le pneu AR ci-dessous, je n'aime pas trop la différence d'état de surface en fonction du type de gomme. La surface devrait avoir un état plus homogène.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img44.webp"
-    alt=""
+    alt="Pneu arrière vu de près avec un état de surface irrégulier selon la zone de gomme, autour de la rainure."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Pneu arrière, surface hétérogène.</figcaption>
 </figure>
 
 
 Bon, lui, c'est le vilain petit canard. Il a ramassé toutes les merdes qui trainaient au précédent roulage et comme le pneu AV travaille moins que l'AR, il n'arrive pas à s'en défaire.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img45.webp"
-    alt=""
+    alt="Pneu avant couvert de gomme ramassée au roulage précédent, surface grumeleuse autour des rainures."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le vilain petit canard.</figcaption>
 </figure>
 
 
 Le pneu AR a bien récupéré. Comme quoi, faire attention aux températures et pressions ça vaut le coup. Son état de surface est dorénavant bien homogène. Il y a toujours cette petite lèvre sur le bord avant de la rainure transversale mais bon, à part ça, il est bien mieux que ce matin je trouve. Les boulettes sont espacées, un chouille trop grosses à mon goût, mais bon, sinon les lignes sur la surface sont bien perpendiculaires à l'axe d'avancement.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img46.webp"
-    alt=""
+    alt="Pneu arrière à la surface homogène, petites boulettes de gomme espacées le long du bord."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Le pneu arrière a récupéré.</figcaption>
 </figure>
 
 
 L'état du pneu avant me fait vraiment penser à un étudiant boutonneux... Beurk... Sinon il fait le job, il sort de session à la bonne température, pas de soucis à part sa tronche grêlée.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img47.webp"
-    alt=""
+    alt="Pneu avant à la surface grêlée de petits amas de gomme, comme couverte de boutons."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Un étudiant boutonneux.</figcaption>
 </figure>
 
 
 Ben voilà, ça c'est bien.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img48.webp"
-    alt=""
+    alt="Pneu arrière à la gomme bien homogène, avec la rainure transversale bien nette."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Ça, c'est bien.</figcaption>
 </figure>
 
 
 À force de rouler ça s'améliore mais bon... Il est moche, il est moche... J'ai l'impression qu'il n'y a plus de lèvre surélevée à l'avant ou à l'arrière de la rainure transversale. Difficile d'être catégorique cependant.
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img49.webp"
-    alt=""
+    alt="Pneu avant sous le garde-boue, encore moche avec sa surface grumeleuse autour des rainures."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>Il est moche.</figcaption>
 </figure>
 
 
@@ -1369,17 +1372,17 @@ La feuille de pressions que j'utilise dorénavant ressemble à ça :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img50.webp"
-    alt=""
+    alt="Modèle de feuille de pressions vierge : sept sessions avec heure, température extérieure, et relevés avant et après session."
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption></figcaption>
+<figcaption>La feuille de pressions.</figcaption>
 </figure>
 
 
 Elle est disponible ci-dessous :
 
-[Feuille-de-Pression](./assets/Feuille-de-Pression.xlsx){:target="_blank"}[Télécharger](./assets/Feuille-de-Pression.xlsx){:target="_blank"}
+[Télécharger la feuille de pressions (Feuille-de-Pression.xlsx)](./assets/Feuille-de-Pression.xlsx)
 
 
 
@@ -1389,15 +1392,15 @@ Elle est disponible ci-dessous :
 <!-- ###################################################################### -->
 ## Ce qui pourrait être amélioré sur le stage
 
-2. Lors d'une session, on fait venir tous les stagiaires avec leur moto. Chacun des 2 moniteurs prend une moitié des stagiaires et corrige la position de chaque pilote sur sa propre moto.
+1. Lors d'une session, on fait venir tous les stagiaires avec leur moto. Chacun des 2 moniteurs prend une moitié des stagiaires et corrige la position de chaque pilote sur sa propre moto.
 
-6. Supprimer le roulage libre (le tout dernier). Le remplacer par un second slalom ou un atelier freinage jusqu'à l'arrêt complet pour voir ce que l'on peut vraiment tirer de nos freins.
+2. Supprimer le roulage libre (le tout dernier). Le remplacer par un second slalom ou un atelier freinage jusqu'à l'arrêt complet pour voir ce que l'on peut vraiment tirer de nos freins.
 
-10. Utiliser les demi-circuits. Exemple : si on travaille le virage 1, pas besoin de se taper la ligne droite, le Buisson etc. Autant couper à la moitié du circuit et faire 2 fois plus de passages au virage 1. Idem si on travaille le Buisson, on ne tourne que sur l'autre moitié du circuit.
+3. Utiliser les demi-circuits. Exemple : si on travaille le virage 1, pas besoin de se taper la ligne droite, le Buisson etc. Autant couper à la moitié du circuit et faire 2 fois plus de passages au virage 1. Idem si on travaille le Buisson, on ne tourne que sur l'autre moitié du circuit.
 
-14. Mettre une personne pour autoriser ou non la rentrée des motos sur la piste. Ce n'est pas un poste marrant mais, du point de vue de la sécurité c'est vraiment un plus.
+4. Mettre une personne pour autoriser ou non la rentrée des motos sur la piste. Ce n'est pas un poste marrant mais, du point de vue de la sécurité c'est vraiment un plus.
 
-18. Remise d'un papier avec, par écrit, un ou deux conseils/points à travailler/recommandations de la part du moniteur (DRRS fait ça et c'est pas mal). Cela pourrait se faire en lieu et place de la session en salle avant le dernier roulage ou alors après le dernier roulage. C'est un symbole, une trace matérielle, un souvenir tangible.
+5. Remise d'un papier avec, par écrit, un ou deux conseils/points à travailler/recommandations de la part du moniteur (DRRS fait ça et c'est pas mal). Cela pourrait se faire en lieu et place de la session en salle avant le dernier roulage ou alors après le dernier roulage. C'est un symbole, une trace matérielle, un souvenir tangible.
 
 
 
@@ -1411,7 +1414,7 @@ Elle est disponible ci-dessous :
 
 * Il faut longer la ligne blanche bien avant le PMSA. Si on a une courte ligne droite entre 2 virages opposés il ne faut pas sortir trop large du premier.
 
-* Au PC, si tu redresses la moto, ses roues sont orientées vers la sortie (PS) et tu pourrais mettre 100% gaz. On est safe, on peut accélérer car on va aller dans la bonne direction, pas dans le bac.
+* Au PC, si tu redresses la moto, ses roues sont orientées vers la sortie (PS) et tu pourrais mettre 100 % gaz. On est safe, on peut accélérer car on va aller dans la bonne direction, pas dans le bac.
 
 * Le genou est au sol AVANT le PC
 
@@ -1429,18 +1432,17 @@ Elle est disponible ci-dessous :
 <!-- ###################################################################### -->
 ## Conclusion
 
-Bon, allez, la suite au prochain numéro. D’ici-là relisez les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} ou faites des squats afin de préparer les prochains roulages. En ce qui me concerne ce sera dans 2 jours, le [samedi 10 juin à la Ferté Gaucher]({%link docs/07_moto/rsv4_sur_circuit/026_roulage_du_10_06_23_lfg/roulage_du_10_06_23_lfg.md%}){:target="_blank"}. Va falloir que je dorme d'ici là si je veux être en forme.
+Bon, allez, la suite au prochain numéro. D'ici là relisez les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} ou faites des squats afin de préparer les prochains roulages. En ce qui me concerne ce sera dans 2 jours, le [samedi 10 juin à La Ferté-Gaucher]({%link docs/07_moto/rsv4_sur_circuit/026_roulage_du_10_06_23_lfg/roulage_du_10_06_23_lfg.md%}){:target="_blank"}. Va falloir que je dorme d'ici là si je veux être en forme.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe
     src="https://www.youtube.com/embed/TIhtpItTuxc?start=0"
     loading="lazy"
-    title="Vidéo YouTube"
+    title="Comment faire des Squats correctement: 4 variantes - Tutoriel"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">
-</figcaption>
+<figcaption style="text-align: center;">Les squats, dans les règles.</figcaption>
 </figure>
