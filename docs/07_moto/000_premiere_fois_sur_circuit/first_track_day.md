@@ -10,7 +10,7 @@ parent: "Motos"
 nav_order: 1
 math: mathjax
 date:               2023-04-17 11:45:00
-last_modified_date: 2026-06-09 09:00:35
+last_modified_date: 2026-12-12 14:57:41
 ---
 
 
@@ -722,7 +722,7 @@ Once that's done, give the track another chance and/or do a day course dedicated
 2. In the second case, if you're grinning ear to ear even though you're exhausted and you know you still have 12,000 things to learn... Welcome. I just have 3 recommendations:
     * Your bike is way better than you are. So, for now, keep riding it as-is. Don't spend any money. Maintain it properly (tires, front brake pads, brake fluid, fork oil change, fork seals, standard engine maintenance...) and don't go dropping 1,500 $ on an exhaust. That's dumb.
     * On the other hand, if you truly intend to do more track days, buy a GPS lap timer (don't use your phone or at least stash it under the seat). Say what you will, "the stopwatch doesn't lie." You can tell yourself whatever story you want, make whatever excuses you want... Either you're going faster, or you're less efficient. Period. Plus, the lap timer can be used on other bikes later on.
-    * Sign up for a 1- or 2-day riding course soon. It's a serious investment (around 600 $ just for the 2-day course), but it's structured, professional, etc. It's a budget, but it'll gain you way more seconds per lap than any carbon accessory, rearset, or Mithril exhaust pipe. It's like learning snowboarding on your own versus going through ski school. There's no comparison. **Watch out**, you'll need to show up at the course in shape (abs, thighs) and well-rested, because the pace is intense. It's not a Marine boot camp, but you have to commit, not waste time between sessions, and hold on to the end (physically and mentally). <!-- Exemple avec mon tout premier stage avec DRRS en 2019 (NOT YET TRANSFERED) -->
+    * Sign up for a 1- or 2-day riding course soon. It's a serious investment (around 600 $ just for the 2-day course), but it's structured, professional, etc. It's a budget, but it'll gain you way more seconds per lap than any carbon accessory, rearset, or Mithril exhaust pipe. It's like learning snowboarding on your own versus going through ski school. There's no comparison. **Watch out**, you'll need to show up at the course in shape (abs, thighs) and well-rested, because the pace is intense. It's not a Marine boot camp, but you have to commit, not waste time between sessions, and hold on to the end (physically and mentally). See, for example, [my very first DRRS course in 2019]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"} (in French).
 
 Remember to check out the photos from the day. Either they're already viewable at the track, or you'll get them online next week. Buy the least awful one and set it aside. We'll talk about it again next year or in 2 years 😊.
 
