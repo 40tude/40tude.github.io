@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 16
 date:               2018-12-28 14:20:25
-last_modified_date: 2026-12-12 10:20:41
+last_modified_date: 2026-12-12 10:28:56
 ---
 
 # {{ page.title }}
@@ -21,7 +21,7 @@ last_modified_date: 2026-12-12 10:20:41
 {: .lead }
 
 
-Cette page est sans doute à mettre dans vos favoris si vous intervenez régulièrement sur un ZX6R 2009. Les données sont issues du manuel d'atelier.
+Cette page est sans doute à mettre dans vos favoris si vous intervenez régulièrement sur un ZX6R 2009-2012. Les données sont issues du manuel d'atelier.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
@@ -45,7 +45,7 @@ Les couples typiques en fonction du diamètre :
 | 18 | 165∼225 |
 | 20 | 225∼325 |
 
-Les couples de serrage. Issus du manuel d'atelier et sauf erreur de ma part. Si vous avez une remarque constructive, postez un commentaire.
+Les couples de serrage. Issus du manuel d'atelier et sauf erreur de ma part. Si vous avez une remarque constructive, laissez un message dans les [Discussions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} du site.
 
 | Sous-système | Écrou | Nm | Remarque 1 | Remarque 2 |
 | --- | --- | --- | --- | --- |
