@@ -15,7 +15,6 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
-  - scrap_book/
   - tools/
   # --- local only (git-ignored) ---
   - temp/

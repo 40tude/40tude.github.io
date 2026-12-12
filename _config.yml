@@ -73,7 +73,6 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
-  - scrap_book/
   - tools/
   # - docs/maths/
   # - .sass-cache/

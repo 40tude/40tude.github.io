@@ -26,7 +26,6 @@ docs/<NN_categorie>/            une catégorie, avec son index.md
         raw_assets/             ignoré par Git, OneDrive seulement
 assets/_article_template.md     template d'article
 tools/                          scripts, non publiés
-scrap_book/                     brouillons, non publiés
 _notes/                         notes de travail, non publiées
 ```
 

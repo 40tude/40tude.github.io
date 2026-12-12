@@ -40,7 +40,6 @@ sync_src() {
         --exclude='.sass-cache/' \
         --exclude='raw_assets/' \
         --exclude='temp/' \
-        --exclude='scrap_book/' \
         --exclude='/_notes/' \
         --exclude='/.vscode/' \
         --exclude='/.claude/' \

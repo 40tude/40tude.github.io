@@ -5,7 +5,7 @@ Push to `master` = publish.
 
 ## Commits
 - Format: `<type>(<scope>): <summary>`, English, imperative, lowercase, no period, max 50 chars incl. scope.
-- Types: `docs` (article content), `fix` (typos, broken links/images), `style` (site CSS/look), `perf`, `chore` (tooling, deps, config), `notes` (`_notes/`, `scrap_book/`).
+- Types: `docs` (article content), `fix` (typos, broken links/images), `style` (site CSS/look), `perf`, `chore` (tooling, deps, config), `notes` (`_notes/`).
 - Scope: short article or series name (`attention-02`, `errors-02`, `nmap`), no category number, no path. Omit for site-wide changes.
 - Name the article and the area: `docs(errors-02): proofread conclusion`, `fix(nmap): typos`, `docs(attention): publish 03_00 and 03_01`. Never `Review`, `Idem`, `Edit`.
 - One commit per article; split unrelated articles into separate commits.
@@ -44,7 +44,6 @@ docs/<NN_category>/                 category, has index.md (its title = articles
         raw_assets/                 git-ignored, OneDrive only (sources, notebooks, .venv)
 assets/_article_template.md         article template
 tools/                              scripts, not published (excluded in _config.yml)
-scrap_book/                         drafts, not published
 _notes/                             author's notes, not published
 ```
 - New article: `tools/New-Post.ps1` run from a category folder (`new-post my_slug`). Do not hand-build the folder.
