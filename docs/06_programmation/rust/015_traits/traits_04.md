@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 354
 date               : 2025-09-14 14:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-12 22:24:27
 ---
 
 
@@ -111,7 +111,7 @@ pub fn make_sensor(kind: usize) -> Box<dyn TempSensor> {
 }
 ```
 
-Pretty young thing, no? No! What will happen with 250 different kind of sensors. We will need a huge match statement. On the other hand, we need to make sure to not overload the application with many sensors while only a dozen is in use... But again, the most critical point is that the match statement above is not scalable and ideally the available sensors should register by themselves.
+Pretty young thing, no? No! What will happen with 250 different kind of sensors. We will need a huge match [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions). On the other hand, we need to make sure to not overload the application with many sensors while only a dozen is in use... But again, the most critical point is that the match expression above is not scalable and ideally the available sensors should register by themselves.
 
 And this is where the Rust crate [once_cell](https://crates.io/crates/once_cell) comes to the rescue. In this first version we will keep the file organization as close as possible from the previous one (see the section [Dynamic Sensor Creation]({%link docs/06_programmation/rust/015_traits/traits_03.md%})). One thing however. Instead of `temperature_sensor1` and `temperature_sensor2` we now use the names `thermocouple` and `rtd` which are 2 different kinds of technologies for temperature sensors. Other than that the hub files are still present and the hierarchy is exactly the same. See below :
 
@@ -472,7 +472,7 @@ println!("Thermocouple 01: {:6.2}", thermo_01.get_temp());
 ### Summary
 {: .no_toc }
 
-* We want to avoid the potentially huge `match` statement of the previous version of the `make_sensor()` function.
+* We want to avoid the potentially huge `match` expression of the previous version of the `make_sensor()` function.
 * The solution is to let each sensor **registers itself** into a global registry keyed by a `&'static str` and storing a **constructor** (`fn() -> Box<dyn TemperatureSensor>`).
 * Plain globals must be compile-time initialized, so we use **`once_cell::sync::Lazy`** to create the registry **at first access** safely and exactly once.
 * The registry is a `HashMap<&'static str, Constructor>` providing **name → constructor** lookups.

@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 143
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-12 22:24:27
 ---
 
 
@@ -396,7 +396,7 @@ String is : The Mule
 ### Explanations
 {: .no_toc }
 
-* Again, in Rust, the expression after `for` keyword is always a pattern — and here, `&s` is a destructuring pattern, not a reference.
+* Again, in Rust, what follows the `for` keyword is always a pattern — and here, `&s` is a destructuring pattern, not a reference.
 * We create a vector of `String` named `foundation`
 * `foundation` is passed by reference to the `for` loop
 * We are borrowing `foundation` not consuming it

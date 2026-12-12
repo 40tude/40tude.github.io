@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 142
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-12 22:24:27
 ---
 
 
@@ -48,7 +48,7 @@ This post is the third episode of a series of 4. If needed, start with [episode 
 
 ***What is Destructuring?*** **Destructuring** is the act of using a pattern to **break a value apart** and extract its inner pieces. As we will see, we are not just assigning a value, we are **unpacking** it. However before diving into **destructuring**, it’s important to understand what a **pattern** is.
 
-In Rust, a **pattern** is a [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) that **matches the shape of a value**. You’ve probably already seen patterns in `match` statements, `if let`, or `while let` — but patterns are **everywhere**: in `let` bindings, [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) and closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), and `for` loops.
+In Rust, a **pattern** is a [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) that **matches the shape of a value**. You’ve probably already seen patterns in `match` expressions, `if let`, or `while let` — but patterns are **everywhere**: in `let` bindings, [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) and closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), and `for` loops.
 
 ***OK... But what is a pattern?***
 

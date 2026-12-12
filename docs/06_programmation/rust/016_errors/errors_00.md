@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-12 22:24:27
 ---
 
 <!--
@@ -769,7 +769,7 @@ let mut file = match File::open(&path) {
 >
 >* The outer `let mut file = …;` declares a new variable `file` in the current scope.
 >* Inside the `Ok(file)` match arm, the name `file` is a **pattern variable** that temporarily binds the `File` object contained in the `Ok()` variant.
->* That inner `file` variable is [shadowing](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html?highlight=shadowing#shadowing) the outer one just for the right-hand side of the assignment.
+>* That inner `file` variable is [shadowing](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html?highlight=shadowing#shadowing) the outer one just for the right-hand side of the [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization).
 >* Once the match expression finishes evaluating, the *inner* `file` is moved out of the `Ok(file)` pattern and becomes the value assigned to the *outer* `file`.
 >* This is a case of variable shadowing.
 >* The `file` in the match pattern and the `file` bound by the `let` are two distinct variables with the same name, in different scopes.

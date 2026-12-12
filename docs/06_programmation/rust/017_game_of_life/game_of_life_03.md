@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 423
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-12 22:24:27
 ---
 
 
@@ -222,7 +222,7 @@ pub fn step_life(board_current: &[bool], board_next: &mut [bool], buffer_width: 
 ```
 
 Here again, we can remove the `Result<()>`, since it doesn’t add any real value.
-More importantly, it’s kind of silly to have that `if` statement breaking the flow. Better to remove it altogether.
+More importantly, it’s kind of silly to have that `if` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) breaking the flow. Better to remove it altogether.
 If we really want to keep the check, we can replace it with a `debug_assert_eq!()`, which will only run in **debug mode** (not in release mode). The code then becomes:
 
 ```rust
@@ -240,11 +240,11 @@ In short, this kind of code review:
 
 * Identifies the invariants
 * Checks that the code actually guarantees them
-* Cleans up unnecessary `if` statements
+* Cleans up unnecessary `if` expressions
 
 
 Things to look for:
-* `if` statements that break the flow
+* `if` expressions that break the flow
 * Defensive programming
 * ...
 

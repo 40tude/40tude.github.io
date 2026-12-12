@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 301
 date:               2025-12-05 10:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-12 22:24:27
 ---
 
 # `Option<T>` in Rust: 15 Examples from Beginner to Advanced
@@ -599,7 +599,7 @@ In each match arm, `Some(v) if predicate` says: "If the `Option<T>` (`age`) is `
 
 1. **Guard [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic)**: `if` after pattern - tested only if pattern matches
 3. **Order matters**: Earlier guards are checked first - be specific before general
-4. **Readability**: Sometimes clearer than nested if statements
+4. **Readability**: Sometimes clearer than nested if [expressions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions)
 2. **Alternative with let-chains**: `if let Some(x) = opt && x > 10` combines pattern + condition. [Read this](https://doc.rust-lang.org/edition-guide/rust-2024/let-chains.html).
 
 
