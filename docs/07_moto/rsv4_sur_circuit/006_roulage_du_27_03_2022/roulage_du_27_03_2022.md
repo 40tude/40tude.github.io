@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "Roulage du 27/03/2022"
-description: "Premier roulage de 2022 avec le RSV4 encore en rodage et 100 % d'origine : installation light, sonomètre, agenda, usure des pneus et bilan."
+description: "Premier roulage de 2022 à La Ferté-Gaucher avec le RSV4 en rodage et 100 % d'origine : installation light, sonomètre, agenda, pneus et bilan."
 image: docs/07_moto/rsv4_sur_circuit/006_roulage_du_27_03_2022/assets/img00.webp
 twitter:
   card: summary_large_image
