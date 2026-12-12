@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "Algorithmie en première S"
-description: "Quel outil pour enseigner l'algorithmie en première S ? Calculatrices, AlgoBox, C, Java, Ruby, C++... Mon avis de 2013, et mon ticket gagnant en 2025."
+description: "Quel outil pour enseigner l'algorithmie en première S ? Calculatrices, AlgoBox, C, Java, Ruby, C++... Mon avis de 2013, et mon ticket gagnant en 2026."
 image: docs/06_programmation/002_algorithmie_en_classe/assets/img00.webp
 twitter:
   card: summary_large_image
