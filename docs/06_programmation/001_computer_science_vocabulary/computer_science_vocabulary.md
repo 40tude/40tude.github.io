@@ -8,7 +8,7 @@ parent: "Programmation"
 # nav_order: 4
 math: mathjax
 date: 2015-09-27 21:42:50
-last_modified_date: 2026-12-03 10:20:05
+last_modified_date: 2026-12-12 22:41:14
 ---
 
 # My Computer Science Vocabulary Page
@@ -138,8 +138,29 @@ For example, if a program needs 20 hours using a single processor core, and a pa
 <!-- ###################################################################### -->
 ## Assignment vs Initialization
 
-* Initialization : gives a variable an **initial** at creation time.
+* Initialization : gives a variable its **initial** value at creation time.
 * Assignment : update the value of an existing variable
+
+The trap is that both can use the `=` sign. The question to ask is: *does the variable exist before this line?* If not, it is an initialization.
+
+```rust
+let x = 5;      // initialization: x is born with the value 5
+let mut y = 1;  // initialization
+y = 2;          // assignment: y already exists (and must be mut)
+let x = x + 1;  // initialization again: shadowing creates a NEW x
+```
+
+```cpp
+int a = 5;       // initialization, despite the = sign
+a = 6;           // assignment
+MyClass c1(10);  // initialization: a constructor runs
+MyClass c2 = c1; // initialization: copy constructor, not operator=
+c2 = c1;         // assignment: operator= runs
+```
+
+Why does it matter? In C++, initialization calls a constructor while assignment calls `operator=`, and the two can behave differently. In Rust, an immutable variable can be initialized once but never assigned.
+
+See: [Initialization vs copy vs assignments](#initialization-vs-copy-vs-assignments) for the C++ details.
 
 
 
@@ -471,13 +492,26 @@ int main() {
 <!-- ###################################################################### -->
 ## Concurrency
 
-When tasks start, run and complete in overlapping time periods.
+When tasks start, run and complete in overlapping time periods.
 
-Task can be seen as a function. I can have concurrency even if I have a sigle thread of execution (this can be achieve with time slicing the thread, cooperative threading model or breaking up tasks and requeuing the tasks)
+A task can be seen as a function. I can have concurrency even if I have a single thread of execution (this can be achieved by time slicing the thread, with a cooperative threading model, or by breaking up tasks and requeuing them).
 
-Concurrency is the basic building block that allow to get to parallelism. Also improve interactivity.
+Concurrency is the basic building block that allows us to get to parallelism. It also improves interactivity.
 
-See : Parallelism, Tasks
+**Analogy:** one cook, three dishes. The pasta water is heating, so the cook chops the onions, then stirs the sauce, then comes back to the pasta. All three dishes are "in progress" at the same time, yet the cook only does one thing at any given instant. Two cooks working side by side would be [parallelism](#parallelism).
+
+Rob Pike's one-liner is worth remembering: *"Concurrency is about dealing with lots of things at once. Parallelism is about doing lots of things at once."*
+
+In Rust, concurrency comes in two flavors:
+
+* **Threads** (`std::thread`): the OS schedules them, and they can also run in parallel on several cores.
+* **Async tasks** (`async`/`.await` with a runtime such as `tokio`): many tasks on few threads, perfect when the tasks spend their time waiting (network, disk).
+
+The hard part is shared data. Rust checks it at compile time with the `Send` (can be moved to another thread) and `Sync` (can be shared between threads) marker traits, which is why we meet `Arc<Mutex<T>>` so often.
+
+See : [Parallelism](#parallelism), [Tasks](#tasks), [Threads](#threads)
+
+See : [From Monolith to Distributed Systems in Rust - 04]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed_04.md%}) for a concurrent version with `tokio` tasks
 
 See : https://www.youtube.com/watch?v=QIHy8pXbneI at 6:30
 
@@ -764,6 +798,34 @@ fn main() {
 
 ```
 
+**In practice**, in Rust and C++ nobody says "procedure". Everything is a function, and a "procedure" is simply a function returning `()` (Rust) or `void` (C++).
+
+In Rust, the line between function and method is the `self` parameter:
+
+* **Free function**: lives in a module, no `self` (`square()` above).
+* **Method**: defined in an `impl` block, first parameter is `self`, `&self` or `&mut self`. Called with the dot: `rect.area()`.
+* **Associated function**: defined in an `impl` block but **without** `self`. Called with `::` on the type, typically constructors: `Rectangle::new(10, 5)`. This is the equivalent of a C++ static member function.
+
+```rust
+impl Rectangle {
+    // Associated function: no self, called as Rectangle::new(...)
+    fn new(width: u32, height: u32) -> Self {
+        Self { width, height }
+    }
+}
+
+let rect = Rectangle::new(10, 5);
+let a1 = rect.area();             // method call...
+let a2 = Rectangle::area(&rect);  // ...is sugar for this
+assert_eq!(a1, a2);
+```
+
+The last two lines say it all: a method is a function whose first parameter is the instance. The dot syntax just passes it for us.
+
+In C++ the vocabulary is "member function" (a method) vs "free function", and `static` member functions play the role of Rust associated functions.
+
+See: [Function, Method, Closure, Coroutine and Iterator in Rust]({%link docs/06_programmation/rust/023_coroutine/coroutine.md%}#method)
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -932,6 +994,20 @@ fn main() {
 * "All problems in computer science can be solved by another level of indirection."
     * **David Wheeler**
 * Exemple : Passing a reference to a vector rather than passing the vector itself as an argument of a function.
+
+**Indirection** = accessing something through an intermediary (an address, a handle, a table) instead of directly. Each intermediary is a "level" of indirection.
+
+Why add one? Because the intermediary is cheap to copy or to swap:
+
+* `&v` instead of `v`: we pass 8 bytes (an address) instead of moving or copying a whole vector.
+* `Box<T>`: the value lives on the heap and the stack only holds a pointer. This is what allows recursive types (`enum List { Cons(i32, Box<List>), Nil }`), whose size would otherwise be infinite.
+* `Box<dyn Trait>`, `&dyn Trait`: the concrete type is unknown at compile time. The call goes through a [vtable](#fat-pointer-and-vtable), a second level of indirection, to find the right method.
+* `Rc<T>` / `Arc<T>`: several owners point to the same value.
+* Function pointers and closures: the code to run is chosen at runtime (see [Invoke](#invoke)).
+
+The price: every level is one more memory access, often a cache miss, and one more thing to understand when reading the code. Hence the usual follow-up to Wheeler's quote: "...except for the problem of too many levels of indirection."
+
+See: [Pointer dereferencing](#pointer-dereferencing), [Rust Traits: Defining Character - 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}) for `Box<dyn Trait>` in action
 
 
 
@@ -1200,6 +1276,31 @@ Keep it simple stupid. Ne complique pas les choses.
 * A literal is a constant: string literals, numeric literals etc.
 * A literal is a notation for representing a fixed value in source code ([https://en.wikipedia.org/wiki/Literal_(computer_programming)](https://en.wikipedia.org/wiki/Literal_%28computer_programming%29))
 
+In other words, a literal is a value written "as is" in the code, as opposed to a value computed at runtime or read from a variable. The type of a literal is not always the one we think:
+
+```rust
+let a = 42;            // i32 by default
+let b = 1_000_000u64;  // suffix sets the type, _ improves readability
+let c = 0xFF;          // hexadecimal (also 0b1010, 0o17)
+let d = 3.14;          // f64 by default
+let e = 'a';           // char (4 bytes, Unicode)
+let f = b'a';          // u8
+let g = "hello";       // &'static str: lives in the binary for the whole run
+let h = b"bytes";      // &[u8; 5]
+let i = r"C:\temp\new"; // raw string: no escaping of backslashes
+```
+
+```cpp
+auto a = 42;      // int
+auto b = 42u;     // unsigned int
+auto c = 3.14f;   // float
+auto d = "hello"; // const char*, NOT a std::string
+using namespace std::string_literals;
+auto e = "hello"s; // std::string, thanks to a user-defined literal
+```
+
+The `"hello"` case is the classic trap: in both languages a string literal is not the "owned" string type (`String` in Rust, `std::string` in C++).
+
 
 
 
@@ -1209,7 +1310,33 @@ Keep it simple stupid. Ne complique pas les choses.
 ## Parallelism
 
 * When two or more tasks execute simultaneously
-* See: Concurrency <https://youtu.be/QIHy8pXbneI?t=385>
+* See: [Concurrency](#concurrency) and <https://youtu.be/QIHy8pXbneI?t=385>
+
+Simultaneously means *at the same physical instant*, so parallelism needs several cores (or several machines). On a single core we can have [concurrency](#concurrency), never parallelism.
+
+* Concurrency without parallelism: one thread juggling many async tasks.
+* Parallelism: an image is split in stripes and each stripe is computed by its own thread, on its own core.
+
+```rust
+use std::thread;
+
+fn main() {
+    let data = vec![1u64, 2, 3, 4, 5, 6, 7, 8];
+    let (left, right) = data.split_at(data.len() / 2);
+
+    // Each half is summed on its own thread, possibly on its own core
+    let (s1, s2) = thread::scope(|s| {
+        let h1 = s.spawn(|| left.iter().sum::<u64>());
+        let h2 = s.spawn(|| right.iter().sum::<u64>());
+        (h1.join().unwrap(), h2.join().unwrap())
+    });
+    println!("sum = {}", s1 + s2);
+}
+```
+
+Do not expect 8 cores to make the code 8 times faster: the sequential part of the program limits the speedup (see [Amdahl's law](#amdahls-law)). For data parallelism on iterators, the `rayon` crate (`.par_iter()`) does the splitting for us.
+
+See: [Multithreaded Mandelbrot Sets in Rust - 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}) (in French) for a real speedup measurement
 
 
 
@@ -1252,6 +1379,37 @@ POD type is a scalar or a POD class with
 * whereas a pointer indirectly references a value through the memory address it stores
 * Referencing a value indirectly via a pointer (*ptr) is called indirection or dereferencing.
 
+**Dereferencing** means following the pointer (or the reference) to reach the value it points to.
+
+```rust
+let x = 5;
+let r = &x;        // r holds the address of x
+assert_eq!(*r, 5); // *r: go to that address and read the value
+
+let mut s = String::from("hi");
+let m = &mut s;
+m.push('!');       // no * needed: the dot operator auto-dereferences
+```
+
+```cpp
+int x = 5;
+int* p = &x;
+*p = 6;        // write through the pointer, x is now 6
+Point origin{1, 2};
+Point* pt = &origin;
+pt->x = 0;     // -> is (*pt).x
+```
+
+In Rust, three mechanisms do part of the work for us:
+
+* **Auto-deref** on method calls: `m.push('!')` works whether `m` is a `String`, a `&mut String` or a `Box<String>`.
+* **Deref coercion**: a `&String` is accepted where a `&str` is expected, a `&Vec<T>` where a `&[T]` is expected.
+* The **`Deref` trait**: smart pointers (`Box`, `Rc`, `Arc`...) implement it, so `*my_box` gives the value inside.
+
+Do not confuse with *destructuring*, which unpacks a value with a pattern (`let (a, b) = pair;`).
+
+See: [Rust Dereferencing vs Destructuring - 1/4]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) and [2/4]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}) for smart pointers
+
 
 
 
@@ -1260,7 +1418,26 @@ POD type is a scalar or a POD class with
 <!-- ###################################################################### -->
 ## Predicates
 
-A function that returns true or false
+A function that returns true or false.
+
+In practice, a predicate is the small closure (or function) we hand to an algorithm so that it can ask "does this element match?". It should be pure: same input, same answer, no side effect.
+
+```rust
+let v = vec![3, 8, 12, 5, 20];
+
+let evens: Vec<_> = v.iter().filter(|&&x| x % 2 == 0).collect(); // [8, 12, 20]
+let has_big = v.iter().any(|&x| x > 15);                          // true
+let pos = v.iter().position(|&x| x > 10);                         // Some(2)
+```
+
+```cpp
+std::vector<int> v{3, 8, 12, 5, 20};
+auto it = std::find_if(v.begin(), v.end(), [](int x) { return x > 10; });
+auto n  = std::count_if(v.begin(), v.end(), [](int x) { return x % 2 == 0; });
+```
+
+In the Rust documentation, the generic parameter of a predicate is often named `P` (`fn filter<P>(self, predicate: P)`).
+
 Read this [page](https://stackoverflow.com/questions/3230944/what-does-predicate-mean-in-the-context-of-computer-science).
 
 
@@ -1298,6 +1475,24 @@ The ability of some programming languages to inspect type and code information a
 <!-- ###################################################################### -->
 ## Semantic
 
+**In short:** syntax is *how* the code is written, semantics is *what* it does when it runs. Two pieces of code can look the same and mean different things.
+
+```rust
+let a = String::from("hi");
+let b = a;              // Rust: MOVE semantics, a is no longer usable
+```
+
+```cpp
+std::string a = "hi";
+std::string b = a;      // C++: COPY semantics, a and b are independent
+```
+
+Same syntax (`b = a`), different semantics. This is why we hear "move semantics", "copy semantics", "value semantics" vs "reference semantics": each describes what an operation *means*, not how it is spelled.
+
+See: [Syntax](#syntax-difference-between-syntax-and-semantic), which explains the difference in detail.
+
+The definitions I collected along the way:
+
 * **Example** : What is common for all iterators is their **semantics** and the naming of their operations.  However, when you really need the **semantics** of pointers, unique_ptr  is a very lightweight mechanism with no space or time overhead compared to correct use of a built-in pointer.
 * <http://web.archive.org/> : It's the **meaning** of the language elements in terms of what they formally mean in terms of computation. This means that it expresses what a term of your language effectively does assuming an underlying kind of model that depends on which semantic we are talking about.
 * Semantics is concerned with the interpretation or understanding of programs and how to predict the outcome of program execution. The semantics of a programming language describe the relation between the syntax and the model of computation. Semantics can be thought of as a function which maps syntactical constructs to the computational model. (<http://web.archive.org/web/20040410154109/cs.wwc.edu/~aabyan/PLBook/HTML/Semantics.html>)
@@ -1324,7 +1519,33 @@ The ability of some programming languages to inspect type and code information a
 <!-- ###################################################################### -->
 ## Serialisation (object serialization)
 
-See Python Pickle
+**Serialization** turns an in-memory value (struct, object, tree...) into a sequence of bytes or text that can be written to a file or sent over the network. **Deserialization** is the way back.
+
+Why do we need it? A `Vec<Order>` in memory is full of pointers and padding that only make sense inside our process. JSON, TOML, MessagePack, Protobuf... are agreed-upon formats that another program, another machine, or our own program tomorrow can read.
+
+In Rust the de facto standard is `serde`: derive two traits, then pick a format crate (`serde_json`, `toml`...).
+
+```rust
+use serde::{Deserialize, Serialize};
+
+#[derive(Serialize, Deserialize, Debug)]
+struct Point {
+    x: i32,
+    y: i32,
+}
+
+fn main() -> Result<(), serde_json::Error> {
+    let p = Point { x: 1, y: 2 };
+    let json = serde_json::to_string(&p)?;          // serialize: {"x":1,"y":2}
+    let back: Point = serde_json::from_str(&json)?; // deserialize
+    println!("{json} -> {back:?}");
+    Ok(())
+}
+```
+
+In Python, use `json` for interoperable text and `pickle` for Python-only objects. Never unpickle data coming from an untrusted source: loading a pickle can execute arbitrary code.
+
+See: [From Monolith to Distributed Systems in Rust - 03]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed_03.md%}) where processes exchange serialized JSON through pipes
 
 
 
