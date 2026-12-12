@@ -71,3 +71,5 @@ Gooffy
 Regular
 Ollie
 Ollama
+Kawette
+Arrow
