@@ -4,6 +4,7 @@ author: 40tude
 # lang: fr
 lang: en-US
 layout: default
+# The title should NOT be longer than 86 chars (spaces included)
 title: "TODO: Add a title"
 description: "TODO: Add a description"
 image: "TODO: Full path to the first image. Example: docs/03_maths/020_equa_diff_in_physics/assets/img00.webp"
@@ -16,7 +17,7 @@ parent: "TODO: Add category"
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-09 17:51:10
+last_modified_date: 2026-12-12 11:41:12
 ---
 
 
