@@ -12,7 +12,7 @@ parent: "Rust"
 nav_order: 160
 #math: mathjax
 date               : 2025-06-05 09:00:00
-last_modified_date : 2026-12-12 18:11:51
+last_modified_date : 2026-12-12 18:17:09
 ---
 
 # {{ page.title }}
@@ -483,7 +483,8 @@ Found 11 outliers among 100 measurements (11.00%)
 
 ```
 
-#### Why is the third version slower?
+<!-- ---------------------------------------------------------------------- -->
+#### **Why is the third version slower?**
 {: .no_toc }
 
 First, let's rule out the usual suspects:
