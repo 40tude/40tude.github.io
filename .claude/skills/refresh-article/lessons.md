@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-12 algorithmie: CS vocabulary links (#82) have no target; accented heading anchors
+  are URL-encoded. Both now in checklist section 6. Author WIP edits found at preflight:
+  committed first as a separate commit, on the author's choice.
 * 2026-12-09 (author): `loading="lazy"` is mandatory on every iframe and on every image except
   the hero (perf tests). Attribute order is irrelevant. Now in checklist sections 4 and 5.
 * 2026-12-09 (author): `{:target="_blank"}` on every link, internal ones included. Template

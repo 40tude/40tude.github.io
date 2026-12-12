@@ -138,6 +138,8 @@ Canonical block (VS Code snippet `vid`):
 
 * Every link gets `{:target="_blank"}`: external URLs and internal `{%link ...%}` links alike
   (snippet `lnk`, `_notes/edition.md`). Exceptions: same-page anchors `(#...)` and footnotes.
+  Exception too: links to `computer_science_vocabulary.md` (issue #82) carry no target, like
+  the ~640 others on the site. Leave them as they are.
 * Internal links between articles: `{%link docs/...md%}`, never a raw relative `.md` link.
 * `http://` URLs: switch to `https://` when the site supports it.
 * Dead link or URL shortener: replace with the obvious canonical page (Wikipedia, official
@@ -146,6 +148,8 @@ Canonical block (VS Code snippet `vid`):
   parentheses break the Markdown link.
 * When adding the target with a regex, remember `{% link ... %}` contains spaces: check
   internal links by hand afterward (`grep '](' | grep -v target`).
+* Anchor to a heading with an accent: use the URL-encoded form already used on the site,
+  `## À propos de...` gives `#%C3%A0-propos-de...`.
 
 ## 7. Language
 
