@@ -6,14 +6,14 @@ image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00
-last_modified_date: 2026-12-12 14:57:55
+last_modified_date: 2026-12-12 17:44:09
 ---
 
 # Gravel RC 520
 
 ## Introduction
 
-Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des roulages moto, en ce moment je cours et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
+Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des [roulages moto]({%link docs/07_moto/rsv4_sur_circuit/index.md%}){:target="_blank"}, en ce moment je cours et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
 
 ## La démarche
 
