@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 52
 date:               2020-09-02 23:30:00
-last_modified_date: 2026-12-12 11:23:57
+last_modified_date: 2026-12-12 17:29:14
 ---
 
 # {{ page.title }}
@@ -31,7 +31,7 @@ Les 15 jours précédant le stage de pilotage DRRS j'ai flippé à propos de la 
 <!-- ###################################################################### -->
 ## Avant de partir
 
-Sinon, comme d'habitude j'ai passé pas mal de temps sur YouTube... En plus de la vidéo ci-dessous, j'en ai mis d'autres à propos du Vigeant dans la liste dont je parle sur cette [page]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"}.
+Sinon, comme d'habitude, j'ai passé pas mal de temps sur YouTube... En plus de la vidéo ci-dessous, j'en ai mis d'autres à propos du Vigeant dans la liste dont je parle sur cette [page]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"}.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -310,6 +310,10 @@ Le soir un dîner est organisé au self, là où on a déjeuné le midi. On se f
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Matinée du jour 2
+
+Désolé. Trop pression dans les bars ([🎶](https://youtu.be/QpkkJpbNCck?si=hDoFpiQlZRQk6Pm2)(:target="_blank")) j'ai pas eu le temps de prendre des notes. En plus, lors de la rédaction du billet je me suis dit je reviendrai finir et... J'ai jamais terminé. Ma fôte, ma très grande fôte.
+
+Bon sinon j'ai quand même 2 images qui prouvent qu'on était sérieux et attentifs lors des débriefings.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img13.webp"
