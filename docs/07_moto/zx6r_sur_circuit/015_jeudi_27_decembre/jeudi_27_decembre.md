@@ -8,7 +8,7 @@ description: "Purge du frein arrière refaite et commandes passées pour la ZX6R
 parent: "ZX6R sur circuit"
 nav_order: 15
 date:               2018-12-27 20:11:24
-last_modified_date: 2026-12-12 10:20:39
+last_modified_date: 2026-12-12 10:28:55
 ---
 
 # {{ page.title }}
@@ -33,7 +33,7 @@ Sinon j'ai reçu le câble d'accélérateur que j'avais commandé mais je l'ai m
 
 J'ai trouvé une page qui parle du [remplacement du câble](https://bourdonnippon.over-blog.com/2017/03/zx6r-du-haut-moteur.html){:target="_blank"}.
 
-En fait je suis un peu coincé. Il faut que j'attende la réouverture de [Kawa Factory](http://www.kawafactory.fr/){:target="_blank"}. Je saurai alors s'ils ont reçu la clé de contact qu'ils ont perdue de vue et si je peux leur amener Kawette pour accoupler son ECU avec la nouvelle clé.
+En fait je suis un peu coincé. Il faut que j'attende la réouverture de Kawa Factory (devenu depuis Kawa Pontault, dont je n'ai pas trouvé de site web). Je saurai alors s'ils ont reçu la clé de contact qu'ils ont perdue de vue et si je peux leur amener Kawette pour accoupler son ECU avec la nouvelle clé.
 
 Dès que c'est fait et que la moto redémarre etc. :
 
