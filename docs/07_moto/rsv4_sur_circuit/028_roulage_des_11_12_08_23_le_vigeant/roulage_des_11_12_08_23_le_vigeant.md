@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 28
 date:               2023-08-12 23:01:00
-last_modified_date: 2026-12-12 15:25:28
+last_modified_date: 2026-12-12 15:29:05
 ---
 
 # {{ page.title }}
@@ -19,10 +19,6 @@ last_modified_date: 2026-12-12 15:25:28
 
 {{ page.description }}
 {: .lead }
-
-
-***En cours de rédaction...***
-
 
 
 
