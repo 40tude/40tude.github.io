@@ -12,7 +12,7 @@ parent: "Rust"
 nav_order: 160
 #math: mathjax
 date               : 2025-06-05 09:00:00
-last_modified_date : 2026-12-09 17:36:33
+last_modified_date : 2026-12-12 17:58:48
 ---
 
 # {{ page.title }}
@@ -305,7 +305,7 @@ This means there is no need for mutability. So? Here are some of the arguments f
 How do I do it tomorrow in real life? If you didn't yet, read that book ISBN-10: [1736049135](https://amzn.eu/d/e3MFYEf){:target="_blank"}
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
-<img src="./assets/book_cover.png"
+<img src="./assets/img_01.webp"
     alt="Cover of the book Coding Interview Patterns, Nail Your Next Coding Interview, by Alex Xu and Shaun Gunawardane, ByteByteGo"
     style="max-width: 100%; height: auto;"
     loading="lazy"
@@ -351,7 +351,7 @@ fn main() {
 
 
 
-Now here is a first version using functional programming
+Before translating it, let's look at what the `for` loop does:
 * In the code above, focus on the ``for`` loop in the function `jump_to_the_end()`
 * Again, read the comments
 * We first set the `destination` index as the last index of the array (`destination = nums.len() - 1`)
@@ -362,7 +362,7 @@ Now here is a first version using functional programming
 
 Now the one million dollar question is: how can we translate this `for` loop using some functional programming?
 
-See below one way of doing it:
+Here is a first version using functional programming:
 
 
 ```rust
@@ -433,6 +433,8 @@ if i + nums[i] >= destination {
 Can we go one step further? Yes we can! See below.
 
 The tricky part (`.fold()`) remains the same. However at the beginning, rather than create a range from scratch, we "transform" the array `nums` as an iterator. In fact ``.iter()`` returns an iterator over a slice and nothing is "transformed". Then we `.enumerate()` so that we receive a pair (index, value). Once there, we can use our new friend `.fold()` as before.
+
+One last thing before reading the code: this version **behaves differently** with an empty array. The first two versions return `false`, while this one uses `assert!()` and **panics** with the message "Input cannot be empty". Here, calling the function with an empty array is considered a bug in the caller, not a valid question. If we want the three versions to behave the same way, we can replace the `assert!()` line with the `if nums.is_empty() { return false; }` block of the previous versions.
 
 ```rust
 fn jump_to_the_end(nums: &[usize]) -> bool {
@@ -509,3 +511,16 @@ What should be my next steps?
 6. Bonus: **Practice writing code that avoids mutation** — think "transform" instead of "modify". In this context "modify" means change existing data (mutation) while "transform" means create new data based on existing data (no mutation).
 
 Once you gain some confidence with these Top 10 functions, you should be well-equipped to continue exploring Rust’s functional side on your own.
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## Conclusion
+
+* Ten functions are enough to start: `map`, `filter`, `fold`, `reduce`, `for_each`, `chain`, `zip`, `flatten`, `filter_map` and `any` / `all`.
+* The main benefit is not shorter code but **no mutation**: the intention is easier to read and the state is easier to reason about.
+* `.fold()` is the Swiss army knife: as soon as a `for` loop updates a single variable, think about it.
+* Do not assume anything about performance: the iterative version and the `.fold()` on a range run at the same speed, while another, equally "functional" version is 2 times slower. **Measure**.
