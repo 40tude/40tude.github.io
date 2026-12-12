@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 5
 date:               2022-02-13 11:55:47
-last_modified_date: 2026-12-12 11:36:30
+last_modified_date: 2026-12-12 17:17:14
 ---
 
 # {{ page.title }}
@@ -108,7 +108,7 @@ Enfin bref, je pense qu'il ne faut **PAS** installer la protection au bout mais 
 Après, si on est riche on peut installer 2 protections mais je ne pense pas que celle qui est au bout du silencieux servira un jour.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="https://www.revzilla.com/product_images/0100/2050/rg_racing_hexagonal_exhaust_protector.jpg"
+<img src="./assets/img05.webp"
     alt="Photo produit RevZilla de la protection de silencieux hexagonale R&G Racing montée sur un silencieux"
     style="max-width: 100%; height: auto;"
     loading="lazy"
