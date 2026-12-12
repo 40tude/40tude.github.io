@@ -8,7 +8,7 @@ description: "Le calendrier prévisionnel 2019 de la ZX6R : roulage découverte 
 parent: "ZX6R sur circuit"
 nav_order: 24
 date:               2019-02-18 23:13:20
-last_modified_date: 2026-12-12 10:36:50
+last_modified_date: 2026-12-12 10:42:50
 ---
 
 # {{ page.title }}
@@ -25,7 +25,7 @@ last_modified_date: 2026-12-12 10:36:50
 <!-- ###################################################################### -->
 ## Calendrier prévisionnel
 
-Normalement, si tout se passe bien voilà mon agenda prévisionnel pour 2019. Les dates les plus importantes sont mai avec le stage Didier de Radiguès à La Ferté-Gaucher puis les 3 jours de roulage en septembre.
+Normalement, si tout se passe bien voilà mon agenda prévisionnel pour 2019. Les dates les plus importantes sont mai avec le [stage Didier de Radiguès]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}) à La Ferté-Gaucher puis les 3 jours de roulage en septembre.
 
 Bon, ceci dit on va commencer simple avec un premier roulage de découverte de la moto le 16 mars sur le circuit des Écuyers. En effet, j'ai jamais roulé avec Kawette, je sais pas comment elle se comporte, si elle tourne bien, ni si ses écrous ne vont pas se barrer au bout de 3 tours...
 
