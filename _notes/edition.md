@@ -707,10 +707,14 @@ Réglages (300 px, qualité 75) en haut de `make-thumbnails.mjs`. Détails : `to
 * **Icônes du bas de la barre latérale** (GitHub, LinkedIn, YouTube, RSS) : SVG écrits directement dans `_includes/nav_footer_custom.html` (icônes Simple Icons, domaine public). Plus de Font Awesome : il chargeait un CSS et une police depuis cdnjs (deux requêtes bloquantes) pour 4 icônes.
 * Ajouter une icône : copier un `<li>` existant, prendre le `path` SVG de l'icône sur <https://simpleicons.org/>, garder `fill="currentColor"` (la couleur suit le texte ou le `style` du lien).
 * Le CSS et les icônes des slides (`docs/.../slides/`) sont à part et n'ont pas changé.
+* **Sous-rubriques mises en valeur** (2026-12-12) : une sous-rubrique est une page qui a elle-même des enfants (ZX6R, RSV4, Rust, Python...). Sans rien faire, Just the Docs l'affiche comme un article ordinaire.
+    * **Barre latérale** : CSS seul, dans `custom.scss` (bloc « Sub-categories »). Le thème ajoute un bouton `.nav-list-expander` aux entrées qui ont des enfants ; `:has()` s'en sert pour mettre ces entrées en semi-gras avec une icône dossier. Les catégories du premier niveau (Maths, Motos...) ne sont pas touchées.
+    * **Pages index** (la liste « Table of contents » sous une catégorie) : surcharge `_includes/components/children_nav.html`. La liste est coupée en deux blocs : *Sections* (sous-rubriques, icône dossier, nombre d'articles, sous-rubriques comprises) puis *Articles*. Une page sans sous-rubrique garde la liste habituelle.
+    * Le nombre d'articles compte les pages du dossier de la sous-rubrique (`index.md` exclus). Il suppose donc que la sous-rubrique est un `index.md` dont les articles sont rangés dans des sous-dossiers, ce qui est la règle sur le site.
 
 ### En cas de mise à jour de Just the Docs
 
-Le thème est **figé** dans le `Gemfile` (`gem "just-the-docs", "0.12.0"`) : il ne change jamais tout seul. C'est voulu, car le site remplace deux fichiers du thème par des copies modifiées. Une montée de version automatique mélangerait ces vieilles copies avec un thème plus récent, avec des bugs silencieux (recherche cassée, langue des pages fausse...).
+Le thème est **figé** dans le `Gemfile` (`gem "just-the-docs", "0.12.0"`) : il ne change jamais tout seul. C'est voulu, car le site remplace trois fichiers du thème par des copies modifiées. Une montée de version automatique mélangerait ces vieilles copies avec un thème plus récent, avec des bugs silencieux (recherche cassée, langue des pages fausse...).
 
 Dependabot (`.github/dependabot.yml`, `bundler`) peut ouvrir une PR de mise à jour du thème : **ne pas la fusionner telle quelle**, suivre la procédure ci-dessous (sur la branche de la PR ou sur une branche à soi).
 
@@ -748,7 +752,7 @@ Select-String -Path Gemfile.lock -Pattern 'just-the-docs'   # check
 
 #### Étape 4 : reporter les fichiers modifiés du thème
 
-Le site a **deux vraies surcharges** (fichiers du thème copiés puis modifiés). Il faut repartir de la nouvelle version du thème et y remettre nos modifications.
+Le site a **trois vraies surcharges** (fichiers du thème copiés puis modifiés). Il faut repartir de la nouvelle version du thème et y remettre nos modifications.
 
 Où trouver les fichiers de la nouvelle version :
 
@@ -767,6 +771,10 @@ bundle info just-the-docs --path
 ```html
 <html lang="{{ page.lang | default: site.lang | default: 'en-US' }}">
 ```
+
+3. **`_includes/components/children_nav.html`** (sous-rubriques sur les pages index, voir « Styles et icônes du site »)
+    * Copier le nouveau `_includes/components/children_nav.html` de la gem par-dessus le nôtre, puis remettre les deux blocs marqués `40tude` : le commentaire d'en-tête, et tout ce qui suit le `{%- comment -%} 40tude: split the children...` à la fin (le tri sections / articles et le comptage), à la place du `<hr>` + `<ul>` d'origine.
+    * Vérifier ensuite qu'une page de catégorie (`/motos/`, `/programmation/`) affiche bien les blocs *Sections* et *Articles*.
 
 Les autres fichiers ne sont **pas** des copies : ce sont des points d'accroche prévus par le thème, vides à l'origine. Il suffit de vérifier dans le CHANGELOG qu'ils existent toujours :
 
