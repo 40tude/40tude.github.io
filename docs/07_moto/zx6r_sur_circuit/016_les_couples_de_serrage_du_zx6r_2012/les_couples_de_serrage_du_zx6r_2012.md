@@ -4,30 +4,34 @@ author: 40tude
 lang: fr
 layout: default
 title: "Les couples de serrage du ZX6R 2012"
+description: "Les couples de serrage du ZX6R tirés du manuel d'atelier : valeurs types par diamètre de vis, puis le tableau complet par sous-système."
 image: docs/07_moto/zx6r_sur_circuit/016_les_couples_de_serrage_du_zx6r_2012/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "ZX6R sur circuit"
 nav_order: 16
 date:               2018-12-28 14:20:25
-last_modified_date: 2026-12-12 09:00:25
+last_modified_date: 2026-12-12 10:20:41
 ---
 
 # {{ page.title }}
 {: .no_toc }
+
+{{ page.description }}
+{: .lead }
 
 
 Cette page est sans doute à mettre dans vos favoris si vous intervenez régulièrement sur un ZX6R 2009. Les données sont issues du manuel d'atelier.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt="Manuel d'atelier ZX6R"
+    alt="Manuel d'atelier du ZX6R imprimé et rangé dans un classeur, ouvert sur les pages consacrées aux freins"
     style="max-width: 100%; height: auto;"
 />
-<figcaption></figcaption>
+<figcaption>Le manuel d'atelier, source de toutes les valeurs.</figcaption>
 </figure>
 
-Les couples typiques en fonction du diamètre
+Les couples typiques en fonction du diamètre :
 
 | Diamètre (mm) | N·m |
 | --- | --- |
@@ -43,7 +47,7 @@ Les couples typiques en fonction du diamètre
 
 Les couples de serrage. Issus du manuel d'atelier et sauf erreur de ma part. Si vous avez une remarque constructive, postez un commentaire.
 
-| Sous système | Ecrou | Nm | Remarque 1 | Remarque 2 |
+| Sous-système | Écrou | Nm | Remarque 1 | Remarque 2 |
 | --- | --- | --- | --- | --- |
 | Brakes | Bleed Valves | 7,80 |
 | Brakes | Brake Hose Banjo Bolts | 25,00 |
