@@ -7,7 +7,7 @@ parent: "Trajectoires de quelques circuits"
 nav_order: 3
 #math: mathjax
 date: 2022-06-06 15:07:52
-last_modified_date: 2026-05-05 17:37:49
+last_modified_date: 2026-12-12 14:57:51
 ---
 
 
@@ -20,9 +20,9 @@ last_modified_date: 2026-05-05 17:37:49
 
 ## Mises à jour
 
-* Suite stage DRRS des 23 et 24 août 2023
-* Suite stage H2S des 07 et 08 juin 2023
-* Suite roulage des 27 et 28 mai 2023
+* Suite stage DRRS des [23 et 24 août 2023]({%link docs/07_moto/rsv4_sur_circuit/029_stage_drrs_des_23_24_08_2023_au_vigeant/stage_drrs_des_23_24_08_2023_au_vigeant.md%}){:target="_blank"}
+* Suite stage H2S des [07 et 08 juin 2023]({%link docs/07_moto/rsv4_sur_circuit/025_stage_07_08_06_23_h2s_le_vigeant/stage_07_08_06_23_h2s_le_vigeant.md%}){:target="_blank"}
+* Suite roulage des [27 et 28 mai 2023]({%link docs/07_moto/rsv4_sur_circuit/024_roulage_des_27_28_05_23_le_vigeant/roulage_des_27_28_05_23_le_vigeant.md%}){:target="_blank"}
 * Billet initial 6 juin 2022
 
 
