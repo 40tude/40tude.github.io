@@ -21,7 +21,7 @@ My solutions in **Rust** for all the problems in the book : ISBN-10: [1736049135
 * Every chapter and every problem are listed at the bottom of this page: [All chapters and problems](#all-chapters-and-problems)
 
 <div align="center">
-<img src="./assets/book_cover.webp" alt="Cover of the book Coding Interview Patterns, Nail Your Next Coding Interview, by Alex Xu and Shaun Gunawardane, ByteByteGo" width="300" loading="lazy"/>
+<img src="{{ '/docs/06_programmation/rust/007_coding_interview_patterns/assets/book_cover.webp' | relative_url }}" alt="Cover of the book Coding Interview Patterns, Nail Your Next Coding Interview, by Alex Xu and Shaun Gunawardane, ByteByteGo" width="300" loading="lazy"/>
 </div>
 
 
@@ -59,7 +59,7 @@ My solutions in **Rust** for all the problems in the book : ISBN-10: [1736049135
 This how the beginning of a notebook may look like :
 
 <div align="center">
-<img src="./assets/exercice_header.png" alt="Notebook header for Identify All Interval Overlaps: the point of the solution, its O(n+m) time complexity and notes about Rust" width="450" loading="lazy"/>
+<img src="{{ '/docs/06_programmation/rust/007_coding_interview_patterns/assets/exercice_header.png' | relative_url }}" alt="Notebook header for Identify All Interval Overlaps: the point of the solution, its O(n+m) time complexity and notes about Rust" width="450" loading="lazy"/>
 </div>
 
 ## About the sample code
@@ -69,7 +69,7 @@ This how the beginning of a notebook may look like :
 * In most of the code examples, I try to keep the names of functions, variables... identical to those in the book.
 
 <div align="center">
-<img src="./assets/cell.png" alt="Notebook cell Base implementation: the Rust pair_sum_sorted function with two pointers and its outputs [2, 3], [0, 2] and []" width="900" loading="lazy"/>
+<img src="{{ '/docs/06_programmation/rust/007_coding_interview_patterns/assets/cell.png' | relative_url }}" alt="Notebook cell Base implementation: the Rust pair_sum_sorted function with two pointers and its outputs [2, 3], [0, 2] and []" width="900" loading="lazy"/>
 <p><i>Click on the image above to enlarge it.</i></p>
 </div>
 
