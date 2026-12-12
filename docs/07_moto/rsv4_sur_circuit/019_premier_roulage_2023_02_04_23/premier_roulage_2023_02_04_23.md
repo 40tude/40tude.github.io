@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 19
 date:               2023-04-02 23:17:00
-last_modified_date: 2026-12-12 15:02:56
+last_modified_date: 2026-12-12 17:44:08
 ---
 
 # {{ page.title }}
@@ -207,7 +207,7 @@ Histoire d'être bien vénère... Photo du ciel pas très loin de chez moi le le
 <!-- ###################################################################### -->
 ## Conclusion
 
-Prochain roulage le 30 avril encore à LFG. D'ici là le programme consiste à rajouter du fractionné dans les sorties de running (pour tenter de faire augmenter la VO2Max), à continuer les squats, les pompes etc. et à perdre 1 kg de plus si possible.
+[Prochain roulage]({%link docs/07_moto/rsv4_sur_circuit/020_roulage_du_30_04_23_lfg/roulage_du_30_04_23_lfg.md%}){:target="_blank"} le 30 avril encore à LFG. D'ici là le programme consiste à rajouter du fractionné dans les sorties de running (pour tenter de faire augmenter la VO2Max), à continuer les squats, les pompes etc. et à perdre 1 kg de plus si possible.
 
 Bon, allez, la suite au prochain numéro et d'ici là relisez les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} ou faites des squats afin de préparer les roulages à venir.
 
