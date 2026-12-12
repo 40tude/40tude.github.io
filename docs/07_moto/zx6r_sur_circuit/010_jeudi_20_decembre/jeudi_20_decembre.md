@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 10
 date:               2018-12-20 21:44:07
-last_modified_date: 2026-12-12 10:16:04
+last_modified_date: 2026-12-12 10:18:35
 ---
 
 # {{ page.title }}
@@ -150,7 +150,7 @@ Maintenant le câble passe bien sous le cadre et arrive aux cosses plus et moins
 <!-- ###################################################################### -->
 ## Patte de support du redresseur
 
-Un autre truc que j'ai fait. C'est la reprise de la patte de support du redresseur de l'alimentation (enfin je crois que c'est lui). Originellement la patte était en alu mais tordue et fixée un peu à la "one again".
+Un autre truc que j'ai fait. C'est la reprise de la patte de support du redresseur de l'alimentation (enfin je crois que c'est lui). Originellement la patte était en alu mais tordue et fixée un peu à la va-vite.
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img08.webp"
@@ -158,7 +158,7 @@ Un autre truc que j'ai fait. C'est la reprise de la patte de support du redresse
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Avant : une patte tordue et fixée à la va-vite.</figcaption>
+<figcaption>Avant : la patte est tordue.</figcaption>
 </figure>
 
 Dorénavant elle est bien plate, bien verticale et elle s'ajuste bien...
