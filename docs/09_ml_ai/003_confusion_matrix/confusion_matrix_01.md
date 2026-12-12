@@ -8,7 +8,7 @@ image: docs/09_ml_ai/003_confusion_matrix/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-12-13 18:00:00 +0000
-last_modified_date: 2026-12-03 00:42:09
+last_modified_date: 2026-12-12 15:36:44
 ---
 
 
@@ -45,7 +45,7 @@ A gentle, story-driven introduction so you’ll never be confused again.
 
 <div align="center">
 <img src="./assets/img00.webp" alt="A disco dancer seen from behind, one arm pointing up, on a lit dance floor of red and blue tiles under a mirror ball" width="300"/><br/>
-<span>Click the images to zoom in.</span>
+<span>Stayin' on the diagonal.</span>
 </div>
 
 
