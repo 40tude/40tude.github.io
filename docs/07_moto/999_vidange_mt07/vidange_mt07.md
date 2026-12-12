@@ -8,10 +8,10 @@ image: docs/07_moto/999_vidange_mt07/assets/2020-05-24-16.09.46.webp
 twitter:
   card: summary_large_image
 parent: "Motos"
-nav_order: 99
+nav_order: 999
 #math: mathjax
 date: 2020-06-27 11:09:36
-last_modified_date: 2026-04-24 12:01:27
+last_modified_date: 2026-12-12 10:04:10
 ---
 
 # Vidange d'un MT 07
