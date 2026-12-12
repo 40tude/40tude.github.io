@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 54
 date:               2020-10-18 22:06:46
-last_modified_date: 2026-12-12 11:23:59
+last_modified_date: 2026-12-12 17:37:18
 ---
 
 # {{ page.title }}
@@ -21,17 +21,17 @@ last_modified_date: 2026-12-12 11:23:59
 {: .lead }
 
 
-Note : on est le 18 octobre. Je dépose les photos. Je viendrai terminer le billet plus tard.
-
-La der des ders pour 2020. 2021 sera une autre histoire.
+La der des ders pour 2020. 2021 sera une autre histoire et "y vont voir qui c'est Raoul".
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
     alt="Paddock de La Ferté-Gaucher encore dans la nuit, seuls quelques projecteurs éclairent l'horizon"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Arrivée de nuit.</figcaption>
+<figcaption>Arrivée de nuit? Non, tôt le matin.</figcaption>
 </figure>
+
+On est pas nombreux et ça caille un peu.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
@@ -75,7 +75,7 @@ La der des ders pour 2020. 2021 sera une autre histoire.
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>9 h 41, il fait frais.</figcaption>
+<figcaption>9 h 41, il fait frais, très frais.</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
@@ -84,7 +84,7 @@ La der des ders pour 2020. 2021 sera une autre histoire.
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Une R1 toute neuve.</figcaption>
+<figcaption>Oh! Une R1 toute neuve.</figcaption>
 </figure>
 
 
