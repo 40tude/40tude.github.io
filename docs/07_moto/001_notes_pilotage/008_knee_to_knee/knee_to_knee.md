@@ -4,7 +4,7 @@ author: 40tude
 layout: default
 title: "Transition gauche droite en moto : technique Knee to Knee sur circuit"
 description: "Comment enchaîner les changements d’angle rapidement avec la technique Knee to Knee en pilotage moto."
-image: docs/07_moto/001_notes_pilotage/008_knee_to_knee/assets/image-52.webp
+image: docs/07_moto/001_notes_pilotage/008_knee_to_knee/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Notes de pilotage moto sur circuit"
