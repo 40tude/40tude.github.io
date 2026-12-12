@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 47
 date: 2020-06-06 23:45:28
-last_modified_date: 2026-12-12 11:15:07
+last_modified_date: 2026-12-12 11:19:04
 ---
 
 
@@ -113,7 +113,7 @@ Je suis hyper prudent et je fais quelques tests avant de me lancer. Oh, by the w
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/2020-06-06-19.02.15-scaled.webp"
-    alt="Pédale recoupée en largeur posée sur une table en bois à côté d'une disqueuse orange et d'une lime"
+    alt="La pédale de la remorque une fois recoupée, posée sur une table en bois à côté d'une disqueuse orange et d'une lime"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
@@ -145,7 +145,7 @@ Maintenant il faut ajuster la longueur de la pédale car ci-dessous, on voit bie
 </figure>
 
 
-On ne change pas une méthode qui gagne. Un coup de disqueuse dans la largeur et c'est réglé. Je peux alors positionner le bloque-roue où je veux sur la remorque et faire librement fonctionner la pédale.
+On ne change pas une méthode qui gagne. Un coup de disqueuse dans la longueur et c'est réglé. Je peux alors positionner le bloque-roue où je veux sur la remorque et faire librement fonctionner la pédale.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/2020-06-06-15.34.57-scaled.webp"
