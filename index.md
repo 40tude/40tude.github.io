@@ -12,6 +12,7 @@ last_modified_date: 1964-02-25 11:14:06
 
 {% comment %}
   Home page: header + "À découvrir" (random) + "Publiés récemment" + "Mis à jour récemment".
+  "Publiés récemment" links to derniers_articles.md (its `latest_count` gives the label).
   4 cards per section. "À découvrir" count is also NB in assets/js/home.js.
   - Articles = home/articles.html (pages under docs/ with a parent, no index.md).
   - Card data = home/article_info.html, card markup = home/article_card.html.
@@ -63,7 +64,11 @@ last_modified_date: 1964-02-25 11:14:06
 {%- assign home_seen = '' | split: '' -%}
 
 <section class="home-section">
-  <div class="home-section-head"><h2>Publiés récemment</h2></div>
+  {%- assign home_latest = site.pages | where: "name", "derniers_articles.md" | first -%}
+  <div class="home-section-head">
+    <h2>Publiés récemment</h2>
+    <a class="home-more" href="{{ home_latest.url | relative_url }}">Les {{ home_latest.latest_count }} derniers <span aria-hidden="true">→</span></a>
+  </div>
   <ul class="home-cards">
   {%- comment -%}
     4 most recently created articles (front matter `date`), one per folder or series

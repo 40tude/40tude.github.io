@@ -132,7 +132,8 @@ blockquote.fortytude-title {
   }
 }
 
-.home-reroll {
+.home-reroll,
+.home-more {
   // Orange like the ".fr" of the site title: bright logo orange for the icon,
   // dark orange for the text (logo orange is too pale for text on white).
   font: inherit;
@@ -167,6 +168,16 @@ blockquote.fortytude-title {
     width: 15px;
     height: 15px;
     color: $orange-000;
+  }
+}
+
+// Link to derniers_articles.md, same pill as the reroll button
+.home-more {
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    text-decoration: none;
   }
 }
 
