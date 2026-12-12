@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 math: mathjax
 date: 2013-09-25 01:21:17
-last_modified_date: 2026-12-13 00:15:47
+last_modified_date: 2026-12-13 00:30:09
 ---
 
 
@@ -344,12 +344,12 @@ if d >= 0:
 ```
 
 {: .new }
-2026 : Mieux encore, le même code dans un notebook Jupyter. Le texte, les formules, le code et le résultat (y compris la parabole) sont au même endroit et l'élève exécute les cellules une par une avec `SHIFT+ENTER`. Pas de projet à créer, pas de compilation.
+2026 : Il n'y a que les idiots qui ne changent pas d'avis. Du coup alors que je l'utilisais sans le recommander, dorénavant, je vote le binôme (Jupyter, Python). Allez, c'est cadeau, le même code dans un notebook Jupyter. Le texte, les formules, le code et le résultat (y compris la parabole) sont au même endroit.
 
 * Le notebook qui accompagne ce billet c'est [second_degre.ipynb](assets/second_degre.ipynb). Faites un clic droit et choisissez l'option "Enregistrer le lien sous".
 * Pour installer ce qu'il faut (VS Code, `uv`, Python), suivez les instructions du billet sur les [intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"}. Il suffit de remplacer `interets_composes.ipynb` par `second_degre.ipynb`.
 
-Voilà à quoi ça ressemble dans VS Code.
+Voilà à quoi ça ressemble dans VS Code. Le prof peut rédiger les exercices et laisser des blancs dans le code pour l'élève. Ce dernier exécute les cellules une par une avec `SHIFT+ENTER`. Pas de projet à créer, pas de compilation.
 
 <figure style="max-width: 860px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
@@ -360,6 +360,8 @@ Voilà à quoi ça ressemble dans VS Code.
 <figcaption>L'algorithme et sa traduction en Python, l'un sous l'autre.</figcaption>
 </figure>
 
+* Par exemple ici on peut tester différent cas, voir se que cela donne etc.
+
 <figure style="max-width: 760px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
     alt="Cellule Python qui teste find_roots sur trois équations, avec en dessous les discriminants 1, 0 et -12 et les racines trouvées."
@@ -368,6 +370,8 @@ Voilà à quoi ça ressemble dans VS Code.
 />
 <figcaption>Un exemple par signe du discriminant, le résultat s'affiche juste sous le code.</figcaption>
 </figure>
+
+La classe à Dallas. Un graphique que le prof peut commenter...
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img03.webp"
