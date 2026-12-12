@@ -11,7 +11,7 @@ parent: "Notes de pilotage moto sur circuit"
 nav_order: 10
 #math: mathjax
 date: 2019-09-22 16:33:12
-last_modified_date: 2026-04-25 09:17:00
+last_modified_date: 2026-12-12 19:00:56
 ---
 
 
@@ -22,14 +22,14 @@ last_modified_date: 2026-04-25 09:17:00
 {: .lead }
 
 
-<figure style="max-width: 560px; margin: auto; text-align: center;">
-<img src="./assets/image-52.webp"
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
     alt="Describe the image here"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
 />
 <figcaption>I'm a legend</figcaption>
 </figure>
-
 
 
 ## Plan de la Note de Pilotage
@@ -159,6 +159,81 @@ Plus d'informations dans les 2 vidéos ci-dessous
 
 
 
+
+
+
+<!--
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img02.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img03.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img04.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img05.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img06.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img07.webp"
+    alt="Describe the image here"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>I'm a legend</figcaption>
+</figure>
+
+ -->
 
 
 
