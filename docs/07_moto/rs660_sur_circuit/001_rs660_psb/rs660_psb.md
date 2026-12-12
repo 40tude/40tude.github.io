@@ -5,7 +5,7 @@ author: 40tude
 layout: default
 title: "Changement pignon sortie de boite sur Aprilia RS 660"
 description: "Les étapes que j'ai suivi pour changer le pignon de sortie de boîte de la RS 660 Factory"
-image: docs/07_moto/rsv660_sur_circuit/001_rs660_psb/assets/img13.webp
+image: docs/07_moto/rs660_sur_circuit/001_rs660_psb/assets/img13.webp
 twitter:
   card: summary_large_image
 parent: "RS660 sur circuit"
@@ -13,7 +13,7 @@ parent: "RS660 sur circuit"
 math: mathjax
 date:               2026-06-10 16:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-12 08:41:59
+last_modified_date: 2026-12-12 09:44:02
 ---
 
 
