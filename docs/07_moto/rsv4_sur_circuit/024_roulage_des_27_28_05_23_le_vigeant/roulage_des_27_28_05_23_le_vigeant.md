@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 24
 date:               2023-05-28 17:55:42
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 09:31:30
 ---
 
 # {{ page.title }}
@@ -67,7 +67,7 @@ Levé 6H15. À 8H15 tout est chargé, accroché etc.
 </figure>
 
 
-On me demande parfois mon setup sur la remorque. Alors finalement, sur la remorque MIL d'origine j'ai rajouté un sabot ACE Bike pour tenir la moto toute seule. Une fois que la moto est sur la remorque, elle tient et je peux finir de la sangler sans l'aide de personne. [Je parle de l'installation du sabot dans ce billet]({%link docs/07_moto/998_bloque_roue_acebikes_sur_remorque_mil/bloque_roue_acebikes_sur_remorque_mil.md%}){:target="_blank"}. Après divers essais, finalement j'utilise dorénavant un système de sangles [Ace Bikes](https://www.amazon.fr/gp/product/B081B33J69/ref%3Dppx_yo_dt_b_search_asin_image?ie=UTF8&psc=1){:target="_blank"} qu'on met au guidon. C'est la sangles grises ci-dessous. Cela dit le système de tension d'origine est merdique. J'ai donc coupé les sangles d'origine et complété avec des sangles à cliquet (sangle orange ci-dessous). Pour le coup ça tient, c'est finement réglable et ça ne bouge pas.
+On me demande parfois mon setup sur la remorque. Alors finalement, sur la remorque MIL d'origine j'ai rajouté un sabot ACE Bike pour tenir la moto toute seule. Une fois que la moto est sur la remorque, elle tient et je peux finir de la sangler sans l'aide de personne. [Je parle de l'installation du sabot dans ce billet]({%link docs/07_moto/zx6r_sur_circuit/047_bloque_roue_acebikes_sur_remorque_mil/bloque_roue_acebikes_sur_remorque_mil.md%}){:target="_blank"}. Après divers essais, finalement j'utilise dorénavant un système de sangles [Ace Bikes](https://www.amazon.fr/gp/product/B081B33J69/ref%3Dppx_yo_dt_b_search_asin_image?ie=UTF8&psc=1){:target="_blank"} qu'on met au guidon. C'est la sangles grises ci-dessous. Cela dit le système de tension d'origine est merdique. J'ai donc coupé les sangles d'origine et complété avec des sangles à cliquet (sangle orange ci-dessous). Pour le coup ça tient, c'est finement réglable et ça ne bouge pas.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"

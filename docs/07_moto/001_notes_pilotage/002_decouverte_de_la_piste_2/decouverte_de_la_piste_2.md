@@ -10,7 +10,7 @@ twitter:
 parent: "Notes de pilotage moto sur circuit"
 nav_order: 4
 date:               2020-02-02 17:35:30
-last_modified_date: 2026-06-11 11:00:15
+last_modified_date: 2026-12-12 09:31:30
 ---
 
 # {{ page.title }}
@@ -303,7 +303,7 @@ Plus tard [Note de Pilotage N°10]({%link docs/07_moto/001_notes_pilotage/010_fr
 * Faire plusieurs tours de circuit en restant sur un seul rapport. Au pire on en utilise 2 (la 2 et la 3 par exemple) mais utiliser un seul rapport c'est ce qu'il y a de mieux.
 * **SANS FREIN** (c'est le plus important dans l'exercice). Donc, en bout de ligne droite on coupe les gaz, on ne freine pas, on rentre dans le virage avec ce que l'on a comme vitesse.
 * Le but est de tout faire à l'accélérateur (accélération et ralentissement)
-* Pour des raisons évidentes de sécurité, lors des journées de roulages, ce n'est pas possible. Cela dit, c'est un super exercice qui permet de réaliser qu'en règle générale, on rentre beaucoup trop lentement dans les virages. C'est un exercice qui a été initialement inventé par [Keith Code](https://en.wikipedia.org/wiki/Keith_Code) pour la California Superbike School. Cet exercice est réalisé lors des [stages de pilotage DRRS]({%link docs/07_moto/500_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}) .
+* Pour des raisons évidentes de sécurité, lors des journées de roulages, ce n'est pas possible. Cela dit, c'est un super exercice qui permet de réaliser qu'en règle générale, on rentre beaucoup trop lentement dans les virages. C'est un exercice qui a été initialement inventé par [Keith Code](https://en.wikipedia.org/wiki/Keith_Code) pour la California Superbike School. Cet exercice est réalisé lors des [stages de pilotage DRRS]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}) .
 
 
 <figure style="max-width: 560px; margin: auto;">

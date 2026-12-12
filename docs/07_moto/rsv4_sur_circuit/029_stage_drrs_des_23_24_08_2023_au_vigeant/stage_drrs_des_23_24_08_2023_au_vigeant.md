@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 29
 date:               2023-08-24 23:18:00
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 09:31:30
 ---
 
 # {{ page.title }}
@@ -164,7 +164,7 @@ Tiens voilà le programme. Il est identique à celui de l'année dernière.
 ### Déroulé de la journée
 {: .no_toc }
 
-Je vous propose de faire court et d'aller lire ce [billet]({%link docs/07_moto/500_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"}, [celui-ci]({%link docs/07_moto/zx6r_sur_circuit/050_stage_drrs_1_2_sept_2020_le_vigeant/stage_drrs_1_2_sept_2020_le_vigeant.md%}){:target="_blank"} ou [celui-là]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_05_2022_au_vigeant/stage_drrs_des_23_24_05_2022_au_vigeant.md%}){:target="_blank"}. Je vous propose aussi de relire mes notes à propos [des trajectoires du Vigeant]({%link docs/07_moto/100_trajectoires/003_le_vigeant_1/le_vigeant_1.md%}){:target="_blank"}. Je viens de les mettre à jour avec les infos du stage.
+Je vous propose de faire court et d'aller lire ce [billet]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"}, [celui-ci]({%link docs/07_moto/zx6r_sur_circuit/052_stage_drrs_1_2_sept_2020_le_vigeant/stage_drrs_1_2_sept_2020_le_vigeant.md%}){:target="_blank"} ou [celui-là]({%link docs/07_moto/rsv4_sur_circuit/014_stage_drrs_des_23_24_05_2022_au_vigeant/stage_drrs_des_23_24_05_2022_au_vigeant.md%}){:target="_blank"}. Je vous propose aussi de relire mes notes à propos [des trajectoires du Vigeant]({%link docs/07_moto/100_trajectoires/003_le_vigeant_1/le_vigeant_1.md%}){:target="_blank"}. Je viens de les mettre à jour avec les infos du stage.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img05.webp"

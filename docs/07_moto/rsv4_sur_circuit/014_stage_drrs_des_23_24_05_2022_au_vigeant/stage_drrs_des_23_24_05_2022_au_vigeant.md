@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 14
 date:               2022-08-25 21:03:30
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 09:31:30
 ---
 
 # {{ page.title }}
@@ -24,7 +24,7 @@ last_modified_date: 2026-12-12 09:01:12
 <!-- ###################################################################### -->
 ## Problème de jugulaire
 
-Depuis que j'ai acheté [mon casque]({%link docs/07_moto/zx6r_sur_circuit/039_agv_pista_gp_r/agv_pista_gp_r.md%}){:target="_blank"} (AGV Pista GP R) j'ai toujours eu des soucis avec le "bouton" pression de la jugulaire qui est sensé empêché l'extrémité de cette dernière de voler et de fouetter le visage quand on roule. Le casque coûte plus de 1 000 balles et le bouton pression en question est un bout de plastique à 10 centimes. Ce qui devait arriver m'arriva... Comme il est pas du tout solide, la partie mâle du bouton s'est abîmée, du coup j'ai un mal de chien à verrouiller le bouton pression, faut alors que j'enlève le casque, que je déforme la partie mâle en question avec l'ongle du pouce, que je remette le casque puis les lunettes, bref ça me stresse et c'est très très embêtant. Z'ont pas été malin les gars d'AGV sur ce coup là.
+Depuis que j'ai acheté [mon casque]({%link docs/07_moto/zx6r_sur_circuit/040_agv_pista_gp_r/agv_pista_gp_r.md%}){:target="_blank"} (AGV Pista GP R) j'ai toujours eu des soucis avec le "bouton" pression de la jugulaire qui est sensé empêché l'extrémité de cette dernière de voler et de fouetter le visage quand on roule. Le casque coûte plus de 1 000 balles et le bouton pression en question est un bout de plastique à 10 centimes. Ce qui devait arriver m'arriva... Comme il est pas du tout solide, la partie mâle du bouton s'est abîmée, du coup j'ai un mal de chien à verrouiller le bouton pression, faut alors que j'enlève le casque, que je déforme la partie mâle en question avec l'ongle du pouce, que je remette le casque puis les lunettes, bref ça me stresse et c'est très très embêtant. Z'ont pas été malin les gars d'AGV sur ce coup là.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
@@ -179,7 +179,7 @@ Ensuite c'est parti et le stage débute à proprement parler. En ce qui concerne
 ### Déroulé de la journée
 {: .no_toc }
 
-Je vous propose de faire court et d'aller lire ce [billet]({%link docs/07_moto/500_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"} ou [celui-là]({%link docs/07_moto/zx6r_sur_circuit/050_stage_drrs_1_2_sept_2020_le_vigeant/stage_drrs_1_2_sept_2020_le_vigeant.md%}){:target="_blank"}.
+Je vous propose de faire court et d'aller lire ce [billet]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"} ou [celui-là]({%link docs/07_moto/zx6r_sur_circuit/052_stage_drrs_1_2_sept_2020_le_vigeant/stage_drrs_1_2_sept_2020_le_vigeant.md%}){:target="_blank"}.
 
 
 <!-- ###################################################################### -->

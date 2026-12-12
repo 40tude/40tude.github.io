@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 26
 date:               2023-06-10 23:04:00
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 09:31:30
 ---
 
 # {{ page.title }}
@@ -378,7 +378,7 @@ Cela ressemble à ça et ça s'imprime sur une feuille A4 recto.
 
 De retour à la maison j'ai tout mis au sale. Comme je ne roule pas avant les 11 et 12 août je démonte l'intérieur de la combine. Il sent le rat mort.
 
-Sinon, j'ai aussi démonté l'intérieur de [mon casque]({%link docs/07_moto/zx6r_sur_circuit/039_agv_pista_gp_r/agv_pista_gp_r.md%}){:target="_blank"}. J'en ai profité pour commander un jeu de mousses neuves (joue, haut de tête). Ce n'est pas que je ne veux pas les laver, c'est surtout que je veux installer des mousses neuves, non tassées. Elles ont plus de 3 ans déjà...
+Sinon, j'ai aussi démonté l'intérieur de [mon casque]({%link docs/07_moto/zx6r_sur_circuit/040_agv_pista_gp_r/agv_pista_gp_r.md%}){:target="_blank"}. J'en ai profité pour commander un jeu de mousses neuves (joue, haut de tête). Ce n'est pas que je ne veux pas les laver, c'est surtout que je veux installer des mousses neuves, non tassées. Elles ont plus de 3 ans déjà...
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img22.webp"
