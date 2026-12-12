@@ -3,18 +3,18 @@ layout: default
 published: true
 title: "2021 - Choisir sa moto pour la piste"
 description: "Après 3 ans en 600, passer en 1000 sur circuit : R1 ou RSV4, budget, suspensions analogiques ou numériques, et pourquoi rouler d'abord full stock."
-image: docs/07_moto/200_motos_piste/001_choix_moto_2021/assets/2021-12-23-17.16.26-scaled.webp
-parent: "Motos"
-nav_order: 98
+image: docs/07_moto/rsv4_sur_circuit/000_choix_moto_2021/assets/2021-12-23-17.16.26-scaled.webp
+parent: "RSV4 sur circuit"
+nav_order: 0
 #math: mathjax
 date: 2021-12-28 12:43:48
-last_modified_date: 2026-04-24 12:01:27
+last_modified_date: 2026-12-12 09:42:00
 ---
 
 # 2021 - Choisir sa moto pour la piste
 
 ## Introduction
-Cela fait 3 ans que je tourne avec Kawette sur circuit. Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/200_motos_piste/002_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
+Cela fait 3 ans que je tourne avec Kawette sur circuit. Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/zx6r_sur_circuit/000_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
 
 * Changer de moto car cela va m'obliger à me comporter différemment. Certains ont vraiment progressé en changeant de bécanne.
 * Rouler en 1 000 sur circuit. Je n'ai pas le niveau, je m'en fou, je ne l'ai jamais fait, je veux voir ce que cela va donner... C'est complètement irrationnel, je sais, mais bon je reviendrai sans doute en 600 plus tard. N'empêche, je me pisse un peu dessus quand j'y pense...

@@ -10,7 +10,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 1
 date:               2021-12-30 22:21:34
-last_modified_date: 2026-12-12 09:01:12
+last_modified_date: 2026-12-12 09:42:00
 ---
 
 # {{ page.title }}
@@ -57,7 +57,7 @@ Sinon, pour être complet sur le sujet, la veille, après avoir vu cette vidéo 
 </figure>
 J'ai commandé un kit chez [Quad Lock](https://www.quadlockcase.eu/collections/shop-motorcycle){:target="_blank"}. En effet, j'avais apprécié celui que j'avais sur mon MT-07. Cette année, compte tenu de la moto et du téléphone (Samsung avec des accéléromètres très fragiles de partout) j'ai pris soin de prendre aussi un amortisseur de vibrations. J'en ai eu pour 98€.
 
-L'idée, c'est que si je veux rouler l'esprit tranquille pendant le rodage (2 500 km, [voir cette page]({%link docs/07_moto/200_motos_piste/001_choix_moto_2021/2021_choisir_moto_piste.md%}){:target="_blank"} pour plus d'explications), j'ai besoin d'un GPS et plutôt que le système MIA d'Aprilia qui propose la musique, le téléphone etc... Je préfère utiliser mon téléphone en mode GPS only.
+L'idée, c'est que si je veux rouler l'esprit tranquille pendant le rodage (2 500 km, [voir cette page]({%link docs/07_moto/rsv4_sur_circuit/000_choix_moto_2021/2021_choisir_moto_piste.md%}){:target="_blank"} pour plus d'explications), j'ai besoin d'un GPS et plutôt que le système MIA d'Aprilia qui propose la musique, le téléphone etc... Je préfère utiliser mon téléphone en mode GPS only.
 
 Bon allez, on s'égare, on s'égare... Après les papiers et la remise de la selle passager (😉) on descend voir la belle... Mon contact chez le concessionaire m'avait déjà passé le manuel utilisateur (qu'elle en soit encore remercié ici). J'ai donc eu l'occasion de le lire, de l'annoter etc. On a pu faire relativement court.
 

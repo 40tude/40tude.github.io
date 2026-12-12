@@ -3,12 +3,12 @@ layout: default
 published: true
 title: "2018 - Choisir sa moto pour la piste"
 description: "Acheter une moto déjà prête pour la piste : pourquoi pas une base route, quel millésime, et comment chasser l'occasion sur Le Bon Coin jusqu'au paiement."
-image: docs/07_moto/200_motos_piste/002_choix_moto_2018/assets/img00.webp
-parent: "Motos"
-nav_order: 97
+image: docs/07_moto/zx6r_sur_circuit/000_choix_moto_2018/assets/img00.webp
+parent: "ZX6R sur circuit"
+nav_order: 0
 #math: mathjax
 date: 2018-11-01 17:02:55
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-12 09:42:00
 ---
 
 # 2018 - Choisir sa moto pour la piste
