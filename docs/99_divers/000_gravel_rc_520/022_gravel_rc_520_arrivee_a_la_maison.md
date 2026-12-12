@@ -6,7 +6,7 @@ image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00
-last_modified_date: 2026-12-02 22:52:31
+last_modified_date: 2026-12-12 14:57:55
 ---
 
 # Gravel RC 520
@@ -299,7 +299,7 @@ Je n'ai pas su faire. Oui, je sais, je suis une buse... Mais bon, je l'ai dit au
 
 ## Et depuis ?
 
-J'ai roulé une seule fois avec (40 km) en 10 jours. Entre temps j'ai eu un roulage moto à LFG et d'autres trucs côté pro qui ont cassé l'agenda des trainings. Enfin bref... Lors de la première sortie ça s'est bien passé du côté de l'assise... Je m'attendais au pire... Cela dit, j'avais un short et un sous-short équipé d'une "couche de bébé". Un truc Decathlon mais bon, ça a fait le taf. Pour le reste j'ai eu un peu mal aux cervicales. C'est classique je crois. Problème de position... Il faut que je revienne sur le sujet. Sinon, depuis je n'ai pas eu le temps de remettre ça. Ah oui, je n'ai pas de casque, pas de maillot type tour de France etc.
+J'ai roulé une seule fois avec (40 km) en 10 jours. Entre temps j'ai eu un [roulage moto à LFG]({%link docs/07_moto/rsv4_sur_circuit/020_roulage_du_30_04_23_lfg/roulage_du_30_04_23_lfg.md%}){:target="_blank"} et d'autres trucs côté pro qui ont cassé l'agenda des trainings. Enfin bref... Lors de la première sortie ça s'est bien passé du côté de l'assise... Je m'attendais au pire... Cela dit, j'avais un short et un sous-short équipé d'une "couche de bébé". Un truc Decathlon mais bon, ça a fait le taf. Pour le reste j'ai eu un peu mal aux cervicales. C'est classique je crois. Problème de position... Il faut que je revienne sur le sujet. Sinon, depuis je n'ai pas eu le temps de remettre ça. Ah oui, je n'ai pas de casque, pas de maillot type tour de France etc.
 
 J'ai installé des protections de manivelles et de cadre [Zefal](https://amzn.eu/d/gSn1Jri). J'ai passé la commande sur Amazon. Bonne surprise, d'origine, côté chaine, sur le triangle arrière du vélo il y a déjà un film plastique de protection. Faut passer le doigt tout doucement pour le détecter. Il est pratiquement invisible.
 
