@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 34
 date:               2019-04-14 23:55:22
-last_modified_date: 2026-12-12 10:54:17
+last_modified_date: 2026-12-12 11:41:49
 ---
 
 # {{ page.title }}
@@ -67,7 +67,7 @@ Après son départ nous remarquons que le silencieux "branle dans le manche". On
 Bref, on démonte, on rajoute du scotch thermique et pour finir tout rentre dans l'ordre.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="https://images-na.ssl-images-amazon.com/images/I/51P6zF2UyfL._SL1000_.jpg"
+<img src="./assets/img01a.webp"
     alt="Rouleau d'adhésif thermique aluminisé partiellement déroulé, photo produit sur fond blanc"
     style="max-width: 100%; height: auto;"
     loading="lazy"
