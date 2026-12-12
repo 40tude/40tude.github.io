@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 math: mathjax
 date: 2013-09-25 01:21:17
-last_modified_date: 2026-12-12 23:52:45
+last_modified_date: 2026-12-13 00:15:47
 ---
 
 
@@ -342,6 +342,41 @@ if d >= 0:
     x2 = (-b + math.sqrt(d)) / (2 * a)
     print(f"The roots are: {x1} and {x2}")
 ```
+
+{: .new }
+2026 : Mieux encore, le même code dans un notebook Jupyter. Le texte, les formules, le code et le résultat (y compris la parabole) sont au même endroit et l'élève exécute les cellules une par une avec `SHIFT+ENTER`. Pas de projet à créer, pas de compilation.
+
+* Le notebook qui accompagne ce billet c'est [second_degre.ipynb](assets/second_degre.ipynb). Faites un clic droit et choisissez l'option "Enregistrer le lien sous".
+* Pour installer ce qu'il faut (VS Code, `uv`, Python), suivez les instructions du billet sur les [intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"}. Il suffit de remplacer `interets_composes.ipynb` par `second_degre.ipynb`.
+
+Voilà à quoi ça ressemble dans VS Code.
+
+<figure style="max-width: 860px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Notebook dans VS Code : cellule de texte avec l'algorithme et les formules du discriminant, suivie de la fonction Python find_roots commentée en anglais."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>L'algorithme et sa traduction en Python, l'un sous l'autre.</figcaption>
+</figure>
+
+<figure style="max-width: 760px; margin: auto; text-align: center;">
+<img src="./assets/img02.webp"
+    alt="Cellule Python qui teste find_roots sur trois équations, avec en dessous les discriminants 1, 0 et -12 et les racines trouvées."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Un exemple par signe du discriminant, le résultat s'affiche juste sous le code.</figcaption>
+</figure>
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img03.webp"
+    alt="Cellule matplotlib et le graphique produit : trois paraboles, deux racines marquées pour la bleue, une racine double pour l'orange, aucune pour la verte."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le même résultat en image : les racines sont là où la parabole coupe l'axe horizontal.</figcaption>
+</figure>
 
 
 
