@@ -6,7 +6,7 @@ image: docs/04_windows/007_choix_de_mon_prochain_pc_2023/assets/image-6.webp
 parent: "Windows"
 math: mathjax
 date: 2022-11-19 01:05:56
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-12 18:28:50
 ---
 
 # Choix de mon prochain PC (2023)
@@ -634,7 +634,7 @@ Je suis en train de m'intéresser aux claviers mécaniques. C'est marrant, c'est
 
 ## Pourquoi un PC sans système d'exploitation ?
 
-Tout simplement parce que cela permet de faire baisser le prix de la configuration. Je vais donc acheter une clé OEM, installer Windows 11 Pro, l'ensemble des drivers Lenovo & NVIDIA, faire le ménage dans ce qui aura été installé puis tout sauver dans un point de restauration ou sur une clé USB. Je pense que cela méritera un article un peu plus tard.
+Tout simplement parce que cela permet de faire baisser le prix de la configuration. Je vais donc acheter une clé OEM, installer Windows 11 Pro, l'ensemble des drivers Lenovo & NVIDIA, faire le ménage dans ce qui aura été installé puis tout sauver dans un point de restauration ou sur une clé USB. Je pense que cela méritera un article un peu plus tard. C'est chose faite : [Install Windows 11 with a USB key]({%link docs/04_windows/000_install_windows_11_with_a_usb_key/install_windows_11_with_a_usb_key.md%}) (en anglais).
 
 Ensuite j'installerai comme d'habitude mes softs avec l'excellent [Chocolatey](https://chocolatey.org/).
 
