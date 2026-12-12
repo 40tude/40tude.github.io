@@ -8,13 +8,13 @@ parent: "RSV4 sur circuit"
 nav_order: 0
 #math: mathjax
 date: 2021-12-28 12:43:48
-last_modified_date: 2026-12-12 09:42:00
+last_modified_date: 2026-12-12 14:57:53
 ---
 
 # 2021 - Choisir sa moto pour la piste
 
 ## Introduction
-Cela fait 3 ans que je tourne avec Kawette sur circuit. Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/zx6r_sur_circuit/000_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
+Cela fait 3 ans que je tourne avec [Kawette sur circuit]({%link docs/07_moto/zx6r_sur_circuit/index.md%}){:target="_blank"}. Elle est vraiment top et franchement je recommande à ceux qui veulent passer sur piste de démarrer avec ce type de moto (moto prête pour la piste, 600, japonaise etc.) J'ai déjà expliqué mon choix à l'époque sur [cette page]({%link docs/07_moto/zx6r_sur_circuit/000_choix_moto_2018/2018_choisir_moto_piste.md%}). Cela dit, depuis la fin de saison dernière, j'ai envie de passer à autre chose :
 
 * Changer de moto car cela va m'obliger à me comporter différemment. Certains ont vraiment progressé en changeant de bécanne.
 * Rouler en 1 000 sur circuit. Je n'ai pas le niveau, je m'en fou, je ne l'ai jamais fait, je veux voir ce que cela va donner... C'est complètement irrationnel, je sais, mais bon je reviendrai sans doute en 600 plus tard. N'empêche, je me pisse un peu dessus quand j'y pense...
@@ -116,7 +116,7 @@ La vidéo ci-dessous me parait emblématique de ce que j'essaie de faire passer.
 
 Bref, en cette fin 2021, je me dis que tant que les trajectoires ne sont pas au top je vais éviter d'investir dans des trucs qui ne font pas baisser le chrono de manière **significative**.
 
-Un dernier mot. Bien sûr, dorénavant c'est donc dans la section RSV4 sur circuit que je viendrai partager mes expériences.
+Un dernier mot. Bien sûr, dorénavant c'est donc dans la section [RSV4 sur circuit]({%link docs/07_moto/rsv4_sur_circuit/index.md%}){:target="_blank"} que je viendrai partager mes expériences.
 
 *Bon, allez, la suite au prochain numéro*. D'ici-là relisez les [notes de pilotage]({% link docs/07_moto/001_notes_pilotage/index.md%}) ou faites des squats pour préparer le ski et/ou les roulages du printemps.
 
