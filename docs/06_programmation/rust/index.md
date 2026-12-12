@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-07 11:17:43
+last_modified_date: 2026-12-12 22:16:39
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -46,7 +46,7 @@ Install the tools and get a working environment.
 ## Step 1: Language Basics
 {: .no_toc }
 
-The core ideas that make Rust different: bindings, ownership, references, and functions.
+The core ideas that make Rust different: bindings, ownership, references, and [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure).
 
 * [Bindings in Rust: Much More Than Just Variables]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}) (4 episodes): mutability, ownership, references, and lifetimes. A French version is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
 * [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) (5 episodes): the documentation is our best friend, provided we know how to read it. Read Episodes 00 to 02 (Part 1) now, and come back to [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) and [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) (Parts 2 and 3) once traits and generics feel familiar (Step 3).
@@ -70,14 +70,14 @@ As soon as a project grows beyond a single file, we need modules, crates, and an
 
 * [Option in Rust: 15 Examples from Beginner to Advanced]({%link docs/06_programmation/rust/020_some/some_00.md%}) (3 episodes): from `if let` to combinators.
 * [Rust Error Handling, Demystified]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) (7 episodes): `Result`, the `?` operator, custom errors, and beyond.
-* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (5 episodes): from basic syntax to plugins.
+* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (5 episodes): from basic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) to plugins.
 
 ## Step 4: Projects
 {: .no_toc }
 
 Time to put everything together in complete programs.
 
-* [Multithreaded Mandelbrot Sets in Rust]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}) (3 episodes, in French): threads and performance on a visual problem.
+* [Multithreaded Mandelbrot Sets in Rust]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}) (3 episodes, in French): [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) and performance on a visual problem.
 * [Building Conway's Game of Life in Rust with Pixels and Winit]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}) (5 episodes), followed by [Understanding GPU Selection and Performance]({%link docs/06_programmation/rust/017_game_of_life/gpu.md%}) (2 episodes).
 * [How to Deploy Your Rust API on Heroku]({%link docs/06_programmation/rust/011_api_heroku/api_heroku.md%}), followed by [CI/CD for Rust]({%link docs/06_programmation/rust/012_api_heroku_2/api_heroku_2.md%}).
 * [From Zero to Ready to Contribute: Illustrated with Microsoft Edit]({%link docs/06_programmation/rust/018_msedit/ms_edit.md%}) (2 episodes): from the first fork to the first pull request on a real project.

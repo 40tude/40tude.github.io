@@ -7,7 +7,7 @@ image: docs/06_programmation/cpp/022_compile_cpp_code_with_vscode/assets/CppVSCo
 parent: "C++"
 #math: mathjax
 date: 2018-03-19 00:07:11
-last_modified_date: 2023-01-12 00:14:03
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # C++ with VS Code
@@ -167,7 +167,7 @@ Here is a version you can copy and paste
 ### With VS Code version 1.22.1 and higher 
 {: .no_toc }
 
-It seems it is better to put one argument per line and to write the ``tasks.json`` file. See below.
+It seems it is better to put one [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) per line and to write the ``tasks.json`` file. See below.
 
 ```json
 {

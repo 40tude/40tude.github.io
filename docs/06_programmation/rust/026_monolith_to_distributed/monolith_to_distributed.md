@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 570
 date:               2026-02-11 10:00:00
-last_modified_date: 2026-12-07 09:23:12
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -59,10 +59,10 @@ A hands-on journey through small, working projects to understand when and why ar
 * Only split code when the pain of not splitting becomes real: hard to read, hard to test, hard to work on with others
 * Do not refactor while reorganizing. Move the code first, verify the output is identical, then improve. One concern at a time
 * Move to a [Modular Monolith using an Hexagonal Architecture]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}) as soon as you decide to leave the initial mono file monolith. This is NOT over engineering, this is an investment.
-* Traits define contracts. The application decides which methods it needs; the components fall in line. That is Dependency Inversion, and it costs almost nothing to set up
+* Traits define contracts. The application decides which [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) it needs; the components fall in line. That is Dependency Inversion, and it costs almost nothing to set up
 * Cargo workspaces are the sweet spot for most Rust projects. Independent builds, independent tests, one repository. Hard to beat
-* Every architectural boundary we add (DLL, process, HTTP, broker) makes the system harder to debug. Serialization, network calls, and message routing are not free
-* The business logic should never care about how it is called. Whether it runs inside a function, behind an FFI boundary, or on the other side of a NATS broker, 42 * 2 is still 84
+* Every architectural boundary we add (DLL, process, HTTP, broker) makes the system harder to debug. [Serialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#serialisation-object-serialization), network calls, and message routing are not free
+* The business logic should never care about how it is [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke). Whether it runs inside a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), behind an FFI boundary, or on the other side of a NATS broker, 42 * 2 is still 84
 * Process isolation buys crash containment. If a service panics, the rest of the system keeps running. That is worth something, but only if we actually need it
 * HTTP gives us network transparency. A message broker gives us topology decoupling. Pick the simplest one that solves the actual problem
 * There is no shame in stopping at Step 03. Most production software runs just fine as a well designed modular monolith.
@@ -120,7 +120,7 @@ The [companion project](https://github.com/40tude/mono_to_distributed) with is a
 
 This article is a hands-on walkthrough. We start with a single Rust file and, step by step, we evolve it into a distributed system with independent services talking through a message broker. Nine steps, same business logic every time, zero big rewrites.
 
-The business logic itself is deliberately boring: take an integer, double it, format the result as a string. That is on purpose. We want to focus on **project organization and architecture**, not on algorithms or clever tricks. Every step produces the exact same output (42 in, "Value-0084" out). What changes is how the code is structured, built, and deployed.
+The business logic itself is deliberately boring: take an integer, double it, format the result as a string. That is on purpose. We want to focus on **project organization and architecture**, not on [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) or clever tricks. Every step produces the exact same output (42 in, "Value-0084" out). What changes is how the code is structured, built, and deployed.
 
 Here is the progression at a glance:
 

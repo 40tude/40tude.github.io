@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_07.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Evaluate Expression
@@ -17,7 +17,7 @@ last_modified_date : 2026-12-12 16:54:30
 <img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300"/>
 </div>
 
-* Given a string representing expression
+* Given a string representing [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions)
 * Evaluate & return the value
 * May contain int, parentheses, addition and substraction
 

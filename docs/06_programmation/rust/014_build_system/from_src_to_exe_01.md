@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 221
 date               : 2025-08-25 14:45:00
-last_modified_date : 2026-12-07 08:36:56
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # From Source File to Executable: A Gentle Walk Through the Rust Build System
@@ -30,7 +30,7 @@ last_modified_date : 2026-12-07 08:36:56
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
 * Explain what a Rust static library (`.rlib`) is and how it differs from a classic `.lib`/`.a`
 * Show how a package can host a library crate and one or more binary crates, and how the binaries use the lib
-* Do not explain how to navigate the module tree to call a function or how to decide what’s visible to the outside world. Read this [post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}) instead.
+* Do not explain how to navigate the module tree to [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) or how to decide what’s visible to the outside world. Read this [post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}) instead.
 
 
 <div align="center">
@@ -209,7 +209,7 @@ So yes — `use crate::...` is the canonical way to reference items from *within
 
 I don't know. What do *you* think ? Take your time... And, by the way, think twice about the `use` statements in the `main.rs` file... I wait for you...
 
-I will create an application (`.exe` under WIN11 for example) with `main.rs` but even if I can compile the code I will not be able to link the code until the library is built. Indeed the application invoque some of the functions which are defined in the library (`my_addition()`, `my_division()`...).
+I will create an application (`.exe` under WIN11 for example) with `main.rs` but even if I can compile the code I will not be able to link the code until the library is built. Indeed the application [invokes]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) some of the functions which are defined in the library (`my_addition()`, `my_division()`...).
 
 My belief is that the project is then a library crate that contains a binary crate. When we do `cargo build`, we start by building the lib, and everything happens as in the previous section (see "Simple case - `src/lib.rs` only"). Then the build system creates the binary crate, which needs the lib it just build.
 

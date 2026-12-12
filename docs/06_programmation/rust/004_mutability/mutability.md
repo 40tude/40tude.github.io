@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 104
 date               : 2025-04-25 11:00:00
-last_modified_date : 2026-12-02 17:22:23
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -116,7 +116,7 @@ Quand je dis que "ça passe pô à la compilation" c'est un abus de langage. En 
 | Parsing / Lexing               | Le code source est découpé (tokens) puis organisé |
 | AST Construction               | Construction d'un arbre syntaxique abstrait (AST) |
 | Name Resolution                | Résolution des chemins (``foo::bar``), variables, modules |
-| Type Checking                  | Chaque expression, fonction, variable est strictement typée |
+| Type Checking                  | Chaque [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions), [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), variable est strictement typée |
 | Trait Resolution               | Les contraintes de trait sont vérifiées |
 | **Lifetime Analysis**          | Analyse des durées de vie (``'t``, etc.) pour les références |
 | **Borrow Checking**            | S'assure qu'il n'y a pas de conflits de mutabilité ou d'aliasing |
@@ -127,9 +127,9 @@ Quand je dis que "ça passe pô à la compilation" c'est un abus de langage. En 
 | LLVM Optimizations             | LLVM optimise encore plus |
 | Machine Code                   | Le code binaire est produit |
 
-OK... Revenons sur le code. Dans la section ``test`` on crée un vecteur `vec0` qu'on passe comme argument à une fonction ``fill_vec()``. Cette dernière retourne un vecteur ``vec1`` qui n'est autre que le précédent auquel on a ajouté la valeur 88 (voir la ligne ``assert``).
+OK... Revenons sur le code. Dans la section ``test`` on crée un vecteur `vec0` qu'on passe comme [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) à une fonction ``fill_vec()``. Cette dernière retourne un vecteur ``vec1`` qui n'est autre que le précédent auquel on a ajouté la valeur 88 (voir la ligne ``assert``).
 
-De son côté la fonction ``fill_vec()`` possède un paramètre ``vec`` qui est un vecteur de ``i32`` et elle retourne un vecteur de ``i32``. Dans le corps de la fonction il y a un ``.push(88)`` qui modifie le contenu du vecteur.
+De son côté la fonction ``fill_vec()`` possède un [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) ``vec`` qui est un vecteur de ``i32`` et elle retourne un vecteur de ``i32``. Dans le corps de la fonction il y a un ``.push(88)`` qui modifie le contenu du vecteur.
 
 
 
@@ -317,7 +317,7 @@ error: could not compile `playground` (bin "playground") due to 3 previous error
 
 ```
 
-En gros... Il dit que sur la première ligne du code il y a une erreur de syntaxe. En effet, après les 2 points qui suivent le nom du paramètre `vec`, il attend un type et qu'il a lu `mut`. Maintenant, si tu modifies le code comme ci-dessous (dans la signature de `fill_vec()`, `mut` est passé devant le nom du binding `vec`) tout devrait bien se passer.
+En gros... Il dit que sur la première ligne du code il y a une erreur de [syntaxe]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic). En effet, après les 2 points qui suivent le nom du paramètre `vec`, il attend un type et qu'il a lu `mut`. Maintenant, si tu modifies le code comme ci-dessous (dans la signature de `fill_vec()`, `mut` est passé devant le nom du binding `vec`) tout devrait bien se passer.
 
 
 ```rust
@@ -334,7 +334,7 @@ fn main() {
 
 ```
 
-Je suis toujours scotché sur la première ligne de code. Je ne souhaite donc pas pour l'instant parler d'appel de fonction etc. Mais bon, le petit test qu'on vient de faire confirme ce que je disais. La mutabilité est une propriété du binding, ce n'est pas une propriété des données (`[22, 44, 66]`) et encore moins du nom (`vec0`).
+Je suis toujours scotché sur la première ligne de code. Je ne souhaite donc pas pour l'instant parler d'[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) de fonction etc. Mais bon, le petit test qu'on vient de faire confirme ce que je disais. La mutabilité est une propriété du binding, ce n'est pas une propriété des données (`[22, 44, 66]`) et encore moins du nom (`vec0`).
 
 ***Ok... La mutabilité est associée au binding... Mais alors les données sont modifiables? Je comprends rien!***
 

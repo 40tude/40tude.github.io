@@ -6,7 +6,7 @@ image: docs/06_programmation/c/007_compiler_lua_avec_cvi/assets/testmsvc.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-24 22:27:35
-last_modified_date: 2020-05-03 15:27:43
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Compiler LUA avec CVI
@@ -67,7 +67,7 @@ Ayé, on est prêt on peut y aller. Click droit sur le projet et sélection de l
 #endif              /* } */
 ```
 
-Ensuite je sauvegarde et je re-build le projet. Ce coup-ci ça passe. Dans le répertoire MSVC2012/Debug je retrouve entre autres un fichier lualib.dll et lualib.lib. Au niveau des messages qu'émet le compilateur il ne faut pas trop s'affoler. En effet ces derniers concernent essentiellement l'utilisation de fonctions "unsafe". Pas grave... On continue.
+Ensuite je sauvegarde et je re-build le projet. Ce coup-ci ça passe. Dans le répertoire MSVC2012/Debug je retrouve entre autres un fichier lualib.dll et lualib.lib. Au niveau des messages qu'émet le compilateur il ne faut pas trop s'affoler. En effet ces derniers concernent essentiellement l'utilisation de [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) "unsafe". Pas grave... On continue.
 
 J'ajoute maintenant dans la solution un second projet vide que j'appelle lua. Dans le répertoire Source Files du projet j'ajoute uniquement le fichier lua.c. Ensuite (et là franchement je ne suis pas sûr que ce soit la meilleure des méthodes) je drag'n drop le fichier lualib.lib. Allez zou, on build le projet. Tout roule comme sur des roulettes. Dans le répertoire Debug on retrouve un fichier lue.exe
 
@@ -126,7 +126,7 @@ c:\Users\frbaucop\Documents\tmp\lua-5.2.1\src\liolib.c(241):      p->f = lu
 
 Si on clique sur les différentes références on arrive dans le fichier liolib.c et on comprend que selon que LUA_USE_POPEN ou LUA_WIN sont définies (ou pas) on a une fonction lua_popen qui s'appuie sur "popen" ou sur "_popen" (ou sur rien). Compte tenu du contexte on imagine assez que LUA_WIN doit être définie et donc que CVI a des problèmes avec la fonction "_popen". Une recherche sur le Web nous montre que cette dernière n'est pas une fonction ANSI C mais une fonctions Microsoft qui appartient à la librairie CRT. Enfin bref...
 
-Vérifions tout cela... Je copie (**CTRL + C**) le nom de la fonction "_popen" et je vais dans le menu Options/Preprocess Source file. Une nouvelle fenêtre apparaît. Je fais ensuite une recherche (**CTRL + F**) sur "_popen". Je retrouve en effet l'invocation de cette fonction dans la fonction "io_open". Autrement dit à ce stade on a la preuve que "LUA_WIN" est définie et donc dans le code on utilise la fonction "_popen".
+Vérifions tout cela... Je copie (**CTRL + C**) le nom de la fonction "_popen" et je vais dans le menu Options/Preprocess Source file. Une nouvelle fenêtre apparaît. Je fais ensuite une recherche (**CTRL + F**) sur "_popen". Je retrouve en effet l'[invocation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) de cette fonction dans la fonction "io_open". Autrement dit à ce stade on a la preuve que "LUA_WIN" est définie et donc dans le code on utilise la fonction "_popen".
 
 Si on revient dans le code csource liolib.c et si après avoir sélectionné le mot "LUA_WIN" on clique sur **CTRL + I** et ensuite on arrive dans le fichier luaconf.h dans la section de code suivante
 
@@ -272,7 +272,7 @@ Un peu plus haut dans lua.c j'ajoute les lignes suivantes :
 
 Ensuite je pose un point d'arrêt sur la première ligne du main() et je m'assure que la fenêtre Resource Tracking est bien visible (Windows/Resource Tracking). Je relance avec SHIFT+F5 et je trace en appuyant sur F10.
 
-Toutes les allocations sont faites à priori lors de l'appel à luaL_newstate().
+Toutes les allocations sont faites à priori lors de l'[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) à luaL_newstate().
 
 Je continue à tracer avec F10. Lorsque j'arrive sur l'appel à lua_pcall(...) j'ai la main dans la console et je dois saisir du code. Si je tape os.exit() et que je tape ENTER bizarrement la console se ferme, je reviens dans CVI, j'ai plus le moyen de tracer quoique ce soit mais cependant je vois les allocations mémoires qui traînent.
 

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Triplet Sum
@@ -32,9 +32,9 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n²) | O(n)  |
 
 * We sort the array => O(nlogn)
-* For each element in the array, we call pair_sum_sorted_all_pairs(), which runs in O(n)
+* For each element in the array, we [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) pair_sum_sorted_all_pairs(), which runs in O(n)
 * Total complexity: O(nlogn) + O(n²) = O(n²)
-* O(n) space complexity due to sorting algorithm
+* O(n) space complexity due to sorting [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm)
 * It seems we do not consider space used to store the triplets (not sure I understood why)
 
 Here, log is indeed base-2 logarithm
@@ -216,7 +216,7 @@ fn triplet_sum(mut nums: Vec<i32>) -> Vec<Triplet> {
 * Cases where arrays/vectors are huge
 * We need to make sure the caller knows that **the array is modified** (sorted) once it comes back from triplet_sum()
     * This is what happens in the Python (check the book)
-* This may be an issue in a concurrent context
+* This may be an issue in a [concurrent]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) context
 
 
 ```rust

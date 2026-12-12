@@ -38,14 +38,14 @@ My solutions in **Rust** for all the problems in the book : ISBN-10: [1736049135
 
 
 ## In most notebooks
-* I do **NOT** provide any explanation about the algorithm. Read the book.
+* I do **NOT** provide any explanation about the [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm). Read the book.
 * There is a recap of the challenge at the top of the page
 * Then you will find the following sections
     * **The point** : The tip or the trick to keep in mind about the puzzle
     * **Complexity** : Recap of the time & space complexities
     * <span style="color:red"><b>TODO : </b></span>  This is mostly for me
     * **About Rust** :
-        * You will find here a list of function calls, idioms, constructs...
+        * You will find here a list of [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke), [idioms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#programming-idioms), constructs...
         * There is no order, no priority
         * This is mostly for me since I'm learning Rust
         * I can repeat some items from one solution to another if I have trouble to keep them in mind
@@ -63,7 +63,7 @@ This how the beginning of a notebook may look like :
 </div>
 
 ## About the sample code
-* All code examples are self-contained. By that, I mean that, unlike the code presented in the book or in the associated [GitHub repository](https://github.com/ByteByteGoHq/coding-interview-patterns), they are not just isolated functions; instead, each example includes a ``main()`` function where I demonstrate how to invoke the function and how to initialize any required data structures.
+* All code examples are self-contained. By that, I mean that, unlike the code presented in the book or in the associated [GitHub repository](https://github.com/ByteByteGoHq/coding-interview-patterns), they are not just isolated functions; instead, each example includes a ``main()`` function where I demonstrate how to [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the function and how to initialize any required data structures.
 * For example, in [Chapter 11](https://github.com/40tude/rust_coding_interview/tree/main/11_trees), which covers binary trees, all the solutions I provide create the trees used in the chapter and display the results. The idea is really that each piece of code should be self-sufficient and easy to run.
 * Yes, it results in more code, but I find it much more practical.
 * In most of the code examples, I try to keep the names of functions, variables... identical to those in the book.

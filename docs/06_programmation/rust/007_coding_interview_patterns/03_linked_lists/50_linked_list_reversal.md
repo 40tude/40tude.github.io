@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Linked List Reversal
@@ -123,7 +123,7 @@ fn reverse_list(mut head: Link) -> Link {
 
 ## Too much ?
 * I prefer the code in the previous cell because it is more in the "spirit" of the book
-* Here the implementation of ``main()`` looks good but then the algorithm get lost in the ``impl`` part of the ``List``
+* Here the implementation of ``main()`` looks good but then the [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) get lost in the ``impl`` part of the ``List``
 
 **About Rust :**
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 420
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-07 09:06:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -50,7 +50,7 @@ A beginner-friendly guide to using the Pixels and Winit crates to create a graph
 * For Rust beginners
 * Winit, Pixels and wgpu
 * Start from scratch (single file, basic window)
-* Build incrementally (modularization, arguments, logging, error management, performance metrics...)
+* Build incrementally (modularization, [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), logging, error management, performance metrics...)
 * The Rust workspace is on [GitHub](https://github.com/40tude/rust_game_of_life)
 * VSCode + Win11 (not tested elsewhere)
 
@@ -274,7 +274,7 @@ fn main() -> Result<()> {
 
 This is **NOT** the code I had at the very beginning but since I try to tell you a "gentle" story I'm lying... In fact, at the beginning, I spent too much time mixing Winit 0.30 with its 0.29 API. Nothing was really working. I did'nt read the documentation nor checked the dependencies... A nightmare...
 
-Anyway... The code above is around 80 lines, it consists of one `main()` function, it is partially based on [the code available here](https://github.com/rust-windowing/winit/blob/v0.29.x/examples/window.rs) and it should be working. Right? Do you confirm? Ok, let's move on.
+Anyway... The code above is around 80 lines, it consists of one `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), it is partially based on [the code available here](https://github.com/rust-windowing/winit/blob/v0.29.x/examples/window.rs) and it should be working. Right? Do you confirm? Ok, let's move on.
 
 
 ```rust
@@ -285,11 +285,11 @@ fn main() -> Result<()> {
     let event_loop = EventLoop::new()?;
     ...
 ```
-If you don't understand the signature of `main()` this is not a problem. During a rainy day, read this series of post about [errors]({%link docs/06_programmation/rust/016_errors/errors_00.md%}). For the moment keep in mind that `main()` can return errors (do you see `Result` and `Error` type aliases). For example if during the call to `EventLoop::new()`, instead of panicking and stop here, the `?` operator returns the error to `main()` which propagates the error message, if any, in the terminal.
+If you don't understand the signature of `main()` this is not a problem. During a rainy day, read this series of post about [errors]({%link docs/06_programmation/rust/016_errors/errors_00.md%}). For the moment keep in mind that `main()` can return errors (do you see `Result` and `Error` type aliases). For example if during the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) to `EventLoop::new()`, instead of panicking and stop here, the `?` operator returns the error to `main()` which propagates the error message, if any, in the terminal.
 
 Once in the `main()` function, one of the first thing to do is to create an event loop. Then I propose to forget `window` and `pixels` for the moment and reach the `event_loop.run()` function call. This one is interesting. The closure (`|event, elwt|{...}`) is **moved** into the event loop which now, owns it.
 
-Then the event loop will run until `elwt.exit()` (`elwt` stands for Event Loop Window Target). The loop is mostly a `match` expression where we respond to the different type of events. In this first try we respond to the events : Resumed, RedrawRequested, AboutToWait, CloseRequested
+Then the event loop will run until `elwt.exit()` (`elwt` stands for Event Loop Window Target). The loop is mostly a `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) where we respond to the different type of events. In this first try we respond to the events : Resumed, RedrawRequested, AboutToWait, CloseRequested
 
 * **WindowEvent::CloseRequested**: as explained, when this event happens, we call the `.exit()` of the event loop window target. Then Winit closes the window, release the resources, the event loops ends and the `main()` function as well.
 
@@ -547,7 +547,7 @@ impl ApplicationHandler for App {
 ### Comments
 {: .no_toc }
 
-With 0.30, Winit provides an `ApplicationHandler` trait that we implement. [As explained here](https://docs.rs/winit/latest/winit/application/trait.ApplicationHandler.html), it requires 2 methods : `resumed` and `window_event`.
+With 0.30, Winit provides an `ApplicationHandler` trait that we implement. [As explained here](https://docs.rs/winit/latest/winit/application/trait.ApplicationHandler.html), it requires 2 [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) : `resumed` and `window_event`.
 
 Having this in mind, commenting the code is easy because we just need to move around all the pieces we already explained in the previous sample code. At the beginning we define our App as a struct which host the `window` and `pixels` fields. Then in the `main()` function once the `event_loop` is created and the `app` is defaulted, we run the application with the event loop (do you see the line `event_loop.run_app(&mut app)`?)
 

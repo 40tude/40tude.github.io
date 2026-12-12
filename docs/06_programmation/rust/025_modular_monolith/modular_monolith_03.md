@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 543
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -430,10 +430,10 @@ fn run_greeting_loop(
 ```
 
 **Points of attention:**
-* Up to now, in `main()` we were calling `domain::greet()` directly.
+* Up to now, in `main()` we were [calling]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `domain::greet()` directly.
 * Now, we first instantiate an input and an output data types (`adapters`) which implement the traits defined in `ports.rs`
     * See the `let input = adapters::ConsoleInput::new();` for example
-* Then we call `run_greeting_loop()` using references to the adapters as arguments
+* Then we call `run_greeting_loop()` using references to the adapters as [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)
     * See the `&input` for example
 * The signature of `run_greeting_loop()` shows that it accepts **ANY** reference to variable having the right trait
     * See the `input: &dyn ports::NameReader`
@@ -641,7 +641,7 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 **Points of attention:**
 
 There are more tests.
-* Indeed one test of the `greeting_loop_with_mocks()` function have been added to `main.rs` because `run_greeting_loop()` is not public.
+* Indeed one test of the `greeting_loop_with_mocks()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) have been added to `main.rs` because `run_greeting_loop()` is not public.
 * In addition, the file `test/adapters_test.rs` host tests for the adapters using Mock implementations.
 * `tests/integration_test.rs` now use mock adapters
 * `tests/domain_test.rs` is not modified

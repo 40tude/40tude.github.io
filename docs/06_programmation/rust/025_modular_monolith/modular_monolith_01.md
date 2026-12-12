@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 541
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -229,7 +229,7 @@ pub type Result<T> = std::result::Result<T, Error>;
 ### domain.rs
 
 
-Extract from `main.rs` the `greet()` function and the tests then copy them in a new `domain.rs` file.
+Extract from `main.rs` the `greet()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) and the tests then copy them in a new `domain.rs` file.
 
 
 ```rust

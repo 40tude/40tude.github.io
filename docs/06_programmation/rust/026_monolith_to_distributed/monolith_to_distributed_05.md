@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 575
 date:               2026-02-11 10:00:00
-last_modified_date: 2026-12-07 09:23:12
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -79,7 +79,7 @@ The [companion project](https://github.com/40tude/mono_to_distributed) is availa
 
 > **Note:** This section covers both `step08_message_broker` and `step09_message_broker2`. Step 09 is a bonus, a polished version of Step 08. We will walk through Step 08 in detail, then point out what Step 09 adds and let the code speak for itself. Improvements from Step 08 to Step 09 include:
 > * **Queue group support**: services now use `queue_subscribe` instead of plain `subscribe`, so NATS load balances across multiple instances of the same service instead of fanning out to all of them (in the code look for `.queue_subscribe()` or `QUEUE_TRANSFORM`). Running multiple instances of service1 (or service2) will now load balance requests across them instead of fanning out to all instances.
-> * Multiple values processed and transformed concurrently
+> * Multiple values processed and transformed [concurrently]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency)
 > * The equivalent of `Get_Version()` is back
 > * Error reporting from Service1 and Service2
 > * More tests in Service1 and Service2
@@ -153,7 +153,7 @@ No `reqwest`. The `app` uses the `Messaging` trait (backed by `async-nats`) inst
 #### **What was added**
 {: .no_toc }
 
-A NATS client (`async-nats` crate) replaces both Axum on the server side and reqwest on the client side. Both the `app` and the services use the same `async_nats::connect()` call.
+A NATS client (`async-nats` crate) replaces both Axum on the server side and reqwest on the client side. Both the `app` and the services use the same `async_nats::connect()` [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke).
 
 Subject constants defined in `common/src/lib.rs`: `SUBJECT_PROCESS` and `SUBJECT_TRANSFORM`. These are the "addresses" where messages travel.
 
@@ -171,7 +171,7 @@ Business logic is identical. Input 42, multiply by 2, format as "Value-0084".
 
 Data types (`ProcessRequest`, `ProcessResponse`, `TransformRequest`, `TransformResponse`) are unchanged from Step 07.
 
-Serialization is still JSON via `serde`. The bytes go through NATS instead of HTTP bodies, but `serde_json::to_vec` and `serde_json::from_slice` do the same job.
+[Serialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#serialisation-object-serialization) is still JSON via `serde`. The bytes go through NATS instead of HTTP bodies, but `serde_json::to_vec` and `serde_json::from_slice` do the same job.
 
 Unit tests are the same. No NATS server needed since they test pure business logic.
 
@@ -276,7 +276,7 @@ pub trait Messaging {
 
 This trait is our transport abstraction. The `app` calls `broker.request(subject, payload)` and gets back raw bytes. It does not know or care if behind the trait there is NATS, RabbitMQ, or a simple in memory channel. This is **Dependency Inversion** (DIP) applied to the messaging layer. The trait lives in `common` so both the `app` and any future adapter can depend on it without circular dependencies.
 
-Notice the return type: `impl Future<...> + Send`. This is **Return Position Impl Trait In Traits** (RPITIT), stabilized in Rust 2024 edition. It lets us write async trait methods without the `async_trait` macro that older Rust code needed.
+Notice the return type: `impl Future<...> + Send`. This is **Return Position Impl Trait In Traits** (RPITIT), stabilized in Rust 2024 edition. It lets us write async trait [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) without the `async_trait` macro that older Rust code needed.
 
 
 #### **The app (publisher)**
@@ -284,7 +284,7 @@ Notice the return type: `impl Future<...> + Send`. This is **Return Position Imp
 
 The `app/Cargo.toml` depends on `common` for shared types and the `Messaging` trait, then on `async-nats` for the concrete broker connection, `bytes` for zero-copy payload handling (the `async-nats` API takes `Bytes` instead of `Vec<u8>`), `tokio` for the async runtime, and `uuid` for request IDs.
 
-The `main()` function is short and linear:
+The `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) is short and linear:
 
 ```rust
 #[tokio::main]

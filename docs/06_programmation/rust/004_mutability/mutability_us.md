@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 100
 date               : 2025-05-15 11:00:00
-last_modified_date : 2026-12-02 17:26:47
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -112,9 +112,9 @@ When I say that "it doesn't compile" it's a misnomer. In fact, when we "compile"
 |Stage	                         | Quick description  |
 |:-------------------------------|:-------------------|
 | Parsing / Lexing	             | The source code is tokenized then organized |
-| AST Construction	             | Construction of an Abstract Syntax Tree (AST) |
+| AST Construction	             | Construction of an Abstract [Syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) Tree (AST) |
 | Name Resolution	             | Resolving paths ( ``foo::bar``), variables, modules |
-| Type Checking	                 | Each expression, function, variable is strictly typed |
+| Type Checking	                 | Each [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions), [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), variable is strictly typed |
 | Trait Resolution	             | Traits constraints are checked |
 | **Lifetime Analysis**	         | Analysis of lifetimes ( ``'t``, etc.) for references |
 | **Borrow Checking**	         | Ensures that there are no mutability or aliasing conflicts |
@@ -125,9 +125,9 @@ When I say that "it doesn't compile" it's a misnomer. In fact, when we "compile"
 | LLVM Optimizations	         | LLVM optimizes even more |
 | Machine Code	                 | The binary code is produced |
 
-OK... Let's go back to the code. In the section ``test`` we create a vector ``vec0`` that we pass as an argument to a function ``fill_vec()``. The latter returns a vector ``vec1`` that is none other than the previous one to which we have added the value 88 (see the line ``assert``).
+OK... Let's go back to the code. In the section ``test`` we create a vector ``vec0`` that we pass as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to a function ``fill_vec()``. The latter returns a vector ``vec1`` that is none other than the previous one to which we have added the value 88 (see the line ``assert``).
 
-On its side, the function ``fill_vec()`` has a parameter ``vec`` which is a vector of ``i32`` and it returns a vector of ``i32``. In the body of the function there is a ``.push(88)`` which modifies the contents of the vector.
+On its side, the function ``fill_vec()`` has a [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) ``vec`` which is a vector of ``i32`` and it returns a vector of ``i32``. In the body of the function there is a ``.push(88)`` which modifies the contents of the vector.
 
 Here is the solution I proposed:
 
@@ -194,7 +194,7 @@ In Rust the notion of binding goes further:
 
 1. There is always the association of a name with a value. We will see later that it is rather the association of a name with the state of an instance but that is not important for the moment.
 1. That we enrich with additional properties. Examples: Who owns it? Can it be changed? Can it be loaned? For how long?...
-1. These properties are used at compile time (not at runtime) to prove that the code is managing memory correctly (reading, writing, freeing, concurrent accesses, etc.)
+1. These properties are used at compile time (not at runtime) to prove that the code is managing memory correctly (reading, writing, freeing, [concurrent]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) accesses, etc.)
 
 
 
@@ -338,7 +338,7 @@ fn main() {
 }
 ```
 
-I'm still stuck on the first line of code. So I don't want to talk about function calls etc. for the moment. But hey, the little test we just did confirms what I was saying. Mutability is a property of the binding, it's not a property of the data (``[22, 44, 66]``) and even less of the name (``vec0``).
+I'm still stuck on the first line of code. So I don't want to talk about function [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) etc. for the moment. But hey, the little test we just did confirms what I was saying. Mutability is a property of the binding, it's not a property of the data (``[22, 44, 66]``) and even less of the name (``vec0``).
 
 ***Ok... Mutability is associated with binding... But then the data is modifiable? I don't understand anything!***
 

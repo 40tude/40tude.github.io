@@ -6,7 +6,7 @@ image: docs/06_programmation/c/10_architecture_application_rt_cvi/assets/hoteuir
 parent: "ANSI C"
 #math: mathjax
 date: 2013-10-19 16:39:59
-last_modified_date: 2020-05-03 17:19:37
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Architecture d'application temps réel avec CVI
@@ -51,7 +51,7 @@ Deux remarques d'ordre général :
 
 ## Le code de l'hôte Windows
 
-Actuellement le code fait environ 180 lignes. Ce n'est pas énorme et comme on le verra, le source est relativement simple. Voici la fonction main() qui n'appelle pas de commentaires particuliers.
+Actuellement le code fait environ 180 lignes. Ce n'est pas énorme et comme on le verra, le source est relativement simple. Voici la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) main() qui n'appelle pas de commentaires particuliers.
 
 ```cpp
 int main(int argc, char *argv[]){
@@ -440,7 +440,7 @@ void CVIFUNC_C RTmain (void){
 
 Si vous avez des doutes sur ce que je viens de dire, utilisez l'option Options/Preprocess Source File de l'environnement de développement CVI.
 
-Ensuite, je passe sur les détails, mais selon la cible sur laquelle l'application est déployée, via la fonction SetThreadPriority() on change la priorité du thread principal. Sur cible RT on le met à THREAD_PRIORITY_TIME_CRITICAL alors que si le code va tourner sous Windows dans une application de type console, le thread aura la priorité THREAD_PRIORITY_HIGHEST.
+Ensuite, je passe sur les détails, mais selon la cible sur laquelle l'application est déployée, via la fonction SetThreadPriority() on change la priorité du [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) principal. Sur cible RT on le met à THREAD_PRIORITY_TIME_CRITICAL alors que si le code va tourner sous Windows dans une application de type console, le thread aura la priorité THREAD_PRIORITY_HIGHEST.
 
 Ensuite, avec les fonctions CmtNewThreadPool() et CmtScheduleThreadPoolFunction(), on crée un pool de threads qui contient un seul thread et on lance ce dernier. C'est à priori un peu idiot d'avoir un thread de pool avec un seul tread. Cela dit on est dans un template et si dans votre application vous devez avoir un thread qui prend en charge le log des données, il suffira de créer un pool de 2 threads et de les lancer. Quoiqu'il en soit, ici le thread complémentaire s'appelle TCPThreadFunction.
 
@@ -461,7 +461,7 @@ Ben alors, si la tâche RT à faire tourner est initialisée (gTaskInitialized e
 
 Eh bien dans ce cas on fait tourner la tâche, sinon, le thread s'endort pour 50 ms ce qui permet à l'autre thread de priorité moindre d'avoir une chance de s'exécuter afin, par exemple, de traiter les messages en provenance de l'hôte Windows.
 
-On le voit, on quitte la boucle Tant Que si et seulement si l'hôte Windows nous le demande ou si la cible temps-réel redémarre. Si tel est le cas, le thread principal invoque la fonction CmtDiscardThreadPool() afin d'attendre que le thread de moindre priorité s'arrête et relâcher les ressources utilisées pour la gestion du pool. Si dans votre code vous avez plus d'un thread secondaire vous n'avez rien à modifier ici.
+On le voit, on quitte la boucle Tant Que si et seulement si l'hôte Windows nous le demande ou si la cible temps-réel redémarre. Si tel est le cas, le thread principal [invoque]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) la fonction CmtDiscardThreadPool() afin d'attendre que le thread de moindre priorité s'arrête et relâcher les ressources utilisées pour la gestion du pool. Si dans votre code vous avez plus d'un thread secondaire vous n'avez rien à modifier ici.
 
 Le code du thread principal se termine classiquement après le CloseCVIRTE().
 
@@ -711,7 +711,7 @@ int ReadParameters(const CommandMessage *Cmd){
 }
 ```
 
-Il n'y a vraiment pas grand-chose. Cela dit cette fonction permettra dans un code de plus grande envergure d'isoler l'endroit où, ayant reçu un CommandMessage, on dispatchera les paramètres. Ici c'est simple, en paramètre, on reçoit une chaîne de caractères et une valeur double. Un simple memcpy et une affectation résolve notre "problème". Dans vos applications il faudra peut-être faire plus. Encore une fois on étudie un template, une coquille vide et certaines fonctions peuvent paraître inutiles pour l'instant. Tiens, par exemple, on peut se demander à quoi sert le
+Il n'y a vraiment pas grand-chose. Cela dit cette fonction permettra dans un code de plus grande envergure d'isoler l'endroit où, ayant reçu un CommandMessage, on dispatchera les paramètres. Ici c'est simple, en paramètre, on reçoit une chaîne de caractères et une valeur double. Un simple memcpy et une [affectation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) résolve notre "problème". Dans vos applications il faudra peut-être faire plus. Encore une fois on étudie un template, une coquille vide et certaines fonctions peuvent paraître inutiles pour l'instant. Tiens, par exemple, on peut se demander à quoi sert le
 
 ```cpp
 int error=0;

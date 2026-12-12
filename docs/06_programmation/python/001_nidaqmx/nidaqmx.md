@@ -6,7 +6,7 @@ image: docs/06_programmation/python/001_nidaqmx/assets/DAQmx2.webp
 parent: "Python"
 #math: mathjax
 date: 2017-04-18 23:47:13
-last_modified_date: 2023-01-12 00:14:26
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # NI-DAQmx, MSVC, Python
@@ -119,7 +119,7 @@ with nidaqmx.Task() as task:
 Je ne comprends pas pourquoi mais ça prend 2H avant d'afficher quoique ce soit et ce, que l'on soit en mode "Debug" ou en mode "Release". Ceci dit, si on lance le code Python à partir d'une console tout se passe normalement.
 
 {: .note }
-Un des nombreux avantages à travailler avec Visual Studio c'est **IntelliSense**. Par exemple, si à la suite du code précédent on commence à taper "task." alors, dès qu'on a tapé le point ".", la liste des fonctions membres et les propriétés de l'objet courant apparaît. Cerise sur le gâteau on a aussi l'aide en ligne...
+Un des nombreux avantages à travailler avec Visual Studio c'est **IntelliSense**. Par exemple, si à la suite du code précédent on commence à taper "task." alors, dès qu'on a tapé le point ".", la liste des [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) membres et les propriétés de l'objet courant apparaît. Cerise sur le gâteau on a aussi l'aide en ligne...
 
 <div align="center">
 <img src="./assets/intellisense.webp" alt="IntelliSense de Visual Studio après task. : liste des membres, add_global_channels sélectionné avec son aide" width="900" loading="lazy"/>
@@ -127,7 +127,7 @@ Un des nombreux avantages à travailler avec Visual Studio c'est **IntelliSense*
 
 
 * Ensuite, c'est relativement intuitif, si on commence à saisir les lettres qui composent le nom de la fonction, la liste box est mise à jour etc.
-* À la fin, on a l'aide qui ne concerne que le ou les paramètres apparaît aussi dans l'environnement
+* À la fin, on a l'aide qui ne concerne que le ou les [paramètres]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) apparaît aussi dans l'environnement
 
 <div align="center">
 <img src="./assets/intellisense2.webp" alt="Info-bulle IntelliSense de add_ai_voltage_chan avec ses paramètres min_val -5.0 et max_val 5.0" width="900" loading="lazy"/>

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 423
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-07 09:06:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -38,7 +38,7 @@ Conway's Game of Life in Rust, episode 03: logging to files, more tests, invaria
 ## TL;DR
 {: .no_toc }
 
-* In [Episode 02]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_02.md%}) we modularized the code and added tests, CLI arguments, GPU selection and logging
+* In [Episode 02]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_02.md%}) we modularized the code and added tests, CLI [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), GPU selection and logging
 * Now we log to files, add tests, check the invariants, measure performances and add an icon
 * The Rust workspace is on [GitHub](https://github.com/40tude/rust_game_of_life)
 
@@ -125,7 +125,7 @@ INFO [step_14::app::state] handle_resize(): Window new size = 712x400 pixels and
 INFO [step_14] Application terminated.
 ```
 
-Just to let you know. I decided to comment out the `prelude` module in `lib.rs` and to be explicit everywhere. I also created a `setup_logging()` function in `main.rs`. Here it is:
+Just to let you know. I decided to comment out the `prelude` module in `lib.rs` and to be explicit everywhere. I also created a `setup_logging()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) in `main.rs`. Here it is:
 
 ```rust
 fn setup_logging() -> Result<()> {
@@ -207,7 +207,7 @@ Try this:
 For a while now, I’ve known I needed to revisit those questions about error handling and [invariants]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant) — but you know how it goes… We keep putting it off, because those are the kinds of things that take time and thought, while what we *really* want is to see cells live and die.
 
 And yet… here’s an example. Open the file `16/src/gol/utils.rs` and look at the code for the function `place_pattern_centered()`. Right now, it returns a `Result<()>`. But is that really necessary, given that there’s no actual error being generated inside the function body?
-If not, we should change the function’s signature and, of course, update all the places where it’s called. Fortunately, VSCode makes this easy: just press **SHIFT+F12** while the cursor is on the name `place_pattern_centered`.
+If not, we should change the function’s signature and, of course, update all the places where it’s [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke). Fortunately, VSCode makes this easy: just press **SHIFT+F12** while the cursor is on the name `place_pattern_centered`.
 
 Well, you won — we need to ask ourselves the same kind of question for the other functions too.
 
@@ -400,7 +400,7 @@ INFO [step_17_winit_030::app::events] Perf: step=  1.12ms (p95=  1.18ms) | rende
 
 1. Parallelization with Rayon**
 2. SIMD with std::simd (nightly)
-3. HashLife algorithm (repetitive patterns)
+3. HashLife [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) (repetitive patterns)
    - Exploits repetition
    - Exponential gains on stable patterns
    - Complex to implement

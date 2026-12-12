@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 144
 #math: mathjax
 date: 2015-08-04 15:54:11
-last_modified_date: 2020-05-02 23:04:15
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 144
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Noter que le paramètre est passé en tant que const reference et que la valeur retournée est le second argument. Bien voir le `cref()` utilisé lors de la création de t1.
+Noter que le [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) est passé en tant que const reference et que la valeur retournée est le second [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters). Bien voir le `cref()` utilisé lors de la création de t1.
 
 
 

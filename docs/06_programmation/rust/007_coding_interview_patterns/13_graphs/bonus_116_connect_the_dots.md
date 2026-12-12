@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Connect the Dots
@@ -149,7 +149,7 @@ fn main() {
 ## V2
 
 **About Rust :**
-* Use `loop` expression to evaluate the return value of `connect_the_dots()`
+* Use `loop` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) to evaluate the return value of `connect_the_dots()`
 * Use `.abs_diff()` for Manhattan
 * Set `edges` to the right capacity up front
 * <span style="color:#b54708"><b>Preferred solution?</b></span>     

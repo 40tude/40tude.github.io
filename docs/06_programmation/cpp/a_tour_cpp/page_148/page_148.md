@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 148
 #math: mathjax
 date: 2015-08-04 16:03:25
-last_modified_date: 2020-05-02 23:02:01
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 148
@@ -49,7 +49,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 
 
 A retenir : "Put in Promise" et "Get from Future". Pour le reste j'aime bien le fait qu'on puisse récupérer et/ou passer les exceptions. Cerise sur le gâteau la tuyauterie à l'air plus simple qu'avec les `condition_variable`.
-Dans le code j'ai juste rajouté des commentaires et renommé quelques variables. Bine lire le début de la fonction `Test()` pour bien comprendre comment les choses se mettent en place et la façon dont on met en route les threads.
+Dans le code j'ai juste rajouté des commentaires et renommé quelques variables. Bine lire le début de la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `Test()` pour bien comprendre comment les choses se mettent en place et la façon dont on met en route les [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads).
 
 
 

@@ -10,7 +10,7 @@ twitter:
 parent: Python
 #math: mathjax
 date               : 2025-10-29 17:00:00
-last_modified_date : 2026-03-07 18:00:00
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 <div align="center">
@@ -357,7 +357,7 @@ OneDrive watches every one of these files. Every `uv add`, every `uv sync`, ever
 Two ways out:
 
 1. **Keep the code outside OneDrive** (`C:\Users\<me>\dev`, for example). Simple and effective. The price: only what was pushed to GitHub is safe. Uncommitted work is backed up by nobody.
-1. **Keep the sources in OneDrive and tell each tool to write elsewhere.** This is what I do: a small `uv` function in the PowerShell profile sets `UV_PROJECT_ENVIRONMENT` per project, `pyproject.toml` moves the mypy and pytest caches, one environment variable moves `__pycache__`, and `git init --separate-git-dir` moves `.git`. The day-to-day commands (`uv add`, `uv run`, `git push`) stay exactly the same.
+1. **Keep the sources in OneDrive and tell each tool to write elsewhere.** This is what I do: a small `uv` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) in the PowerShell profile sets `UV_PROJECT_ENVIRONMENT` per project, `pyproject.toml` moves the mypy and pytest caches, one environment variable moves `__pycache__`, and `git init --separate-git-dir` moves `.git`. The day-to-day commands (`uv add`, `uv run`, `git push`) stay exactly the same.
 
 Everything is explained, tested and scripted (new projects **and** migration of existing ones) in [OneDrive and Dev Projects: Keep .git, .venv and target Out of the Sync]({%link docs/04_windows/030_onedrive_and_dev_projects/onedrive_and_dev_projects.md%}#the-python-case).
 

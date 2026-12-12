@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 147
 #math: mathjax
 date: 2015-08-04 16:01:59
-last_modified_date: 2020-05-02 23:02:40
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 147
@@ -49,7 +49,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 
 
 **ATTENTION** : Mi Août 2015 - Il semble qu'il y a des fuites mémoire quand j’exécute se code avec MSVC 2015. Je ne sais plus si il y en avait avec MSVC 2013. Je suis en train de faire des test. J'ai essayé d'autre code, d'autre personnes. Je pense que c'est soit une fuite dans la STL ou bien une erreur de ma part dans la façon de tracker les fuites.
-Bien comprendre que le thread principal s'endort pour n secondes et que pendant ce temps les 2 threads `producer()` et `consumer()` travaillent en parallèle. Il y a quelques modifications par rapport au code initial car je souhaitais avoir un truc qui bouge à l'écran.
+Bien comprendre que le [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) principal s'endort pour n secondes et que pendant ce temps les 2 threads `producer()` et `consumer()` travaillent en parallèle. Il y a quelques modifications par rapport au code initial car je souhaitais avoir un truc qui bouge à l'écran.
 
 
 

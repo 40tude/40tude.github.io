@@ -6,14 +6,14 @@ image: docs/06_programmation/cpp/002_dijkstra_en_cpp/assets/im2.webp
 parent: "C++"
 #math: mathjax
 date: 2015-05-15 19:41:59
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Algorithme de Dijkstra en C++
 
 ## Introduction
 
-Je suis toujours sur [Codingame](https://www.codingame.com) et pour l'un des challenges je cherchais un exemple simple d'implémentation de l'algorithme de [Dijkstra](http://fr.wikipedia.org/wiki/Algorithme_de_Dijkstra) en C++ sur lequel je pourrais expérimenter etc. Je n'ai pas trouvé ce que je cherchais car soit le code C++ n'utilisait pas la STL, soit le code était très long, soit il n'utilisait pas de priority_queue soit encore le code n'était pas prêt à l'emploi.
+Je suis toujours sur [Codingame](https://www.codingame.com) et pour l'un des challenges je cherchais un exemple simple d'implémentation de l'[algorithme]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) de [Dijkstra](http://fr.wikipedia.org/wiki/Algorithme_de_Dijkstra) en C++ sur lequel je pourrais expérimenter etc. Je n'ai pas trouvé ce que je cherchais car soit le code C++ n'utilisait pas la STL, soit le code était très long, soit il n'utilisait pas de priority_queue soit encore le code n'était pas prêt à l'emploi.
 
 ## Show me the code
 

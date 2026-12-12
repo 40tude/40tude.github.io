@@ -5,7 +5,7 @@ description: "Un tutoriel rapide pour utiliser SQLite dans un projet LabWindows/
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-18 16:45:04
-last_modified_date: 2026-12-03 00:42:20
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # SQLite et CVI
@@ -34,7 +34,7 @@ select * from Matable
 .exit
 ```
 
-N'oubliez pas le point-virgule en fin d'instruction. Si tout s'est bien passé, à la suite de l'instruction "select" vous avez récupéré une sortie écran qui correspond à ce que vous aviez rentré. Bref on a une base est SQLite fonctionne.
+N'oubliez pas le point-virgule en fin d'[instruction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement). Si tout s'est bien passé, à la suite de l'instruction "select" vous avez récupéré une sortie écran qui correspond à ce que vous aviez rentré. Bref on a une base est SQLite fonctionne.
 
 Ouvrez maintenant CVI est créez un nouveau projet vide
 
@@ -145,7 +145,7 @@ Strike ENTER to exit :
 
 ## Explications
 
-À la ligne 40 on ouvre la base que l'on a créé dans la console et on affiche le contenu de la table MaTable à l'écran. Notez que l'affichage se fait via une fonction callback passée en paramètre à la ligne 44. Notez aussi qu'on ne gère pas trop les erreurs.
+À la ligne 40 on ouvre la base que l'on a créé dans la console et on affiche le contenu de la table MaTable à l'écran. Notez que l'affichage se fait via une [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) callback passée en paramètre à la ligne 44. Notez aussi qu'on ne gère pas trop les erreurs.
 
 Ligne 50, on créer et/ou ouvre une nouvelle base : test.db. Ensuite on exécute une série d'instructions SQL et on ferme la base. Le truc à noter dans cette section de code c'est sans doute la gestion des erreurs et l'usage de sqlite3_free.
 

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_09.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Largest Overlap of Interval
@@ -119,7 +119,7 @@ fn main(){   // no main() if this code runs in a Jupyter cell
 
 ## V2
 * Simplify how sort is coded with `sort_unstable_by`
-* In the `for` loop, use the fact that the ``if`` is an expression 
+* In the `for` loop, use the fact that the ``if`` is an [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) 
 
 
 ```rust
@@ -229,7 +229,7 @@ fn main(){   // no main() if this code runs in a Jupyter cell
     * To get ride of the `_` case in the ``match`` expression
 
 This code <span style="color:red"><b>DOES NOT WORK</b></span>
-* The compiler complains because it can't find a ``.cmp()`` method for ``PointType``
+* The compiler complains because it can't find a ``.cmp()`` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) for ``PointType``
 * For ``PointType`` 
     * We can leverage default ``PartialEq``, ``Eq``
     * We must implement `Ord` and `PartialOrd` 

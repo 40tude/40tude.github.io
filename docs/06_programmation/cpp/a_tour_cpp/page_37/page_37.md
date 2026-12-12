@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 37
 #math: mathjax
 date: 2014-12-14 19:41:29
-last_modified_date: 2020-05-02 23:23:13
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 37
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-La fonction cin.clear() à la fin de la fonction read(...) est là pour que cela se passe bien suite à la lecture du ^Z à la fin de la saisie des doubles.
+La [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) cin.clear() à la fin de la fonction read(...) est là pour que cela se passe bien suite à la lecture du ^Z à la fin de la saisie des doubles.
 
 
 ## Le code source

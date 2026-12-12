@@ -5,7 +5,7 @@ description: "Mes solutions commentées en C++ aux puzzles moyens de CodinGame, 
 parent: "C++"
 #math: mathjax
 date: 2015-05-31 14:59:03
-last_modified_date: 2020-05-05 23:48:08
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -84,7 +84,7 @@ Tous mes codes, même ceux non documentés ici sont dans mon [repo Git](https://
 
 *Le cas échéant, les explications ci-dessous concernent un code qui marchait encore en Mai 2016.*
 
-Voilà comment je voulais que la fonction main() soit écrite
+Voilà comment je voulais que la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) main() soit écrite
 
 ```cpp
 int main() {
@@ -99,7 +99,7 @@ int main() {
 }
 ```
 
-J'ai donc une class Graph (qui représente le réseau de nœuds) qui est construite à partir de ce qui va être lu sur cin. Honnêtement je ne sais pas si c'est une bonne ou une mauvaise idée d'avoir cin comme paramètre du ctor mais bon ici ça va faire l'affaire. Pour le reste voilà la classe Graph et la structure Node :
+J'ai donc une class Graph (qui représente le réseau de nœuds) qui est construite à partir de ce qui va être lu sur cin. Honnêtement je ne sais pas si c'est une bonne ou une mauvaise idée d'avoir cin comme [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) du ctor mais bon ici ça va faire l'affaire. Pour le reste voilà la classe Graph et la structure Node :
 
 ```cpp
 struct Node {
@@ -157,11 +157,11 @@ void Graph::SetExitsWithConsole(istream& t_is, const int t_NbExits) {
 }
 ```
 
-Le qualificatif const est pas mal utilisé. A noter aussi que les paramètres ont des noms du style t_XXX histoire de ne pas les confondre avec les variables locales des fonctions. A noter aussi la façon dont sont déclaré N1 et N2 dans la boucle for. L'idée est d'éviter de les déclarer dans le corps de la boucle mais bien dans l'initialisation de cette dernière.
+Le qualificatif const est pas mal utilisé. A noter aussi que les paramètres ont des noms du style t_XXX histoire de ne pas les confondre avec les variables locales des fonctions. A noter aussi la façon dont sont déclaré N1 et N2 dans la boucle for. L'idée est d'éviter de les déclarer dans le corps de la boucle mais bien dans l'[initialisation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) de cette dernière.
 
 Pour finir il faut remarquer que la liaison entre N1 et N2 étant bi-directionnelle, on ajoute N2 à la liste des nœuds connectés à N1 et on ajoute N1 à la liste des nœuds connectés à N2.
 
-Dans la suite du code j'utilise une fonction UpdatePathsToAgent() qui calcule pour tous les nœuds du graphe, la distance de chacun vis à vis de la position de l'agent. Pour ce faire j'utilise un algorithme nommé Breadth First Search que l'on trouve facilement sur Wikipedia ou sur le web. Par rapport à ces implémentations le code ci-dessous n'utilise pas de couleur noire mais uniquement les couleur white et grey pour indiquer si un nœud a déjà été visité ou non.
+Dans la suite du code j'utilise une fonction UpdatePathsToAgent() qui calcule pour tous les nœuds du graphe, la distance de chacun vis à vis de la position de l'agent. Pour ce faire j'utilise un [algorithme]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) nommé Breadth First Search que l'on trouve facilement sur Wikipedia ou sur le web. Par rapport à ces implémentations le code ci-dessous n'utilise pas de couleur noire mais uniquement les couleur white et grey pour indiquer si un nœud a déjà été visité ou non.
 
 ```cpp
 void Graph::UpdatePathsToAgent(const int t_Agent) {                             // Breadth First Search
@@ -305,7 +305,7 @@ void Heroe::ProcessNextMove(string NewDir) {
 ...
 ```
 
-Du point de vue du codeur, du coup le code est simple à écrire et à maintenir. On voit bien que si la bombe est au-dessus (cas U) alors on fait un truc, si la bombe est en dessous (cas D) on fait autre chose etc. Une fois que la logique est encodée on met à jour les paramètres x et y du Heroe car on va les utiliser dans la boucle infinie de la fonction main() du code. La fin de la méthode ProcessNextMove() ressemble à :
+Du point de vue du codeur, du coup le code est simple à écrire et à maintenir. On voit bien que si la bombe est au-dessus (cas U) alors on fait un truc, si la bombe est en dessous (cas D) on fait autre chose etc. Une fois que la logique est encodée on met à jour les paramètres x et y du Heroe car on va les utiliser dans la boucle infinie de la fonction main() du code. La fin de la [méthode]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) ProcessNextMove() ressemble à :
 
 ```cpp
   ...

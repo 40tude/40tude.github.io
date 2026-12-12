@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 354
 date               : 2025-09-14 14:00:00
-last_modified_date : 2026-12-03 00:41:54
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -34,10 +34,10 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 * A huge `match` in `make_sensor()` doesn’t scale → let sensors **self-register**
 * Use `once_cell::sync::Lazy` to build a global registry at runtime
 * Registry = `HashMap<&'static str, Constructor>` wrapped in `Mutex` (or `RwLock` for read-heavy use cases)
-* Each sensor calls `register_sensor(name, constructor)` → adds itself to the registry
+* Each sensor [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `register_sensor(name, constructor)` → adds itself to the registry
 * Later, `make_sensor(name)` looks up the constructor and instantiates the right sensor
 * Multiple registries can coexist (temperature, pH, etc.) or be unified if needed
-* Same approach works for **actuators**: register themselves, instantiate on demand, expose methods (`get_state`, `set_state`)
+* Same approach works for **actuators**: register themselves, instantiate on demand, expose [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) (`get_state`, `set_state`)
 * Result: a modular, extensible plugin-like architecture for sensors and actuators
 
 
@@ -95,7 +95,7 @@ Where the `once_cell` crate lets us define a global list of sensors dynamically 
 {: .no_toc }
 
 Houston, we have a problem. The POC works but I'm not sure it will work with 10_000 thermocouples, different kind of sensors, different kinds of actuators. Do you
-remember, in the previous version of the application, in `temperature_sensor.rs` we had a young and innocent `make_sensor()` function. It looked like this :
+remember, in the previous version of the application, in `temperature_sensor.rs` we had a young and innocent `make_sensor()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). It looked like this :
 
 ```rust
 pub fn make_sensor(kind: usize) -> Box<dyn TempSensor> {
@@ -284,7 +284,7 @@ pub fn register() {
 
 The upper part of the source code is pretty well known. We have a `Thermocouple128` data type and we implement the `TemperatureSensor` trait. Nothing new under the sun and as before the `TemperatureSensor` trait is defined in `temperature_sensor.rs` but, if the cursor is on the word `TemperatureSensor`, do not press F12 yet.
 
-Obviously, the most interesting part is the `register()` function definition. However, the syntax looks a bit odd, or at least, is not that easy to grasp the first time. Click on `temperature_sensor::register_sensor` then press F12. This opens the file `temperature_sensor.rs`. The code below is not complete but it is good enough to understand what is going on :
+Obviously, the most interesting part is the `register()` function definition. However, the [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) looks a bit odd, or at least, is not that easy to grasp the first time. Click on `temperature_sensor::register_sensor` then press F12. This opens the file `temperature_sensor.rs`. The code below is not complete but it is good enough to understand what is going on :
 
 ```rust
 // temperature_sensor.rs
@@ -315,7 +315,7 @@ pub fn register_sensor(name: &'static str, constructor: Constructor) {
 }
 ```
 
-The `register_sensor()` function expects 2 parameters. The first one is a name that identify the kind of temperature sensor in the application (thermocouple, rtd... `Thermocouple_type_128`, `Rtd_512`...). Note that it is a `&str` with a `static` lifetime where `static` must be understood as "valid as long as the program runs". This is usually a string literal (e.g. `"Thermocouple_type_128"`). The second parameter is of type `Constructor`.
+The `register_sensor()` function expects 2 [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters). The first one is a name that identify the kind of temperature sensor in the application (thermocouple, rtd... `Thermocouple_type_128`, `Rtd_512`...). Note that it is a `&str` with a `static` lifetime where `static` must be understood as "valid as long as the program runs". This is usually a string [literal]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals) (e.g. `"Thermocouple_type_128"`). The second parameter is of type `Constructor`.
 
 `Constructor` is a type alias (a synonym) declared above the `register_sensor()` function :
 
@@ -339,12 +339,12 @@ Stay here, don't run away and don't panic... The line above just says something 
 Regarding `TEMPERATURE_SENSOR_REGISTRY` we see that:
 * This is a `HashMap` where the keys are the literal of the sensors and the values are the `Constructor()` of the respective sensor
 * The `HashMap` is protected by a `Mutex`.
-* **Important:** A static variable cannot be `mut`, so we need **interior mutability** to modify the HashMap at runtime. `Mutex` provides that interior mutability and thread safety.
+* **Important:** A static variable cannot be `mut`, so we need **interior mutability** to modify the HashMap at runtime. `Mutex` provides that interior mutability and [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) safety.
 * Then the `Mutex<HashMap<...>>` is wrapped into a `Lazy` layer.
     * A `once_cell::sync::Lazy<T>` is a wrapper type
     * It says something like : "Here is a static that will be initialized the first time it’s used."
     * "It uses a closure `(|| Mutex::new(HashMap::new()))` to specify how to build the value.
-    * It guarantees that initialization happens once and only once, even if multiple threads race to access it.
+    * It guarantees that [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) happens once and only once, even if multiple threads race to access it.
     * That’s why the crate is named "once_cell": it’s like a "memory cell" that can be written exactly once.
 
 Regarding the initialization value `once_cell::sync::Lazy::new(|| Mutex::new(HashMap::new()))`
@@ -478,7 +478,7 @@ println!("Thermocouple 01: {:6.2}", thermo_01.get_temp());
 * The registry is a `HashMap<&'static str, Constructor>` providing **name → constructor** lookups.
 * Because statics can’t be `mut`, we wrap the map in a **`Mutex` for interior mutability and thread safety** (consider `RwLock` when reads dominate).
 * Sensors call `register_sensor(name, constructor)` during startup to populate the registry.
-* At runtime, `make_sensor(name)` **locks, looks up, and invokes** the stored constructor to return `Box<dyn TemperatureSensor>`.
+* At runtime, `make_sensor(name)` **locks, looks up, and [invokes]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke)** the stored constructor to return `Box<dyn TemperatureSensor>`.
 * Later, sensors can be instantiated on demand by looking them up in the registry.
 * Result: scalable, decoupled sensor creation without growing `match` statements. Smoking!
 

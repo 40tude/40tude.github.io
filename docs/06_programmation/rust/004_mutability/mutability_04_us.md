@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 103
 date               : 2025-05-15 11:00:00
-last_modified_date : 2026-12-06 09:09:08
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -26,9 +26,9 @@ This post is the fourth and last episode of a series of 4. If needed, start with
 {: .no_toc }
 * To lend a binding without giving away its ownership, we pass a reference: ``&vec0`` to read, ``&mut vec0`` to modify.
 * **Reference rule** : At any given time you can have **either** one mutable reference (writer) or multiple immutable references (readers).
-* After the call, ``vec0`` is usable again: this is the implicit reborrow.
+* After the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke), ``vec0`` is usable again: this is the implicit reborrow.
 * The binding and the reference each have their own mutability: ``mut s: &str`` has nothing to do with ``s: &mut String``.
-* When a function returns a reference, we sometimes need to annotate lifetimes so that the compiler can prove the reference will remain valid.
+* When a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) returns a reference, we sometimes need to annotate lifetimes so that the compiler can prove the reference will remain valid.
 
 ## Table of Contents
 {: .no_toc .text-delta}
@@ -57,7 +57,7 @@ Below is a solution in Rust
 
 * In the function ``main()`` we create a binding ``vec0`` that binds the name ``vec0`` to the state of a concrete instance of type ``Vec<i32>``.
 * You notice that when it is created, we give the binding ( ``let mut vec0``) the property ``mut``. We can therefore modify the state of the vector.
-* In a very original way, there is then a function named ``shift_zeros_to_the_end()`` to which we pass as an argument something based on ``vec0`` (we will come back to this in 2 minutes)
+* In a very original way, there is then a function named ``shift_zeros_to_the_end()`` to which we pass as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) something based on ``vec0`` (we will come back to this in 2 minutes)
 * Unlike ``fill_vec()``, the function does not return anything.
 * On the other hand, “Abracadabra!", on the last line ``assert`` allows us to check that the 0s have been pushed to the bottom of the binding ``vec0``
 
@@ -79,7 +79,7 @@ fn shift_zeros_to_the_end(nums_in: &mut Vec<i32>){
 }
 ```
 
-* The function signature ``shift_zeros_to_the_end()`` indicates that it expects as a parameter a named binding ``nums_in`` which is linked to, I don't really know what, based on ``Vec<i32>``
+* The function signature ``shift_zeros_to_the_end()`` indicates that it expects as a [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) a named binding ``nums_in`` which is linked to, I don't really know what, based on ``Vec<i32>``
 * The code has no importance here
 * Just note that once in the body of the function, we use it ``nums_in`` as a mutable vector (we can exchange the contents of 2 cells for example)
 * In the end, everything happens as if the function returned nothing
@@ -115,7 +115,7 @@ In fact, here, we don't want to give up ownership of the binding, we just want t
 
 If I take the ALU (arithmetic logic unit) from the Three-Body Problem in episode 2, I use a single sheet in the workbook where I write an integer (the coordinates) that will allow the recipient to find my binding in the field. By doing this, he knows where to find it and he can work on it. When he has finished, the rider returns to empty (no value returned). This is the signal for me that I can continue my work but using the modified version of my original binding. Everything therefore goes well as if I had lent the binding.
 
-From a syntax point of view, to pass a reference to a binding rather than a binding itself, we use the notation ``&my_binding``.
+From a [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) point of view, to pass a reference to a binding rather than a binding itself, we use the notation ``&my_binding``.
 
 ***Well then why do I see it written in the code ``&mut vec0``?*** You're a big boy... I'll let you think about it... Done? No? Still not? Okay, what happens if in the function ``main()`` we write a line like:
 
@@ -349,7 +349,7 @@ There are no traps or complicated things that we haven't seen.
 * We display
 
 Concerning the function, ``longest`` it receives 2 immutable bindings on String types (well, I'll keep it short, you get the idea) and it returns a binding of type String.
-* The thing to note is that in Rust the ``if`` are expressions, not statements.
+* The thing to note is that in Rust the ``if`` are [expressions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions), not [statements]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement).
 * In other words, one ``if`` returns a value and that is precisely what is done in the single line of code
 * Also note that there is no ``;`` at the end of the line because the value of the ``if`` expression is the returned binding
 

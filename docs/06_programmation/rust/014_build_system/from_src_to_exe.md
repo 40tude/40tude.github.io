@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 220
 date               : 2025-08-25 14:45:00
-last_modified_date : 2026-12-07 08:36:56
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # From Source File to Executable: A Gentle Walk Through the Rust Build System
@@ -32,7 +32,7 @@ last_modified_date : 2026-12-07 08:36:56
 ## TL;DR
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
 * Explain how Cargo builds crates and how they get linked into executables or libraries
-* Do not explain how to navigate the module tree to call a function or how to decide what’s visible to the outside world. Read this [post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}) instead.
+* Do not explain how to navigate the module tree to [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) or how to decide what’s visible to the outside world. Read this [post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}) instead.
 
 <div align="center">
 <img src="./assets/img_00.webp" alt="Dark poster in the style of the Alien film with an old computer, titled From Source File to Executable: The Rust Build System" width="450" loading="lazy"/><br/>
@@ -81,7 +81,7 @@ When you run a Python program with:
 python my_app.py
 ```
 
-you are not actually *executing the source code directly*. What happens instead is that the **Python interpreter** reads your code line by line, parses it, understands it, and executes it on the fly. Double check the line above. We pass the source code `my_app.py` as an argument to `python.exe`, the interpreter. In plain English we are saying : "Hey, mister Python, please open and load my source file `my_app.py` then execute the lines one by one.
+you are not actually *executing the source code directly*. What happens instead is that the **Python interpreter** reads your code line by line, parses it, understands it, and executes it on the fly. Double check the line above. We pass the source code `my_app.py` as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to `python.exe`, the interpreter. In plain English we are saying : "Hey, mister Python, please open and load my source file `my_app.py` then execute the lines one by one.
 
 This design has key advantages:
 
@@ -97,7 +97,7 @@ Other ecosystems have taken different approaches to balance these trade-offs. Fo
 
 In languages like **C** (78) and **C++** (85), the model is different again. The compiler translates the source code straight into **machine instructions** that the processor can run directly. This is not assembly language (`push rbp`) this is machine code (48 89 E5). The build step takes more time, but the payoff is speed at runtime.
 
-This is where **Rust** (06) comes in. Like C and C++, Rust compiles down to native machine code, so execution is fast. But Rust adds something unique: **a compiler that enforces strong guarantees** about memory safety, lifetimes, and concurrency. That means many classes of bugs (dangling pointers, data races, invalid memory accesses) are caught at compile time, before your program ever runs. Of course, dividing by zero will still be an error — but with Rust you get both:
+This is where **Rust** (06) comes in. Like C and C++, Rust compiles down to native machine code, so execution is fast. But Rust adds something unique: **a compiler that enforces strong guarantees** about memory safety, lifetimes, and [concurrency]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency). That means many classes of bugs (dangling pointers, data races, invalid memory accesses) are caught at compile time, before your program ever runs. Of course, dividing by zero will still be an error — but with Rust you get both:
 
 * The speed of native code,
 * And the safety of a compiler that’s actively looking out for you.
@@ -149,9 +149,9 @@ When I say "straightforward" it is a lie. Here is the Rust build pipeline and it
 |Stage	                         | Quick description  |
 |:-------------------------------|:-------------------|
 | Lexing / Parsing 	             | The source code is tokenized then organized |
-| AST Construction	             | Construction of an Abstract Syntax Tree (AST) |
+| AST Construction	             | Construction of an Abstract [Syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) Tree (AST) |
 | Name Resolution	             | Resolving paths ( ``foo::bar``), variables, modules |
-| Type Checking	                 | Each expression, function, variable is strictly typed |
+| Type Checking	                 | Each [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions), function, variable is strictly typed |
 | Trait Resolution	             | Traits constraints are checked |
 | Lifetime Analysis	             | Analysis of lifetimes ( ``'t``, etc.) for references |
 | Borrow Checking	             | Ensures that there are no mutability or aliasing conflicts |
@@ -182,7 +182,7 @@ Rust enforces strict typing. At this stage, the compiler verifies that each expr
 
 **Trait Resolution**
 
-Traits in Rust are like contracts for behavior. Here the compiler ensures that when we call a method on a type, the required trait implementation exists. This is also where generic type constraints are enforced (`T: Display`). If a trait bound is missing, you’ll see errors about methods not being found.
+Traits in Rust are like contracts for behavior. Here the compiler ensures that when we call a [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) on a type, the required trait implementation exists. This is also where generic type constraints are enforced (`T: Display`). If a trait bound is missing, you’ll see errors about methods not being found.
 
 **Lifetime Analysis**
 

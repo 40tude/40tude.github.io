@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 324
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 00:41:57
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -215,7 +215,7 @@ In VSCode, open `ex21.rs` and `ex17.rs` side by side and compare both contents. 
 * `ex21.rs` is shorter but this is not the point.
 * `ConfigError` and its implementations has disappear because it is no longer needed.
 * Pay attention to `.with_context()` in `load_or_init()`.
-    * It is similar to `.context()` and the string literals.
+    * It is similar to `.context()` and the string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals).
     * It takes a closure that returns a String.
     * It is used here to dynamically `format!()` string with the value of a variable (`path`).
 * Also note how the `.context(...)` in `main()` makes error messages much more actionable.
@@ -267,7 +267,7 @@ pub enum ConfigError {
 }
 ```
 
-Now our `load_config()` function can just use the `?` operator and the `#[from]` converts sub-errors automatically. This is excellent for libraries, where we want to expose a stable and descriptive error type to users.
+Now our `load_config()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can just use the `?` operator and the `#[from]` converts sub-errors automatically. This is excellent for libraries, where we want to expose a stable and descriptive error type to users.
 
 
 **Alice:** I really don't like code snippet. I like to see all the code. `ex17.rs` is a standalone binary. Could you show me, step by step, how you would split it as a library serving a binary?
@@ -467,7 +467,7 @@ Now, concerning the refactoring we can observe:
 
 * We now have a `mod my_api` at the top of the code
 * This line declares and brings the content of the namespace `my_api` into the current crate.
-* Since the content of the module `my_api` is in the crate root, the module `my_api` is its child and its symbols can be accessed with the `my_api::blah_blah_blah` syntax.
+* Since the content of the module `my_api` is in the crate root, the module `my_api` is its child and its symbols can be accessed with the `my_api::blah_blah_blah` [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic).
 * The `use my_api::load_or_init;` statement is a "shortcut" that helps to write `load_or_init("bad_config.json")` rather than the namespace syntax `my_api::load_or_init("bad_config.json")`.
 
 

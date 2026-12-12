@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/003_cpp_sur_arduino/assets/Capture-Préférence
 parent: "C++"
 #math: mathjax
 date: 2017-04-04 20:05:52
-last_modified_date: 2022-12-09 19:36:36
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # C++ sur Arduino
@@ -61,7 +61,7 @@ int main (void){
 }
 ```
 
-* J'utilise `constexpr` et une fonction lambda afin d'utiliser du C++ "moderne" (au-delà de C++11) :
+* J'utilise `constexpr` et une [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) lambda afin d'utiliser du C++ "moderne" (au-delà de C++11) :
 * Compilation et déploiement.
 
 ```bash
@@ -130,7 +130,7 @@ int main (){
 }
 ```
 
-* Ne pas oublier d'invoquer `init()` en début de programme. Bien voir qu'il n'y plus qu'un seul header au début du code
+* Ne pas oublier d'[invoquer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `init()` en début de programme. Bien voir qu'il n'y plus qu'un seul header au début du code
 * L'intérêt c'est que pour le coup, on peut "copier" toute ou partie de code de l'IDE Arduino.
 * Déployer le code avec les instructions suivantes
 

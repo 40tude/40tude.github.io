@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 145
 #math: mathjax
 date: 2015-08-04 15:57:24
-last_modified_date: 2020-05-02 23:03:42
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 145
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Forcément, puisque les variables doivent être modifiées par plusieurs threads, ces dernières sont globales. Il en va de même pour les mutex. Bref y a pas mal de variables globales au début du code. Bien voir le `defer_lock` dans la fonction g() à la ligne 30. J'ai rajouté le bout de code de la page 146 qui met en oeuvre `this_thread::sleep_for(milliseconds{ 20 })`.
+Forcément, puisque les variables doivent être modifiées par plusieurs [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads), ces dernières sont globales. Il en va de même pour les mutex. Bref y a pas mal de variables globales au début du code. Bien voir le `defer_lock` dans la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) g() à la ligne 30. J'ai rajouté le bout de code de la page 146 qui met en oeuvre `this_thread::sleep_for(milliseconds{ 20 })`.
 
 
 

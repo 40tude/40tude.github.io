@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/008_boost/assets/boost2.webp
 parent: "C++"
 #math: mathjax
 date: 2012-10-25 08:29:33
-last_modified_date: 2020-05-03 15:16:22
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Boost
@@ -290,7 +290,7 @@ regexsample2.exe < mail.txt
 </div>
 
 
-Ceci dit, on peut faire mieux et éviter de quitter MSVC. Pour cela il faut éditer les options du projet (ALT+F7) et modifier "Command Arguments" et "Working Directory" comme suit. Pour le Working Directory le mieux est d'utiliser les macros qui sont à notre disposition :
+Ceci dit, on peut faire mieux et éviter de quitter MSVC. Pour cela il faut éditer les options du projet (ALT+F7) et modifier "Command [Arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)" et "Working Directory" comme suit. Pour le Working Directory le mieux est d'utiliser les macros qui sont à notre disposition :
 
 <div align="center">
 <img src="./assets/boost91.webp" alt="Propriétés de débogage de regexsample2 : Command Arguments qui redirige mail.txt en entrée et Working Directory sur TargetDir" loading="lazy"/>

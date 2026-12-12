@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Introduction
@@ -20,7 +20,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 
 ## First attempt
-* Use objects and methods
+* Use objects and [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 * Use an "inner" module named `graph` where classes `Graph` (public) and `GraphNode` (hidden) are defined (among other things their public API)
     * This module should be a different file `graph.rs` for example
     * Here the code must be monolithic so the module in defined/scoped (I don't know the term) in `main.rs`
@@ -182,7 +182,7 @@ fn main() {
 ## Second attempt
 
 * To stick to the content of the book
-    * `dfs()`, `bfs()` and `process()` are not methods but regular functions
+    * `dfs()`, `bfs()` and `process()` are not methods but regular [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 
@@ -312,7 +312,7 @@ fn main() {
 
 ## Third attempt
 
-* In the book, `dfs()` and `bfs()` only have a GraphNode as parameter
+* In the book, `dfs()` and `bfs()` only have a GraphNode as [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)
 * Here, `my_graph` in encapsulated into a `GRAPH` object
     * `GRAPH` is a global static variable whose access is transparently synchronized
     * In `dfs()` and `bfs()` we need to `let graph = GRAPH.get().expect("blah blah blah...");` before we can act on it
@@ -625,7 +625,7 @@ fn main() {
 
 ```
 
-Same as above but only demonstrate the call to `dfs()`
+Same as above but only demonstrate the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) to `dfs()`
 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 

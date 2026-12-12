@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 321
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 00:41:57
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -99,9 +99,9 @@ For example, when we try to open a file, the success type `T` is a file handle (
 
 
 
-**Alice:** How do I use it? Let’s say I call a function that returns a `Result`. What do I do with that?
+**Alice:** How do I use it? Let’s say I [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that returns a `Result`. What do I do with that?
 
-**Bob:** We have to check which variant it is. Typically, we use a `match` expression or one of many helper methods. Let’s do a simple example. Suppose we try to parse an integer from a string – this can fail if the string isn’t a number. Copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024):
+**Bob:** We have to check which variant it is. Typically, we use a `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) or one of many helper [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). Let’s do a simple example. Suppose we try to parse an integer from a string – this can fail if the string isn’t a number. Copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024):
 
 
 ```rust
@@ -354,7 +354,7 @@ This way, we handle the "file not found" case by recovering (creating a new file
 
 **Alice:** This `match` stuff is okay, but if I have to bubble up errors from multiple functions, writing a `match` expression in each function sounds painful.
 
-**Bob:** You’re in luck – Rust has a convenience for that: the `?` operator. It’s a little piece of syntax that makes propagating errors much nicer.
+**Bob:** You’re in luck – Rust has a convenience for that: the `?` operator. It’s a little piece of [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) that makes propagating errors much nicer.
 
 
 

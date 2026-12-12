@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 547
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -254,7 +254,7 @@ pub trait GreetingWriter {
 ```
 
 **Points of attention:**
-* Now the parameter in `read_name()` is `&mut self` (it used to be `&self`)
+* Now the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) in `read_name()` is `&mut self` (it used to be `&self`)
 
 
 
@@ -386,7 +386,7 @@ impl NameReader for FileInput {
     let mut input = ConsoleInput::new();
     let mut input = FileInput::new("input.txt");
     ```
-* When `.read_name()` is called, only during the the very first call (see `self.names.is_none()`) we load the names (see `load_names()`). Think to it as a kind of lazy implementation.
+* When `.read_name()` is [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke), only during the the very first call (see `self.names.is_none()`) we load the names (see `load_names()`). Think to it as a kind of lazy implementation.
 * Then, no matter if it is the first call or not, if the `index` is not at the end of the list of names, a name build and returned.
 * If the index is at the end of the vector we return "quit" as we used to do on the console.
 * In `load_names()` we do not filter the empty lines. This is not our job. An input adapter get the names from the outside world and if the [WOPR](https://youtu.be/iRsycWRQrc8) did not kill everybody (no `InfraError`), it returns them, as they are.

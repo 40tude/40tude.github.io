@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_17.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Sort Array
@@ -41,7 +41,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 * O(n log(n)) in time because it divides the array in 2 (more or less). So the tree is in log2(n). For each level, perform partition in O(n) => O(n log(n))
     * Worst case O(n²)
-* O(log(n)) in space because of the depth of the recursive call stack (can grow up to log2(n)). 
+* O(log(n)) in space because of the depth of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (can grow up to log2(n)). 
     * Worst case O(n)
 
 
@@ -262,7 +262,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 
 ## Optimized V3
 
-* Remove `left` and `right` parameters from `quicksort_optimized()` and `partition()`
+* Remove `left` and `right` [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) from `quicksort_optimized()` and `partition()`
 * Random generator `rng` created once in `sort_array()` and passed as a parameter
 
 **About Rust :**
@@ -272,7 +272,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 ### Note about `impl` in `quicksort()` signature
 * The compiler requires `impl` 
 * ``Rng`` is a trait NOT a datatype
-* ``impl Rng`` means the function accept anything that implements `Rng`, without worrying about the exact type
+* ``impl Rng`` means the [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) accept anything that implements `Rng`, without worrying about the exact type
 
 
 <!-- <span style="color:red"><b>TODO : </b></span> 

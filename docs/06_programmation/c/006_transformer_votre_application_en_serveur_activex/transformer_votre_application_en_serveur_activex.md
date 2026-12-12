@@ -6,14 +6,14 @@ image: docs/06_programmation/c/006_transformer_votre_application_en_serveur_acti
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-23 00:07:15
-last_modified_date: 2020-05-04 09:07:41
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Transformer une application CVI en Serveur ActiveX
 
 ## Introduction
 
-On m'a posé la question cette semaine et pour être honnête je n'avais pas la réponse "on the top of my head".    Bon allez on commence : "Salut Philippe, ça va ? Oui bon, j'ai une application CVI qui tourne mais faudrait que j'en fasse un serveur ActiveX afin qu'on puisse invoquer certaines de ses fonctions à partir d'une autre application. T'as une idée ?". "Heu... Tu me laisse 2 min... Je te rappelle en fin de journée..."
+On m'a posé la question cette semaine et pour être honnête je n'avais pas la réponse "on the top of my head".    Bon allez on commence : "Salut Philippe, ça va ? Oui bon, j'ai une application CVI qui tourne mais faudrait que j'en fasse un serveur ActiveX afin qu'on puisse [invoquer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) certaines de ses [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) à partir d'une autre application. T'as une idée ?". "Heu... Tu me laisse 2 min... Je te rappelle en fin de journée..."
 
 En fait je n'ai pas pu  rappeler mon pote dans la journée  (trop de boulot) et ce n'est que ce week end que j'ai pu mettre mes idées au clair. Attention, dans cet article on ne va pas tout couvrir mais bon vous devriez avoir de quoi survivre le cas échéant...
 
@@ -154,7 +154,7 @@ Vu avec les yeux d'un client notre serveur peut et va présenter un ou plusieurs
 
 Chaque Objet regroupe une ou plusieurs Interfaces. Pensez par exemple à l'Objet Acquisition qui présenterait une interface GPIB, un autre USB et une dernière DAQmx selon que l'acquisition se fait... via GPIB, USB ou carte d'acquisition.
 
-Enfin, chaque Interface regroupe des méthodes et des attributs qui lui sont propres
+Enfin, chaque Interface regroupe des [méthodes]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) et des attributs qui lui sont propres
 
 Dans notre cas, afin de mettre tout ça en œuvre, notre serveur ne va publier qu'un seul Objet (MultObj) qui regroupera deux interfaces (IScalar et IApp) qui vont nous permettre de faire des multiplications et/ou de  contrôler  la visibilité de l'application.
 
@@ -414,7 +414,7 @@ HRESULT CVIFUNC MultObjIScalarget_z (CAServerObjHandle objHandle, double* z){
 }
 ```
 
-On peut quand même remarquer l'invocation de la fonction "OnInput". Si vous êtes perdus relisez le code source initial et soyez convaincu que l'on peut appeler une fonction callback à la main.
+On peut quand même remarquer l'invocation de la fonction "OnInput". Si vous êtes perdus relisez le code source initial et soyez convaincu que l'on peut [appeler]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) une fonction callback à la main.
 
 Pour le reste on aurait dû renommer "panelHandle" en "ghPanel" afin de bien mettre en évidence le status global de la variable.
 
@@ -472,7 +472,7 @@ HRESULT CVIFUNC MultObjIAppput_Visible (CAServerObjHandle objHandle, VARIANT_BOO
 }
 ```
 
-En gros, on voit qu'après avoir stocké dans la variable globale "gbVisible" la valeur du paramètre "Visible" (ligne 5), en fonction de la valeur de ce dernier on montre (ligne 7) ou on cache (ligne 17) la fenêtre de l'application.
+En gros, on voit qu'après avoir stocké dans la variable globale "gbVisible" la valeur du [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) "Visible" (ligne 5), en fonction de la valeur de ce dernier on montre (ligne 7) ou on cache (ligne 17) la fenêtre de l'application.
 
 Là où cela se complique un peu (en tout cas ce n'est pas immédiat d'y penser) c'est qu'il faut invoquer "CA_ServerLockActiveObject" quand la fenêtre est rendue visible et "CA_ServerUnlockActiveObject" quand on cache cette dernière. Allez jeter un oeil dans l'aide en ligne de CVI à ce propos.
 

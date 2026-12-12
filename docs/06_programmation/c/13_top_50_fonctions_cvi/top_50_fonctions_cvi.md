@@ -5,13 +5,13 @@ description: "J'ai analysé le code de tous les exemples fournis avec CVI 2013 p
 parent: "ANSI C"
 #math: mathjax
 date: 2013-12-26 00:14:15
-last_modified_date: 2020-05-03 18:05:39
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
 # Les fonctions les plus utilisées dans les exemples CVI
 
-J'ai eu l'occasion de faire une analyse de tous les codes source des exemples qui viennent avec [CVI](https://www.ni.com/cvi) 2013. En fait je souhaitais établir la liste des fonctions les plus utilisées.
+J'ai eu l'occasion de faire une analyse de tous les codes source des exemples qui viennent avec [CVI](https://www.ni.com/cvi) 2013. En fait je souhaitais établir la liste des [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) les plus utilisées.
 
 Il a fallu que je m'y reprenne à deux fois mais cette fois je crois disposer d'un résultat fiable. En effet au départ j'avais des problèmes avec les codes qui utilisaient le SDK ou .NET. Je ne faisais alors l'analyse que de 152 codes sources sur 360 disponibles. Dans un deuxième temps je tiens compte de pratiquement tous les fichiers sources. J'ai encore des problèmes avec 17 d'entre eux. Ce sont notamment des problèmes de header manquants je crois... 17 sources sur 360, je ne vais pas perdre de temps là-dessus.
 

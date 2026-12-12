@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 10
 date               : 2025-06-02 09:00:00
-last_modified_date : 2026-12-09 12:25:21
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Rust on Windows 11, My Complete Setup Guide
@@ -378,7 +378,7 @@ fn main() {
 <!-- ###################################################################### -->
 ## Debugging code 2/2
 
-If you want to debug code when you press F5 and have more options (like passing arguments for example)
+If you want to debug code when you press F5 and have more options (like passing [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) for example)
 * Create a `.vscode` folder at the root of the project
 * Create a `tasks.json` file in that directory
 * Copy and paste the lines below

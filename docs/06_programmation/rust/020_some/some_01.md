@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 301
 date:               2025-12-05 10:00:00
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # `Option<T>` in Rust: 15 Examples from Beginner to Advanced
@@ -30,7 +30,7 @@ A Code-First Guide with Runnable Examples
 ## TL;DR
 {: .no_toc }
 
-* If this `Option<T>` is `None`, immediately return `None` from the function. Otherwise, unwrap the `Some(v)` value and continue.
+* If this `Option<T>` is `None`, immediately return `None` from the [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). Otherwise, unwrap the `Some(v)` value and continue.
 
     ```rust
     // Example 05: Early Return Propagation
@@ -39,7 +39,7 @@ A Code-First Guide with Runnable Examples
     ```
 
 * `Option<T>.unwrap_or(v)` = "Give me the value inside the `Option<T>` **OR** if the option is `None`, give me the value `v` (where `v` can be the result of a function)."
-* `Option<T>.unwrap_or_else(||my_closure())` = "Give me the value inside the `Option<T>` **OR** if the `Option<T>` is `None`, call the closure and give me its returned value."
+* `Option<T>.unwrap_or_else(||my_closure())` = "Give me the value inside the `Option<T>` **OR** if the `Option<T>` is `None`, [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the closure and give me its returned value."
 
     ```rust
     // Example 06: Providing Defaults
@@ -63,7 +63,7 @@ A Code-First Guide with Runnable Examples
         .and_then(|n| if n < 50 { Some(n * 2) } else { None });
     ```
 
-* If the `Option<T>` is `Some(v)` **AND** if the extracted value (`v`) satisfies this predicate then execute the code after the `=>`.
+* If the `Option<T>` is `Some(v)` **AND** if the extracted value (`v`) satisfies this [predicate]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates) then execute the code after the `=>`.
 
     ```rust
     // Example 09: Pattern Matching with Guards
@@ -280,7 +280,7 @@ In the code above, `.unwrap_or(v)` and `.unwrap_or_else(||my_closure())` should 
 * "`Option<T>.unwrap_or(v)` always evaluates `v`, even if the `Option<T>` is `Some(v)`"
 * "`Option<T>.unwrap_or_else(F)` the closure `F` is called if if the `Option<T>` is `Some(v)`"
 * What makes the laziness possible?
-    * In one case (`.unwrap_or()`) the argument is a value or the result of a function which have been already evaluated while on the other (`.unwrap_or_else()`) we pass a function pointer, a callable, a closure, a recipe which can be invoked.
+    * In one case (`.unwrap_or()`) the [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) is a value or the result of a function which have been already evaluated while on the other (`.unwrap_or_else()`) we pass a function pointer, a callable, a closure, a recipe which can be [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke).
     * With `Option<T>.unwrap_or(my_function())`: `my_function()` is called first. It produces a return value `v` of type `T` which becomes the argument of `.unwrap_or(v)`. If `Option<T>` is `Some(v)` this is a waste of time.
     * With `Option<T>.unwrap_or_else(||my_closure())`: `.unwrap_or_else()` first checks if `Option<T>` is `Some(v)`. If so it returns `v` immediately. If `Option<T>` is `None`, then `.unwrap_or_else()` executes the "recipe" by calling the closure. The closure in charge of setting the default value is called only when needed.
 
@@ -317,9 +317,9 @@ The fallback is provided as a closure (the || ... part). This closure is only ex
 1. **Performance**: `.unwrap_or_else()` is lazy. Important for expensive defaults
 2. **Related**: `unwrap_or_default()` uses `Default::default()` (e.g., `""` for String, `0` for i32)
 3. **When to use**:
-    * If the default value is a simple constant or literal, use `.unwrap_or()`, which is straightforward.
+    * If the default value is a simple constant or [literal]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals), use `.unwrap_or()`, which is straightforward.
     * If the default value is the result of an expensive function call (I/O, network, heavy computation, etc.), use `.unwrap_or_else()` to avoid wasting computation.
-4. **Read** the signatures of both method: [`Option<T>.unwrap_or(v)`](https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or), [`Option<T>.unwrap_or_else(F)`](https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or_else)
+4. **Read** the signatures of both [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure): [`Option<T>.unwrap_or(v)`](https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or), [`Option<T>.unwrap_or_else(F)`](https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or_else)
 
 
 
@@ -507,7 +507,7 @@ fn main() {
     1. If `input` is `Some(s)`, it calls `parse_positive(s)` and returns that result directly
     1. If `input` is `None`, it short-circuits and returns `None` immediately
 * Double check and **read** the `let chain_result = ...`
-    1. The first closure has a string as parameter (`|s|`)
+    1. The first closure has a string as [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) (`|s|`)
     1. While the second closure receive an `i32` (`|n|`)
 * Aka `flatmap`
 
@@ -597,7 +597,7 @@ In each match arm, `Some(v) if predicate` says: "If the `Option<T>` (`age`) is `
 ### Key Points
 {: .no_toc }
 
-1. **Guard syntax**: `if` after pattern - tested only if pattern matches
+1. **Guard [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic)**: `if` after pattern - tested only if pattern matches
 3. **Order matters**: Earlier guards are checked first - be specific before general
 4. **Readability**: Sometimes clearer than nested if statements
 2. **Alternative with let-chains**: `if let Some(x) = opt && x > 10` combines pattern + condition. [Read this](https://doc.rust-lang.org/edition-guide/rust-2024/let-chains.html).

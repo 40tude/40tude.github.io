@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/005_codingame_easy/assets/PID.webp
 parent: "C++"
 #math: mathjax
 date: 2015-04-14 15:13:53
-last_modified_date: 2020-05-04 00:04:02
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -105,7 +105,7 @@ MyEnemies.push_back({ dist, name });
 
 Cela permet de créer à la volée un objet non nommé puis de le "pousser" dans le vecteur.
 
-Même si j'ai un peu de mal avec la façon "pratique" de la saisir dans le code source (indentation etc.), pour le tri  décroissant du vecteur j'utilise une fonction lambda :
+Même si j'ai un peu de mal avec la façon "pratique" de la saisir dans le code source (indentation etc.), pour le tri  décroissant du vecteur j'utilise une [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) lambda :
 
 ```cpp
 sort(MyEnemies.begin(), MyEnemies.end(), [](const enemy &a, const enemy &b) {
@@ -113,7 +113,7 @@ sort(MyEnemies.begin(), MyEnemies.end(), [](const enemy &a, const enemy &b) {
     });                                                                         // Elements are ordered in decreasing order.
 ```
 
-Au final mon code fait 33 lignes. Cela permet d'estimer la complexité et/ou mes difficultés à trouver un algorithme. Il y a sans doute moyen de faire plus court si on utilise pas de vecteur ni de lambda. Par exemple j'ai un autre code très similaire à celui en Javascript ci-dessus qui ne fait que 19 lignes.
+Au final mon code fait 33 lignes. Cela permet d'estimer la complexité et/ou mes difficultés à trouver un [algorithme]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm). Il y a sans doute moyen de faire plus court si on utilise pas de vecteur ni de lambda. Par exemple j'ai un autre code très similaire à celui en Javascript ci-dessus qui ne fait que 19 lignes.
 
 
 
@@ -327,7 +327,7 @@ int main() {
 }
 ```
 
-J'aime bien commencer par écrire les fonctions de plus haut niveau, comme je veux, de façon "naturelle" puis me débrouiller ensuite dans les fonctions de plus bas niveaux (ou les objets) avec la syntaxe du langage pour faire en sorte que cela ressemble à ce que je veux. En gros ici j'ai un objet nommé ascii_art de type ArtMaker que je construis et zou, on en fait une sortie écran. Je passe le imput stream (cin) au constructeur ce qui me permet de "cacher la misère". Ensuite, bien sûr, il faut que je redéfinisse un opérateur "<<" pour la classe ArtMaker. Dans le constructeur j'utilise des transformations (transform()) afin d'éviter les raw loops. Exemple :
+J'aime bien commencer par écrire les fonctions de plus haut niveau, comme je veux, de façon "naturelle" puis me débrouiller ensuite dans les fonctions de plus bas niveaux (ou les objets) avec la [syntaxe]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) du langage pour faire en sorte que cela ressemble à ce que je veux. En gros ici j'ai un objet nommé ascii_art de type ArtMaker que je construis et zou, on en fait une sortie écran. Je passe le imput stream (cin) au constructeur ce qui me permet de "cacher la misère". Ensuite, bien sûr, il faut que je redéfinisse un opérateur "<<" pour la classe ArtMaker. Dans le constructeur j'utilise des transformations (transform()) afin d'éviter les raw loops. Exemple :
 
 ```cpp
 string TxtLine;
@@ -407,7 +407,7 @@ Plus loin dans le code, je dois sortir "00 " dans un cas et "0 " dans un autre. 
 cout << ((CurrentBit == '0') ? "00 " : "0 ");                             // Short but not clear
 ```
 
-C'est court, compact etc. mais je suis pas sûr de pouvoir me relire dans 6 mois. D'un autre côté les parenthèses autour de l'expression à sortir ne m’excite pas des masses non plus. Bref, je suis passé par une expression plus classique en 2 lignes.
+C'est court, compact etc. mais je suis pas sûr de pouvoir me relire dans 6 mois. D'un autre côté les parenthèses autour de l'[expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) à sortir ne m’excite pas des masses non plus. Bref, je suis passé par une expression plus classique en 2 lignes.
 
 ```cpp
 if (CurrentBit == '0') cout << "00 ";                                       // read a 0
@@ -424,7 +424,7 @@ while (it != BitMessage.end() && CurrentBit == *it) {                       // r
 }
 ```
 
-En gros ça dit : tant que le prédicat  "CurrentBit==*it) est vrai et que l'on est pas arrivé au bout du conteneur BitMessage, alors incrémenter n. En fait je ne peux pas utiliser un count_if ou un count car ces derniers comptent tous les cas entre 2 iterators alors que moi ici je ne peux donner que l'itérateur de départ. Au pire allez faire un tour sur : <http://www.cplusplus.com/reference/algorithm/count_if/>
+En gros ça dit : tant que le [prédicat]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates)  "CurrentBit==*it) est vrai et que l'on est pas arrivé au bout du conteneur BitMessage, alors incrémenter n. En fait je ne peux pas utiliser un count_if ou un count car ces derniers comptent tous les cas entre 2 iterators alors que moi ici je ne peux donner que l'itérateur de départ. Au pire allez faire un tour sur : <http://www.cplusplus.com/reference/algorithm/count_if/>
 
 Histoire de faire un test j'ai écrit mon algorithme count_while() de la façon suivante
 
@@ -670,7 +670,7 @@ transform(Strengths.begin(), Strengths.end()-1, Strengths.begin() + 1, Strengths
 
 Cette version offre l'avantage d'être plus rapide que la précédente. En mode Debug, le second code tourne en 660 ms contre 990 ms pour le premier. En mode Release on est respectivement à 117 ms et 125 ms. Là, à mon avis faudrait vraiment plus de données à "mâchouiller" pour voir une différence.
 
-Enfin, on termine avec l’invocation de la fonction min_element() afin de retrouver la plus petite différence dans le vecteur Strengths. Bien sûr, on ne part pas de l'indice 0 mais de l'indice 1 car nous n'avons pas stocké de différence à l'indice 0.
+Enfin, on termine avec l’[invocation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) de la fonction min_element() afin de retrouver la plus petite différence dans le vecteur Strengths. Bien sûr, on ne part pas de l'indice 0 mais de l'indice 1 car nous n'avons pas stocké de différence à l'indice 0.
 
 Super! Tu parles... Le code passe bien les 3 premiers tests mais il ne passe plus les tests de validation. Avec la version qui utilise begin() et end() le code ne fonctionne plus quand la plus petite différence est entre les 2 premiers chevaux et il ne marche plus non plus quand il n'y a que 2 chevaux. A ben bravo... On fait moins le fanfaron...
 

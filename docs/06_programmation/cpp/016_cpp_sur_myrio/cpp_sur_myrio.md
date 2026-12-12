@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/016_cpp_sur_myrio/assets/USBMonitor.webp
 parent: "C++"
 #math: mathjax
 date: 2014-11-30 22:39:00
-last_modified_date: 2020-05-04 15:37:46
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # C++ sur myRIO
@@ -471,7 +471,7 @@ Attention, ne pas oublier de cocher la case **Is a workspace Path**
 </div>
 
 
-De retour dans la **perspective C/C++** si on Build le projet, ça ne passe toujours pas. Par exemple, la fonction `MyRio_Open()` est soulignée en rouge. Si on clique droit dessus et que l'on choisit **Open Declaration** on se retrouve bien de MyRio.h mais toutes les fonctions sont soulignées. Si on remonte tout en haut on comprend qu'il faut que la variable `MyRio_1900` (ou `MyRio_1950`) soit définie. Qu'à cela ne tienne...
+De retour dans la **perspective C/C++** si on Build le projet, ça ne passe toujours pas. Par exemple, la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `MyRio_Open()` est soulignée en rouge. Si on clique droit dessus et que l'on choisit **Open Declaration** on se retrouve bien de MyRio.h mais toutes les fonctions sont soulignées. Si on remonte tout en haut on comprend qu'il faut que la variable `MyRio_1900` (ou `MyRio_1950`) soit définie. Qu'à cela ne tienne...
 
 Clic droit sur le projet puis **Properties** (ou ALT+ENTER directement). Dans **C/C++ General/ Path and Symbols** onglet **Symbols** sélectionner **GNU C++** en s'assurant que **Configuration** est bien sur **All Configurations**. Cliquer sur le bouton **Add** et taper `MyRio_1900` (ou `MyRIO_1950` selon votre modèle). Il n'y a pas besoin de saisir une valeur particulière dans le champ **Value**.
 
@@ -620,7 +620,7 @@ int main(int argc, char **argv)
 }
 ```
 
-Franchement il est bien mais il ne fait pas rêver... Non ? C'est long, trop long. On perd trop de temps avec la gestion du timing de la boucle par exemple. Ensuite, en C,  il y a des appels à des fonctions qui n'apparaissent pas en LabVIEW. (`Accel_Scaling()` par exemple, pourquoi, comment...). Bon bref, ça ne me plait pas vraiment...
+Franchement il est bien mais il ne fait pas rêver... Non ? C'est long, trop long. On perd trop de temps avec la gestion du timing de la boucle par exemple. Ensuite, en C,  il y a des [appels]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) à des fonctions qui n'apparaissent pas en LabVIEW. (`Accel_Scaling()` par exemple, pourquoi, comment...). Bon bref, ça ne me plait pas vraiment...
 
 Après quelques tests et essais, voilà le code que je souhaiterai écrire en C++. C'est de mon point de vue, l'équivalent "honnête" du code LabvIEW précédent :
 
@@ -650,11 +650,11 @@ Deux mots d'explications :
 * C'est du C++11 standard
 * Comme dans le code LabVIEW il n'y a pas besoin d'initialiser le myRIO (voir l'appel `MyRio_Open()` du source C de l'exemple)
 * A chaque tour de boucle on fait une lecture de l'accéléromètre. Ici on ne lit que la composante X mais ce n'est pas le plus important.
-* A chaque tour de boucle on utilise une fonction standard du C++11 pour endormir le thread 500 ms (au lieu de 10 dans le code LabVIEW)
+* A chaque tour de boucle on utilise une fonction standard du C++11 pour endormir le [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) 500 ms (au lieu de 10 dans le code LabVIEW)
 * Ici aussi la boucle s'arrête s'il y a une erreur mais aussi au bout de 10 itérations (dans le code LabVIEW on attend jusqu'à l'appui sur le bouton Stop)
 * A la fin il n'y a pas besoin de faire un reset du myRIO (j'imagine que tout le monde ne le fait pas en LabVIEW). Ici le reset est géré automatiquement pour l'utilisateur.
 
-Je trouve que la syntaxe est plutôt sympathique : `MyRIO.MyAccel.ReadX()`. On peut imaginer de la même manière des fonctions du type `MyRIO.MyLED2.SetTo(1)` ou `MyRIO.MyButton.GetValue()`. Tout ça en de 20 lignes c'est pas mal, non ? De mon point de vue, ça, ça peut donner envie à certains d'aller plus loin.
+Je trouve que la [syntaxe]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) est plutôt sympathique : `MyRIO.MyAccel.ReadX()`. On peut imaginer de la même manière des fonctions du type `MyRIO.MyLED2.SetTo(1)` ou `MyRIO.MyButton.GetValue()`. Tout ça en de 20 lignes c'est pas mal, non ? De mon point de vue, ça, ça peut donner envie à certains d'aller plus loin.
 
 Oui je sais, "toute la misère du monde" est cachée dans la classe MyRIO2. Oui et alors ? C'est justement tout l'intérêt des bibliothèques et des classes. Typiquement c'est ce que propose de faire le VI Express Accelerometer. Dans tous les cas, ce qui compte c'est vraiment ce que doit saisir l'utilisateur final. 20 lignes ça me paraît plus "absorbable" qu'une centaine.
 

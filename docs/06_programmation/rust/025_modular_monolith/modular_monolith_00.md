@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 540
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -311,7 +311,7 @@ At this point we know everything is up and running. Now, we can start to "play".
 ### Example 00
 
 
-In the project folder, create an `examples/` folder. In the folder write a `ex00.rs` code which uses a function `greet()` to format the message `Hello XYZ` when "XYZ" is used as an argument.
+In the project folder, create an `examples/` folder. In the folder write a `ex00.rs` code which uses a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `greet()` to format the message `Hello XYZ` when "XYZ" is used as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters).
 
 ```rust
 fn main() {
@@ -369,7 +369,7 @@ Ciao Roberto!
 
 
 There are 2 other specific cases in our "business".
-1. If the length of the parameter is 0, nothing is displayed and an error is returned
+1. If the length of the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) is 0, nothing is displayed and an error is returned
 2. The output cannot exceed 25 chars. If the parameter is too long, the output is truncated and ends with "...".
 
 Copy `ex01.rs` into `ex02.rs`, implement both cases and the error management

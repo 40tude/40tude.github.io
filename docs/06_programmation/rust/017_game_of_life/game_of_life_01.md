@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 421
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-07 09:06:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -192,7 +192,7 @@ fn main() -> Result<()> {
 {: .no_toc }
 
 * The code has been reorganized around a `struct App {...}`
-* In the `main()` we still have the `match` expression. Note how the limit to 60 frames per second is achieved. I simply measure the time between now and the instant of the last call. If needed, `app.request_redraw()` is called which does nothing else than calling `.request_redraw()` as in the previous sample code.
+* In the `main()` we still have the `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions). Note how the limit to 60 frames per second is achieved. I simply measure the time between now and the instant of the last [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke). If needed, `app.request_redraw()` is called which does nothing else than calling `.request_redraw()` as in the previous sample code.
 * At one point the event `WindowEvent::RedrawRequested` happens and `self.render()` get called.
 * `App.render()` includes 2 sections. One to animate the shape and another to draw our universe.
 
@@ -557,7 +557,7 @@ This is an exercice. Just to make sure when understand really what we are doing.
 
 Once again the App structure is adapted to our need. Here, it has fields to keep track of the width, the heigh and it contains a vector of cells.
 
-Now, in addition to the implementation of the `ApplicationHandler` trait for `App`, we also have an implementation for the `App` with only one function so far : `recreate_buffer()`.
+Now, in addition to the implementation of the `ApplicationHandler` trait for `App`, we also have an implementation for the `App` with only one [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) so far : `recreate_buffer()`.
 
 
 `recreate_buffer()` is called from `ApplicationHandler::resumed()` and from `ApplicationHandler::window_event()` when handling `WindowEvent::Resized`.
@@ -891,4 +891,4 @@ This is all fine but the code in `main.rs` is monolithic and it is 400 LOC. It i
 
 ## To Be Continued
 
-Our universe is alive, but `main.rs` is now a 400-line monolith. In [Episode 02]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_02.md%}) we split it into modules, add tests, load pattern files, handle CLI arguments, pick a GPU and add logging.
+Our universe is alive, but `main.rs` is now a 400-line monolith. In [Episode 02]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_02.md%}) we split it into modules, add tests, load pattern files, handle CLI [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), pick a GPU and add logging.

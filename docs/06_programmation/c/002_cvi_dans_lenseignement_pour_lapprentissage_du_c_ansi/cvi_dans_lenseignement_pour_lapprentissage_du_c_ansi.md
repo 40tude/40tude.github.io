@@ -6,7 +6,7 @@ image: docs/06_programmation/c/002_cvi_dans_lenseignement_pour_lapprentissage_du
 parent: "ANSI C"
 #math: mathjax
 date: 2012-03-18 16:59:57
-last_modified_date: 2020-04-26 16:30:51
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # CVI dans l'enseignement pour l'apprentissage du C ANSI
@@ -17,9 +17,9 @@ Le but de cet article est de permettre de faire rapidement le point sur les mult
 
 ## La programmation en C
 
-LabWindows/CVI est un environnement de développement en C (il respect la norme ANSI C 99). A ce titre, il regroupe tous les outils nécessaires à la création d’applications Windows développées en C. On compte ainsi un éditeur de code source C, un très bon débogueur, des panneaux de fonctions qui aide à saisir correctement les paramètres des fonctions invoquées, un éditeur d’interface graphique, deux compilateurs 32 bits et 64 bits et un créateur de logiciel d’installation et de déploiement des applications. Bref, le but est clair : fournir aux développeurs un environnement complet dans lequel tout est intégré.
+LabWindows/CVI est un environnement de développement en C (il respect la norme ANSI C 99). A ce titre, il regroupe tous les outils nécessaires à la création d’applications Windows développées en C. On compte ainsi un éditeur de code source C, un très bon débogueur, des panneaux de [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) qui aide à saisir correctement les paramètres des fonctions invoquées, un éditeur d’interface graphique, deux compilateurs 32 bits et 64 bits et un créateur de logiciel d’installation et de déploiement des applications. Bref, le but est clair : fournir aux développeurs un environnement complet dans lequel tout est intégré.
 
-Prenons le cas classique où sur 2 ans, l’étudiant doit dans sa première année apprendre un certains nombre d'algorithmes et le langage C, puis dans la seconde, appliquer ses connaissances à la réalisation de programmes d’acquisitions de données ou de mesures physiques.
+Prenons le cas classique où sur 2 ans, l’étudiant doit dans sa première année apprendre un certains nombre d'[algorithmes]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) et le langage C, puis dans la seconde, appliquer ses connaissances à la réalisation de programmes d’acquisitions de données ou de mesures physiques.
 
 En utilisant CVI, le tandem éditeur/compilateur C sera dans un premier temps utilisé pour expliquer et mettre en oeuvre toutes les subtilités du langage alors que par la suite, ce sont les bibliothèques d'analyse mathématique, d'acquisition et TCP qui seront sans doute utilisées pour faire des applications "un peu plus sérieuses et conséquentes".
 
@@ -146,7 +146,7 @@ Une fois la fonction retrouvée, vous obtiendrez à l’écran un panneau de fon
 </div>
 
 
-En fait, un panneau de fonction n’est rien d’autre qu’une représentation graphique de la fonction en question. On retrouve dans la partie haute du panneau de fonction (en gris) les différents paramètres sous forme visuelle alors que dans la partie basse (en blanc), la ligne de code correspondante est reprise. Notez que CVI n’oublie pas le point virgule en fin de ligne !
+En fait, un panneau de fonction n’est rien d’autre qu’une représentation graphique de la fonction en question. On retrouve dans la partie haute du panneau de fonction (en gris) les différents [paramètres]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) sous forme visuelle alors que dans la partie basse (en blanc), la ligne de code correspondante est reprise. Notez que CVI n’oublie pas le point virgule en fin de ligne !
 
 Toutes les fonctions utilisables dans CVI sont ainsi décrites dans des panneaux de fonctions. Qu'il s'aggisse du C, de TCP/IP, d'ActiveX, du multithreading, toutes, absolument toutes les fonctions disposent d'une représentation graphique sous forme de panneaux de fonction.
 
@@ -178,7 +178,7 @@ Remarquez que les fonctions C ne nécessitant pas toujours l’utilisation d'un 
 
 Comme vous avez pu le noter, dans la partie blanche du panneau de fonction, la ligne de code correspondant à l’emploi de la fonction se remplie au fur et à mesure que nous renseignons les différents paramètres.
 
-Avant d’insérer automatiquement la ligne de code dans le source en cours de développement, nous pouvons tester l’appel de la fonction. Pour cela nous utilisons l'option "**Run Function Panel**" du menu "**Code**". Nous avons représenté ci-dessous le panneau de fonction après l’appel de la fonction.
+Avant d’insérer automatiquement la ligne de code dans le source en cours de développement, nous pouvons tester l’[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) de la fonction. Pour cela nous utilisons l'option "**Run Function Panel**" du menu "**Code**". Nous avons représenté ci-dessous le panneau de fonction après l’appel de la fonction.
 
 Comme vous pouvez le voir, le contenu de la chaîne source est passé dans la chaîne de destination et la fonction retourne un pointeur sur la chaîne de destination. C’est pour nous la preuve que la fonction, utilisée avec ces paramètres fonctionne correctement. Cela signifie donc que si nous sommes capables d’insérer la partie basse du panneau de fonction dans un code source, tout devrait se passer correctement.
 
@@ -241,7 +241,7 @@ Comme vous pouvez le voir, une fenêtre apparaît et nous indique qu’une erreu
 </div>
 
 
-Notons que cette facilité d'utilisation du débogueur reste vraie même lorsque le programme est multithread. La seule chose c'est qu'alors, dans le code source, chaque thread est identifié par une couleur différente ce qui permet très facilement de savoir où en sont tous les threads de l'application.
+Notons que cette facilité d'utilisation du débogueur reste vraie même lorsque le programme est multithread. La seule chose c'est qu'alors, dans le code source, chaque [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) est identifié par une couleur différente ce qui permet très facilement de savoir où en sont tous les threads de l'application.
 
 ## Acquisition de données et contrôle d’instruments
 

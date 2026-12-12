@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 400
 date               : 2025-04-21 12:00:00
-last_modified_date : 2026-12-07 08:49:37
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Multithreaded Mandelbrot Sets in Rust
@@ -99,7 +99,7 @@ Oui, oui c'est parti... Mais, bon, tout le monde le sait, avant de partir, il fa
     * j'ajoute les nouvelles lignes de code
     * dans la version suivante je supprime les lignes en commentaire
 
-Par exemple dans la version 00 on a, dans la fonction ``save_image()`` le code ci-dessous :
+Par exemple dans la version 00 on a, dans la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) ``save_image()`` le code ci-dessous :
 
 ```rust
 let mut encoder = png::Encoder::new(w, width, height);
@@ -240,13 +240,13 @@ fn save_image(
 Dans la fonction ``main()``
 * On définit les points en bas à gauche et en haut à droite qui déterminent, dans l'espace complexe, le rectangle à traiter
 * On fixe les dimensions de l'image à 640 par 480 pixels
-* On invoque la fonction ``build_mandelbrot()`` en lui passant les rectangles dans les espaces des complexes et des pixels
+* On [invoque]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) la fonction ``build_mandelbrot()`` en lui passant les rectangles dans les espaces des complexes et des pixels
 * On sauve l'image `image_00.png` dans le répertoire ``./assets``
 
 Dans la fonction ``build_mandelbrot()``
 * On parcourt l'ensemble des pixels de l'image.
 * On fait correspondre à chaque pixel un point de l'espace complexe
-* Une fois qu'on a le point complexe, on appelle ``mandelbrot_color()``
+* Une fois qu'on a le point complexe, on [appelle]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) ``mandelbrot_color()``
 * On récupère une couleur qu'on sauve dans l'image (qui est un vecteur qui comprend ``width*height`` pixels)
 * On retourne l'image
 
@@ -763,4 +763,4 @@ Voici les différentes versions des images générées
 
 ## À suivre
 
-On a maintenant une belle image en couleur, calculée par un seul thread. Dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), on commence par mesurer le temps de calcul, puis on répartit le travail sur plusieurs threads pour voir ce qu'on y gagne.
+On a maintenant une belle image en couleur, calculée par un seul [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads). Dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), on commence par mesurer le temps de calcul, puis on répartit le travail sur plusieurs threads pour voir ce qu'on y gagne.

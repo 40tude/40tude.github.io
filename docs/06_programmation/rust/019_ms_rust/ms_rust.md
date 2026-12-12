@@ -11,7 +11,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-11 16:28:56
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -68,7 +68,7 @@ Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin w
 
 Microsoft publishes the [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html){:target="_blank"}. Before being a set of rules for AI, it is a well-written book: about 90 guidelines, each with an id (`M-PANIC-ON-BUG`, `M-PUBLIC-DEBUG`...), a one-line "why", and examples. Think of the C++ Core Guidelines, but for Rust and much shorter.
 
-Left alone, Claude writes Rust that compiles and works. But "works" is not "idiomatic", and it is certainly not "the way your team agreed to write Rust". Should this function panic or return an error? Does this public type implement `Debug`? Is this magic number explained? Claude will make a choice. We want it to make *the* choice described in the guidelines, and to tell us when it deviates.
+Left alone, Claude writes Rust that compiles and works. But "works" is not "idiomatic", and it is certainly not "the way your team agreed to write Rust". Should this [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) panic or return an error? Does this public type implement `Debug`? Is this magic number explained? Claude will make a choice. We want it to make *the* choice described in the guidelines, and to tell us when it deviates.
 
 The obvious idea is to paste the guidelines into every conversation. It doesn't scale. Microsoft offers the whole book as a single text file, `all.txt`, for AI agents. That file is about 34k tokens. Loading it in full at every Rust task is expensive, and too big for Claude's `Read` tool anyway (it stops at about 25k tokens).
 
@@ -597,7 +597,7 @@ I had actually used one before, without paying much attention. My GitHub profile
 
 **The vocabulary**, in the order it appears in the file:
 - **Workflow**: the whole YAML file, here `check-upstream.yml`.
-- **Trigger** (`on:`): what starts the workflow. Here, two triggers: `schedule`, a timer in cron syntax, and `workflow_dispatch`, which adds a "Run workflow" button in the **Actions** tab of the repo. Very handy to test without waiting for tomorrow.
+- **Trigger** (`on:`): what starts the workflow. Here, two triggers: `schedule`, a timer in cron [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic), and `workflow_dispatch`, which adds a "Run workflow" button in the **Actions** tab of the repo. Very handy to test without waiting for tomorrow.
 - **Permissions**: each run receives a temporary key, the `GITHUB_TOKEN`, valid on this repo only. By default it can only read. The workflow asks for exactly what it needs: push a branch, open a pull request.
 - **Job**: a group of steps running on the same machine. One is enough here.
 - **Step**: one action. Either a shell command (`run:`), or a ready-made brick published by someone else (`uses:`).

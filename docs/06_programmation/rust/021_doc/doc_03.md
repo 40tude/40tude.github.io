@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 113
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:58:14
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -52,7 +52,7 @@ How to read the Rust std documentation, episode 03: fixing a compilation error w
 >
 > Like on ski slopes, the colors tell the difficulty. Part 1.5 is still a green run 🟢: it shows how to fix a compilation error with the documentation, and you will need this from day one. Read it.
 >
-> Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own functions that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1.5.
+> Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1.5.
 >
 > And if you read Part 2 and get lost along the way, don't panic. This is normal: Rust is a big language, and nobody learns it in one go. Close the tab, have fun, write programs, hit your first walls, then come back. The same lines will make much more sense.
 
@@ -117,7 +117,7 @@ I don't get it. Why is `words` "moved"? I just wanted to iterate over it!
 
 **Emmett:** This is a perfect opportunity to use the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} to understand what's happening. Let's be methodical and **read** the error from the top, like a tooltip:
 * Line 2: `words` is a `Vec<&str>`, and a `Vec` is not `Copy`. Keep this in mind: a value that is not `Copy` is **moved**, not copied, when we give it away.
-* Line 5: `words` is "moved due to this method call". The culprit is `.into_iter()`.
+* Line 5: `words` is "moved due to this [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke)". The culprit is `.into_iter()`.
 * Line 12: we try to use `words` after the move.
 * The `note` even tells us **why**: `into_iter` "takes ownership of the receiver `self`".
 
@@ -148,7 +148,7 @@ T = &str, A = Global
 
 
 
-**Emmett:** Stop right there! What do you see in the signature? Look at the parameter.
+**Emmett:** Stop right there! What do you see in the signature? Look at the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters).
 
 **Marty:** It says `fn into_iter(self)`. Oh! It takes `self`, not `&self`. That means...
 
@@ -244,7 +244,7 @@ fn main() {
 }
 ```
 
-One detail. In the closure, `word` was a `&str` with `.into_iter()`. With `.iter()` it becomes a `&&str`, a reference to each `&str` of the vector. `.to_uppercase()` still works because a method call dereferences its receiver automatically, as many times as needed.
+One detail. In the closure, `word` was a `&str` with `.into_iter()`. With `.iter()` it becomes a `&&str`, a reference to each `&str` of the vector. `.to_uppercase()` still works because a method call [dereferences]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) its receiver automatically, as many times as needed.
 
 Let me run it... It compiles! Output:
 
@@ -412,7 +412,7 @@ We skip `Self: Sized` for now. It says that the iterator must have a size known 
 This says: "`F` must implement `FnMut(Self::Item) -> B`."
 
 In plain English: "The function `f` must be something callable that:
-- Takes one argument of type `Self::Item` (whatever the iterator yields)
+- Takes one [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of type `Self::Item` (whatever the iterator yields)
 - Returns something of type `B`
 - Can be called multiple times (and might mutate its environment — that's what `Mut` means)"
 
@@ -685,7 +685,7 @@ What's the difference?
 
 The Rust compiler is incredibly helpful here. All three work because of:
 - Auto-deref: automatically dereferencing when needed
-- Copy semantics: `i32` and `Option<i32>` are `Copy`, so they get copied instead of moved
+- Copy [semantics]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic): `i32` and `Option<i32>` are `Copy`, so they get copied instead of moved
 - Pattern matching: `|&x|` destructures references in closures
 
 These three versions, and more, are in `ep03_three_versions.rs` in the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"} of the series.

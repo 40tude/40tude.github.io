@@ -6,7 +6,7 @@ image: docs/06_programmation/c/004_cvi_et_compilateurs_optimises/assets/life1.we
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-19 00:51:42
-last_modified_date: 2020-05-03 16:41:39
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # CVI et les compilateurs optimisés
@@ -77,7 +77,7 @@ Une fois la fenêtre à l'écran refaites la manipulation : Acom, taille de l'un
 
 **Conclusion :** en standard, à partir de CVI 2010 il suffit de quelques clics de souris pour bénéficier d'un code vraiment optimisé et vraiment rapide en mode release et ce serait une erreur que de ne pas en bénéficier.
 
-**Question :** Dans quels cas est-ce que je vais vraiment voir un avantage à utiliser un compilateur optimiser pour mon code en mode release ? Si votre application ne fait que de la gestion d'interface utilisateur, de l'analyse avancée et en gros ne fait qu'appeler des bibliothèques de CVI il y aura peu ou pas de différences. Cependant plus vous aurez de code source "à vous" à compiler plus il y aura un vrai avantage en termes de vitesse entre les modes release compilés avec clang et compilé avec CVI Standard.
+**Question :** Dans quels cas est-ce que je vais vraiment voir un avantage à utiliser un compilateur optimiser pour mon code en mode release ? Si votre application ne fait que de la gestion d'interface utilisateur, de l'analyse avancée et en gros ne fait qu'[appeler]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) des bibliothèques de CVI il y aura peu ou pas de différences. Cependant plus vous aurez de code source "à vous" à compiler plus il y aura un vrai avantage en termes de vitesse entre les modes release compilés avec clang et compilé avec CVI Standard.
 
 
 

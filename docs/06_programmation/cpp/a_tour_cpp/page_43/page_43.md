@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 43
 #math: mathjax
 date: 2014-12-15 06:43:37
-last_modified_date: 2020-05-02 23:22:08
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 43
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-J'ai un peu ratatouillé avant que le code compile, link et démarre. En fait la compilation passait mais pas le link. J'ai été mieux supporté sous IdeOne que sous MSVC. En fait j'avais un peu oublié de définir les fonction Smiley wink(), move() et rotate(). Rien de très grave mais bon les messages sous MSVC étaient pas franchement "friendly" alors que sous IdeOne les messages émis par Clang étaient vraiment utiles. Enfin bref, encore une fois c'est toujours une très bonne idée que de faire passer ses sources dans différents compilateurs et éditeur de liens.
+J'ai un peu ratatouillé avant que le code compile, link et démarre. En fait la compilation passait mais pas le link. J'ai été mieux supporté sous IdeOne que sous MSVC. En fait j'avais un peu oublié de définir les [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) Smiley wink(), move() et rotate(). Rien de très grave mais bon les messages sous MSVC étaient pas franchement "friendly" alors que sous IdeOne les messages émis par Clang étaient vraiment utiles. Enfin bref, encore une fois c'est toujours une très bonne idée que de faire passer ses sources dans différents compilateurs et éditeur de liens.
 Bien voir que j'implémente les sources qui sont dispos sur les pages 43-47. Il y a donc une classe Smiley qui utilise l'explicit overriding, un dynamique_cast dans la fonction Test(). Ceci dit, attention, je n'ai pas implémenté la fonction read_shape(). C'est ce que l'on peut voir dans la task list de visual studio ou en haut du code.
 
 

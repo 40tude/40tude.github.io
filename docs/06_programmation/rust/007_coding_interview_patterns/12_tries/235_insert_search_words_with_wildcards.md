@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_12.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Insert and Search Words with Wildcards
@@ -42,7 +42,7 @@ last_modified_date : 2026-12-12 16:54:30
 **Space:**
 * O(k) for ``insert()`` because in worst case the word does'nt share a prefix (k nodes created)
 * O(1) for ``search()`` with no wildcard because no additional space required
-* O(k) for ``search()`` with only wildcard because the `k` entries in the recursive call stack
+* O(k) for ``search()`` with only wildcard because the `k` entries in the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack
 
 
 
@@ -165,7 +165,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
         * Now ``fn search_helper(&self, word_index: usize, chars: &[char], mut node: &TrieNode) -> bool``
         * Before ``fn search_helper(&self, word_index : usize, word : &str, mut node : &TrieNode) -> bool``
     * Access the char in O(1) in `search_helper()`
-    * Simplify the ``match`` expression in `search_helper()`
+    * Simplify the ``match`` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) in `search_helper()`
 * In Rust
 ```rust
 if condition {

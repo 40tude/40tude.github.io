@@ -8,7 +8,7 @@ parent: "Coding Interview Patterns in Rust"
 nav_exclude: true
 math: mathjax
 date:               2026-12-01 10:00:00
-last_modified_date: 2026-12-01 10:32:14
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Chapter 19 - Math and Geometry
@@ -21,7 +21,7 @@ Careful arithmetic and careful boundaries. No new data structure, but plenty of 
 <img src="../assets/chap_19.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 19 label, the chapter on math and geometry" width="300" loading="lazy"/>
 </div>
 
-This page is the entry point of chapter 19 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the algorithms are in the book.
+This page is the entry point of chapter 19 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) are in the book.
 
 ## The idea
 
@@ -36,7 +36,7 @@ These problems do not share one algorithm. Some are simulations with shrinking b
 ## In Rust
 
 * `checked_mul` and `checked_add` return `None` on overflow instead of wrapping or panicking.
-* The standard library has no `gcd`: a three-line recursive function does the job.
+* The standard library has no `gcd`: a three-line recursive [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) does the job.
 * A `HashMap<(i32, i32), usize>` keyed on the reduced slope counts the points on each line.
 
 ## Problems in this chapter

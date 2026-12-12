@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 323
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 00:41:57
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -86,7 +86,7 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 **Bob:** For me, the key point is that we need to ensure that our custom error type behaves as much like `std::error::Error` as possible. If we can do that, our error can be handled like any standard error, which is pretty cool. As you will see, luckily the `std::error::Error` trait is here to help.
 
-This said, as our Rust program grows, we might call many operations that can fail, potentially with different error types. We have a few choices:
+This said, as our Rust program grows, we might [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) many operations that can fail, potentially with different error types. We have a few choices:
 * Use one catch-all error type everywhere to simplify things. Think to our good old `Box<dyn std::error::Error>` or a crate like `anyhow` in applications.
 * Define our own **custom error type** (usually an `enum` ) that implements `std::error::Error` where we enumerate all possible errors in our context and which is able to convert other errors into our custom type.
 
@@ -161,7 +161,7 @@ Each enum variant is also a constructor of an instance of the enum.
 To implement the `std::error::Error` trait for `ConfigError`, `ConfigError` must implement `Debug` and `Display`
 
 
-* Finally comes the empty implementation of `Error` for `ConfigError`. It is empty because the trait only have default methods which is the case here. In other words, the line officially registers our data type as a standard error, without any additional customization.
+* Finally comes the empty implementation of `Error` for `ConfigError`. It is empty because the trait only have default [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) which is the case here. In other words, the line officially registers our data type as a standard error, without any additional customization.
 
 
 
@@ -172,7 +172,7 @@ To implement the `std::error::Error` trait for `ConfigError`, `ConfigError` must
 > If you don't feel confident with traits you can read this [series of posts]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
 
 
-* Next, when we write the function `load_config()` we make sure it returns `Result<Config, ConfigError>`. See below:
+* Next, when we write the [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `load_config()` we make sure it returns `Result<Config, ConfigError>`. See below:
 
 ```rust
 fn load_config(path: &str) -> Result<Config, ConfigError> {

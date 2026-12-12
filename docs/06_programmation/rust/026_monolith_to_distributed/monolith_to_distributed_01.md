@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 571
 date:               2026-02-11 10:00:00
-last_modified_date: 2026-12-07 09:23:12
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -152,7 +152,7 @@ Other than that, the rest of the code is identical to the previous step.
 
 These are now fully independent crates. Everything works as if we pulled them from `crates.io`. For instance, in their respective `Cargo.toml` files they can have different version numbers than the main application (and in fact `component2` is already at `0.2.0` while `component1` is at `0.1.0`).
 
-Inside each crate's `src/` directory, the source file is now called `lib.rs` instead of `main.rs`. The code is exactly the same as before, except for a `get_version()` function that returns the crate version using `env!("CARGO_PKG_VERSION")`. And of course, just like in the previous step, if a library crate grows too large we can split it into multiple modules.
+Inside each crate's `src/` directory, the source file is now called `lib.rs` instead of `main.rs`. The code is exactly the same as before, except for a `get_version()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that returns the crate version using `env!("CARGO_PKG_VERSION")`. And of course, just like in the previous step, if a library crate grows too large we can split it into multiple modules.
 
 Now here is a nice detail about testing.
 * In `component1`, the tests are inside the source file using `#[cfg(test)] mod tests` with `use super::*;`. This is a unit test: it has access to everything in the module, including private items.
@@ -246,7 +246,7 @@ The crate system is the big win. Each crate is its own little world where we rea
 1. **Independent tests.** We run `cargo test -p component1` and only that crate's tests execute. No more running the entire test suite every time
 1. **Independent versioning.** Each crate has its own version number in its `Cargo.toml`. When `component2` ships a breaking change, the team working on `component1` can keep using the previous version until they are ready to upgrade
 
-The workspace structure also reflects the architecture of the application. By looking at the directory listing, we can immediately tell what the `app` is made of. There is no framework imposing a folder structure on us. We organize things the way that makes sense for our project.
+The workspace structure also reflects the architecture of the application. By looking at the directory listing, we can immediately tell what the `app` is made of. There is no [framework]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#framework) imposing a folder structure on us. We organize things the way that makes sense for our project.
 
 
 
@@ -313,14 +313,14 @@ We split our project into a Cargo workspace with 3 independent crates. We still 
 </div>
 
 Before reading further...
-* If you want to dig deeper into **SOLID** and the **Dependency Inversion Principle** (DIP) in Rust, there is a [dedicated page]({%link docs/06_programmation/rust/022_solid/solid_04.md%}) here.
+* If you want to dig deeper into **[SOLID]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#solid)** and the **Dependency Inversion Principle** (DIP) in Rust, there is a [dedicated page]({%link docs/06_programmation/rust/022_solid/solid_04.md%}) here.
 * And follow the next link for a primer on  [Hexagonal Architecture]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%})
 
 
 ### What Changed from Step 02
 {: .no_toc }
 
-This step is more about code architecture than build organization. We create a new crate called `traits` that defines the methods our application has decided to use for processing and analyzing data. The components then implement those contracts instead of defining their own standalone methods.
+This step is more about code architecture than build organization. We create a new crate called `traits` that defines the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) our application has decided to use for processing and analyzing data. The components then implement those contracts instead of defining their own standalone methods.
 
 Here is a summary of what changed:
 

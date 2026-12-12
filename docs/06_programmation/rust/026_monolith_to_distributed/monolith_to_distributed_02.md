@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 572
 date:               2026-02-11 10:00:00
-last_modified_date: 2026-12-07 09:23:12
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -163,7 +163,7 @@ fn run_pipeline(processor: &dyn Processor, transformer: &dyn Transformer, input:
 }
 ```
 
-One thing worth noticing: `run_pipeline()` is now a clear, self-contained function that only depends on traits. It is a natural candidate for moving into `app/src/lib.rs`. That would let's create an `app/tests/` directory with proper integration tests for the full application pipeline.
+One thing worth noticing: `run_pipeline()` is now a clear, self-contained [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that only depends on traits. It is a natural candidate for moving into `app/src/lib.rs`. That would let's create an `app/tests/` directory with proper integration tests for the full application pipeline.
 
 For now, I added a simple test that verifies the pipeline does not panic. It is not visible in the snippet above but it is there in the source.
 
@@ -321,7 +321,7 @@ Here is a summary of what changed:
 | `component2_dll/Cargo.toml` | Same as component1: `cdylib` only, depends on `plugin_interface` |
 | `component2_dll/src/lib.rs` | Implements `TransformPlugin`. Same three exported symbols |
 | `app/Cargo.toml` | **No longer depends on component1 or component2.** Depends on `plugin_interface` and `libloading` |
-| `app/src/main.rs` | Loads each DLL at runtime, looks up symbols, creates plugin instances, calls trait methods, destroys instances, unloads DLLs |
+| `app/src/main.rs` | Loads each DLL at runtime, looks up symbols, creates plugin instances, [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) trait [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), destroys instances, unloads DLLs |
 
 
 ### Show Me the Code
@@ -379,8 +379,8 @@ In `main.rs`, the loading sequence for each plugin follows the same pattern:
 1. Build the DLL path relative to the running executable using `plugin_path()`. This helper figures out the right extension (`.dll`, `.so`, or `.dylib`) depending on the target OS
 1. Load the DLL with `Library::new(&path)`. This is the equivalent of `LoadLibrary` on Windows
 1. Look up the `_plugin_version` symbol, call it, convert the returned `*const c_char` to a Rust string, and print it
-1. Look up the `_plugin_create` symbol, call it to get a trait object pointer, and dereference it to get a `&dyn ProcessPlugin` (or `&dyn TransformPlugin`)
-1. Call trait methods just like in Step 03. The syntax is exactly the same: `plugin.process(input_value)`, `plugin.validate(&result)`
+1. Look up the `_plugin_create` symbol, call it to get a trait object pointer, and [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) it to get a `&dyn ProcessPlugin` (or `&dyn TransformPlugin`)
+1. Call trait methods just like in Step 03. The [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) is exactly the same: `plugin.process(input_value)`, `plugin.validate(&result)`
 1. Look up the `_plugin_destroy` symbol and call it to free the plugin instance
 1. Let `lib` go out of scope, which unloads the DLL
 
@@ -488,7 +488,7 @@ This is the step where we go from "our components *could* be DLLs" to "our compo
 1. **Hot-swappable components (in theory).** Because we explicitly load and unload DLLs, nothing prevents us from loading a *different* DLL that exports the same symbols. As long as the new DLL implements the same plugin interface, the `app` will not care. We could even load plugins from a configuration file or a plugin directory
 1. **The cost is `unsafe`.** We are leaving the safe harbor of the Rust type system. Every symbol lookup, every pointer dereference across the DLL boundary is `unsafe`. If we get the types wrong, if we forget to call `_plugin_destroy`, if we use a plugin pointer after the DLL is unloaded, we get undefined behavior with zero compiler help. This is the fundamental tradeoff
 
-> **Worth knowing:** the approach we use here (passing Rust trait object pointers across the DLL boundary) is not standard FFI practice. It works because we compile both sides with the same Rust compiler. If we needed true cross-language compatibility, we would define a C-compatible vtable manually or use a proper C API with opaque handles. What we have here is more of a "Rust-to-Rust plugin system" than a general purpose FFI layer.
+> **Worth knowing:** the approach we use here (passing Rust trait object pointers across the DLL boundary) is not standard FFI practice. It works because we compile both sides with the same Rust compiler. If we needed true cross-language compatibility, we would define a C-compatible [vtable]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable) manually or use a proper C API with opaque handles. What we have here is more of a "Rust-to-Rust plugin system" than a general purpose FFI layer.
 
 
 ### What Rust Gives Us Here
@@ -526,7 +526,7 @@ For a plugin system where we control all the pieces and ship everything together
 
 The other thing to consider is that we are still running everything in a single process. If a DLL crashes (segfault, stack overflow, panic that crosses the FFI boundary), it takes down the whole application. There is no isolation.
 
-If either of these concerns is an issue for you (as it is for me), the next logical step is to move components into their own processes. That is Step 06, where components become standalone executables communicating through pipes. Different address spaces, full crash isolation, and no ABI compatibility worries because data crosses the boundary as serialized JSON, not raw pointers.
+If either of these concerns is an issue for you (as it is for me), the next logical step is to move components into their own processes. That is Step 06, where components become standalone executables communicating through pipes. Different address spaces, full crash isolation, and no ABI compatibility worries because data crosses the boundary as [serialized]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#serialisation-object-serialization) JSON, not raw pointers.
 
 
 ### Summary

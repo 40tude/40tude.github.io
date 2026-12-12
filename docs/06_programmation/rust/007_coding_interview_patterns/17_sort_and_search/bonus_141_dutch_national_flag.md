@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_17.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Dutch National Flag
@@ -23,7 +23,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 <span style="color:orange"><b>The point:</b></span>
 
-* Using in-built function => O(nlog(n))
+* Using in-built [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) => O(nlog(n))
 * position all 0s to the left, all 2s to the right (the 1s comes for free in the middle)
 * Use 2 pointers (left, right) that go inward, swap value when the encounter a 0 or a 2  
 

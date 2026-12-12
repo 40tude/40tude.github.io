@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 # nav_order: 35
 date:               2026-02-15 22:00:00
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -421,7 +421,7 @@ What we call "new" ideas are often rediscoveries:
 * CQRS
 * Event sourcing
 * Data locality optimization
-* Concurrency patterns
+* [Concurrency]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) patterns
 
 A Rust tutorial on [hexagonal architecture]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}) reaches a completely different audience than a Java one written in 2012, even if the concept is identical.
 
@@ -727,7 +727,7 @@ The strong signals we have been receiving since the beginning of the year point 
 
 This shift requires us to learn and teach new ways of building software. One example is spec-driven development, where the primary artifact is no longer the code itself but the precise, testable specification that guides automated generation.
 
-When the marginal cost of producing code and even tests approaches zero, the economics of software change dramatically. The expensive mistakes are no longer syntax errors or missing implementations. The real costs become:
+When the marginal cost of producing code and even tests approaches zero, the economics of software change dramatically. The expensive mistakes are no longer [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) errors or missing implementations. The real costs become:
 
 * Poor design decisions
 * Weak architecture

@@ -8,7 +8,7 @@ parent: "Coding Interview Patterns in Rust"
 nav_exclude: true
 math: mathjax
 date:               2026-12-01 10:00:00
-last_modified_date: 2026-12-01 10:32:14
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Chapter 04 - Fast and Slow Pointers
@@ -21,7 +21,7 @@ Two pointers moving at different speeds. If they meet, there is a cycle. When th
 <img src="../assets/chap_04.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 04 label, the chapter on fast and slow pointers" width="300" loading="lazy"/>
 </div>
 
-This page is the entry point of chapter 4 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the algorithms are in the book.
+This page is the entry point of chapter 4 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) are in the book.
 
 ## The idea
 
@@ -37,7 +37,7 @@ The slow pointer moves one step at a time, the fast one two steps. On a list wit
 
 * With `Option<Box<Node>>`, two cursors are only possible with shared references: walk with `as_ref()` and `as_deref()`.
 * A real cycle needs shared ownership, hence `Rc<RefCell<Node>>`, and `Rc::ptr_eq` to compare nodes by identity, not by value.
-* On implicit sequences, there is no list at all: two variables and a `next(n)` function are enough.
+* On implicit sequences, there is no list at all: two variables and a `next(n)` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) are enough.
 
 ## Problems in this chapter
 

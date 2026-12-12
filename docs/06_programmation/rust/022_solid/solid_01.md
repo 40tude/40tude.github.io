@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 501
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-12-03 09:54:36
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -214,7 +214,7 @@ PDF: Monthly Sales [binary data]
 
 What happens when we need XML output? We have to:
 1. Add `Xml` to the enum
-2. Modify the `generate()` method
+2. Modify the `generate()` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 3. Recompile everything
 4. Risk breaking existing formats
 5. Every developer working on reports has merge conflicts
@@ -381,7 +381,7 @@ Now adding XML (or JSON, or Markdown, or whatever) requires **zero changes** to 
 **Note:**
 
 How do I read the story that the code tell us?
-* Bonjour, my name is report and I'm a `Report`. I own a bunch of `String` and I have a `.generate()` method that I call when I'm asked to... Generate the report. However, as you can see buddy, I've no idea how this will happen: Written in the stone? Clinging to the legs of an owl? Not my business and I don't care. I just call `.generate()` and I designate the one which does the job (`&dyn ReportFormatter`). This may change, this is dynamic and resolved at runtime (hence the `&dyn`).
+* Bonjour, my name is report and I'm a `Report`. I own a bunch of `String` and I have a `.generate()` method that I [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) when I'm asked to... Generate the report. However, as you can see buddy, I've no idea how this will happen: Written in the stone? Clinging to the legs of an owl? Not my business and I don't care. I just call `.generate()` and I designate the one which does the job (`&dyn ReportFormatter`). This may change, this is dynamic and resolved at runtime (hence the `&dyn`).
 * Hey, hi. My name is `TextFormatter`. I'm a data type (not a variable) and more specifically I'm a `unit struct` (a struct with no fields). I know few things in life but like those of my clan I have the `ReportFormatter` trait (do you see the `impl ReportFormatter for TextFormatter`?). We are useful because guys of type `Report` can pass us their data and we will print them (in a .txt file in my case). One thing however. When a variable of type `Report` invoke its `.generate()`, it needs variable, it needs to instantiate one of us. In the code above, it is implicit. In the `main()` function one could have write `report.generate(&TextFormatter {})` to make it explicit.
 
 
@@ -411,7 +411,7 @@ impl Report {
 }
 ```
 
-With the generic version, the compiler **monomorphizes** `.generate()`. This means that the compiler generates a specialized version for each `formatter` type **at compile time**. This removes the vtable indirection at the cost of potentially larger binaries. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
+With the generic version, the compiler **monomorphizes** `.generate()`. This means that the compiler generates a specialized version for each `formatter` type **at compile time**. This removes the [vtable]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable) indirection at the cost of potentially larger binaries. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
 
 
 ```rust
@@ -594,7 +594,7 @@ This is cool because, here, the choice of dispatch becomes an implementation det
 
 The Open-Closed Principle really shines in plugin-based architectures. For the sake of this example, let’s imagine a text processor that supports plugins. Here a text processor is not a text editor. It is "something" which apply different processing to a text.
 
-First, without plugins, we could implement the following naive solution. Here the `main()` function calls `processor.run()`, which applies the two known processing steps. Yes, we could add new processing like `UpperCase` but this would need to modify the `.run()` method of the `TxTProcessor` and this is not a good idea. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
+First, without plugins, we could implement the following naive solution. Here the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) calls `processor.run()`, which applies the two known processing steps. Yes, we could add new processing like `UpperCase` but this would need to modify the `.run()` method of the `TxTProcessor` and this is not a good idea. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
 
 ```rust
 // cargo run -p ex_04_ocp
@@ -1009,7 +1009,7 @@ The text processor doesn’t even know which trait are stored and that’s exact
 * In the report generator examples, both dynamic and static dispatch work because the formatter is passed as a parameter and never stored. Each call to `generate()` can be monomorphized independently.
 * In the text processor example, tools are registered and stored in a collection. With static dispatch, this requires a single concrete type, which makes heterogeneous plugins impossible.
 * Dynamic dispatch solves this by erasing the concrete type behind a trait object, allowing runtime extensibility at the cost of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection).
-* In Rust, choosing between static and dynamic dispatch is not about OCP correctness, but about whether behavior composition happens at compile time or at runtime.
+* In Rust, choosing between static and dynamic dispatch is not about OCP correctness, but about whether behavior [composition]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance) happens at compile time or at runtime.
 
 Ok... So there is no solution. I just can sit and cry if I want plugins and avoid runtime overhead of the dynamic dispatch... Really?
 

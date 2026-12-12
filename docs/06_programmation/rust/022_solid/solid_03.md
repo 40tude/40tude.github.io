@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 503
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-12-03 00:42:02
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -99,7 +99,7 @@ A gentle introduction to SOLID principles using Rust. The focus is on Interface 
 
 ### The Principle
 
-> "No client should be forced to depend on methods it does not use."
+> "No client should be forced to depend on [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) it does not use."
 
 In other words: don't create fat traits that do everything. Split them into focused, cohesive traits.
 
@@ -930,7 +930,7 @@ Transaction committed
 
 
 This demonstrates that:
-* A function may require multiple capabilities
+* A [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) may require multiple capabilities
 * The actual type does not matter
 * Only behaviors matter
 

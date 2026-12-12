@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 502
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-12-03 00:42:02
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -108,13 +108,13 @@ A gentle introduction to SOLID principles using Rust. The focus is on Liskov Sub
 
 ### The Principle
 
-> "Functions that use references to base classes must be able to use objects of derived classes without knowing it."
+> "[Functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that use references to base classes must be able to use objects of derived classes without knowing it."
 
 In Rust terms:
 
 > "Code that depends on a trait must work correctly with any implementation of that trait."
 
-LSP is about **keeping promises**. If our trait says "this method returns the sum of two numbers", then every implementation better return the sum, not the difference, not a random number, not a side effect.
+LSP is about **keeping promises**. If our trait says "this [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) returns the sum of two numbers", then every implementation better return the sum, not the difference, not a random number, not a side effect.
 
 Think of it like ordering a rideshare. You request a car, the app matches you with a driver, could be Alice, could be Paul. You don't care who drives. You expect the same thing: a car shows up, takes you to the destination, and charges the fare shown. If Paul decides to take a scenic detour, charge twice, or drop you off three blocks away, that's a broken promise, even though he technically drove a car.
 
@@ -130,7 +130,7 @@ Same idea with traits: if code depends on a `Storage`, any implementation had be
 
 ### The Problem: Surprising Substitutions
 
-The promise sounds obvious until we try to break it. Let's start with the most famous example in SOLID literature. Historic and classic example from OOP: the Rectangle/Square problem. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
+The promise sounds obvious until we try to break it. Let's start with the most famous example in [SOLID]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#solid) literature. Historic and classic example from OOP: the Rectangle/Square problem. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
 
 ```rust
 // cargo run -p ex_01_lsp
@@ -886,14 +886,14 @@ Short distance
 
 The "Short distance" branch fires for a negative distance. Physically nonsense, logically wrong. `Distance2` **weakens the postcondition**: the trait promises `>= 0.0`, the implementation delivers anything.
 
-The fix is to enforce the invariant, either in the type itself (`struct NonNegativeDistance(f64)` that panics or clamps on construction) or in the trait documentation plus a `validate()` helper that implementors must call.
+The fix is to enforce the [invariant]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant), either in the type itself (`struct NonNegativeDistance(f64)` that panics or clamps on construction) or in the trait documentation plus a `validate()` helper that implementors must [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke).
 
 
 
 ### To keep in mind
 * Design traits with **clear contracts** in documentation
 * **Don't implement traits if you can't honor the contract completely**
-* Prefer **composition over inheritance-like** patterns when contracts differ
+* Prefer **[composition]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance) over inheritance-like** patterns when contracts differ
 * Test substitutability: any type implementing a trait should **pass the same tests**
 * Use type system to enforce contracts (see below)
 
@@ -942,7 +942,7 @@ The fix is to enforce the invariant, either in the type itself (`struct NonNegat
        // Now callers know implementations are thread-safe
    }
    ```
-4. **Don't overuse inheritance thinking**: Coming from OOP, we might force types into **"is-a"** relationships. In Rust, we should prefer **composition** (**has-a**) and focused traits.
+4. **Don't overuse [inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance) thinking**: Coming from OOP, we might force types into **"is-a"** relationships. In Rust, we should prefer **composition** (**has-a**) and focused traits.
 
 
 
@@ -979,7 +979,7 @@ Context: It is 8:20 AM. You replaced an implementation with another one. Tests s
 **The question to ask:** *"Can I replace this type with one of its subtypes without surprising the caller?"*
 
 * If using a subtype forces the caller to add special cases, defensive checks, or different logic, LSP is likely violated.
-* The Liskov Substitution Principle is not about inheritance syntax, but about **behavioral compatibility**.
+* The Liskov Substitution Principle is not about inheritance [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic), but about **behavioral compatibility**.
 * LSP is a thinking tool that helps us say: *"If I have to know the concrete type, then substitution is broken."*
 
 Here are typical situations where this question becomes urgent:

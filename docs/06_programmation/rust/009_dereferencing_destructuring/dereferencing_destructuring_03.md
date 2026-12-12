@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 142
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-06 09:09:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -41,14 +41,14 @@ This post is the third episode of a series of 4. If needed, start with [episode 
 ---
 ## Where Are We?
 
-[Episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) started with three short code samples that mix references and patterns, and then focused on dereferencing regular references. [Episode 2]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}) did the same with smart pointers (`Box`, `Rc`, `RefCell`).
+[Episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) started with three short code samples that mix references and patterns, and then focused on [dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) regular references. [Episode 2]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}) did the same with smart pointers (`Box`, `Rc`, `RefCell`).
 
 
 ## Patterns and Destructuring Patterns in Rust
 
 ***What is Destructuring?*** **Destructuring** is the act of using a pattern to **break a value apart** and extract its inner pieces. As we will see, we are not just assigning a value, we are **unpacking** it. However before diving into **destructuring**, it’s important to understand what a **pattern** is.
 
-In Rust, a **pattern** is a syntax that **matches the shape of a value**. You’ve probably already seen patterns in `match` statements, `if let`, or `while let` — but patterns are **everywhere**: in `let` bindings, function and closure parameters, and `for` loops.
+In Rust, a **pattern** is a [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) that **matches the shape of a value**. You’ve probably already seen patterns in `match` statements, `if let`, or `while let` — but patterns are **everywhere**: in `let` bindings, [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) and closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), and `for` loops.
 
 ***OK... But what is a pattern?***
 
@@ -60,7 +60,7 @@ A **pattern** tells the compiler: "I expect a value of a certain shape — and I
 ---
 ## Destructuring: A Smooth Start
 
-Too often we, me first, associate the concept of destructuring to ``match`` but this is too restrictive. Let's start with some `let` statements. Copy and paste the code below in the [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=b4641da4e16c60950e1014c003f7de51) then hit CTRL + ENTER
+Too often we, me first, associate the concept of destructuring to ``match`` but this is too restrictive. Let's start with some `let` [statements]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement). Copy and paste the code below in the [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=b4641da4e16c60950e1014c003f7de51) then hit CTRL + ENTER
 
 ```rust
 fn destructuring01() {
@@ -98,7 +98,7 @@ Destructuring 01 : 101
 
 * As I said, destructuring is the act of using a pattern to break a value apart and extract its inner pieces. In this context, a pattern is a syntax that matches the shape of a value. I like to compare it to regular expressions. Does the sequence of digits look like a phone number? If yes, extract the relevant parts.
 * The first `let` statement matches `(x, y)` to `(1, 2)`. Once the shapes match, the value 1 is assigned to `x` and 2 to `y`. I told you. A smooth start.
-    * I hope you know why `let` is a statement and not an expression. If you're not sure, you can start with this [Computer Science Vocabulary page ]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}) then this [page](https://doc.rust-lang.org/stable/reference/statements.html?highlight=statement#statements).
+    * I hope you know why `let` is a statement and not an [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions). If you're not sure, you can start with this [Computer Science Vocabulary page]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement) then this [page](https://doc.rust-lang.org/stable/reference/statements.html?highlight=statement#statements).
 * Let's talk again about the first `let ` but with other words. Just to make sure... When destructuring, the pattern, the left-hand side must match the shape of the value on the right hand side. In this case, a 2-element tuple is matched by a 2-element pattern.
     * We are not surprised with a line like `let x = 1;`. We understand that the Rust compiler infer the data type of `x`. This also happens here. After all, with or without destructuring, the statement is a `let` statement.
 * The second `let` statement is similar to the first one except that `x` and `y` have different data type. Nothing magic here. Tuples can hold values of different datatype. The more important question is: "Does the shape on the left-hand side match the shape on the right-hand side?" This must be checked first, because even if both sides are tuples, they might have different numbers of elements. Once the shape is validated, one could imagine that the `let` statement is unfold as a set of 2 "regular" `let` statements (`let x=1;` and `let y=2;`)
@@ -642,7 +642,7 @@ The first part of the sample code shows how one could build and print a collecti
     * At each iteration the current role is matched with **all** the possible variants
     * Depending the role, more or less information are printed
 
-**Important** : We must realize that in the `for` loop, `role` is of type `Role`. Indeed, we pass `characters` to the for loop, so behind the scene, the `for` loop calls `.into_iter()` which consume the vector and return a `Role`.
+**Important** : We must realize that in the `for` loop, `role` is of type `Role`. Indeed, we pass `characters` to the for loop, so behind the scene, the `for` loop [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.into_iter()` which consume the vector and return a `Role`.
 
 At the very end, since `Some` is an enum, the one on the rhs is destructured and its inner value is use to initialize `x`.
 

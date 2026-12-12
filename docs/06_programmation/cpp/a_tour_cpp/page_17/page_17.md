@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 17
 #math: mathjax
 date: 2014-11-23 02:09:50
-last_modified_date: 2020-05-02 23:25:41
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 17
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-J'ai rajouté du code car en fait il y a des fuites mémoire dans le code. Afin de les faire ressortir j'utilise crtdbg.h et les fonctions qui vont bien (_CrtDumpMemoryLeaks par exemple). Ceci dit, comme je souhaite que le code soit portable (sous [ideone.com](http://ideone.com/) par exemple) il faut que j'encadre tout ça par des #ifdef _MSC_VER. Rien de très complexe mais bon, à la lecture, c'est moins cool.
+J'ai rajouté du code car en fait il y a des fuites mémoire dans le code. Afin de les faire ressortir j'utilise crtdbg.h et les [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) qui vont bien (_CrtDumpMemoryLeaks par exemple). Ceci dit, comme je souhaite que le code soit portable (sous [ideone.com](http://ideone.com/) par exemple) il faut que j'encadre tout ça par des #ifdef _MSC_VER. Rien de très complexe mais bon, à la lecture, c'est moins cool.
 Ceci dit, à la fin de l’exécution, dans Visual Studio, voilà ce que je vois dans la fenêtre Output :
 ```bash
 Detected memory leaks!

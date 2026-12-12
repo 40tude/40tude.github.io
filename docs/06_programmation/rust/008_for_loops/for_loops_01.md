@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 121
 date               : 2025-06-26 17:00:00
-last_modified_date : 2026-12-07 08:54:56
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Who Owns What in Rust Loops? (And Why It Matters)
@@ -217,7 +217,7 @@ Again, before reading the explanations below, look at the code and find out the 
 * `DIRECTIONS` is a constant. It is an array (on the stack) of 4 tuples. The tuples contains displacement differentials along the rows and columns. Traversing the `DIRECTIONS` array and adding the content of the tuples to a cell whith the coordinates (r, c) we will visit the 4 cells (left, right, up and down) around it.
 * The iterable is on the stack and it contains primitive type
 * In the first loop the array is copied
-* In the second loop it is borrowed and with the help of deref corecion we can dereference (or not) the loop variables (`dr`, `dc`)
+* In the second loop it is borrowed and with the help of deref corecion we can [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) (or not) the loop variables (`dr`, `dc`)
 * Since the elements are primitve we can unstructure and unreference each element `&(dr, dc)`
 * `dr` and `dc` are of type `isize` directly
 
@@ -527,9 +527,9 @@ Updated names: ["Homer 🦀", "Marge 🦀", "Bart 🦀", "Lisa 🦀", "Maggie �
 
 
 ## Bonus point... Do you know in Rust a `for` loop is an expression ?
-And not a statement?
+And not a [statement]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement)?
 
-Even though we often use a `for` loops for its side effects (like printing), it’s actually an expression that evaluates to the unit type ().
+Even though we often use a `for` loops for its side effects (like printing), it’s actually an [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) that evaluates to the unit type ().
 
 So it’s rarely useful to store the result of a for `loop`, but we can include it in larger expressions, like this:
 

@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 140
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-02 17:50:15
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 <!-- <h2 align="center">
@@ -30,14 +30,14 @@ This post is the first episode of a series of 4. The list of episodes is at the 
 ## TL;DR
 {: .no_toc }
 
-* **Dereferencing**: accessing the value behind a reference or smart pointer (e.g., `*x`, or implicit via `Deref`). Used to read or mutate the underlying data, respecting Rust’s borrowing rules (`&T`, `&mut T`).
-* **Destructuring**: breaking apart composite values (tuples, structs, enums) using pattern matching syntax. Can move or borrow parts depending on context.
+* **[Dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing)**: accessing the value behind a reference or smart pointer (e.g., `*x`, or implicit via `Deref`). Used to read or mutate the underlying data, respecting Rust’s borrowing rules (`&T`, `&mut T`).
+* **Destructuring**: breaking apart composite values (tuples, structs, enums) using pattern matching [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic). Can move or borrow parts depending on context.
 
 In this episode:
 * A reference (`&my_value`) holds the address of a value, and `*` gives access to the value behind it. Thanks to deref coercion, we can often skip the `*`.
 * A reference looks like a pointer, but it is never null and allows no arithmetic.
 * There are 2 kinds of mutability: `&mut` lets us modify the value through the reference, while `let mut` lets the binding hold another reference.
-* Passing a reference (or a slice `&[T]`) to a function borrows the value instead of moving it, and only costs an address.
+* Passing a reference (or a slice `&[T]`) to a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) borrows the value instead of moving it, and only costs an address.
 
 ---
 ## Table of Contents
@@ -54,7 +54,7 @@ If you're learning Rust and the concepts of ownership, borrowing, and references
 
 Coming from languages like Python or C++, it's easy to assume that Rust's `&`, `*`, and smart pointers behave the same way. But Rust has its own philosophy, built around memory safety and enforced by strict compile-time rules.
 
-This article aims to clarify the difference between **dereferencing** and **destructuring** — two concepts that are often confused, especially outside of `match` expressions.
+This article aims to clarify the difference between **dereferencing** and **destructuring** — two concepts that are often confused, especially outside of `match` [expressions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions).
 
 ### Why the Confusion?
 
@@ -171,7 +171,7 @@ This article won’t just define dereferencing and destructuring — it will sho
 1. **Dereferencing references**: [Episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}). How to access values through references, how mutability affects this, and what happens when references are passed to functions.
 1. **Dereferencing smart pointers**: [Episode 2]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_02.md%}). How to access values through `Box`, `Rc`, and `RefCell`.
 1. **Destructuring with `let`**: [Episode 3]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_03.md%}). How to unpack tuples, structs, and enums, partially or not, including when working with references.
-1. **Destructuring everywhere else**: [Episode 4]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_04.md%}). Function and closure parameters, `for` loops, and the answers to the three questions above.
+1. **Destructuring everywhere else**: [Episode 4]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_04.md%}). Function and closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), `for` loops, and the answers to the three questions above.
 
 No multithreading knowledge required. For a threaded use case, see this [post on Multithreaded Mandelbrot sets (in French)]({% link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md %}).
 
@@ -228,7 +228,7 @@ content_at_addr_of_my_value : 5
 
 ### Explanations
 {: .no_toc }
-* `my_value` is a **binding** (a variable) of type `i32` and initialized with the value 5. If the difference between initialization and assignment is not clear, read this [page (US)]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}). Same thing... If you are not sure about the difference between binding and variable keep the term variable in mind for now, **but**, stand up, put your right hand on your heart and swear you will read this [page (US)]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}).
+* `my_value` is a **binding** (a variable) of type `i32` and initialized with the value 5. If the difference between initialization and assignment is not clear, read this [page (US)]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization). Same thing... If you are not sure about the difference between binding and variable keep the term variable in mind for now, **but**, stand up, put your right hand on your heart and swear you will read this [page (US)]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}).
 * Next come the interesting part. `addr_of_my_value` is a binding whose value is a **reference** to `my_value`, that is, it holds the memory address of `my_value`. Its type is `&i32` because `my_value` is of type `i32`. You should already know that every variable, data structure, code... Are somewhere in the memory of the PC. So, they all have a memory address. The syntax is what it is and the `&my_value` means, in plain English : "address of `my_value`".
 * `content_at_addr_of_my_value` is a binding of type `i32`. It is initialized by **dereferencing** the reference `addr_of_my_value`, i.e., accessing the value stored at the memory address it points to.
 
@@ -546,7 +546,7 @@ Here's another option
 
 
 ---
-***That is fine but why should I care? I mean, what is the purpose?*** One of the key usage of references is to pass efficiently arguments to functions. Let's see how it works now.
+***That is fine but why should I care? I mean, what is the purpose?*** One of the key usage of references is to pass efficiently [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to functions. Let's see how it works now.
 
 ## Dereferencing: Reference as Argument
 
@@ -602,7 +602,7 @@ Dereferencing 03 : ref as argument
 * `my_function01` has a unique parameter of type vector of `i32`
 * `my_function02` has a unique parameter of type reference to a vector of `i32`
 * `my_function03` has a unique parameter of type slice (`&[T]`) of `i32`.
-    * It is the preferred function signature because the function can be called with arrays or vector as argument (more flexibility)
+    * It is the preferred function signature because the function can be [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) with arrays or vector as argument (more flexibility)
 
 #### Pass by value
 {: .no_toc }

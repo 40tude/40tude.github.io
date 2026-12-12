@@ -4,7 +4,7 @@ title: "Compiler llvm, clang, libc++abi et libc++"
 description: "Compiler LLVM, clang, libc++abi et libc++ sur une Debian Wheezy, tester avec les sanitizers, puis compiler clang avec clang. Notes et pièges rencontrés."
 parent: "C++"
 date: 2013-05-15 01:39:04
-last_modified_date: 2020-05-03 23:09:21
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -481,7 +481,7 @@ AddPath("/usr/include/x86_64-linux-gnu", System, true);
 AddPath("/usr/include", System, true);
 ```
 
-Notez qu'il n'y a bien que 3 paramètres (et pas 5 comme on peut le voir sur d'autres sites web) dans la fonction AddPath. Ceci fait, on sauve (**CTRL + O**), on quitte (**CTRL + X**) et c'est parti. Rebelotte :
+Notez qu'il n'y a bien que 3 [paramètres]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) (et pas 5 comme on peut le voir sur d'autres sites web) dans la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) AddPath. Ceci fait, on sauve (**CTRL + O**), on quitte (**CTRL + X**) et c'est parti. Rebelotte :
 
 ```bash
 $ cd ~/llvm/build

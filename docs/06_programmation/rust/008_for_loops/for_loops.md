@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 120
 date               : 2025-06-26 17:00:00
-last_modified_date : 2026-12-07 08:54:56
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Who Owns What in Rust Loops? (And Why It Matters)
@@ -93,7 +93,7 @@ Now the question is... How and why does this work ?
 
 The array `the_3_body_problem[]` is an array of string slices (`&str`). This is a primitive, copyable type. You can think of this type as being similar to a `u64`: it's lightweight and can be efficiently manipulated by modern processors.
 
-Next, there is the line `for s in the_3_body_problem {...`. Here my recommendation is to view the `for` loop like a function call and to imagine something like : `for(s, the_3_body_problem);`. Having this model in mind we can now apply everything we know about passing arguments in function calls. Here for example, since the array is on the stack (not on the heap) and since the elements it hold are primitive, we "know" that the argument is passed by value. The argument is copied.
+Next, there is the line `for s in the_3_body_problem {...`. Here my recommendation is to view the `for` loop like a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) and to imagine something like : `for(s, the_3_body_problem);`. Having this model in mind we can now apply everything we know about passing [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) in function calls. Here for example, since the array is on the stack (not on the heap) and since the elements it hold are primitive, we "know" that the argument is passed by value. The argument is copied.
 
 Note that `s` is of type string slice (`&str`). This should not be a surprise since the `the_3_body_problem[]` array is an array of `&str`. Every value of the array is copied in `s` and in the body of the loop we pass `s` as an argument to the `println!()` macro.
 
@@ -103,7 +103,7 @@ Then we reach the second `for` loop. You may ask why should I bother? The point 
 In the last `for` loop, we become smarter and we pass the `the_3_body_problem[]` array by reference (`&the_3_body_problem`). This is smart because now we do not copy the content of the array (let's say 1MB), we just provide the address of its first element (let's say 8 bytes).
 
 ### Smarter iteration: passing by reference
-But... In this case the `s` variable is of type "address of the element in the collection". So here, `s` is of type address of a `&str`, that is `&&str`. And yes, the two ampersands may look weird — but don't panic, it's perfectly normal Rust. Knowing this, if we want to print the actual string value pointed to by `s`, we need to dereference it using `*s`. That’s why the first `println!` uses explicit dereferencing: `*s` turns our `&&str` into a `&str`. However, Rust compiler is smart enough to apply what it calls "deref coercion" and to print something even if we pass an `s` (of type `&&str`)
+But... In this case the `s` variable is of type "address of the element in the collection". So here, `s` is of type address of a `&str`, that is `&&str`. And yes, the two ampersands may look weird — but don't panic, it's perfectly normal Rust. Knowing this, if we want to print the actual string value pointed to by `s`, we need to [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) it using `*s`. That’s why the first `println!` uses explicit dereferencing: `*s` turns our `&&str` into a `&str`. However, Rust compiler is smart enough to apply what it calls "deref coercion" and to print something even if we pass an `s` (of type `&&str`)
 
 
 The code below is the same as the previous one, but with additional comments
@@ -490,7 +490,7 @@ The compiler says :
 
 At first glance, you might think: “I know `foundation` holds `String`, so iterating over `&foundation` gives me `&String`, right? So using `&s` should just give me a reference to that reference.”
 
-But remember — Rust is not just looking at types, it's also deeply concerned with ownership semantics. So let’s follow the white rabbit and really understand what’s happening here.
+But remember — Rust is not just looking at types, it's also deeply concerned with ownership [semantics]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic). So let’s follow the white rabbit and really understand what’s happening here.
 
 
 ### Step 1 - Easy, we already know (more or less)
@@ -562,4 +562,4 @@ Feel free to read this 4-episode series dedicated to [dereferencing versus destr
 
 We now know what happens when a `for` loop walks an array or a vector: values of primitive types are copied, heap-allocated values are moved unless we borrow the collection, and a pattern like `&s` destructures rather than dereferences.
 
-In [Episode 01]({%link docs/06_programmation/rust/008_for_loops/for_loops_01.md%}) we push the experiments further with even more complex elements, then we meet `.iter()`, `.iter_mut()` and `.into_iter()`, and finally discover that a `for` loop is an expression.
+In [Episode 01]({%link docs/06_programmation/rust/008_for_loops/for_loops_01.md%}) we push the experiments further with even more complex elements, then we meet `.iter()`, `.iter_mut()` and `.into_iter()`, and finally discover that a `for` loop is an [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions).

@@ -16,7 +16,7 @@ nav_order: 50
 date               : 2025-07-03 16:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-03 16:51:35
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Rust, mon setup pour CodinGame
@@ -245,7 +245,7 @@ Commence pas à râler, tu vas voir, c'est pas si compliqué.
 1. Côté programme (dans le `main()`), je fais un `reader.read_line(&mut line).unwrap();` qui alimente la variable `line`.
 1. Ensuite je manipule cette dernière comme si je l'avais reçue depuis l'entrée standard
     * Par exemple ici je fais un `.split_whitespace()` blablabla.
-1. La partie intéressante se trouve dans la fonction `get_input_reader()` car c'est elle qui cache la misère
+1. La partie intéressante se trouve dans la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `get_input_reader()` car c'est elle qui cache la misère
     * On commence par chercher le fichier `input.txt` en local
     * Si on le trouve le programme obtiendra ses entrées depuis le fichier en question
     * Si le fichier `input.txt` n'existe pas le programme obtient ses entrées depuis `io::stdin()`, aka l'entrée standard

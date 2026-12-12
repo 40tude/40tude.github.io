@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Serialize and Deserialize a Binary Tree
@@ -17,7 +17,7 @@ last_modified_date : 2026-12-12 16:54:30
 <img src="../assets/chap_11.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 11 label, the chapter on trees" width="300"/>
 </div>
 
-* Write a function to serialize a binary tree into a string
+* Write a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) to [serialize]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#serialisation-object-serialization) a binary tree into a string
 * Write another function to deserialize that string into initial binary tree
 
 <span style="color:orange"><b>The point:</b></span>
@@ -40,7 +40,7 @@ Deserialization
 
 * O(n) in time in both cases because we need to visit n nodes exactly once. The serialize function converts to a string, which also takes
 time.
-* O(n) in space in both cases because of the size of recursive call stack. Can grow as large as the height of the binary tree (height max. = n). The serialize function uses a list to store the values of the string.
+* O(n) in space in both cases because of the size of recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack. Can grow as large as the height of the binary tree (height max. = n). The serialize function uses a list to store the values of the string.
 
 
 

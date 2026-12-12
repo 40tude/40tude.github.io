@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 542
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -205,7 +205,7 @@ pub mod error;
 ```
 
 **Points of attention:**
-* I no longer re-export `greet()` from the `domain` module. I want to have to write `domain::greet()`. This will help me to **read the code** in 6 months. In `main.rs` I write `use step_02::domain;` then I call `domain::greet(name)`.
+* I no longer re-export `greet()` from the `domain` module. I want to have to write `domain::greet()`. This will help me to **read the code** in 6 months. In `main.rs` I write `use step_02::domain;` then I [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `domain::greet(name)`.
 
 
 

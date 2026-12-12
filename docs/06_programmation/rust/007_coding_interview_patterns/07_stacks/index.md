@@ -8,7 +8,7 @@ parent: "Coding Interview Patterns in Rust"
 nav_exclude: true
 math: mathjax
 date:               2026-12-01 10:00:00
-last_modified_date: 2026-12-01 10:32:14
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Chapter 07 - Stacks
@@ -21,7 +21,7 @@ Last in, first out. A stack remembers what we must come back to, in reverse orde
 <img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300" loading="lazy"/>
 </div>
 
-This page is the entry point of chapter 7 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the algorithms are in the book.
+This page is the entry point of chapter 7 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) are in the book.
 
 ## The idea
 
@@ -29,7 +29,7 @@ A stack is the right tool when the most recent pending item is the next one to h
 
 ## When to reach for it
 
-* Nested structures and matching pairs: parentheses, tags, expressions.
+* Nested structures and matching pairs: parentheses, tags, [expressions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions).
 * "Next larger" or "next smaller" element questions.
 * Repeated removal of adjacent items, undo operations, or a queue built from two stacks.
 

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Remove the kth Last Node From a Linked List
@@ -23,7 +23,7 @@ last_modified_date : 2026-12-12 16:54:30
 |------|-------|
 | O(n) | O(1)  |
 
-- Time, because the algorithm first traverse at most n nodes then the 2 pointers traverse the linked list at most once each
+- Time, because the [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) first traverse at most n nodes then the 2 pointers traverse the linked list at most once each
 - Space, because in place
 
 

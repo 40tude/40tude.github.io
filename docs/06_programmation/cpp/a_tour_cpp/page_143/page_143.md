@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 143
 #math: mathjax
 date: 2015-08-04 15:53:13
-last_modified_date: 2020-05-02 23:06:30
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 143
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Bien voir le `ref(some_vec)` quand on créé le thread `t1`
+Bien voir le `ref(some_vec)` quand on créé le [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) `t1`
 
 
 ## Le code source

@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 127
 #math: mathjax
 date: 2015-08-04 15:36:16
-last_modified_date: 2020-05-02 23:10:28
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 127
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Rien de particulier. Bien voir le commentaire à propos de `round()` qui passait pas à la compile. Bien voir aussi que Round est un function object qui s'appuie sur une structure.
+Rien de particulier. Bien voir le commentaire à propos de `round()` qui passait pas à la compile. Bien voir aussi que Round est un [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) object qui s'appuie sur une structure.
 
 
 ## Le code source

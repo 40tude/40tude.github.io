@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 544
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -163,7 +163,7 @@ In Step 03, life was easy: most files lived in the same src/ folder, we had one 
 
 Think about it. As the application grows, we'd like to compile components independently: if I'm working on adapter_console, I shouldn't have to recompile the domain every time. Same thing for tests: running `cargo test -p domain` and knowing that only domain tests are executed is a real productivity win. And there's one more reason: promoting modules to crates makes it trivial to reuse them in other projects, or even publish them on crates.io someday.
 
-Creating crates is not difficult per se. We need to be accurate with dependencies, visibility of types and methods, and the wiring in Cargo.toml. Think of it as a game. A game where we're putting the plumbing in place to connect every room of the house. It's not Mario Kart. Just pipes.
+Creating crates is not difficult per se. We need to be accurate with dependencies, visibility of types and [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), and the wiring in Cargo.toml. Think of it as a game. A game where we're putting the plumbing in place to connect every room of the house. It's not Mario Kart. Just pipes.
 
 
 The figure below illustrates the build process we want to have at the end of this episode. On the left-hand side, we have the ingredients: `app`, whose target is a binary (`[[bin]]`), and then `domain`, `adapter_console`, and `application`, which are all Rust libraries (`.rlib`). The dashed arrows show the dependencies between components: `app` depends on `application` and `adapter_console`, while both `application` and `adapter_console` depend on `domain`. And domain? It depends on no one. On the right-hand side, the build system combines all these ingredients into a single, standalone executable.
@@ -274,7 +274,7 @@ adapter_console = { path = "../adapter_console" }
 
 
 
-The `src/main.rs` is now very short. Indeed the `run_greeting_loop()` function call in now a method that belongs to a `GreetingService` structure (hosted in the application crate).
+The `src/main.rs` is now very short. Indeed the `run_greeting_loop()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) in now a method that belongs to a `GreetingService` structure (hosted in the application crate).
 
 
 
@@ -449,7 +449,7 @@ fn domain_greet_function() {
 * Since the loop run until it read "quit" (or "exit" or "q!") the reader own a vector of words.
 * In the implementation we fasten our seat belt and if we reach the end of the vector then we simulate the reading of the word "quit".
 * Again, because of the loop, the mock writer have a vector of greetings which will be analyzed later in the tests.
-* Here, only one test is shown. As in `main.rs` we create a `reader`, a `writer`, a `GreetingService` and invoke the `.run_greeting_loop()` method
+* Here, only one test is shown. As in `main.rs` we create a `reader`, a `writer`, a `GreetingService` and [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the `.run_greeting_loop()` method
 * Thanks to the mockups **we don't have to wait the availability of real adapters to test the behavior of the overall application**.
 
 
@@ -539,7 +539,7 @@ impl GreetingService {
 
 **Points of attention:**
 * Make sure to understand the line `use crate::error::Result;`
-* Did you notice the `&self` as a first parameter of `.run_greeting_loop()`?
+* Did you notice the `&self` as a first [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of `.run_greeting_loop()`?
 
 
 

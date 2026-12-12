@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 425
 date               : 2025-11-02 07:00:00
-last_modified_date : 2026-12-07 09:08:32
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -260,7 +260,7 @@ fn main() -> Result<()> {
 ```
 The explanations are available in this [page]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_00.md%}#step-00-a-gentle-start-ii)
 
-Here, I just add the call `env_logger::Builder::from_env(...)` at the very beginning of the `main()` function.
+Here, I just add the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `env_logger::Builder::from_env(...)` at the very beginning of the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure).
 
 
 ```rust
@@ -386,7 +386,7 @@ The GPU doesn’t understand Rust nor `wgpu` directly. It understands specific g
 
 ## Back to `demo_00.rs`, the first level of control
 
-Here we are in **automatic mode** and in a context where we want to learn more about the GPU, the line of code of interest is this one (check the `resumed()` method):
+Here we are in **automatic mode** and in a context where we want to learn more about the GPU, the line of code of interest is this one (check the `resumed()` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)):
 
 ```rust
 let pixels = Pixels::new(WIDTH, HEIGHT, surface).unwrap();

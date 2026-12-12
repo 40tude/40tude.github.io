@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 426
 date               : 2025-11-02 07:00:00
-last_modified_date : 2026-12-07 09:08:32
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -315,9 +315,9 @@ In the code of `demo_03bis.rs` the main changes are:
 
 * Import added: `std::sync::mpsc` and `std::thread`
 * New field in `App`. See `log_sender: mpsc::Sender<String>` to send messages
-* In the `main()` function:
+* In the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure):
     * A channel is created: `mpsc::channel()`
-    * Create a dedicated thread that receives and displays messages asynchronously
+    * Create a dedicated [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) that receives and displays messages asynchronously
 * The `println!()` are replaced with asynchronous sends:
     * See `self.log_sender.send(message)`
     * They are non-blocking for the rendering thread

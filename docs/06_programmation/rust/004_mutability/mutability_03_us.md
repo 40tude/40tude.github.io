@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 102
 date               : 2025-05-15 11:00:00
-last_modified_date : 2026-12-06 09:09:08
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -26,7 +26,7 @@ This post is the third episode of a series of 4. If needed, start with [episode 
 {: .no_toc }
 * **Ownership rule** : Each concrete instance has a single owner at any given time and is automatically dropped when that owner goes out of scope.
 * For a type that does not implement the ``Copy`` trait (``String``, ``Vec<T>``...), ``x = y`` is a **move**: afterward, ``y`` is no longer usable.
-* Passing a ``Vec<T>`` to a function only pushes its control structure onto the stack, whatever the amount of data.
+* Passing a ``Vec<T>`` to a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) only pushes its control structure onto the stack, whatever the amount of data.
 * The new owner does what it wants: it can requalify the binding as ``mut``. That's exactly what ``fn fill_vec(mut vec: Vec<i32>)`` does.
 
 ## Table of Contents
@@ -106,7 +106,7 @@ We're not going to spend 3 hours on it, but hey, some words are important.
 
 **1. Each value has a single owner at any given time** : This means that during compilation, static code analysis will track which binding owns which concrete instance and call timeout if we try to have two bindings on the same instance. Be careful, we are talking about the owner. I have a Ferrari. Even if I lend it to you, I remain the owner. On the other hand, if I give it to you... “To give is to give, to take away is to steal." You become the new owner and I no longer have any rights to it.
 
-Be careful... So there's a subtlety in the previous code and you'll see that it's much better when you read it. Indeed, during the call, ``fill_vec(vec0)`` what happens? Do we do a pass by value? A pass by reference? Do we give or lend the binding ``vec0`` to the function? Yes, you're right, it "looks" very much like a pass by value. Everything happens as if we were writing:
+Be careful... So there's a subtlety in the previous code and you'll see that it's much better when you read it. Indeed, during the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke), ``fill_vec(vec0)`` what happens? Do we do a pass by value? A pass by reference? Do we give or lend the binding ``vec0`` to the function? Yes, you're right, it "looks" very much like a pass by value. Everything happens as if we were writing:
 
 ```rust
 vec = vec0
@@ -190,7 +190,7 @@ fn fill_vec(vec: Vec<i32>) -> Vec<i32> {
 }
 ```
 
-* The function signature indicates that it has as a parameter a binding ``vec`` which is linked to the state of an instance of a type ``Vec<i32>``
+* The function signature indicates that it has as a [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) a binding ``vec`` which is linked to the state of an instance of a type ``Vec<i32>``
 * The function returns a binding that is bound to the state of an instance of a type ``Vec<i32>``
 
 The question we can ask ourselves is how, at the time of the function call, the ownership of the binding ``vec0`` is passed to ``vec``. Here, it's fine because we only have 3 values ​​involved, but if we had a vector of 1 GB of data, we would have a problem. No?
@@ -309,7 +309,7 @@ Well, of course, no one reads it and everyone complains... Let's make the effort
 
 The compiler clearly indicates what is causing the problem: ``^^^ cannot borrow as mutable`` and it tells us that it is ``vec`` the one responsible. The icing on the cake is that it even gives us the solution. It says ``consider changing this to be mutable``. And as if that wasn't enough, it finally gives the solution ``fn fill_vec(mut vec: Vec<i32>) -> Vec<i32> {`` with little ones ``+++`` like in a diff to tell us what to add. Isn't that cute?
 
-Seriously, we're almost reaching Nirvana. Apart from the word ``borrow``, he's got it all right. Basically what he's saying is that ``vec`` being an immutable binding, it doesn't allow the method to be invoked ``.push()`` on it. In fact, the latter attempts to modify the state of the concrete instance by adding the value 88 to it.
+Seriously, we're almost reaching Nirvana. Apart from the word ``borrow``, he's got it all right. Basically what he's saying is that ``vec`` being an immutable binding, it doesn't allow the [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) to be [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) ``.push()`` on it. In fact, the latter attempts to modify the state of the concrete instance by adding the value 88 to it.
 
 ***So what do we do then?*** Read, I tell you... The compiler gave us the solution. We need to re-qualify the binding ``vec``. Remember, by default everything is immutable. So in the signature:
 

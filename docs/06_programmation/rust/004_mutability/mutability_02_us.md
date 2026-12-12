@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 101
 date               : 2025-05-15 11:00:00
-last_modified_date : 2026-12-06 09:09:08
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -24,7 +24,7 @@ This post is the second episode of a series of 4. If needed, start with [episode
 
 ## TL;DR
 {: .no_toc }
-* Parameters are passed via the stack. Only data whose size is known at compile time goes there.
+* [Parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) are passed via the stack. Only data whose size is known at compile time goes there.
 * That's why a ``Vec<T>`` comes in 2 pieces: a fixed-size control structure (PLC) on the stack and the data on the heap.
 * Physically, the stack and the heap are both mutable. The static analysis done by the compiler enforces the properties of the bindings, and it costs nothing at runtime.
 * Mutability is therefore a property of the binding, not of the data.
@@ -54,9 +54,9 @@ Two questions were left open: why split a vector into 2 pieces? And if mutabilit
 
 
 ## A second detour to understand parameter passing, the heap and the stack
-***But why is it so complicated?*** Sorry, but we're going to have to take an extra detour to understand why a vector is separated into two parts. Indeed, we need to understand the basic principle of passing parameters from one function to another, and then introduce the two memory areas, heap and stack. Once that's done, we'll be able to truly understand why mutability is the mutability of the binding and not the data.
+***But why is it so complicated?*** Sorry, but we're going to have to take an extra detour to understand why a vector is separated into two parts. Indeed, we need to understand the basic principle of passing parameters from one [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) to another, and then introduce the two memory areas, heap and stack. Once that's done, we'll be able to truly understand why mutability is the mutability of the binding and not the data.
 
-Here we go again. Imagine... Imagine that we are in a function ``main()``. We want to call another function and pass it a parameter. Let's keep it simple to start. Let's imagine that we want to pass an integer value [^1] . In order to properly decompose the events, we will use the PC that we saw in [The 3-Body Problem](https://www.youtube.com/watch?v=yEnW_1YdoS4).
+Here we go again. Imagine... Imagine that we are in a function ``main()``. We want to [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) another function and pass it a parameter. Let's keep it simple to start. Let's imagine that we want to pass an integer value [^1] . In order to properly decompose the events, we will use the PC that we saw in [The 3-Body Problem](https://www.youtube.com/watch?v=yEnW_1YdoS4).
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -189,7 +189,7 @@ When the program starts, the processor executes the instructions that are in the
 
 Then, if the program needs to create a local variable it will do so in the stack and if it needs to allocate a memory area it will do so in the heap.
 
-To give you an idea, on Windows, the main process's stack size is 1MB (4KB are pre-allocated to save time). This is configurable if needed. Then each created thread has its own stack whose default size is 2MB (this is also configurable).
+To give you an idea, on Windows, the main process's stack size is 1MB (4KB are pre-allocated to save time). This is configurable if needed. Then each created [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) has its own stack whose default size is 2MB (this is also configurable).
 
 Regarding the heap, we will say that initially its size is 0.
 
@@ -226,7 +226,7 @@ Regarding the heap, we will say that initially its size is 0.
     * A PLC structure, of fixed size and which can be passed through the stack
     * The values ​​that are on the heap
 
-And there you have it. You understand why ``Vec<T>`` it's so "complicated". It's just because we wanted to be able to pass it as an argument to a function.
+And there you have it. You understand why ``Vec<T>`` it's so "complicated". It's just because we wanted to be able to pass it as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to a function.
 
 
 

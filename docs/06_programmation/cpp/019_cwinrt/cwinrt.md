@@ -6,7 +6,7 @@ image: docs/06_programmation/cpp/019_cwinrt/assets/ConfigMSVC.webp
 parent: "C++"
 #math: mathjax
 date: 2017-01-08 01:02:44
-last_modified_date: 2020-05-04 00:22:57
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 <!-- Applications Windows Universelles en C++ avec C++/WinRT -->
@@ -225,7 +225,7 @@ De retour dans l’environnement on voit que l'application se termine en retourn
 
 ## Il n'y a pas moyen d'avoir un source encore plus simple ?
 
-Bon... Allez, on va voir ce que l'on peut faire... En fait en étudiant les sources des exemples qui viennent avec C++WinRT on se rend compte qu'il y a plusieurs moyens de concevoir le fonction main() et le démarrage de l'application. Entre autres, dans l'exemple [XamlCode](https://github.com/Microsoft/cppwinrt/blob/master/10.0.14393.0/Samples/XamlCode/App.cpp) la phase d'amorçage semble assez simple.  Il y a une fonction wWinMain() puis une fonction OnLaunched(). Si on cherche ensuite de la documentation sur la fonction OnLaunched(), normalement on doit tomber sur cette [page](https://msdn.microsoft.com/en-us/windows/uwp/launch-resume/activate-an-app). Là, on y apprend, sans trop de surprise, que la fonction en question est une callback qui est invoquée quand l'application est activée (ou réactivée). On y apprend aussi que cette fonction provient de la classe [Windows.UI.Xaml.Application](https://msdn.microsoft.com/library/windows/apps/br242324) qui fournit aussi une méthode [Start()](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.application.start).
+Bon... Allez, on va voir ce que l'on peut faire... En fait en étudiant les sources des exemples qui viennent avec C++WinRT on se rend compte qu'il y a plusieurs moyens de concevoir la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) main() et le démarrage de l'application. Entre autres, dans l'exemple [XamlCode](https://github.com/Microsoft/cppwinrt/blob/master/10.0.14393.0/Samples/XamlCode/App.cpp) la phase d'amorçage semble assez simple.  Il y a une fonction wWinMain() puis une fonction OnLaunched(). Si on cherche ensuite de la documentation sur la fonction OnLaunched(), normalement on doit tomber sur cette [page](https://msdn.microsoft.com/en-us/windows/uwp/launch-resume/activate-an-app). Là, on y apprend, sans trop de surprise, que la fonction en question est une callback qui est invoquée quand l'application est activée (ou réactivée). On y apprend aussi que cette fonction provient de la classe [Windows.UI.Xaml.Application](https://msdn.microsoft.com/library/windows/apps/br242324) qui fournit aussi une méthode [Start()](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.application.start).
 
 Afin de fixer les idées, je vous propose de remplacer le contenu de votre fichier header par les lignes suivantes. Sinon, au pire, vous créez un nouveau projet en suivant la méthode précédente dans lequel les lignes ci-dessous seront le contenu du fichier pch.h.
 
@@ -254,7 +254,7 @@ int __stdcall wWinMain(HINSTANCE, HINSTANCE, PWSTR, int){
 }
 ```
 
-Dans le code source ci-dessus, on a les bons namespace et les bons fichiers header qui nous permettent d'invoquer la fonction Start() de la classe Windows.UI.Xaml.Application. Comme l'objectif était d'avoir le code le plus simple possible, on a juste une structure App dans laquelle on ne surcharge même pas la fonction OnLaunched(). En ce qui concerne la fonction lambda passée en paramètre de la fonction Start() j'ai juste fait un copier-coller de ce que j'avais vu ailleurs. Après... Ben après faut laisser trainer son curseur un peu partout (make, ApplicationT, tous les trucs qui fâche un peu) puis cliquer sur ALT+F12 (j'adore cette possibilité).
+Dans le code source ci-dessus, on a les bons namespace et les bons fichiers header qui nous permettent d'[invoquer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) la fonction Start() de la classe Windows.UI.Xaml.Application. Comme l'objectif était d'avoir le code le plus simple possible, on a juste une structure App dans laquelle on ne surcharge même pas la fonction OnLaunched(). En ce qui concerne la fonction lambda passée en paramètre de la fonction Start() j'ai juste fait un copier-coller de ce que j'avais vu ailleurs. Après... Ben après faut laisser trainer son curseur un peu partout (make, ApplicationT, tous les trucs qui fâche un peu) puis cliquer sur ALT+F12 (j'adore cette possibilité).
 
 Quoiqu'il en soit, à ce stade si on lance l'application en appuyant sur F5 ça doit bien se passer et on retrouve le même type de fenêtre bleue qu'avant à l'écran.
 

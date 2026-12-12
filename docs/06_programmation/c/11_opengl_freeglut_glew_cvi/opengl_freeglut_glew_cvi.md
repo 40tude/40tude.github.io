@@ -6,7 +6,7 @@ image: docs/06_programmation/c/11_opengl_freeglut_glew_cvi/assets/repertoire1.we
 parent: "ANSI C"
 #math: mathjax
 date: 2013-11-23 19:22:53
-last_modified_date: 2020-05-11 23:09:43
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # OpenGL, Freeglut, Glew et CVI
@@ -16,7 +16,7 @@ J'ai toujours eu u faible pour la 3D et faire fonctionner CVI avec OpenGL est un
 
 On va voir ici comment en quelques minutes ceux qui voudraient tirer parti des toutes dernières possibilités d'OpenGL 4.x (ou inférieure bien sûr), de Freeglut et de Glew dans CVI peuvent le faire dans la joie et la bonne humeur.
 
-Si vous ne savez pas ce que sont Freeglut et Glew, allez faire un tour sur le web et revenez quand vous aurez vu la lumière. Histoire de vous inciter à aller vérifier tout ça avant de revenir ici, notez que le dernier SDK Windows (celui qui vient avec CVI ou MSVC 2013) ne vous donne accès qu'aux fonctions OpenGL 1.1 qui datent du Jurassique et qu'un test de trois lignes en CVI 2013 prouve que par défaut le GL_VENDOR c'est "Microsoft Corporation", le GL_RENDERER c'est "GDI Generic" et que le GL_VERSION c'est "1.1.0" (voir la fonction glGetString()). Bref, ça sent un peu le sapin (ou le mort vivant, au choix) et il est grand temps de voir comment on peut améliorer les choses.
+Si vous ne savez pas ce que sont Freeglut et Glew, allez faire un tour sur le web et revenez quand vous aurez vu la lumière. Histoire de vous inciter à aller vérifier tout ça avant de revenir ici, notez que le dernier SDK Windows (celui qui vient avec CVI ou MSVC 2013) ne vous donne accès qu'aux [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) OpenGL 1.1 qui datent du Jurassique et qu'un test de trois lignes en CVI 2013 prouve que par défaut le GL_VENDOR c'est "Microsoft Corporation", le GL_RENDERER c'est "GDI Generic" et que le GL_VERSION c'est "1.1.0" (voir la fonction glGetString()). Bref, ça sent un peu le sapin (ou le mort vivant, au choix) et il est grand temps de voir comment on peut améliorer les choses.
 
 ## Installation
 

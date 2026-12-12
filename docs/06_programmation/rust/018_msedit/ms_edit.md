@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 460
 date               : 2025-11-07 13:00:00
-last_modified_date : 2026-12-07 09:12:03
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -121,7 +121,7 @@ A beginner-friendly guide from our first fork to our first pull request.
 
 1. Read `src/main.rs` entirely
 2. Understand the program flow (from `main()` to the main loop)
-3. Identify all functions called from `main()`
+3. Identify all [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) from `main()`
 
 ### Level 01: Exploration
 {: .no_toc }
@@ -649,7 +649,7 @@ tree /F
 
 This is the entry point of the application. Look at:
 - The `fn main()` function
-- How arguments are parsed
+- How [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) are parsed
 - How the editor is initialized
 
 ### Identify key modules
@@ -722,7 +722,7 @@ Look for color for example.
 ### Algorithms
 {: .no_toc }
 
-Fuzzy search and other algorithms
+Fuzzy search and other [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm)
 
 **File to look at:**
 - `src/fuzzy.rs`

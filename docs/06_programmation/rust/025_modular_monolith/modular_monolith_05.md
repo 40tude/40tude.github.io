@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 545
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -429,7 +429,7 @@ pub(crate) fn into_infra(e: impl Into<ConsoleError>) -> Box<dyn InfraError> {
 * To make a long story short, here, every line is important but we will understand why when we will read `input.rs` and `output.rs`
 * Using `thiserror` we first express what is a `ConsoleError`
 * Then we implement `InfraError` for `ConsoleError`
-* At the very bottom of the code there is a utility function which is used in `input.rs` and `output.rs`
+* At the very bottom of the code there is a utility [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) which is used in `input.rs` and `output.rs`
 
 
 
@@ -469,7 +469,7 @@ impl GreetingWriter for ConsoleOutput {
 * In the implementation of `GreetingWriter` for `ConsoleOutput` I no longer use `println!` but `writeln!`. Indeed the first `panic!` on error while the second return an error.
 * Then we take this error and we map it to an InfraError. This is the purpose of `into_infra` which shorten the closure in comment. How does this work?
     1. The error, if any, is a `std::io::Error` and we want to convert it into a `InfraError`
-    2. `into_infra` calls `e.into()` and this triggers the `#[from]` conversion
+    2. `into_infra` [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `e.into()` and this triggers the `#[from]` conversion
     3. The `#[from]` generates `impl From<std::io::Error> for ConsoleError`, which builds `ConsoleError::Io(e)`
     4. That `ConsoleError::Io(e)` gets boxed as `Box<dyn InfraError>`
     5. So `ConsoleError::Io` is constructed every time an I/O error occurs. We don't see it explicitly in the code because `into()` does the job for us.

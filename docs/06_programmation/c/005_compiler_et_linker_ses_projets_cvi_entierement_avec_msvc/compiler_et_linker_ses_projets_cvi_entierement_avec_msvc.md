@@ -6,7 +6,7 @@ image: docs/06_programmation/c/005_compiler_et_linker_ses_projets_cvi_entieremen
 parent: "ANSI C"
 #math: mathjax
 date: 2012-05-25 00:45:37
-last_modified_date: 2020-05-03 17:34:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -21,7 +21,7 @@ Mais bon, on se calme, on va avancer pas à pas et on reviendra sur le sujet en 
 
 ## Un code d'exemple très simple
 
-On commence avec un exemple de code très court qui fonctionne dans l'IDE de CVI. Le seul truc vraiment important c'est que le code gère une interface graphique. Dans la fonction callback OnSwitch() qui est appelée lorsqu'on appuie sur le bouton OK, on allume et on éteint simplement une led. Bref, rien de bien sexy ni de bien compliqué.
+On commence avec un exemple de code très court qui fonctionne dans l'IDE de CVI. Le seul truc vraiment important c'est que le code gère une interface graphique. Dans la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) callback OnSwitch() qui est [appelée]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) lorsqu'on appuie sur le bouton OK, on allume et on éteint simplement une led. Bref, rien de bien sexy ni de bien compliqué.
 
 <div align="center">
 <img src="./assets/img11.webp" alt="Fenêtre Demo CVI et MSVC avec un bouton OK, une LED rouge et un bouton QUIT" loading="lazy"/>

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/024_hexagonal/assets/img00.webp
 parent: "Rust"
 nav_order: 521
 date:               2026-01-24 15:00:00
-last_modified_date: 2026-12-07 09:20:27
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -163,7 +163,7 @@ fn main() {
     // Same as before
 }
 ```
-Do you see the reference used as an argument?. Cool, but does this work?
+Do you see the reference used as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)?. Cool, but does this work?
 
 ```powershell
 cargo run --example ex03
@@ -234,7 +234,7 @@ Obviously we must add a new adapter in the `adapters` module. This is done by ad
     }
 ```
 
-The second and last modification occurs in the `main()` function. We first bring the brand new `InMemoryNotifier` into the local scope and then we use it as shown below:
+The second and last modification occurs in the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). We first bring the brand new `InMemoryNotifier` into the local scope and then we use it as shown below:
 
 ```rust
 let memory_notifier = InMemoryNotifier::new();
@@ -503,7 +503,7 @@ However we can say that the `application`:
 * orchestrates the workflow
 
 The `application`:
-* calls the **repository port** to persist data
+* [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the **repository port** to persist data
 * calls the **notifier port** to emit a side effect
 
 The `application`:

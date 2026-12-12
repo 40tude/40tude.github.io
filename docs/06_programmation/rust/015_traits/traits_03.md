@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 353
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-03 00:41:54
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -35,8 +35,8 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 * Use **hub files** (`pub mod ...;`) to keep a clean, explicit module tree
 * In `main.rs`, `crate::` refers to the binary crate → use the crate name from `Cargo.toml` to access library modules
 * `make_sensor()` works as a **factory**, returning `Box<dyn TempSensor>`
-* `Vec<Box<dyn Trait>>` allows storing different sensor types and calling methods via **dynamic dispatch**
-* `s.get_temp()` works through auto-deref + borrow, turning the `Box` into `&dyn TempSensor` and dispatching through the vtable
+* `Vec<Box<dyn Trait>>` allows storing different sensor types and [calling]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) via **dynamic dispatch**
+* `s.get_temp()` works through auto-deref + borrow, turning the `Box` into `&dyn TempSensor` and dispatching through the [vtable]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable)
 * The result: a modular, extensible architecture, ready to scale with more sensors and actuators
 
 
@@ -177,7 +177,7 @@ You may not agree with me but here above is how I see the organization.
 {: .no_toc }
 
 
-Naming things is an Art and we could debate all day long about the filenames I use (see [Wadler's law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%})). This is not the point. My point is : name the files the way *you* want and learn about the build system so that it works with your file hierarchy and naming convention.
+Naming things is an Art and we could debate all day long about the filenames I use (see [Wadler's law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#wadlers-law)). This is not the point. My point is : name the files the way *you* want and learn about the build system so that it works with your file hierarchy and naming convention.
 
 In case of doubt, create a side project. Break everything, then come back to your main project.
 
@@ -267,7 +267,7 @@ It is important to understand the meaning of the 2 first lines in the source cod
     * Rather than writing `crate::sensors::temp::temp_sensor::TempSensor` we can write `TempSensor`
     * **IMPORTANT** : when the build system builds the library crate, the `lib.rs` file is the crate root file. `my_sensor1` is part of the module tree and so, when we need to create a shortcut to point to `TempSensor` we must use `crate::sensors...`. Keep this in mind when we will talk about `main.rs`.
 1. The second line make sure that the data type `TempSensor01` is visible from outside the module where it is defined.
-    * This allow us to declare a variable of type `TempSensor01` in the `main()` function for example.
+    * This allow us to declare a variable of type `TempSensor01` in the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) for example.
 
 Here is the module tree
 
@@ -521,8 +521,8 @@ The latest version of `make_sensor()` is almost a copy/paste of the previous one
     * It is a smart pointer because when the `Box` is dropped, it deallocates the heap memory for us.
     * `dyn TempSensor` is a trait object.
     * This can be understood as : "some type that implements TempSensor, but we don’t know which one at compile time"
-    * A `dyn Trait` value is unsized. We can’t put it directly on the stack by value. We need a pointer (level of indirection) like `&dyn Trait`, `Box<dyn Trait>`...
-* Based on the `kind` parameter and with the help of the arms of the `match` expression
+    * A `dyn Trait` value is unsized. We can’t put it directly on the stack by value. We need a pointer (level of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection)) like `&dyn Trait`, `Box<dyn Trait>`...
+* Based on the `kind` [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) and with the help of the arms of the `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions)
 * `make_sensor()` either constructs a concrete `TempSensor1` or `TempSensor2` data type and boxes it
 * The caller owns the sensor via the `Box`, and it can call `my_sensor.get_temp()`. The dynamic dispatch picks the right method at runtime.
 
@@ -565,9 +565,9 @@ fn main() {
 }
 ```
 
-* `sensors` is a vector of `Box<dyn TempSensor>`. That means a vector of heap-allocated concrete sensor (`TempSensor01` or `TempSensor02`), accessed through a trait object (`TempSensor`) handle (fat pointer = data ptr + vtable ptr).
+* `sensors` is a vector of `Box<dyn TempSensor>`. That means a vector of heap-allocated concrete sensor (`TempSensor01` or `TempSensor02`), accessed through a trait object (`TempSensor`) handle ([fat pointer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable) = data ptr + vtable ptr).
 * `s.get_temp()` desugars to `TempSensor::get_temp(&*s)` and here’s what happens to produce that `&*s`:
-    * Auto-deref: `*s` dereferences the `Box` to get the inner `dyn TempSensor`.
+    * Auto-deref: `*s` [dereferences]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) the `Box` to get the inner `dyn TempSensor`.
     * Borrow to match the receiver: the method’s receiver is `&self`, so Rust borrows that inner object: `&(*my_sensor)` → `&dyn TempSensor`
 * As in the first "The evil is in the details" of [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) it is important to understand why `&self` matters in the trait signature (`fn get_temp(&self) -> f64`)
 * All we know on how the actual `.get_temp()` method is chosen still apply here. Read again the Dynamic Dispatch section from [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).

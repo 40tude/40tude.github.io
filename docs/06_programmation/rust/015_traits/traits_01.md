@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 351
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-03 00:41:54
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -33,7 +33,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 ## TL;DR
 {: .no_toc }
 
-* Functions can require **multiple traits** using generic bounds (`T: Measurable + Identifiable`)
+* [Functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can require **multiple traits** using generic bounds (`T: Measurable + Identifiable`)
 * `where` clauses make complex bounds easier to read
 * **Blanket implementation**: define a trait once for *all* types that meet certain bounds → compiler generates concrete implementations
 * Everything happens at compile time → zero runtime cost
@@ -77,7 +77,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 ## Multiple Traits
-Where using the generic syntax allow to add more than one trait bounds to the parameters of a function
+Where using the generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) allow to add more than one trait bounds to the [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of a function
 
 ### Running the demo code
 {: .no_toc }
@@ -99,7 +99,7 @@ Where using the generic syntax allow to add more than one trait bounds to the pa
 
 You have played with the last sample code in Rust Playground. Don't you? It is simple, easy to understand and everything looks like we are running a kind of inventory. However, the point was to demonstrate the default implementation and so, in the `main()` function we have a line similar to : `println!("{}°C, label: {}", sensor100.get_temp(), sensor100.get_label());`
 
-Now let's say we want to write a kind of `inventory()` function. One of the constraints *we want to have* is to make sure that the parameters of the function implement the methods we need. Here we needed to be able to invoke `.get_temp()` and `.get_label()`.
+Now let's say we want to write a kind of `inventory()` function. One of the constraints *we want to have* is to make sure that the parameters of the function implement the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) we need. Here we needed to be able to [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.get_temp()` and `.get_label()`.
 
 This is where multiple traits and bounds come into the game since they do exactly that. In the function signature, using the generic syntax, we can specify which trait must be available (no matter if it is via a default implementation or not)
 
@@ -216,7 +216,7 @@ struct TempSensor03 {
 impl Measurable for TempSensor03 {}
 ```
 
-In the `main()` function we create two sensors and we pass them as argument to the `inventory()` function.
+In the `main()` function we create two sensors and we pass them as [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to the `inventory()` function.
 
 Sorry, nothing exciting here. What did you expect? In fact, the most interesting part of the code is the definition of the `inventory()` function.
 
@@ -228,7 +228,7 @@ fn inventory<T: Measurable + Identifiable>(sensor: &T) {
 
 In plain French it says: My name is `inventory`. I use the generic syntax <T: Measurable + Identifiable> to declare that I work with any type `T` that implements both the `Measurable` and `Identifiable` traits.
 
-When someone calls me, they must pass me a `sensor`, which is a reference to such data type. Because of the trait bounds, I know that this parameter will always provide the methods `get_id()` and `get_temp()`, so I can safely print its identifier and temperature.
+When someone [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) me, they must pass me a `sensor`, which is a reference to such data type. Because of the trait bounds, I know that this parameter will always provide the methods `get_id()` and `get_temp()`, so I can safely print its identifier and temperature.
 
 **Note:** Between you and me I would prefer to write `fn inventory<T: Measurable x Identifiable>(sensor: &T) {...}` because, for me, `x` is associated with `AND` while `+` is associated with `OR`.
 
@@ -1073,7 +1073,7 @@ Where the compiler writes implementation code for an *intermediate* data type.
 #### Explanations 1/2
 {: .no_toc }
 
-In the previous sample code we learnt that we cannot write `impl<T> std::fmt::Display for T...`. This is because we do not own the trait `std::fmt::Display` nor the generic type `T`. As often, the trick is to add a [level of indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}) by defining an intermediate data type that we own and on which we can implement `std::fmt::Display`. Let's see how.
+In the previous sample code we learnt that we cannot write `impl<T> std::fmt::Display for T...`. This is because we do not own the trait `std::fmt::Display` nor the generic type `T`. As often, the trick is to add a [level of indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) by defining an intermediate data type that we own and on which we can implement `std::fmt::Display`. Let's see how.
 
 
 
@@ -1177,7 +1177,7 @@ Here is what happens : we temporarily wrap a borrow of `sensor1` into `AsDisplay
 **Long version:**
 1. **Borrowing the sensor**
    * `&sensor1` creates a shared reference to `sensor1`.
-   * The type of that expression is `&TempSensor01`.
+   * The type of that [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) is `&TempSensor01`.
 
 2. **Constructing the wrapper**
    * `AsDisplay(&sensor1)` calls the tuple struct constructor for `AsDisplay`.

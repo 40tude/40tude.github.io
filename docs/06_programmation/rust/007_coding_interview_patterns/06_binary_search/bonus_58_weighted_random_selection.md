@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Weighted Random Selection
@@ -18,7 +18,7 @@ last_modified_date : 2026-12-12 16:54:30
 </div>
 
 * Given an array of items, each with a corresponding weight
-* Implement a function that randomly selects an item from the array, where the probability of selecting any item is proportional to its weight.
+* Implement a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that randomly selects an item from the array, where the probability of selecting any item is proportional to its weight.
     * => the probability of picking the item at index i is weights[i] / sum(weights)
 * Return the index of the selected item
 

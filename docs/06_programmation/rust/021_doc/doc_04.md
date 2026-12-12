@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 17:21:25
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -66,7 +66,7 @@ How to read the Rust std documentation, episode 04: associated types, lifetimes,
 <!-- ###################################################################### -->
 ## Associated Types vs. Generic Type Parameters
 
-**Marty:** You mentioned `Self::Item` earlier (see "Understanding `where` Clauses" in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#understanding-where-clauses)). How is that different from just using a generic parameter `<T>`?
+**Marty:** You mentioned `Self::Item` earlier (see "Understanding `where` Clauses" in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#understanding-where-clauses)). How is that different from just using a generic [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) `<T>`?
 
 **Emmett:** Great question. Compare these two approaches:
 
@@ -168,7 +168,7 @@ pub trait Iterator {
 }
 ```
 
-That `type Item;` line declares the associated type. Every iterator **must** specify what `Item` is. Note the only required method, `next()`: it returns an `Option<Self::Item>`, `Some(item)` as long as there are items, then `None`. All the other methods of the trait (`map`, `filter`, `sum`, `collect`...) are built on top of `next()`.
+That `type Item;` line declares the associated type. Every iterator **must** specify what `Item` is. Note the only required [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), `next()`: it returns an `Option<Self::Item>`, `Some(item)` as long as there are items, then `None`. All the other methods of the trait (`map`, `filter`, `sum`, `collect`...) are built on top of `next()`.
 
 
 
@@ -214,7 +214,7 @@ In other words: "the iterator lives as long as the borrow of self."
 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str
 ```
 
-This says "both inputs and the output all share the same lifetime `'a`." The function may return `x` or `y`, so the returned reference is only valid as long as **BOTH** inputs are valid. In practice, `'a` becomes the shorter of the two lifetimes. Here, elision is impossible: with two references in input, the compiler cannot guess which one the output borrows from, so we must write `'a` ourselves.
+This says "both inputs and the output all share the same lifetime `'a`." The [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) may return `x` or `y`, so the returned reference is only valid as long as **BOTH** inputs are valid. In practice, `'a` becomes the shorter of the two lifetimes. Here, elision is impossible: with two references in input, the compiler cannot guess which one the output borrows from, so we must write `'a` ourselves.
 
 You'll also see lifetime bounds:
 
@@ -232,7 +232,7 @@ The `'b: 'a` means "`'b` outlives `'a`": `y`'s data lives at least as long as `x
 **Emmett:** Here's my practical advice: when you're **reading** docs, you can often simplify mentally:
 
 1. If you see `'_`, think "this borrows from something, and the compiler tracks it"
-2. If you see `'static`, think "this data lives forever (like string literals)"
+2. If you see `'static`, think "this data lives forever (like string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals))"
 3. If you see multiple lifetimes, think "these references have a relationship the compiler enforces"
 
 You need to really understand lifetimes when **writing** complex data structures. For **reading** docs? The key insight is just "references have scopes, and lifetimes express that."
@@ -315,7 +315,7 @@ Without `?Sized`, you couldn't pass `&str` because `str` doesn't have a known si
 
 **Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}{:target="_blank"})). Can you explain more?
 
-**Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html){:target="_blank"} is a trait that enables *implicit dereferencing*. Here's how `Vec` implements it:
+**Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html){:target="_blank"} is a trait that enables *implicit [dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing)*. Here's how `Vec` implements it:
 
 ```text
 impl<T, A: Allocator> Deref for Vec<T, A> {
@@ -331,7 +331,7 @@ When you write `vec.iter()`, here's what Rust does:
 1. Look for `iter()` on `Vec<T>` — not found
 2. Check if `Vec<T>` implements `Deref` — yes, to `[T]`
 3. Look for `iter()` on `[T]` — found!
-4. Automatically call it as `(*vec).iter()` (conceptually)
+4. Automatically [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) it as `(*vec).iter()` (conceptually)
 
 This cascades! `String` derefs to `str`, `Box<T>` derefs to `T`, `Rc<T>` derefs to `T`, etc. Remember the `Box<String>` → `String` → `str` chain of [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): the recipe given there works for any type.
 
@@ -362,11 +362,11 @@ where
 ```
 
 This says `I` must:
-1. Be an `Iterator` yielding `u32`. The syntax `Iterator<Item = u32>` fixes the associated type we met at the beginning of this episode
+1. Be an `Iterator` yielding `u32`. The [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) `Iterator<Item = u32>` fixes the associated type we met at the beginning of this episode
 2. Be `Clone`able
-3. Be `Send` (safe to send across threads)
+3. Be `Send` (safe to send across [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads))
 
-You'll also see trait *inheritance* (called "supertraits"):
+You'll also see trait *[inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance)* (called "supertraits"):
 
 ```rust
 pub trait Copy: Clone { }
@@ -849,7 +849,7 @@ Every type, every trait, every method — we can trace it all through the docume
 |--------|---------------|
 | `T`, `U` | Any type |
 | `B` | The type we map *to* (`map`, `fold`...) |
-| `P` | Predicate (`filter`, `find`...) |
+| `P` | [Predicate]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates) (`filter`, `find`...) |
 | `E` | Error type |
 | `F` | Function/closure |
 | `I` | Iterator |

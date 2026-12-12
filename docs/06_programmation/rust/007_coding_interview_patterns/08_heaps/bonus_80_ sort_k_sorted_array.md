@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_08.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Sort K-Sorted Array
@@ -99,7 +99,7 @@ fn main(){   // no main() if this code runs in a Jupyter cell
 ## V2
 * No longer work in place
 * Create a `result` vector to be returned
-    * No `mut` when calling the function
+    * No `mut` when [calling]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 * Use a slice in the ``for`` loop
     * `for &num in &nums[k + 1..] {`
 

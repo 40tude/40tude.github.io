@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 30
 date: 2025-03-27 13:00:00
-last_modified_date: 2025-06-23 22:00:00
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Using Rust in Jupyter Notebooks on Windows
@@ -180,7 +180,7 @@ Let's write some code
 
 ## It works but...
 * **TOO BAD**. There is no way to set a breakpoint 😡. This is a problem with the Rust kernel. Indeed with the Python or C++ kernels, "Yes we can!". To tell the truth I'm a little bit disappointed.
-* Like in C++, I had to remove the ``main()`` function
+* Like in C++, I had to remove the ``main()`` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 * **IMPORTANT**. It seems that in a Notebook, every cell and every block ('{' ... '}') are compiled separately so even if I know the code was working (on [Compiler Explorer](https://compiler-explorer.com/) for example) I had to add 2 curly braces : one at the top and another at the bottom
 * As one can see in the comments, I tried to add some lifetime in the signature of the `linked_list_midpoint()` function but it did'nt really help.
 

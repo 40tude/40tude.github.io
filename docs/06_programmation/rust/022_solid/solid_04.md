@@ -10,7 +10,7 @@ twitter:
 parent: "Rust"
 nav_order: 504
 date:               2026-01-12 16:00:00
-last_modified_date: 2026-12-03 00:42:02
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -103,7 +103,7 @@ A gentle introduction to SOLID principles using Rust. The focus is on Dependency
 
 This is the **cornerstone of Clean Architecture**. It's what allows us to build a system where:
 - Business logic doesn't know about databases
-- Our domain doesn't care about HTTP frameworks
+- Our domain doesn't care about HTTP [frameworks]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#framework)
 - Core code doesn't depend on external libraries
 
 In the book Database and Web are considered as "details".
@@ -122,7 +122,7 @@ In Rust terms: **our high-level business logic should depend on traits, and low-
 Let's start with a bad implementation. You can copy and paste the code below in [Rust Playground](https://play.rust-lang.org/):
 
 **Note:**
-This part (DIP) of the saga (SOLID) is based on a previous project I did and which is [available on GitHub](https://github.com/40tude/dip_101). Don't skim over the comments. I wanted to try something different in order to train us to "**read**" the code as a story. For example the code is organized so that we start reading the `main()` function. Indeed this is where I want to write the calls like I would like to see them written. Then there are tons of comments on the tone of a dialog between 2 engineers.
+This part (DIP) of the saga ([SOLID]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#solid)) is based on a previous project I did and which is [available on GitHub](https://github.com/40tude/dip_101). Don't skim over the comments. I wanted to try something different in order to train us to "**read**" the code as a story. For example the code is organized so that we start reading the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). Indeed this is where I want to write the [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) like I would like to see them written. Then there are tons of comments on the tone of a dialog between 2 engineers.
 
 **Note:**
 Among others, with this set of sample code, I had lot of difficulties naming things and I did multiple test, try and errors. My apologies if among the examples, not all the object names are consistent. It has been a mess.
@@ -1336,9 +1336,9 @@ Context: It is 8:05 AM. Double espresso. Thank God it’s Friday, but the week i
 
 ### Key Takeaways
 
-1. **Single Responsibility Principle**: Separate code by the actors that change it. In Rust, this often means separate modules or structs, not cramming everything into methods on one type.
+1. **Single Responsibility Principle**: Separate code by the actors that change it. In Rust, this often means separate modules or structs, not cramming everything into [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) on one type.
 2. **Open-Closed Principle**: Use traits for extension points. Rust's trait system + enums + pattern matching give we powerful tools for open-closed designs.
-3. **LSP**: Make sure our trait implementations honor the contract. Rust's type system catches many violations, but we still need to ensure semantic correctness.
+3. **LSP**: Make sure our trait implementations honor the contract. Rust's type system catches many violations, but we still need to ensure [semantic]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic) correctness.
 4. **ISP**: Don't create god traits. Split them into focused, cohesive interfaces that clients can compose as needed.
 5. **DIP**: Depend on traits (abstractions), not concrete types. Structure our crates so high-level business logic doesn't depend on low-level infrastructure.
 
@@ -1370,7 +1370,7 @@ Rust's design actually encourages many SOLID principles:
 - **Traits** make abstraction natural
 - **Type system** catches interface violations
 - **Module system** encourages separation
-- **No inheritance** means we can't violate LSP through deep hierarchies
+- **No [inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance)** means we can't violate LSP through deep hierarchies
 
 The one challenge: Rust's explicitness can make DIP feel verbose (lots of generics, trait bounds). But that's actually a feature - the compiler is making dependencies explicit and checking them at compile time.
 

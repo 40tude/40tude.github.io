@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Kth Smallest Number in a Binary Search Tree
@@ -26,7 +26,7 @@ last_modified_date : 2026-12-12 16:54:30
 * Take advantage of the fact that we're dealing with a BST
 * Start with the leftmost node since this is always the smallest node in a BST.
 * **Inorder traversal**, where for each node, the left subtree is processed first, followed by the current node, and then the right subtree
-* Build a sorted list of values using inorder traversal with a recursive function then return k-1 
+* Build a sorted list of values using inorder traversal with a recursive [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) then return k-1 
 
 
 
@@ -51,7 +51,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n)        | O(n)  |
 
 * O(n) in time because we need to traverse through all n nodes of the tree to attain the sorted list.
-* O(n) in space because of the size of recursive call stack. Can grow as large as the height of the binary tree (height max. = n)
+* O(n) in space because of the size of recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack. Can grow as large as the height of the binary tree (height max. = n)
 
 
 **About Rust :**

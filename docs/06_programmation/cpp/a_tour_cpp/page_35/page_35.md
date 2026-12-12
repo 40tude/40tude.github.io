@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 35
 #math: mathjax
 date: 2014-12-14 19:30:04
-last_modified_date: 2020-05-02 23:23:48
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 35
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Bon... Là le mieux, c'est de poser un point d'arrêt à la ligne 90 (première ligne de la fonction Test(void)) et de regarder "pas à pas" ce qui se passe vraiment. J'ai rajouté des commentaires et des liens sur des référence car y avait des trucs qui n'étaient pas très clairs pour moi. J'espère que ça en aidera certains.
+Bon... Là le mieux, c'est de poser un point d'arrêt à la ligne 90 (première ligne de la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) Test(void)) et de regarder "pas à pas" ce qui se passe vraiment. J'ai rajouté des commentaires et des liens sur des référence car y avait des trucs qui n'étaient pas très clairs pour moi. J'espère que ça en aidera certains.
 Pour le reste, à partir de maintenant la fonction main() appellera une fonction Test(). Le but est de simplifier la lecture du code tout en gardant la surveillance des fuites mémoire. Typiquement cela veut dire que dorénavant il suffit de se rendre directement dans la fonction Test() afin d'étudier le code.
 
 

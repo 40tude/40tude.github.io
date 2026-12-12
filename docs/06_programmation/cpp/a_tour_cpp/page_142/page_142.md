@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 142
 #math: mathjax
 date: 2015-08-04 15:48:57
-last_modified_date: 2020-05-02 23:07:10
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 142
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Rien de bien compliqué encore à ce stade mais je sens que ça va venir. Bien comprendre la différence entre une tâche (qui peut potentiellement s'exécuter en parallèle à d'autres tâches) et un thread qui est la représentation au niveau système d'une tâche dans un programme. Garder en tête que les thread s'exécutent dans le même espace mémoire (ce n'est pas le cas des process qui s'exécutent dans des espaces mémoire différents.
+Rien de bien compliqué encore à ce stade mais je sens que ça va venir. Bien comprendre la différence entre une [tâche]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#tasks) (qui peut potentiellement s'exécuter en parallèle à d'autres tâches) et un [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) qui est la représentation au niveau système d'une tâche dans un programme. Garder en tête que les thread s'exécutent dans le même espace mémoire (ce n'est pas le cas des process qui s'exécutent dans des espaces mémoire différents.
 
 
 

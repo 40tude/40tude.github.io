@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 2
 #math: mathjax
 date: 2014-11-23 01:26:50
-last_modified_date: 2020-05-02 23:28:23
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ - Exemple page 2
@@ -53,7 +53,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 * Le "#include <limits>" est nécessaire à cause des 2 dernières lignes de code.
 * Les lignes commentées à la toute fin du code obligent l'application à attendre que l'on tape sur ENTER avant de se terminer.
 * Cela peut être utile si vous lancez l'application en double cliquant sur le nom de l'exécutable ou si vous lancez l'application depuis Visual Studio (F5). En mode Debug, au sein de l'environnement de développement ces 2 lignes ne sont pas nécessaires.
-* On note qu'il n'y a pas de paramètre à la fonction main(). C'est possible mais pas obligatoire. Il n'y a pas non plus de valeur retournée par la fonction main(). Typiquement y a pas le fameux "return 0;". Si nécessaire, le compilateur le rajoute pour vous. Pour plus de détail voir : <http://en.cppreference.com/w/cpp/language/main_function>
+* On note qu'il n'y a pas de [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) à la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) main(). C'est possible mais pas obligatoire. Il n'y a pas non plus de valeur retournée par la fonction main(). Typiquement y a pas le fameux "return 0;". Si nécessaire, le compilateur le rajoute pour vous. Pour plus de détail voir : <http://en.cppreference.com/w/cpp/language/main_function>
 * Hello world semble être une figure imposée et généralement on y prête pas beaucoup d'attention. N'hésitez pas à lire (relire) cet article : <http://www.stroustrup.com/new_learning.pdf>
 
 

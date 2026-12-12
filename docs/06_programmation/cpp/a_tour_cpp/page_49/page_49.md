@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 49
 #math: mathjax
 date: 2014-12-15 12:13:25
-last_modified_date: 2020-05-02 23:21:22
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 49
@@ -48,7 +48,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 ## Notes spécifiques à cet exemple
 
 
-Le mieux ici c'est de mettre un point d'arrêt sur la ligne 116 (première ligne de la fonction Test()) et de voir, pas à pas, comment cela se passe. Attention les codes couvrent les sources qui sont sur les pages 49-52
+Le mieux ici c'est de mettre un point d'arrêt sur la ligne 116 (première ligne de la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) Test()) et de voir, pas à pas, comment cela se passe. Attention les codes couvrent les sources qui sont sur les pages 49-52
 
 
 ## Le code source

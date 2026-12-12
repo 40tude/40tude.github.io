@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_15.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Climbing Stairs
@@ -47,7 +47,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n)         | O(n)      |
 
 * O(n) in time because of memoization(O(2^n) otherwise because the depth of recursion tree is n and branching factor is 2). 
-* O(n) in space because of depth of the recursive call stack (can grow up to n)
+* O(n) in space because of depth of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (can grow up to n)
 
 
 **About Rust :**

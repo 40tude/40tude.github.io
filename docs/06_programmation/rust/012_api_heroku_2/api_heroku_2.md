@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 441
 date               : 2025-08-02 16:00:00
-last_modified_date : 2025-08-02 16:00:00
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # CI/CD for Rust: Automating Tests and Heroku Deployment of Your API
@@ -227,7 +227,7 @@ pub mod api;
 
 ## Step 3 : Simplify `src/main.rs`
 
-Modify `main.rs` as below so that it calls functions (here, `api::calculate_bmi()`) from the `api.rs` module
+Modify `main.rs` as below so that it [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) (here, `api::calculate_bmi()`) from the `api.rs` module
 
 ```rust
 use axum::{Router, http::StatusCode, response::IntoResponse, routing::post};

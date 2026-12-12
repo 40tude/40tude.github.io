@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Next lexicographical sequence
@@ -223,7 +223,7 @@ fn next_lexicographical_seq(s:&str) -> String {
 
 
 ## Other way to get `letters` 
-* Other way to convert the parameter into a vector of bytes
+* Other way to convert the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) into a vector of bytes
 * Line 4, `s.as_bytes()` would not suffice because it returns an immutable slice `&[u8]` 
 
 

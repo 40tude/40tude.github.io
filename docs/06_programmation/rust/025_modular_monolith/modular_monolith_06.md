@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 546
 date:               2026-01-29 15:00:00
-last_modified_date: 2026-12-03 00:42:05
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -445,7 +445,7 @@ impl NameReader for FileInput {
 * `ConsoleInput` is replaced by `FileInput`
 * In this version the content of the input file is loaded when the adapter is created and `name` is initialized with the content of the first line.
 * If the input file does not exist then an error is reported
-* When `read_name()` is called we simply return `name`'s value.
+* When `read_name()` is [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) we simply return `name`'s value.
 
 
 **TODO:**
@@ -567,7 +567,7 @@ Goodbye!
 {: .new-title }
 > What have we done so far?
 >
-* Adding a new adapter is easy and we are able to focus mostly on implementing the methods of the trait. This can be done (and tested) by someone else independently.
+* Adding a new adapter is easy and we are able to focus mostly on implementing the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) of the trait. This can be done (and tested) by someone else independently.
 * Yes, we took the new adapter into account in `main.rs` and in `Cargo.toml` but that's all.
 * Tomorrow we can write `adapter_tcp`, `adapter_sql` using the same process.
 

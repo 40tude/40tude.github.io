@@ -7,7 +7,7 @@ parent: "A tour of C++"
 nav_order: 129
 #math: mathjax
 date: 2015-08-04 15:40:51
-last_modified_date: 2020-05-02 23:09:51
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # A Tour of C++ – Exemple page 129
@@ -50,7 +50,7 @@ Ceci dit les exemples tournent dans [Ideone.com](http://ideone.com/) mais faut p
 
 En ce qui me concerne, à ce jour, j'avoue que si je comprend ce qui est écrit dans le bouquin, je ne me sens pas capable, loin de là, d'écrire ce type de code demain matin.
 
-Afin de débrouiller les choses, il faut garder en tête que le but du jeu c'est ce qu'on a aux lignes 54 et 55. Un code simple qui applique le `sort()` uniformément à une liste ou un vecteur. Autrement dit, il faut faire en sorte que selon que l'on passe un vecteur ou une liste soit on appelle une version de la fonction `sort()` soit on en appelle une autre.
+Afin de débrouiller les choses, il faut garder en tête que le but du jeu c'est ce qu'on a aux lignes 54 et 55. Un code simple qui applique le `sort()` uniformément à une liste ou un vecteur. Autrement dit, il faut faire en sorte que selon que l'on passe un vecteur ou une liste soit on [appelle]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) une version de la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `sort()` soit on en appelle une autre.
 
 C'est pour cette raison que l'on voit aux lignes 16 et 26 une fonction `sort()` qui utilise un `random_access_iterator_tag` et une autre qui utilise un `forward_iterator_tag`.
 

@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 402
 date               : 2025-04-21 12:00:00
-last_modified_date : 2026-12-07 08:49:37
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Multithreaded Mandelbrot Sets in Rust
@@ -33,7 +33,7 @@ last_modified_date : 2026-12-07 08:49:37
 
 ## Introduction
 
-Dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), on a mesuré les temps de calcul et réparti le travail sur plusieurs threads, chacun produisant une bande de l'image.
+Dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), on a mesuré les temps de calcul et réparti le travail sur plusieurs [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads), chacun produisant une bande de l'image.
 
 Dans ce dernier épisode, on refactorise le code pour que tous les threads écrivent directement dans une seule image, puis je te montre une fausse bonne idée et ce qu'elle coûte.
 
@@ -43,7 +43,7 @@ Dans ce dernier épisode, on refactorise le code pour que tous les threads écri
 
 ## Refactorisation du code
 
-Je l'ai dit dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), le code des fonctions ``build_mandelbrot()`` (version single-threaded) et `render_stripe()` sont identiques donc, autant les factoriser. En fait, l'une comme l'autre ne font que traiter une zone de l'espace complexe pour y appliquer exactement le même traitement. Dans un cas on traite la surface correspondant à toute l'image, alors que dans l'autre on traite une bande plus ou moins haute (en fonction du nombre de threads).
+Je l'ai dit dans l'[épisode 01]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread_01.md%}), le code des [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) ``build_mandelbrot()`` (version single-threaded) et `render_stripe()` sont identiques donc, autant les factoriser. En fait, l'une comme l'autre ne font que traiter une zone de l'espace complexe pour y appliquer exactement le même traitement. Dans un cas on traite la surface correspondant à toute l'image, alors que dans l'autre on traite une bande plus ou moins haute (en fonction du nombre de threads).
 
 De plus, jusqu'à présent, chaque thread créait une bande de pixels qu'il fallait joindre aux autres pour reconstituer l'image finale. Ici on va supprimer la séance de couture en allouant une image dès le départ et en indiquant à chaque thread la zone de l'image qu'il doit traiter. Il n'y a pas de problème de recouvrement. Chaque thread va travailler sur une partie spécifique de l'image. Typiquement, on est dans le potager, je bêche le fond alors que tu retournes le début du terrain.
 
@@ -478,7 +478,7 @@ fn mt_build_mandelbrot(
 Au tout début du code il faut remarquer qu'il n'y a pas de ``use crossbeam::thread;``. En effet, je n'utilise pas de `scope`, je veux juste utiliser des threads "normaux" pour aller modifier une zone mémoire.
 
 Dans la fonction ``main()``
-* On voit que je me cherche encore un peu. En effet, je créé une ``image`` en mémoire puis j'appelle `render_zone(..., &mut image);`
+* On voit que je me cherche encore un peu. En effet, je créé une ``image`` en mémoire puis j'[appelle]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `render_zone(..., &mut image);`
 * Ensuite, je crée `image_mt` mais j'ai une ligne du style `let image_mt = mt_build_mandelbrot(..., image_mt);`
 * C'est pas très homogène tout ça... Allez, on passe à la suite, je fixerai ça plus tard.
 

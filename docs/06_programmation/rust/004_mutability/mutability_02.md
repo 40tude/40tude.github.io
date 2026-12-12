@@ -8,7 +8,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 105
 date               : 2025-04-25 11:00:00
-last_modified_date : 2026-12-06 09:09:08
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bindings en Rust : Bien Plus Que de Simples Variables
@@ -23,7 +23,7 @@ Cet article est le deuxième épisode d'une série de 4. Si besoin, commence par
 
 ## TL;DR
 {: .no_toc }
-* Le passage de paramètres se fait via la stack. On n'y dépose que des données dont la taille est connue à la compilation.
+* Le passage de [paramètres]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) se fait via la stack. On n'y dépose que des données dont la taille est connue à la compilation.
 * C'est pour ça qu'un ``Vec<T>`` est en 2 morceaux : une structure de contrôle de taille fixe (PLC) sur la stack et les données sur le heap.
 * Physiquement, la stack et le heap sont mutables. C'est l'analyse statique faite par le compilateur qui fait respecter les propriétés des bindings, et elle ne coûte rien à l'exécution.
 * La mutabilité est donc une propriété du binding, pas des données.
@@ -54,9 +54,9 @@ Deux questions restaient en suspens : pourquoi découper un vecteur en 2 morceau
 
 ## Un second détour pour comprendre le passage de paramètres, le heap et la stack
 
-***Mais pourquoi c'est si compliqué?*** Désolé mais il va falloir faire un détour supplémentaire afin de comprendre pourquoi un vecteur est séparé en 2 parties. En effet, il faut qu'on comprenne le principe de base du passage de paramètres d'une fonction à une autre puis qu'on introduise les 2 zones mémoire heap et stack. Quand se sera fait on pourra vraiment comprendre pourquoi la mutabilité c'est la mutabilité du binding et pas des données.
+***Mais pourquoi c'est si compliqué?*** Désolé mais il va falloir faire un détour supplémentaire afin de comprendre pourquoi un vecteur est séparé en 2 parties. En effet, il faut qu'on comprenne le principe de base du passage de paramètres d'une [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) à une autre puis qu'on introduise les 2 zones mémoire heap et stack. Quand se sera fait on pourra vraiment comprendre pourquoi la mutabilité c'est la mutabilité du binding et pas des données.
 
-Allez, c'est reparti. Imagine... Imagine qu'on se trouve dans une fonction ``main()``. On souhaite appeler une autre fonction et lui passer un paramètre. Faisons simple pour démarrer. Imaginons qu'on veut passer une valeur entière[^1]. Afin de bien décomposer les évènements on va utiliser le PC qu'on a vu dans [Le problème à 3 corps](https://www.youtube.com/watch?v=yEnW_1YdoS4).
+Allez, c'est reparti. Imagine... Imagine qu'on se trouve dans une fonction ``main()``. On souhaite [appeler]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) une autre fonction et lui passer un paramètre. Faisons simple pour démarrer. Imaginons qu'on veut passer une valeur entière[^1]. Afin de bien décomposer les évènements on va utiliser le PC qu'on a vu dans [Le problème à 3 corps](https://www.youtube.com/watch?v=yEnW_1YdoS4).
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -169,7 +169,7 @@ Quand le programme démarre, le processeur exécute les instructions qui sont da
 
 Ensuite, si le programme a besoin de créer une variable locale il ira le faire dans la stack (la pile) et si il a besoin d'allouer une zone mémoire il le fera dans le heap (le tas).
 
-Pour fixer les idées, sous Windows, la taille de la stack du process principal c'est 1MB (4KB sont pre-alloués pour gagner du temps). C'est configurable si besoin. Ensuite chaque thread créé dispose de sa propre stack dont la taille par défaut est de 2MB (c'est configurable aussi).
+Pour fixer les idées, sous Windows, la taille de la stack du process principal c'est 1MB (4KB sont pre-alloués pour gagner du temps). C'est configurable si besoin. Ensuite chaque [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) créé dispose de sa propre stack dont la taille par défaut est de 2MB (c'est configurable aussi).
 
 Concernant le heap on va dire qu'au départ sa taille est de 0.
 
@@ -202,7 +202,7 @@ Concernant le heap on va dire qu'au départ sa taille est de 0.
     * Une structure PLC, de taille fixe et qu'on peut faire passer par la stack
     * les valeurs qui sont sur le heap
 
-Et voilà. Tu comprends pourquoi ``Vec<T>`` est si "compliqué". C'est juste parce qu'on voulait pouvoir le passer comme un argument à une fonction.
+Et voilà. Tu comprends pourquoi ``Vec<T>`` est si "compliqué". C'est juste parce qu'on voulait pouvoir le passer comme un [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) à une fonction.
 
 
 

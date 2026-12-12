@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 143
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-06 09:09:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -27,10 +27,10 @@ This post is the fourth and last episode of a series of 4. If needed, start with
 ## TL;DR
 {: .no_toc }
 
-* Function and closure parameters are patterns too: we can destructure a tuple or a struct right in the signature.
+* [Function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) and closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) are patterns too: we can destructure a tuple or a struct right in the signature.
 * In `for` loops, the loop variable is a pattern as well. Combined with `.enumerate()`, `.iter()`, or a filter, it destructures each item on the fly.
 * Destructuring moves unless the pieces are `Copy` or we borrow (`&`, `ref`).
-* **Dereferencing** accesses a value through indirection. **Destructuring** unpacks a value with a pattern. They often appear together, but they are two different operations.
+* **[Dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing)** accesses a value through [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection). **Destructuring** unpacks a value with a pattern. They often appear together, but they are two different operations.
 
 ---
 ## Table of Contents
@@ -87,7 +87,7 @@ Point: [(1, 2), (3, 4), (5, 6)]
 {: .no_toc }
 * We define the function `print_coordinates` inside a function (`destructuring05`)
 * A `point` variable is defined and initialized (`let point = (10, 20);`)
-* Then it is used as an argument when we call `print_coordinates` (`print_coordinates(point);`)
+* Then it is used as an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) when we [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `print_coordinates` (`print_coordinates(point);`)
 * The destructuring happens when the parameters are defined (`fn print_coordinates((x, y): (i32, i32)) {...`)
 * Since the data types of `point` are primitive (implement Copy trait), `point` is passed by value (it is copied)
 * `point` is still available after the call to `print_coordinates` and it can be printed
@@ -499,7 +499,7 @@ Score via flatten: 30
 First loop (`for &opt in &maybe_scores {...`)
 * It matches `&Option<i32>` with the destructuring pattern `&opt`
 * `opt` is an `Option<i32>`
-* It is used in the body of the `for` loop in a `match` expression
+* It is used in the body of the `for` loop in a `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions)
 * All variants of the options are listed
 
 Second `for` loop (`for score in maybe_scores.iter().filter_map(|opt| opt.as_ref()) {...`)
@@ -744,8 +744,8 @@ fn main() {
 
 | Aspect           | Dereferencing               | Destructuring                            |
 | ---------------- | --------------------------- | ---------------------------------------- |
-| Syntax           | `*x`                        | `let (a, b) = x`                         |
-| Semantics        | Access pointed value        | Extract elements of a structure          |
+| [Syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic)           | `*x`                        | `let (a, b) = x`                         |
+| [Semantics]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic)        | Access pointed value        | Extract elements of a structure          |
 | Applicable to    | `&T`, `Box<T>`, etc.        | `tuple`, `struct`, `enum`, `array`, etc. |
 | Requires traits? | Yes: `Deref`                | No (structural pattern matching)         |
 
@@ -792,7 +792,7 @@ I hope you've had as much fun reading these posts as I've had writing them. From
 {: .no_toc }
 * Patterns and Matching in [RPL](https://doc.rust-lang.org/book/ch19-00-patterns.html)
 * Patterns in the [Rust Reference](https://doc.rust-lang.org/stable/reference/patterns.html#grammar-PatternNoTopAlt)
-* let statement in the [Rust Reference](https://doc.rust-lang.org/stable/reference/statements.html#grammar-LetStatement)
+* let [statement]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement) in the [Rust Reference](https://doc.rust-lang.org/stable/reference/statements.html#grammar-LetStatement)
 * Destructuring in the [Rust Reference](https://doc.rust-lang.org/stable/reference/patterns.html?highlight=destructuring#destructuring)
 * You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
 

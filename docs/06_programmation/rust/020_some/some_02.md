@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 302
 date:               2025-12-05 10:00:00
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # `Option<T>` in Rust: 15 Examples from Beginner to Advanced
@@ -343,7 +343,7 @@ fn main() {
 ```
 
 
-Copy and paste in [Rust Playground](https://play.rust-lang.org/). This example demonstrates how to implement RAII (resource acquisition is initialization) with the help of `take()` even if early release are allowed.
+Copy and paste in [Rust Playground](https://play.rust-lang.org/). This example demonstrates how to implement RAII (resource acquisition is [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization)) with the help of `take()` even if early release are allowed.
 
 ```rust
 struct Resource {
@@ -425,7 +425,7 @@ fn main() {
 
 ### Comments
 {: .no_toc }
-* `Option<T>.take()` is a move + automatic `None` assignment in one operation.
+* `Option<T>.take()` is a move + automatic `None` [assignment]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) in one operation.
 * First example
     * The code at the end of `main()` is here to make sure the file is deleted if it exists.
 * RAII
@@ -531,7 +531,7 @@ where
     P: FnOnce(&T) -> bool + Destruct,
     T: Destruct,
 ```
-I know what you think but this is like riding under the rain on track. No one like that but... This is an investment with large ROI, especially the next week-end in Belgium where it rains 370 days/year. Ok... Above we learn that, on an `Option<T>`, the predicate `P` acts on `&T` (did you notice the `P: FnOnce(&T)`?). The predicate borrows the tested values it does'nt consume them.
+I know what you think but this is like riding under the rain on track. No one like that but... This is an investment with large ROI, especially the next week-end in Belgium where it rains 370 days/year. Ok... Above we learn that, on an `Option<T>`, the [predicate]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates) `P` acts on `&T` (did you notice the `P: FnOnce(&T)`?). The predicate borrows the tested values it does'nt consume them.
 
 And what about `.map()`? Let's play the game and we **read**:
 
@@ -578,7 +578,7 @@ If you use VSCode, feel free to press CTRL+ALT to reveal the types and you shoul
 <img src="./assets/img05.webp" alt="12_2ex.rs with inlay hints showing the closure parameter types, opt as a reference to an Option of i32, in three filter variants" width="600" loading="lazy"/><br/>
 </div>
 
-All three versions above compile and produce identical results, but they differ in how they handle references in the closure parameters. Let me break down each one:
+All three versions above compile and produce identical results, but they differ in how they handle references in the closure [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters). Let me break down each one:
 
 They all start with `numbers.iter()`. Reading the help of `.iter()` we learn the following:
 
@@ -589,7 +589,7 @@ pub const fn iter(&self) -> Iter<'_, T>
 T = Option<i32>
 ```
 1. Note that rust-analyzer is smart enough to recall us that in our case, `T = Option<i32>`.
-2. We should also note that even if we call `.iter()` on a vector, the documentation explains that it will be considered as a slice (`[T]`).
+2. We should also note that even if we [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.iter()` on a vector, the documentation explains that it will be considered as a slice (`[T]`).
 3. The return type is `Iter<'_, T>`. The first element is a lifetime specifier. It indicates that the iterator is “bound” to the lifetime of the object on which we call `iter()` (here, `numbers`, the vector/slide of `Option<T>`). Indeed, slice iterators borrow elements instead of moving them.
 
 So at this point we know we will get a `core::slice::Iter<'_, T>` but what is precisely the returned type? We have to go on the [Rust documentation](https://doc.rust-lang.org/stable/std/index.html) and look for the **`struct`** `core::slice::Iter`
@@ -615,7 +615,7 @@ Now let's analyze the 3 different versions of the line:
  * Here `opt` is `&Option<i32>`, but thanks to Rust's auto-deref, calling `.filter()` works seamlessly. The `|&n|` pattern still destructures the reference inside.
 
 **Version 3:** `|opt| opt.filter(|n| *n > 10)`
-    * Here we keep the reference and explicitly dereference with `*n` when comparing.
+    * Here we keep the reference and explicitly [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) with `*n` when comparing.
 
 Which one to prefer?
 * We should keep the first part: `numbers.iter().map(|opt| ...)`
@@ -645,7 +645,7 @@ V2 is better but type specific. Personally I would vote for V3 since it can be g
 1. **Signature**: `filter<P>(self, predicate: P) -> Option<T>` where `P: FnOnce(&T) -> bool`
 2. **Chainable**: Combine with `map` for "transform then validate"
 3. **None handling**: `None` stays `None` (predicate never called)
-4. **vs if**: More functional, composable with other `Option<T>` methods
+4. **vs if**: More functional, composable with other `Option<T>` [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 
 ### Find More Examples
 {: .no_toc }
@@ -1122,7 +1122,7 @@ fn main() {
 ### Note About the Performances
 
 - **Lazy evaluation**: `unwrap_or_else`, `map`, `and_then`, `filter` - closures only run when needed
-- **Eager evaluation**: `unwrap_or` - argument always evaluated
+- **Eager evaluation**: `unwrap_or` - [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) always evaluated
 - **Zero-cost**: `as_ref()`, `as_mut()`, `is_some()`, `is_none()` - compile to no-ops or simple checks
 
 

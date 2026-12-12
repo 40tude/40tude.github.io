@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_17.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Sort Linked List
@@ -38,7 +38,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n log(n))    | O(log(n)) |
 
 * O(n log(n)) in time because it use merge sort. The split happens log2(n). Merging takes n operation => O(n log(n))
-* O(log(n)) in space because of depth of the recursive call stack (can grow up to log2(n))
+* O(log(n)) in space because of depth of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (can grow up to log2(n))
 
 
 
@@ -61,7 +61,7 @@ last_modified_date : 2026-12-12 16:54:30
 * First implementation
 
 **About Rust :**
-* In ``split_list()`` function, both ``slow`` and ``fast`` pointers need to point to head => ``Rc``
+* In ``split_list()`` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), both ``slow`` and ``fast`` pointers need to point to head => ``Rc``
 * In ``split_list()`` `slow` pointers needs to be modified => `RefCell` 
     * see `second = slow.as_ref().unwrap().borrow_mut().next.take();`
 * See ``73_linked_list_loop.ipynb`` or `56_remove_kth_last_node.ipynb`

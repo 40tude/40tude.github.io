@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Bipartite Graph Validation
@@ -38,7 +38,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n + e)    | O(n)         |
 
 * O(n + e) in time because we create n nodes and traverse e edges
-* O(n) in space because the size of the recursive call stack (can grow up to n). Colors array contributes in O(n)
+* O(n) in space because the size of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (can grow up to n). Colors array contributes in O(n)
 
 
 
@@ -167,7 +167,7 @@ fn main() {
 ## V2
 
 **About Rust :**
-* Remove the `.print()` method
+* Remove the `.print()` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 * Use an enum for colors
 * `val` is renamed as `id` then `id` is deleted because never used
     * I let the previous line in comments 

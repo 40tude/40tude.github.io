@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 424
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-07 09:06:12
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -38,7 +38,7 @@ Conway's Game of Life in Rust, episode 04: zoom with a fixed board, panning, ran
 ## TL;DR
 {: .no_toc }
 
-* In [Episode 03]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_03.md%}) we added file logging, more tests, invariants, performance measurements and an icon
+* In [Episode 03]({%link docs/06_programmation/rust/017_game_of_life/game_of_life_03.md%}) we added file logging, more tests, [invariants]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant), performance measurements and an icon
 * Now we add a zoom and panning, load random patterns, and conclude
 * The Rust workspace is on [GitHub](https://github.com/40tude/rust_game_of_life)
 
@@ -285,7 +285,7 @@ pub struct App {
     ...
 }
 ```
-**The function `try_new()`**:
+**The [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `try_new()`**:
 - Initialize board with fixed size: `BOARD_WIDTH × BOARD_HEIGHT`
 - Set `zoom_level = 1.0`
 - Set `camera_x/y` to board center: `(BOARD_WIDTH/2, BOARD_HEIGHT/2)`
@@ -295,7 +295,7 @@ pub struct App {
 - Only updates window size (`surface_w/h`), board stays fixed
 - Recalculates `zoom_max` based on new window size
 - Pixels buffer size = board size (unchanged)
-- Only calls `pixels.resize_surface()`, NOT `resize_buffer()`
+- Only [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `pixels.resize_surface()`, NOT `resize_buffer()`
 
 **The function `handle_zoom(delta)`**:
 - Applies exponential zoom: `zoom_level *= ZOOM_FACTOR` (zoom in) or `/= ZOOM_FACTOR` (zoom out)

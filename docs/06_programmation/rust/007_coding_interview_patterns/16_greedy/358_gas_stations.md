@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_16.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Gas Stations
@@ -117,7 +117,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 
 **About Rust :**
 * `fn my_function() -> Result<Option<usize>, &'static str>`
-    * We need the ``'static`` lifetime because we are returning a ``&str``, which is a reference (a view) to a string literal that is embedded in the binary at compile time.
+    * We need the ``'static`` lifetime because we are returning a ``&str``, which is a reference (a view) to a string [literal]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals) that is embedded in the binary at compile time.
     * ``&str`` has no allocation — it's just a pointer and a length (fixed view into memory).
     * Literals like "some text" have a ``'static`` lifetime automatically because they live for the entire duration of the program.
     * If we had returned a ``String``, no lifetime annotation would be necessary, because ``String`` is **owned** — it manages its own heap allocation and deallocation.    

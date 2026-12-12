@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 00:41:57
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 <!--
@@ -54,13 +54,13 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 * **`Result<T, E>` enum:**
     * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
     * Represents either success (`Ok(T)`) or error (`Err(E)`).
-    * Use `match` expression or methods like `.unwrap()/.expect()` (which `panic!()` on error).
+    * Use `match` expression or [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) like `.unwrap()/.expect()` (which `panic!()` on error).
     * Prefer `.expect()` with a meaningful message.
 
 * **`?` operator for propagation:**
     * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-    * To propagate errors upward with a lite syntax.
-    * Only works in functions returning a compatible `Result<T, E>` (or `Option<T>` ).
+    * To propagate errors upward with a lite [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic).
+    * Only works in [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) returning a compatible `Result<T, E>` (or `Option<T>` ).
     * When `main()` returns `Result<T, E>` we can use `?` here
 
 * **`Option<T>` vs `Result<T, E>`:**
@@ -235,7 +235,7 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
 
 **Alice:** It’s a bit scary that the program can just crash with `panic!()` though.
 
-**Bob:** Again, `panic!()` is for cases that are **not supposed to happen** like an [invariant]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant) being broken. And even when a `panic!()` occurs, Rust will unwind the stack and cleanup (or we can opt to abort immediately). Most of the time, you’ll use `Result<T, E>` for possible errors and only `panic!()` on bugs that are your responsibility. We’ll talk more about choosing between them later.
+**Bob:** Again, `panic!()` is for cases that are **not supposed to happen** like an invariant being broken. And even when a `panic!()` occurs, Rust will unwind the stack and cleanup (or we can opt to abort immediately). Most of the time, you’ll use `Result<T, E>` for possible errors and only `panic!()` on bugs that are your responsibility. We’ll talk more about choosing between them later.
 
 
 
@@ -250,7 +250,7 @@ panic = "abort"
 ```
 The default is `unwind`. With `abort` opted in:
 * No cleanup: at the first panic, the program terminates immediately with an `abort()`.
-* No destructor (Drop) is invoked.
+* No destructor (Drop) is [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke).
 * This reduces the binary size and the build time (fewer symbols to generate)
 
 
@@ -659,7 +659,7 @@ We can see that `f` is a `Result<File, Error>`. It is a `Result<T, E>` but what 
 'f' after std::fs::File::open() =  Err(Os { code: 2, kind: NotFound, message: "Le fichier sp├®cifi├® est introuvable." })
 ```
 
-In fact despite ourselves, we cheat. We call a function returning `Result<T, E>` in a context that expects a file `f` without using it (e.g. trying to read something).
+In fact despite ourselves, we cheat. We [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a function returning `Result<T, E>` in a context that expects a file `f` without using it (e.g. trying to read something).
 
 
 

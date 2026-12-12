@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 112
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-08 16:10:33
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -140,14 +140,14 @@ It says... `pub const fn iter(&self) -> Iter<'_, T>`. It is always the same thin
 
 **Emmett:** Ah! That's much better. No, this is not a bug, this is the expression of a feature and a great feature of the language, if you ask me. We already talked about it. Yes, I talk again about our friend deref coercion. Anyway, let me explain what you just **read**:
 * Line 1: `core::slice`
-    * Module location: The method `.iter()` which will be invoked is defined in the module `core::slice`. The Rust Standard Library's slice implementation.
+    * Module location: The [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `.iter()` which will be [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) is defined in the module `core::slice`. The Rust Standard Library's slice implementation.
 * Line 2: `impl<T> [T]`
     * Implementation block. This is an implementation of methods for the slice `[]` containing things of type `T`, aka `[T]`.
-    * **Read** it as: "implementation of generic type parameter `T` for slice of `T`". This means the `.iter()` method is defined on the slice type itself, not on `Vec`.
+    * **Read** it as: "implementation of generic type [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) `T` for slice of `T`". This means the `.iter()` method is defined on the slice type itself, not on `Vec`.
 * Line 3: `pub const fn iter(&self) -> Iter<'_, T>`
     * This is the method signature
     * `pub`: publicly accessible
-    * `const fn`: can be called in constant contexts (more on this later)
+    * `const fn`: can be [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) in constant contexts (more on this later)
     * `&self`: takes a **reference** to the slice
     * `-> Iter<'_, T>`: returns an iterator over type `T` with an elided lifetime (`'_`)
 * Line 4: `T = Option<i32>`
@@ -188,7 +188,7 @@ The story told in these four lines is as follows: "This is the `iter()` method f
 
 * **Line 2:** `pub trait Iterator`. Now I know. `Iterator` is a trait, not a struct or a concrete type. This is the actual trait declaration. It's public, meaning I can use it in my code. All types that implement this trait get access to its methods, including `map`.
 * **Line 3:** `pub fn map<B, F>(self, f: F) -> Map<Self, F>`. This is the method signature. Breaking it down it comes:
-    - `pub fn map` means it's a public function called `map`
+    - `pub fn map` means it's a public [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) called `map`
 
 At this point, the rest looks to me like Klingon.
 
@@ -371,7 +371,7 @@ Here's what happens:
 
 The fix is to give the compiler the missing information, in one of two places:
 - On the variable: `let result: Vec<i32> = numbers.iter().map(|x| x * 2).collect();`
-- On the method, with the **turbofish** syntax `::<>`: `let result = numbers.iter().map(|x| x * 2).collect::<Vec<i32>>();`
+- On the method, with the **turbofish** [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) `::<>`: `let result = numbers.iter().map(|x| x * 2).collect::<Vec<i32>>();`
 
 In both cases `Vec<_>` works too: the compiler already knows the items are `i32`, it only needs to know the collection.
 
@@ -613,7 +613,7 @@ fn main() {
 2. The types:
    - `.iter()` returns `std::slice::Iter<'_, &str>` (`words` is a `Vec<&str>`)
    - `Self::Item` is `&&str`: a reference to each `&str` of the vector
-   - `B` is `usize`, the return type of `str::len()`. Method calls dereference `w` automatically
+   - `B` is `usize`, the return type of `str::len()`. Method calls [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) `w` automatically
    - `.map()` returns `Map<Iter<'_, &str>, {closure}>`
 3. `.collect()` returns a `B` where `B: FromIterator<Self::Item>`. `B` is chosen by the caller: `Vec<usize>`, `HashSet<usize>`, `VecDeque<usize>`... Nothing in the chain says which one we want, so the annotation `Vec<usize>` on `lengths` gives the answer.
 

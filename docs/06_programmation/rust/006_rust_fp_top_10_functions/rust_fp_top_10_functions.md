@@ -12,7 +12,7 @@ parent: "Rust"
 nav_order: 160
 #math: mathjax
 date               : 2025-06-05 09:00:00
-last_modified_date : 2026-12-12 18:17:09
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # {{ page.title }}
@@ -34,7 +34,7 @@ These functions come from the [`Iterator`](https://doc.rust-lang.org/std/iter/tr
 * Transformations without mutation
 * Operation compositions (chaining is done using dot `.`)
 * Immutability
-* Expressions (return values) rather than statements
+* [Expressions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) (return values) rather than [statements]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement)
     * In Rust, `if` is an expression
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
@@ -126,7 +126,7 @@ fn main() {
 <!-- ###################################################################### -->
 ## 5. `for_each`
 
-Applies a function immediately (not lazy like `.map()`) to each element, mainly for side effects like printing, logging, etc.
+Applies a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) immediately (not lazy like `.map()`) to each element, mainly for side effects like printing, logging, etc.
 
 ```rust
 fn main() {
@@ -273,8 +273,8 @@ This means there is no need for mutability. So? Here are some of the arguments f
 * When a variable is never mutated, you can be sure that its value will never change after it's created (a kind of "create'n forget" if you wish)
 * The developer and the compiler don't have to keep track of every possible change. This means fewer potential bugs, less risk of corrupted state.
 
-**2. Facilitates concurrency & multithreading:**
-* If an object is immutable, several threads can access it at the same time without risk of conflict.
+**2. Facilitates [concurrency]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) & multithreading:**
+* If an object is immutable, several [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) can access it at the same time without risk of conflict.
 * No need for Mutex, RwLock, etc.
 * This makes parallelization natural and safe.
 
@@ -307,7 +307,7 @@ How do I do it tomorrow in real life? If you didn't yet, read that book ISBN-10:
 
 You can "read" [my solutions in Rust](https://github.com/40tude/rust_coding_interview){:target="_blank"} on this GitHub repo.
 
-In chapter 16 (about greedy algorithms) you are given an array. Each cell contains a positive value which represents the maximum jump distance from the current index. You are asked to determine if, starting at index 0, it is possible to reach the end of the array.
+In chapter 16 (about greedy [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm)) you are given an array. Each cell contains a positive value which represents the maximum jump distance from the current index. You are asked to determine if, starting at index 0, it is possible to reach the end of the array.
 
 If it is not crystal clear yet, don't worry too much. Just keep in mind that in a few minutes we will get a ``for`` loop and we will see how to get rid of it using some functional programming.
 
@@ -393,7 +393,7 @@ Again, let's focus on the ``for`` loop.
     * In addition, we need an if expression to take a decision
 * This is where `.fold()` comes in action. Again, this is a Swiss army knife and you will love it.
     * Like in the first version of the code we set the initial value of the `destination` to `nums.len()-1`. See the beginning of the line `.fold(nums.len() - 1,....`
-    * Then, the second parameter of `.fold()` is a closure
+    * Then, the second [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of `.fold()` is a closure
         * Think about a kind of function if you have no idea of what a closure is
         * If you get lost, take 2 minutes and review point 3 of the top 10 list above
     * Like any function, a closure accepts parameters. Here, the closure uses 2 parameters: an accumulator and an index. In our case, they are respectively named `destination` and `i`. See the `|destination, i|`
@@ -426,7 +426,7 @@ Can we go one step further? Yes we can! See below.
 
 The tricky part (`.fold()`) remains the same. However at the beginning, rather than create a range from scratch, we "transform" the array `nums` as an iterator. In fact ``.iter()`` returns an iterator over a slice and nothing is "transformed". Then we `.enumerate()` so that we receive a pair (index, value). Once there, we can use our new friend `.fold()` as before.
 
-One last thing before reading the code: this version **behaves differently** with an empty array. The first two versions return `false`, while this one uses `assert!()` and **panics** with the message "Input cannot be empty". Here, calling the function with an empty array is considered a bug in the caller, not a valid question. If we want the three versions to behave the same way, we can replace the `assert!()` line with the `if nums.is_empty() { return false; }` block of the previous versions.
+One last thing before reading the code: this version **behaves differently** with an empty array. The first two versions return `false`, while this one uses `assert!()` and **panics** with the message "Input cannot be empty". Here, [calling]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) the function with an empty array is considered a bug in the caller, not a valid question. If we want the three versions to behave the same way, we can replace the `assert!()` line with the `if nums.is_empty() { return false; }` block of the previous versions.
 
 ```rust
 fn jump_to_the_end(nums: &[usize]) -> bool {

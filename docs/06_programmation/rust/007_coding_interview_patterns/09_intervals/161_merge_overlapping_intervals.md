@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_09.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Merge Overlapping Intervals
@@ -30,7 +30,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n log(n))        | O(n)  |
 
 * O(n log(n)) because of the sorting alogrithm. Merging is in O(n) because we iterate over n intervals
-* O(n) because of space used by sort algorithm. Merged interval is NOT taken into account. Only extra space matters. 
+* O(n) because of space used by sort [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm). Merged interval is NOT taken into account. Only extra space matters. 
 
 **About Rust :**
 * `intervals.sort_by(|a, b| a.start.cmp(&b.start));`
@@ -45,7 +45,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 
 ## First version
-* `input` is moved and no longer available after the call to `merge_overlapping_intervals()`
+* `input` is moved and no longer available after the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) to `merge_overlapping_intervals()`
 * This might be OK in some cases
 
 

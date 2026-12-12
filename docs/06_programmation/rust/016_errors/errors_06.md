@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-03 09:54:36
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -172,7 +172,7 @@ edition = "2024"
 * I create a directory named `empty` to perform some tests
 * Since I can't yet create a library, there is no `lib.rs` in the directory, just a `main.rs`
 * Since there is a `main.rs` this means that the crate (the output of the build system) will be a binary crate, an application (`step_00.exe`)
-* In `main.rs` I basically keep the minimum, a `main()` function with a call to `list_files()`. See below:
+* In `main.rs` I basically keep the minimum, a `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) with a [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) to `list_files()`. See below:
 
 ```rust
 // main.rs
@@ -270,7 +270,7 @@ Here is what I can see in VSCode:
 <!-- <span>Optional comment</span> -->
 </div>
 
-* In `main()`, `my_lib::list_files()` is called with an argument which is a path to an empty directory. No surprise, we print a message and the application exit.
+* In `main()`, `my_lib::list_files()` is called with an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) which is a path to an empty directory. No surprise, we print a message and the application exit.
 
 
 
@@ -709,7 +709,7 @@ fn main() -> Result<()> {
 
 **Bob:** You're right. The app is not yet ready but don't worry, solutions based on custom errors exist (do you remember the `enum` etc.?).
 
-We will keep our methodology and make one step at a time. Based on our experience in `list_files()`, in a first step we will make sure the app can report all kind of I/O errors as well as custom error messages based on strings of chars (String or string literal). Let me show you how...
+We will keep our methodology and make one step at a time. Based on our experience in `list_files()`, in a first step we will make sure the app can report all kind of I/O errors as well as custom error messages based on strings of chars (String or string [literal]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals)). Let me show you how...
 
 So far `errors.rs` look like this:
 
@@ -1024,7 +1024,7 @@ impl From<&str> for Error {
 ```
 
 
-In the implementation section of `Error` we define a "convenience" constructor (see `custom(param)`). This constructor accepts anything implementing `Display` (string literals, numbers...) and converts the parameter into a `Error::Custom` variant. This provides more flexibility because we can write `Error::custom("foo")` instead of manually allocating a `String`.
+In the implementation section of `Error` we define a "convenience" constructor (see `custom(param)`). This constructor accepts anything implementing `Display` (string literals, numbers...) and converts the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) into a `Error::Custom` variant. This provides more flexibility because we can write `Error::custom("foo")` instead of manually allocating a `String`.
 
 The last implementation is here to help us to write `return Err("something went wrong".into())`. Indeed, since we remember that in Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for A` for free,  we define `From<&str> for Error` so that we get `Into<Error> for &str`.
 

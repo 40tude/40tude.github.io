@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/024_hexagonal/assets/img00.webp
 parent: "Rust"
 nav_order: 520
 date:               2026-01-24 15:00:00
-last_modified_date: 2026-12-07 09:20:27
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -105,7 +105,7 @@ The [companion project](https://github.com/40tude/coroutines_and_friends) with a
 ## Introduction
 Just to make sure you did'nt reach this page in order to learn how to draw an hexagon on screen with Rust... Hexagonal Architecture is a way to structure an application around its **use cases** rather than its technical details. In this article, we explore how the application core acts as an orchestrator, coordinating work without owning the implementation. Don’t worry about the fancy terminology: hexagons, architecture, ports, adapters, business rules. At the end of the day, this all boils down to writing traits, implementing structs, and defining a few enums.
 
-This said... Don't ask me why but our company wants to develop its own Orders Management System. We had a first meeting with the board: CFO, COO, CEO... They speak "business" they have their own vocabulary, rules, invariants... To tell the truth, they don't care if they receive orders via email or by owl. They don't care if orders are tracked in a database or on papyrus... They want to process orders as fast as possible, ship products in a matter of minutes and send the invoices within the same second.
+This said... Don't ask me why but our company wants to develop its own Orders Management System. We had a first meeting with the board: CFO, COO, CEO... They speak "business" they have their own vocabulary, rules, [invariants]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant)... To tell the truth, they don't care if they receive orders via email or by owl. They don't care if orders are tracked in a database or on papyrus... They want to process orders as fast as possible, ship products in a matter of minutes and send the invoices within the same second.
 
 If we must write an application for these guys one of the idea is to decouple the business from the external concerns like user interfaces, databases... What  "Uncle Bob's" call the "details" in the book [Clean Architecture](https://www.amazon.fr/dp/0134494164).
 
@@ -118,7 +118,7 @@ Do not misinterpret the word "business" above. We could be talking about "how to
 
 One option could be to apply the Dependency Inversion Principle. You can read more about DIP on this [page]({%link docs/06_programmation/rust/022_solid/solid_04.md%}). However real applications are complex: they need storage, payment systems, notification services... How do we scale DIP to handle all of that?
 
-This is the purpose of the **Hexagonal Architecture** which leverages what we already know about SOLID and DIP but goes one step further.
+This is the purpose of the **Hexagonal Architecture** which leverages what we already know about [SOLID]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#solid) and DIP but goes one step further.
 
 At the heart of Hexagonal Architecture are the concepts of **Ports** and **Adapters**.
 * Ports are **interfaces** that define contracts for the communications between the business and the components.
@@ -136,7 +136,7 @@ Think of it that way: "Ciao ragazze! I'm the latest Ferrari cell phone and you k
 I know this is ridiculous... However keep in mind that, in this context, this is the phone which impose the port. As a supplier, if you want to get the "Ferrari Compatibility Label" you have no choice than to provide an OBD-II compliant connector for your wired earphones. Good luck!
 
 As on any electronic device there are two types of Ports:
-* **Output Ports:** aka driven ports (secondary). Describe the methods the business is ready to use to send "Stuff" outside. Here, "Stuff" may be a invoice, notifications... I say "ready to use" because I want to insist on the fact that this is the business, the core, which defines the means to be used. This is nothing else than DIP in action.
+* **Output Ports:** aka driven ports (secondary). Describe the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) the business is ready to use to send "Stuff" outside. Here, "Stuff" may be a invoice, notifications... I say "ready to use" because I want to insist on the fact that this is the business, the core, which defines the means to be used. This is nothing else than DIP in action.
 * **Input Ports:** aka driving ports (primary). Describe how the business is ready to receive "Stuff" from external systems. Here "Stuff" could be a messages, an order... Again, the core define the methods that external systems will have to use to trigger actions in the core. The keyword here is "will have to use". Yes, this is 4 words but the point is that this is mandatory. If you don't use the input port the business will not take your request/call into account.
 
 Things to keep in mind:
@@ -245,7 +245,7 @@ mod adapters {
 }
 ```
 
-We said **adapters = implementations**. In this module we define a `ConsoleNotifier`, a concrete data type. Once this is done, since we want that the objects of type `ConsoleNotifier` being used to process orders, we implement the `OrderNotifier` trait for the `ConsoleNotifier`. In our case this consist in defining what will happen when the `.process()` method will be invoked.
+We said **adapters = implementations**. In this module we define a `ConsoleNotifier`, a concrete data type. Once this is done, since we want that the objects of type `ConsoleNotifier` being used to process orders, we implement the `OrderNotifier` trait for the `ConsoleNotifier`. In our case this consist in defining what will happen when the `.process()` method will be [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke).
 
 Note that in the module `adapters` we depend on `domain` and `ports` because we implement a trait defined in `ports` which act on objects defined in `domain` (`Order` for example)
 
@@ -331,7 +331,7 @@ my_app/
 ├── main.rs
 ```
 
-Now, having all this in mind we can *read* the code of `main()`. We create a new `OrderService` based on the data type `ConsoleNotifier` which implements the trait `OrderNotifier`. Then we call `.process_order()` and print the results.
+Now, having all this in mind we can *read* the code of `main()`. We create a new `OrderService` based on the data type `ConsoleNotifier` which implements the trait `OrderNotifier`. Then we [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.process_order()` and print the results.
 
 
 
@@ -348,7 +348,7 @@ From a pragmatic point of view I would suggest to:
 1. Then I would work on the `ports` (interface, traits)
 1. Using the ports, write the **use cases** in the `application` module as you would describe, in plain English, what is going on during such or such **use case**.
 1. Write the `adapters` modules and the concrete implementation.
-1. Finalize the `main()` function adding the needed `use...` statements
+1. Finalize the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) adding the needed `use...` statements
 1. Sleep on it
 1. Review it with a colleague tomorrow morning.
 

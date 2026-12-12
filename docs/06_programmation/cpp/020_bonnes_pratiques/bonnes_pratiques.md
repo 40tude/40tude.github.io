@@ -5,7 +5,7 @@ description: "Les liens que je garde sous la main sur les bonnes pratiques en C+
 parent: "C++"
 #math: mathjax
 date: 2017-03-09 18:17:31
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Bonnes pratiques C++
@@ -117,7 +117,7 @@ Dans l'ordre il faut donc :
   + Delete commented out code : GIT fera le reste
   + Trade-offs : expresiveness vs succinctness
   + Depth vs. encapsulation : penser à composer les objets
-  + Special syntax : if then else vs Bob = 12 ? "Oui" : Non"
+  + Special [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) : if then else vs Bob = 12 ? "Oui" : Non"
   + Single-use variables : mouai... à relire.
 * [What Makes Readable Code: Not What You Think](https://simpleprogrammer.com/2013/04/14/what-makes-code-readable-not-what-you-think/) (Simple Programmer)
   + *An experienced developer is more focused on the actual concept being expressed by the code—what the purpose of the code is, not how it is doing it.*

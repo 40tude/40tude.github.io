@@ -6,7 +6,7 @@ image: docs/06_programmation/c/000_crible_eratosthene/assets/img1.webp
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:43:01
-last_modified_date: 2020-05-03 17:52:32
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Crible d’Eratosthène
@@ -17,7 +17,7 @@ Dans cet article, sous prétexte de m'intéresser au crible d’Eratosthène, je
 
 Quoiqu'il en soit, pour illustrer tout cela, je vais m'appuyer sur un exemple hyper classique : le Crible d’Ératosthène avec lequel on tentera de sortir le nombre d'entiers premiers inférieurs à 5 000 000 le plus rapidement possible.
 
-Je ne reviens pas sur le principe de cet algorithme qui permet de retrouver des nombres premiers puisque ce dernier est décrit avec force détails sur [Wikipedia](http://fr.wikipedia.org/wiki/Crible_d%27%C3%89ratosth%C3%A8ne "Wikipedia"). Cela dit, il faut quand même comprendre qu'afin de trouver les nombres premiers inférieurs à une certaine limite N, dans un tableau qui comprend des nombres de 0 à N-1, à partir de l'indice deux, on garde le 2 mais on supprime tous les multiples de 2. On passe à 3 (qui n'a pas été éliminé car ce n'est pas un multiple de 2) et on supprime tous ses multiples. Y a plus de 4 (car c'est un multiple de 2), on passe à 5 et on supprime ses multiples. Y a plus de 6 (multiple de 2). On traite 7, on saute, 8, 9, 10 et on traite 11 etc. A la fin, dans le tableau il ne reste plus que les nombres premiers inférieurs à la limite supérieure.
+Je ne reviens pas sur le principe de cet [algorithme]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) qui permet de retrouver des nombres premiers puisque ce dernier est décrit avec force détails sur [Wikipedia](http://fr.wikipedia.org/wiki/Crible_d%27%C3%89ratosth%C3%A8ne "Wikipedia"). Cela dit, il faut quand même comprendre qu'afin de trouver les nombres premiers inférieurs à une certaine limite N, dans un tableau qui comprend des nombres de 0 à N-1, à partir de l'indice deux, on garde le 2 mais on supprime tous les multiples de 2. On passe à 3 (qui n'a pas été éliminé car ce n'est pas un multiple de 2) et on supprime tous ses multiples. Y a plus de 4 (car c'est un multiple de 2), on passe à 5 et on supprime ses multiples. Y a plus de 6 (multiple de 2). On traite 7, on saute, 8, 9, 10 et on traite 11 etc. A la fin, dans le tableau il ne reste plus que les nombres premiers inférieurs à la limite supérieure.
 
 ## Code initial
 
@@ -68,7 +68,7 @@ Voilà ce que j'obtiens à l'écran :
 
 MAXN c'est la limite maximum. On fixe la limite en dur dans le code. Ce n'est pas ce qu'il y a de plus flexible mais bon, ça ira pour ce que l'on veut faire ici.
 
-i et j sont deux indices classiques. J'attire votre attention sur le fait que ce sont des entiers non signés. Le truc c'est que parfois c'est plus facile pour le compilateur de traiter des entiers de ce type plutôt que des entiers signés. De plus, du point de vue sémantique c'est vraiment ce que l'on veut. En effet, ce sont des indices de tableau qui ne vont pas prendre de valeurs négatives.
+i et j sont deux indices classiques. J'attire votre attention sur le fait que ce sont des entiers non signés. Le truc c'est que parfois c'est plus facile pour le compilateur de traiter des entiers de ce type plutôt que des entiers signés. De plus, du point de vue [sémantique]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic) c'est vraiment ce que l'on veut. En effet, ce sont des indices de tableau qui ne vont pas prendre de valeurs négatives.
 
 Primes c'est le tableau qui contiendra les nombres premiers inférieurs à N. Notez bien que c'est un tableau d'entiers non signés car les nombres premiers sont bien des entiers positifs. De plus, notez que le tableau est de type static. Pour rappel, cela signifie, entre autres, que le tableau est alloué sur le tas (heap) et que toutes ses valeurs sont nulles.
 
@@ -78,7 +78,7 @@ Le cœur de l'algorithme se trouve aux lignes 15-21. En gros, on y dit que pour 
 
 En effet, le reste (ligne 24) ne concerne que l'affichage du résultat. Notez cependant que dans la boucle, on parcoure tout le tableau mais qu'on affiche une cellule si et seulement si cette dernière est non nulle.
 
-L'invocation de la fonction getchar() de la ligne 30 permet simplement que la console reste à l'écran. Pour que l'application se termine il suffit de cliquer sur la touche ENTER par exemple.
+L'[invocation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) de la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) getchar() de la ligne 30 permet simplement que la console reste à l'écran. Pour que l'application se termine il suffit de cliquer sur la touche ENTER par exemple.
 
 ## Mesure précise du temps
 
@@ -195,7 +195,7 @@ int main (int argc, char *argv[]) {
 }
 ```
 
-Notez la déclaration et l'initialisation des variables count et sum à la ligne 10. Enfin la partie qui calcule le nombre et la somme des nombres premiers se fait dans les lignes 31-38 et n'appelle pas de commentaires particuliers.
+Notez la déclaration et l'[initialisation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) des variables count et sum à la ligne 10. Enfin la partie qui calcule le nombre et la somme des nombres premiers se fait dans les lignes 31-38 et n'appelle pas de commentaires particuliers.
 
 Avec MAXN=100 000, en mode debug, voilà l'affichage obtenu :
 
@@ -794,7 +794,7 @@ static int GetBit(const unsigned char * const c, const unsigned int n){
 }
 ```
 
-Aux lignes 8 et 9 on déclare les deux fonctions statiques SetTo1 et GetBit. Elles sont statiques car elles sont "privées" au fichier et n'ont pas besoin d'être appelées depuis un autre module. Notez l'usage de "const". Pour "n" (l'indice du bit qui nous intéresse) cela garanti qu'on ne modifiera pas le paramètre "n" par inadvertance dans l'une ou l'autre fonction.
+Aux lignes 8 et 9 on déclare les deux fonctions statiques SetTo1 et GetBit. Elles sont statiques car elles sont "privées" au fichier et n'ont pas besoin d'être appelées depuis un autre module. Notez l'usage de "const". Pour "n" (l'indice du bit qui nous intéresse) cela garanti qu'on ne modifiera pas le [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) "n" par inadvertance dans l'une ou l'autre fonction.
 
 Dans SetTo1, "unsigned char *const c" fait que c est un pointeur sur un char dont le contenu peut être modifier mais qui ne peut pas pointer sur un autre char. Par exemple on ne peut pas faire "c++;" dans la fonction SetTo1 (c'est détecté à la compilation, allez-y prenez 2 minutes et faites le test).
 
@@ -802,7 +802,7 @@ Dans GetBit, "const unsigned char * const c" garanti qu'on ne peut ni faire poin
 
 À la ligne 16 notez la déclaration du tableau Primes
 
-À la ligne 24 on retrouve bien évidement l'appel à SetTo1 et à la ligne 36 on retrouve l'appel à GetBit. Enfin, aux lignes 49 et 60 on a les définitions des fonctions qu'on a expliqué en long et en large précédemment.
+À la ligne 24 on retrouve bien évidement l'[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) à SetTo1 et à la ligne 36 on retrouve l'appel à GetBit. Enfin, aux lignes 49 et 60 on a les définitions des fonctions qu'on a expliqué en long et en large précédemment.
 
 Allez zou, on fait un test avec CVI en mode debug.
 

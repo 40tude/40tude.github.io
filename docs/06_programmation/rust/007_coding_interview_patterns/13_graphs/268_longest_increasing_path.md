@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Longest Increasing Path
@@ -35,7 +35,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(m x n)    | O(m x n)     |
 
 * O(m x n) in time because each cell is visited at most twice
-* O(m x n) in space because the size of the recursice call stack during DFS and because of memoization table (both can grow up to m x n) 
+* O(m x n) in space because the size of the recursice [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack during DFS and because of memoization table (both can grow up to m x n) 
 
 
 

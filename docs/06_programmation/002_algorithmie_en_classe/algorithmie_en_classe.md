@@ -4,7 +4,7 @@ title: "Algorithmie en première S"
 description: "Quel outil pour enseigner l'algorithmie en première S ? Calculatrices, AlgoBox, C, Java, Ruby, C++... Mon avis de 2013, et mon ticket gagnant en 2025."
 parent: "Programmation"
 date: 2013-09-25 01:21:17
-last_modified_date: 2020-05-04 15:23:18
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 {: .warning } 
@@ -27,9 +27,9 @@ Je ne reviens pas dessus. Ce n'est pas fun, c'est formateur blablabla... Je rapp
 
 Je passe sur les calculatrices car je pense que tout le monde comprend ce que je veux dire. Si vous ne voyez pas, prenez une TI ou une Casio. Mettez-vous devant la télé dans une ambiance lumineuse "normale" et essayez de faire un programme de plus de 20 lignes de code. Au bout de cinq minutes vous ne voyez plus rien (écran trop petit, pas rétro éclairé) et vous finissez sur la table de la salle à manger sous le lustre offert par tante Germaine.
 
-Je passe sur l'ergonomie du clavier qui n'est surtout pas fait pour éditer du code. Je passe sous silence les affectations de variables qui ne se font pas dans le bon sens (2->Bob au lieu de Bob=2). Oui, oui, c'est un point de détail mais quitte à apprendre la programmation d'un algorithme à un gamin autant en profiter pour lui enseigner les pratiques qu'il retrouvera ailleurs (la majorité des langages de programmation que je connais réalisent les affectations de droite à gauche). 
+Je passe sur l'ergonomie du clavier qui n'est surtout pas fait pour éditer du code. Je passe sous silence les [affectations]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) de variables qui ne se font pas dans le bon sens (2->Bob au lieu de Bob=2). Oui, oui, c'est un point de détail mais quitte à apprendre la programmation d'un [algorithme]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) à un gamin autant en profiter pour lui enseigner les pratiques qu'il retrouvera ailleurs (la majorité des langages de programmation que je connais réalisent les affectations de droite à gauche). 
 
-Tiens en parlant de syntaxe du langage de programmation... Celle de la TI est complètement spécifique et ne se rapproche en rien de ce qui existe ailleurs. Ce n'est pas grave en soit, ce qui me gêne c'est que le gamin ne va pas retrouver une syntaxe similaire ailleurs (attention je ne parle pas de 12 000 fonctions mathématiques disponibles mais bien de la syntaxe).
+Tiens en parlant de [syntaxe]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) du langage de programmation... Celle de la TI est complètement spécifique et ne se rapproche en rien de ce qui existe ailleurs. Ce n'est pas grave en soit, ce qui me gêne c'est que le gamin ne va pas retrouver une syntaxe similaire ailleurs (attention je ne parle pas de 12 000 [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) mathématiques disponibles mais bien de la syntaxe).
 
 Heu... J'allais oublier... Le nombre et les noms de variables sont limités. Autrement dit, il est possible qu'après avoir cherché sur Google vous découvriez que telle ou telle variable est déjà utilisée par un autre programme et doit être affectée au votre. Bon j'ergote... 
 

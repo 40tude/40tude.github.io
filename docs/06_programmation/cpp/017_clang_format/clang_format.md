@@ -5,7 +5,7 @@ description: "Formater son code C++ avec clang-format sous Windows : lister les 
 parent: "C++"
 #math: mathjax
 date: 2017-02-23 23:30:08
-last_modified_date: 2026-12-03 00:42:22
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # clang-format
@@ -87,7 +87,7 @@ has_c1(const string& s, char c)
 }
 ```
 
-J'ai choisi Mozilla car sinon, compte tenu de la façon dont je formate mes sources par défaut, il y a peu ou pas de différence avec le style LLVM. Ici au moins on voit que les variables de retour des fonctions sont sur leur propre ligne, que les commentaires sont rapprochés etc.
+J'ai choisi Mozilla car sinon, compte tenu de la façon dont je formate mes sources par défaut, il y a peu ou pas de différence avec le style LLVM. Ici au moins on voit que les variables de retour des [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) sont sur leur propre ligne, que les commentaires sont rapprochés etc.
 
 Bon après, c'est une guerre de religion qui commence et/ou quelques heures de réglages fins afin de créer son propre style (qui peut bien sûr s'appuyer sur LLVM, Google, Mozilla etc.). Il suffit d'éditer le fichier _clang-format. En tout cas la [page des options de styles](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) explique très bien tout ce qu'il est possible de faire. Je me demande même s'il n'y a pas encore plus d'option que dans l'outil de remise en forme des sources de Visual Studio (je pense par exemple à l'alignement des déclarations consécutives de variables ou des affectations consécutives etc.). Je ne sais pas. Faudrait qu'un spécialiste confirme/infirme ce point.
 

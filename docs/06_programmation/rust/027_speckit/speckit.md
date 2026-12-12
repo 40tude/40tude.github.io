@@ -11,7 +11,7 @@ twitter:
 parent: "Rust"
 nav_order: 620
 date:               2026-03-05 11:00:00
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -106,7 +106,7 @@ Hiring of entry-level developers is dropping sharply. At some organizations, ope
 filled by an AI agent. We are in March 2026. Budget cycles for 2027 start in a few months. Some of those conversations are going to be uncomfortable.
 
 I have been thinking about this for a while (see [this post]({%link docs/06_programmation/005_50_percent_dev/50_percent_dev_5_years_xp.md%})). I am still a
-Rust, C++, and Python person. I can still spend three hours on [Codingame](https://www.codingame.com/home) enjoying a tight algorithm in under 50 lines. But I am convinced that our
+Rust, C++, and Python person. I can still spend three hours on [Codingame](https://www.codingame.com/home) enjoying a tight [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) in under 50 lines. But I am convinced that our
 relationship to code must change.
 
 Here is how I think about it. We went from punch cards to assembly, then to C, then to C++ and Rust. Each step letting us express intent more naturally, at
@@ -1063,7 +1063,7 @@ I let it proceed. It then asks to bump the constitution version. I accept.
 For a blog article covering a simple feature, pick D (All three equally) -- balanced coverage shows the full value of the process. Picking A, B, or C would miss interesting angles.
 - Q2 -- Depth level?
 B (Standard PR review) -- the right balance. Lightweight is too shallow to be educational; Formal release gate is overkill for a small feature.
-- Q3 -- Is concurrency a hard blocker?
+- Q3 -- Is [concurrency]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) a hard blocker?
 A (Hard blocker) -- and this makes a great example. Rust forces explicit concurrency management (Arc<Mutex<...>>), so the spec should treat it as a real requirement rather than a background assumption. This shows that SDD catches concurrency concerns before any code exists.
 
 I answer: `D B A`

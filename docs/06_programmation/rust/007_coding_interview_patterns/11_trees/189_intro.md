@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Introduction
@@ -26,7 +26,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 **DFS - Depth First Search** :
 * O(n) because we visit each node
-* O(h) because space is mostly determined by the maximum depth of the recursive call stack (h)
+* O(h) because space is mostly determined by the maximum depth of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (h)
 
 **BFS - Breath First Search** :
 * O(n) because we visit each node
@@ -95,7 +95,7 @@ fn main(){
 ## V2 & DFS (Depth First Search) preorder
 
 * I don't like the way the tree is built in `main()`
-* ``process()`` now get a ``&TreeNode`` as parameter
+* ``process()`` now get a ``&TreeNode`` as [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)
 * ``dfs()`` has a ``&Link`` as parameter
 
 **About Rust :**

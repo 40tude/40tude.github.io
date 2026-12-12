@@ -6,7 +6,7 @@ image: docs/06_programmation/c/009_accents_et_encodage/assets/accents1.webp
 parent: "ANSI C"
 #math: mathjax
 date: 2012-09-03 21:52:36
-last_modified_date: 2020-04-26 16:41:49
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Accents et encodage des caractères dans les consoles
@@ -90,7 +90,7 @@ Quand je fais le même type de test sous MAC OS avec XCode (et en compilant avec
 
 Attention, avec CVI 2012, lorsque je fais une application de type console il faut un peu potasser avant d'avoir une sortie qui ressemble à quelque chose. A mon avis cela n'a rien à voir avec CVI mais plutôt avec la façon dont la bibliothèque ANSI C gère la console sous Windows.
 
-Afin de lever le doute, j'ai été amené à étudier d'un peu plus près le problème sous CVI. Pour finir je vous propose de parcourir le code ci-dessous. Ensuite, je vais gentiment vous expliquer ce que je crois avoir compris. Cela nous permettra d'utiliser quelques fonctions spécifiques du SDK Windows et de voir comment invoquer une fonction non documentée de ce dernier. Pas de panique si vous ne comprenez pas tout en première lecture. Vous allez voir tout va s'éclaircir par la suite.
+Afin de lever le doute, j'ai été amené à étudier d'un peu plus près le problème sous CVI. Pour finir je vous propose de parcourir le code ci-dessous. Ensuite, je vais gentiment vous expliquer ce que je crois avoir compris. Cela nous permettra d'utiliser quelques [fonctions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) spécifiques du SDK Windows et de voir comment [invoquer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) une fonction non documentée de ce dernier. Pas de panique si vous ne comprenez pas tout en première lecture. Vous allez voir tout va s'éclaircir par la suite.
 
 ```c
 #include <windows.h>
@@ -260,7 +260,7 @@ Aux lignes 67-68 on utilise directement les codes hexadécimaux de la page de co
 </div>
 
 
-Une solution serait de faire comprendre à la console qu'on souhaite travailler avec la page de code 1252 qui est historiquement la page de code utilisée par Windows (<http://fr.wikipedia.org/wiki/Windows-1252>). C'est ce que fait l'appel à SetConsoleOutputCP à la ligne 78. Ceci dit, à l'affichage une grande déception nous attend :
+Une solution serait de faire comprendre à la console qu'on souhaite travailler avec la page de code 1252 qui est historiquement la page de code utilisée par Windows (<http://fr.wikipedia.org/wiki/Windows-1252>). C'est ce que fait l'[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) à SetConsoleOutputCP à la ligne 78. Ceci dit, à l'affichage une grande déception nous attend :
 
 <div align="center">
 <img src="./assets/img5.webp" alt="Console Accents passée en page de code 1252 : les accents restent faux sans police TrueType" loading="lazy"/>
@@ -306,7 +306,7 @@ Lors de mes tests, j'ai été amené à me demander combien de polices étaient 
 
 Heu... Bien sûr c'est pas une bonne idée que d'utiliser une fonction non documentée car il n'y a aucune assurance qu'elle soit disponible sur toutes les versions de Windows ni d'une version de Windows à la suivante. Bref, à éviter à tout prix dans un code en production mais pour un test temporaire cela peut être acceptable. Vous êtes prévenus.
 
-On me dit que dans la DLL ``kernel32.dll``, il existe une fonction GetNumberOfConsoleFonts qui n'accepte aucun paramètre et qui retourne un DWORD.
+On me dit que dans la DLL ``kernel32.dll``, il existe une fonction GetNumberOfConsoleFonts qui n'accepte aucun [paramètre]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) et qui retourne un DWORD.
 
 1 - Dans le source, je commence par définir (ligne 5)  le type de données suivant :
 

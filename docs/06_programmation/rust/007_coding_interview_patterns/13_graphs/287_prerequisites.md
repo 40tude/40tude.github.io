@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Prerequisites
@@ -27,7 +27,7 @@ last_modified_date : 2026-12-12 16:54:30
 * No arrow pointing to courses without prerequisites (in_degree = # of directed edges incoming to the node)
 * When there are not any courses with an in_degree = 0 there is no solution
 * Topological sorting
-* Kahn's algorithm performs topological sort
+* Kahn's [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) performs topological sort
 
 
 
@@ -111,7 +111,7 @@ fn main() {
 
 
 **About Rust :**
-* `prerequisites` argument is passed by reference 
+* `prerequisites` [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) is passed by reference 
     * allow to reveive content of a vector or content of an array by reference
 * whatchout : `for &(prerequesite, course) in prerequisites  {...`
 * `while let Some(node) = queue.pop_front() {` to simplify the while loop

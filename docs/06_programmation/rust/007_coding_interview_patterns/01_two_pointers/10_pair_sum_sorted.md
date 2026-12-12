@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Pair Sum - Sorted
@@ -43,8 +43,8 @@ last_modified_date : 2026-12-12 16:54:30
         * ``Result<T, E>``, `Option<T>`, ``assert_eq!``, the `?` operator 
     * I show how to include testing in the code
         * Running tests is not possible in Jupyter Notebook but works in a project and in [Rust Playground](https://play.rust-lang.org/) 
-* ``pair_sum_sorted()`` first parameter is `&[i32]`
-    * The function can be called with a reference to an array or a vector
+* ``pair_sum_sorted()`` first [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) is `&[i32]`
+    * The [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can be [called]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) with a reference to an array or a vector
 * ``pair_sum_sorted()`` returns indexes as ``usize`` not ``i32``
 * ``saturating_sub(1)`` 
     * ``let mut right= nums.len().saturating_sub(1);``
@@ -296,7 +296,7 @@ fn intermediate_fn (nums: &[i32], target: i32) -> Option<(usize, usize)> {
 
 ### Why `#[allow(dead_code)]` is needed in Rust Playground ?
 * Rust (via cargo test) compiles tests in a temporary crate, injecting the contents of the source file into a lib crate, even if the file is ``main.rs``.
-* When a function (such as `pair_sum_sorted()`) is used only in tests, then the compiler sees it as unused in the main crate (lib), even if it is invoked in `#[cfg(test)]`.
+* When a function (such as `pair_sum_sorted()`) is used only in tests, then the compiler sees it as unused in the main crate (lib), even if it is [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) in `#[cfg(test)]`.
 * This is a limitation of Rust's dead_code analysis system: 
     * calls from `#[cfg(test)]` blocks are not enough to prevent the dead_code warning
     * as the compiler first analyzes the “out-of-test” code to decide what is used.

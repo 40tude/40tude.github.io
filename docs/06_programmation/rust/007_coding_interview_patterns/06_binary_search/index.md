@@ -8,7 +8,7 @@ parent: "Coding Interview Patterns in Rust"
 nav_exclude: true
 math: mathjax
 date:               2026-12-01 10:00:00
-last_modified_date: 2026-12-01 10:32:14
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Chapter 06 - Binary Search
@@ -21,7 +21,7 @@ Halve the search space at every step. It works on sorted arrays, and on any ques
 <img src="../assets/chap_06.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 06 label, the chapter on binary search" width="300" loading="lazy"/>
 </div>
 
-This page is the entry point of chapter 6 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the algorithms are in the book.
+This page is the entry point of chapter 6 of my Rust solutions to the book *Coding Interview Patterns*. It sums up the pattern in a few lines, then lists the problems of the chapter. As explained on the [series page]({%link docs/06_programmation/rust/007_coding_interview_patterns/index.md%}), the detailed explanations of the [algorithms]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) are in the book.
 
 ## The idea
 
@@ -38,7 +38,7 @@ The chapter also has an [introduction page]({%link docs/06_programmation/rust/00
 ## In Rust
 
 * Compute the middle with `left + (right - left) / 2`, and watch `mid - 1` when `mid == 0` on `usize`.
-* The standard library already has `slice::binary_search`, which returns `Err(index)` with the insertion index, and `partition_point` for the first element that breaks a predicate.
+* The standard library already has `slice::binary_search`, which returns `Err(index)` with the insertion index, and `partition_point` for the first element that breaks a [predicate]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates).
 * Decide the loop condition (`<` or `<=`) and the update (`mid` or `mid + 1`) together: the checklist of the introduction page is there for that.
 
 ## Problems in this chapter

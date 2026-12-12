@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_19.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Maximum Collinear Points
@@ -35,7 +35,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 * n² log(m) in time because 
     * GCD is in O(log(min(rise,sun))) approx. O(log(m)) in worst case
-    * ``max_points_from_focal_point()`` calls ``gcd()`` n-1 times => O(nlog(m))
+    * ``max_points_from_focal_point()`` [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) ``gcd()`` n-1 times => O(nlog(m))
     * ``max_points_from_focal_point()`` is called n times => O(n² log(m))
 * O(n) in space because of the hash map stores n-1 key-value pairs (focal point is excluded)  
 
@@ -134,7 +134,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 * prefer ``.entry()`` to ``.get()`` + `.insert()`. ``.entry()`` provides a mutable reference for in place modification
     * ``let curr_count = slopes_map.entry(curr_slope).or_insert(0);``
     * ``*curr_count += 1;`` 
-* Use ``&[(i32, i32)]`` as parameter (allow Vect, []...)
+* Use ``&[(i32, i32)]`` as [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) (allow Vect, []...)
 * Update of ``gcd()``
 * <span style="color:#b54708"><b>Preferred solution?</b></span>
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)

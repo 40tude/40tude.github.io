@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_07.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Implement a Queue Using Stacks
@@ -17,7 +17,7 @@ last_modified_date : 2026-12-12 16:54:30
 <img src="../assets/chap_07.webp" alt="Coding Interview Patterns book cover with the Rust logo and a CHAP 07 label, the chapter on stacks" width="300"/>
 </div>
 
-* Implement a queue using the stack data structure. Include the following functions:
+* Implement a queue using the stack data structure. Include the following [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure):
     * ``enqueue(x: i32)  : ``adds the value of ``x`` to the **end** of the queue.
     * ``dequeue() -> i32 : ``removes and returns the element from the **front** of the queue.
     * ``peek() -> i32    : ``returns the value (without removing the element) at the **front** of the queue.
@@ -25,7 +25,7 @@ last_modified_date : 2026-12-12 16:54:30
 
 <span style="color:orange"><b>The point:</b></span>
 
-* A stack to push values onto during each enqueue call (enqueue_stack).
+* A stack to push values onto during each enqueue [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) (enqueue_stack).
 * A stack to pop values from during each dequeue call (dequeue_stack).
 
 **Complexity :**

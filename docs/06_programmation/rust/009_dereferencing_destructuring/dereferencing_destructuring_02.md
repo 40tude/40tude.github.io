@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 141
 date               : 2025-06-27 09:00:00
-last_modified_date : 2026-12-02 17:50:15
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -44,7 +44,7 @@ Looking for destructuring? This page used to cover it. It now lives in [episode 
 ---
 ## Where Are We?
 
-In [episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) we saw how to dereference regular references: `&` to get the address of a value, `*` to access the value behind it, the role of mutability, and how references are passed to functions. We ended with a look at a vector in memory: its control structure is on the stack and its data are on the heap.
+In [episode 1]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) we saw how to [dereference]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) regular references: `&` to get the address of a value, `*` to access the value behind it, the role of mutability, and how references are passed to [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). We ended with a look at a vector in memory: its control structure is on the stack and its data are on the heap.
 
 <div align="center">
 <img src="./assets/stack_heap.webp" alt="Memory diagram: vec0 on the stack holds pointer 0x7ffeefbff700, len 3 and capacity 10, pointing to 22, 44, 66 on the heap" width="900" loading="lazy"/>
@@ -112,12 +112,12 @@ Here is how it looks in memory:
 
 
 * `b` a variable of type `Box<i32>` remains on the stack. `b` is a smart pointer which implements **RAII**
-* RAII = Ressource Acquisition Is Initialisation. This term is pretty well known in C++. This creates a wrapper around the allocated memory and warranty that the memory will be automatically freed when `b` goes out of scope (even if a `panic` or an early `return` happens)
+* RAII = Ressource Acquisition Is [Initialisation]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization). This term is pretty well known in C++. This creates a wrapper around the allocated memory and warranty that the memory will be automatically freed when `b` goes out of scope (even if a `panic` or an early `return` happens)
 * Once the variable `b` exists, using a regular `println!` we print, the address on the heap which is in the Box (`println!("Address of the heap in the Box : {:p}", b);`).
 * Just to make sure we understand that the address of `b` (data type `Box<i32>`) on the stack has nothing to do with the address in the boxe (pointing to the heap) we print the address of `b` so that we can compare (`println!("Address of b on the stack      : {:p}", &b);`).
 * Next we dereference the boxe `b` and print the value it points to (`println!("Dereferenced Box: {}", *b);`). This is really cool because once the boxe is created, we use `b` has a regular reference to an `i32`.
 * Even cooler and more idiomatic we can print the value pointed to with `println!("Dereferenced Box: {}", b);`
-* In the call to `print_ref` we pass a reference to the box (`print_ref(&b);`). The box is borrowed and it remains available after the call.
+* In the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) to `print_ref` we pass a reference to the box (`print_ref(&b);`). The box is borrowed and it remains available after the call.
 * In the `print_ref` function the first `println!("Value: {}", *v);` is what we should write but the deref coercion allow us to write the second (`println!("Value: {}", v);`)
 * In the last call, make sure to understand that `b` (a variable on the stack) is moved and no longer available right after the call to `print_box`. This is at this point that RAII mechanism will work behind the scene and deallocate the memory on the heap.
 
@@ -370,7 +370,7 @@ You can "reassign" an immutable reference via *shadowing* (`let x = &y;` again),
 
 **5. `Rc<T>` cloning doesn’t clone the value**
 
-It just increments the reference counter. Great for sharing read-only access — but not safe across threads or for mutation without `RefCell`.
+It just increments the reference counter. Great for sharing read-only access — but not safe across [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads) or for mutation without `RefCell`.
 
 **6. Deref coercion looks like magic**
 

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Lowest Common Ancestor
@@ -477,7 +477,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 **About Rust :**
 * Based on V2 (see ``189_intro.ipynb``) for easy tree building but less easier than before
 * The tricky part...
-    * In the call `let lca = lowest_common_ancestor(&tree, p_ptr, q_ptr);`
+    * In the [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `let lca = lowest_common_ancestor(&tree, p_ptr, q_ptr);`
     * ``p_ptr`` and ``q_ptr`` must be pointers both nodes
     * However, once created, nodes are moved to the tree
     * We must initialize ``p_ptr`` and ``q_ptr`` once the nodes are created but before they are inserted

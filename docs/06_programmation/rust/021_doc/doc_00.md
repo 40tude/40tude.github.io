@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-09 00:39:24
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -61,8 +61,8 @@ A survival guide for developers who stare at type signatures and feel lost
   - Deref coercion is transitive: `Box<String>` → `String` → `str` → `.is_ascii()`
 
 - **🔵 Part 2 — Generics & trait bounds:**
-  - `<T, F, B>` are type parameters (placeholders) and `where` clauses constrain them
-  - `Fn` / `FnMut` / `FnOnce`, closure traits (can call multiple times? can mutate? can consume?)
+  - `<T, F, B>` are type [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) (placeholders) and `where` clauses constrain them
+  - `Fn` / `FnMut` / `FnOnce`, closure traits (can [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) multiple times? can mutate? can consume?)
   - `Self::Item`, associated type. The type an iterator yields
   - Bounds like `Destruct`, `Sized` can often be ignored for everyday code
 
@@ -301,7 +301,7 @@ Look for `vec` in the `std` module (aka `std::vec`), select the line that says `
 </div>
 
 
-**Marty:** Found it! [macro std::vec](https://doc.rust-lang.org/std/macro.vec.html){:target="_blank"}. Okay, it says it "creates a `Vec` containing the arguments." Simple enough.
+**Marty:** Found it! [macro std::vec](https://doc.rust-lang.org/std/macro.vec.html){:target="_blank"}. Okay, it says it "creates a `Vec` containing the [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)." Simple enough.
 
 <div align="center">
 <img src="./assets/img05.webp" alt="Documentation page of Macro vec with its macro_rules definition, Creates a Vec containing the arguments" width="600" loading="lazy"/><br/>
@@ -344,7 +344,7 @@ At a high level we can identify:
 1. **The declaration**: `pub struct Vec<T, A = Global>`, the actual type definition
 1. **Description**: A short description of what it does
 1. **Implementations**: The `impl` blocks shows all the methods available.
-1. **Methods from Deref`<Target = ???>`**: Types inherit behavior from their deref target. This block shows the methods provided by the dereferenced target types
+1. **Methods from Deref`<Target = ???>`**: Types inherit behavior from their deref target. This block shows the methods provided by the [dereferenced]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) target types
 1. **Trait Implementations**: What traits this type implements (`Clone`, `Debug`, etc.)
 1. **Auto Trait Implementations**: Auto traits automatically derived by the compiler
 1. **Blanket Implementations**: Traits implemented for all types meeting certain bounds

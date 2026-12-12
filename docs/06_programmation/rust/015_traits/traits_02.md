@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 352
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-03 00:41:54
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 
@@ -31,13 +31,13 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 ## TL;DR
 {: .no_toc }
 
-* **Trait bound inheritance**: a trait can require another (`trait TempSensor: Display`) → compiler enforces consistency
-* **Extension traits**: add new methods to existing traits without touching their original definition
+* **Trait bound [inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance)**: a trait can require another (`trait TempSensor: Display`) → compiler enforces consistency
+* **Extension traits**: add new [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) to existing traits without touching their original definition
 * Blanket `impl<T: TempSensor> SensorDisplay for T {}` → all sensors gain `.pretty()` for free
 * **Dynamic dispatch + Display**: implement `Display` directly for `Box<dyn TempSensor>` → allows `println!("{}", sensor)` in loops
 * **Associated types**: simplify generic traits, avoid verbose `<T>` everywhere, enforce one output type per trait impl
 * **Associated constants**: embed fixed data like units (`°C`, `°F`) directly in the trait, tied to the type not the instance
-* **Associated functions**: factory-like methods defined at the trait level (`fn new_set_to_zero() -> Self`)
+* **Associated [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)**: factory-like methods defined at the trait level (`fn new_set_to_zero() -> Self`)
 * `Self: Sized` ensures these functions work only on concrete types, not on trait objects
 
 
@@ -247,7 +247,7 @@ Just to make sure... In the `main()` function, the code below works like a charm
     println!("{}", sensor2);
 ```
 
-So... There is no function call, no method invoked. Just `println!`. Smoking!
+So... There is no function [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke), no method [invoked]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke). Just `println!`. Smoking!
 
 <div align="center">
 <img src="./assets/img18_1.webp" alt="Jim Carrey as the green-faced Mask, in a pinstripe suit and fedora, holding a cigar" width="450" loading="lazy"/><br/>
@@ -709,7 +709,7 @@ Where the type subsystem allow us to have type placeholder associated with a tra
 ### Explanations 1/3
 {: .no_toc }
 
-I just got a call from Switzerland. In the next factory some of the sensors returns values as float (`f64`) while others returns value as integer (`i16`). We need to take it into account and one way of doing could based on a generic trait with type parameters. Let's how it works.
+I just got a call from Switzerland. In the next factory some of the sensors returns values as float (`f64`) while others returns value as integer (`i16`). We need to take it into account and one way of doing could based on a generic trait with type [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters). Let's how it works.
 
 
 ### Show me the code!
@@ -902,7 +902,7 @@ fn log_temperature<S: TempSensor>(sensor: &S) {
 }
 ```
 
-Let's read the function signature. It uses a generic syntax and it says : the parameter `sensor` is a reference on a data type `S`. `S` has been introduced before the list of parameters. `S` is a `TempSensor` (see the `<S: TempSensor>`)
+Let's read the function signature. It uses a generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) and it says : the parameter `sensor` is a reference on a data type `S`. `S` has been introduced before the list of parameters. `S` is a `TempSensor` (see the `<S: TempSensor>`)
 
 ***OK, I got it but how the function can log indifferently `f64` and `i16`?*** It does'nt. Don't forget monomorphization will happen at compile time. However you ask a very good question. How do we explain to the monomorphization system that, in this version of the function, the returned value is a float while in this version, it is an integer. One way or another, we need an additional parameter to specify the type of the output.
 
@@ -1098,7 +1098,7 @@ Think about it this way. After the compilation, the compiler knows the "blocks o
 <span>Open ex00.exe with VScode and search for "°F"</span>
 </div>
 
-To be precise, those string literals are part of the read-only data section (`.rodata`) of the binary. When we run the application, it is loaded in memory and the different implementations of `UNIT` point to their respective memory cell, the first char of the block of chars. What I just say is a lie. Indeed, `&'static str` is a fat pointer that stores a pointer to the first byte of the literal, and the length of the slice. But you can keep the first image if this helps.
+To be precise, those string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals) are part of the read-only data section (`.rodata`) of the binary. When we run the application, it is loaded in memory and the different implementations of `UNIT` point to their respective memory cell, the first char of the block of chars. What I just say is a lie. Indeed, `&'static str` is a [fat pointer]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable) that stores a pointer to the first byte of the literal, and the length of the slice. But you can keep the first image if this helps.
 
 Once these "requirements" are defined in the interface (trait) we can look at the implementation. Here it's easy, we just fill in the holes.
 
@@ -1110,7 +1110,7 @@ impl TempSensor for TempSensor01 {
     }
 }
 ```
-You know the `get_temp()` method by heart. New and more interesting is the `UNIT` initialization `const UNIT: &'static str = "°C";`. In plain Italian it says that UNIT of this implementation will reference the literal "°C". Easy.
+You know the `get_temp()` method by heart. New and more interesting is the `UNIT` [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization) `const UNIT: &'static str = "°C";`. In plain Italian it says that UNIT of this implementation will reference the literal "°C". Easy.
 
 Finally in the `main()` function I show how to use the UNIT of each sensor and make sure display the value and the units.
 

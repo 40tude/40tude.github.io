@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_17.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Kth Largest Integer
@@ -42,7 +42,7 @@ last_modified_date : 2026-12-12 16:54:30
 | O(n log(n))    | O(log(n)) |
 
 * O(n log(n)) in time because it use merge sort. The split happens log2(n). Merging takes n operation => O(n log(n))
-* O(log(n)) in space because of depth of the recursive call stack (can grow up to log2(n))
+* O(log(n)) in space because of depth of the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack (can grow up to log2(n))
 
 
 
@@ -218,7 +218,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 ## V2
 
 * See `17_sort_and_search\379_sort_array.ipynb`
-* Random generator created once and passed has an argument
+* Random generator created once and passed has an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters)
 
 **About Rust :**
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)

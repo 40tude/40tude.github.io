@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/023_coroutine/assets/img00.webp
 parent: "Rust"
 nav_order: 180
 date:               2026-01-22 11:00:00
-last_modified_date: 2026-11-30 22:13:35
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 
@@ -37,8 +37,8 @@ A short, practical reminder with working examples.
 {: .no_toc }
 
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
-* **Function**: Executes once, returns once
-* **Method**: Function tied to a type
+* **[Function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)**: Executes once, returns once
+* **[Method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)**: Function tied to a type
 * **Closure**: Function that captures environment variables
 * **Coroutine**: Function that can suspend and resume, maintaining state across suspension points
 * **Iterator**: Produces a sequence of values lazily, one at a time
@@ -95,7 +95,7 @@ The [companion project](https://github.com/40tude/coroutines_and_friends) with a
 - Runs from start to finish in one go
 - Returns a single value
 - Stack is destroyed when it returns
-- No state preservation between calls
+- No state preservation between [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke)
 
 **Example:** You can copy and paste the code below into the [Rust Playground](https://play.rust-lang.org/):
 
@@ -137,7 +137,7 @@ Result: 10
 * A primitive type (`fn`) that points to the address of a function
 * Does **not** capture any environment variables (unlike closures, see below)
 * Has a fixed size (the size of a pointer)
-* Can be passed to other functions as arguments or stored in data structures
+* Can be passed to other functions as [arguments]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) or stored in data structures
 * Functions that don't capture anything can be coerced to function pointers
 
 
@@ -197,7 +197,7 @@ Closure pointer result: 20
 - A function associated with a type/object
 - Same execution model as functions (runs to completion)
 - Can access `self` data
-- Methods take `self` as their first parameter, whereas Associated Functions (see below) do not
+- Methods take `self` as their first [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), whereas Associated Functions (see below) do not
 
 
 **Example:** You can copy and paste the code below into the [Rust Playground](https://play.rust-lang.org/):
@@ -247,7 +247,7 @@ Result: 21
 <!-- ###################################################################### -->
 ## Associated Function ("Static" Method)
 - A function defined inside an `impl` block that does **not** take a `self` parameter
-- Called using the `Type::function()` syntax (namespace syntax)
+- Called using the `Type::function()` [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) (namespace syntax)
 - Often used for **constructors** (like `new()`) or factory methods
 - Similar to "static methods" in other programming languages
 

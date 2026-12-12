@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 200
 date               : 2025-08-22 17:45:00
-last_modified_date : 2025-10-02 10:45:00
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # From Folders to Crates: A Practical Guide to Modern Rust Module Trees (No mod.rs, No Tears)
@@ -134,7 +134,7 @@ The key point: Here I suppose the `sensors/`, `input/`, and `temp/` directories 
 The compiler needs a module tree to know how to find and link everything. One simple and scalable way is to use **hub files** — small files that declare which modules exist at a given level.
 
 **Note:**
-For what I know, the term *hub files* is absolutely not official. I call these files, *hub files* because they act as connectors in the module tree. As [David Wheeler](https://www.40tude.fr/docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.html#indirection) once said:
+For what I know, the term *hub files* is absolutely not official. I call these files, *hub files* because they act as connectors in the module tree. As [David Wheeler]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) once said:
 
 > “All problems in computer science can be solved by another level of indirection.”
 
@@ -327,9 +327,9 @@ You can also try this:
 
 **What does it show?**
 
-* Each box (node) is a module, trait, struct, or function.
+* Each box (node) is a module, trait, struct, or [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure).
 * Each edge (arrow) describes a relationship:
-    * owns → parent contains the child (module owns a submodule, struct owns a method, etc.).
+    * owns → parent contains the child (module owns a submodule, struct owns a [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), etc.).
     * uses (dashed line) → one element depends on another (e.g. my_sensor1 uses TempSensor).
 
 The output file basically says:
@@ -337,7 +337,7 @@ The output file basically says:
 * TempSensor01 implements TempSensor.
 * get_temp() returns an f64.
 
-The graph is a full semantic map of the crate.
+The graph is a full [semantic]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic) map of the crate.
 
 
 

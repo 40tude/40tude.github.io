@@ -7,7 +7,7 @@ image: docs/06_programmation/cpp/026_cpp_jupyter/assets/img_00.webp
 parent: "C++"
 #math: mathjax
 date: 2025-03-27 11:00:00
-last_modified_date: 2025-03-27 11:00:00
+last_modified_date: 2026-12-12 22:16:39
 ---
 
 # Using C++ in Jupyter Notebooks on Windows
@@ -149,8 +149,8 @@ Select C++17 and live your live...
 <img src="./assets/img_06.webp" alt="dijkstra.ipynb in JupyterLab: a Hello from C++ test cell, then the Dijkstra algorithm code" width="900" loading="lazy"/>
 </div>
 
-In the notebook above I first make a simple test (Hello...) then run the Dijkstra algorithm (read this [page]({%link docs/06_programmation/cpp/002_dijkstra_en_cpp/dijkstra_en_cpp.md%})). Two points :
-1. There is no ``main()`` function
+In the notebook above I first make a simple test (Hello...) then run the Dijkstra [algorithm]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#algorithm) (read this [page]({%link docs/06_programmation/cpp/002_dijkstra_en_cpp/dijkstra_en_cpp.md%})). Two points :
+1. There is no ``main()`` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure)
 1. So far, the notebook and the ``test_dijkstra_03.txt`` file which is opened by the C++ code are both on the Ubuntu host
 
 

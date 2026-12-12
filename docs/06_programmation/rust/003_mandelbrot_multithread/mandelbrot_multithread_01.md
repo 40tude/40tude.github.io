@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 401
 date               : 2025-04-21 12:00:00
-last_modified_date : 2026-12-07 08:49:37
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Multithreaded Mandelbrot Sets in Rust
@@ -33,7 +33,7 @@ last_modified_date : 2026-12-07 08:49:37
 
 ## Introduction
 
-Dans l'[épisode 00]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}), on est parti de zéro pour arriver à une image de l'ensemble de Mandelbrot en couleur, avec une palette qui tient la route. Tout tournait sur un seul thread.
+Dans l'[épisode 00]({%link docs/06_programmation/rust/003_mandelbrot_multithread/mandelbrot_multithread.md%}), on est parti de zéro pour arriver à une image de l'ensemble de Mandelbrot en couleur, avec une palette qui tient la route. Tout tournait sur un seul [thread]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads).
 
 Dans cet épisode, on mesure d'abord le temps de calcul. Ensuite on découpe l'image en bandes, on confie chaque bande à un thread et on compare les timings. Le code de départ est celui de la fin de l'épisode 00.
 
@@ -43,7 +43,7 @@ Dans cet épisode, on mesure d'abord le temps de calcul. Ensuite on découpe l'i
 
 ## Mise en place d'un benchmarking
 
-Avec tout ça on a toujours pas commencé à parler de multithreading mais bon on y arrive... Et afin de pouvoir comparer les gains de performances, on va mettre en place une mesure du temps que prend la fonction ``build_mandelbrot()``. La fonction ``main()`` est la seule impactée. Ci-dessous je ne montre que son code.
+Avec tout ça on a toujours pas commencé à parler de multithreading mais bon on y arrive... Et afin de pouvoir comparer les gains de performances, on va mettre en place une mesure du temps que prend la [fonction]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) ``build_mandelbrot()``. La fonction ``main()`` est la seule impactée. Ci-dessous je ne montre que son code.
 
 ```rust
 
@@ -85,7 +85,7 @@ fn main() {
 ### Explications à propos du code
 
 Dans la fonction ``main()``
-* J'encadre l'appel à la fonction ``build_mandelbrot()`` avec 2 mesures du temps avant d'en afficher la différence en millisecondes.
+* J'encadre l'[appel]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) à la fonction ``build_mandelbrot()`` avec 2 mesures du temps avant d'en afficher la différence en millisecondes.
 * À ce stade, en mode Debug (``cargo run``) on est à 937 ms et en mode Release (``cargo run --release``) on est à 113 ms. Pas mal, pas mal.
 * Sinon, j'en profite aussi pour régler un détail de correspondance de ratio entre les espaces des complexes et des pixels
 * En gros, au tout début de la fonction ``main()`` j'explique que j'ajuste les coordonnées des points ``from`` et ``to`` pour que le rectangle dans l'espace complexe ait, lui aussi, un ratio de 1.33 comme dans l'image 640x480.
@@ -250,7 +250,7 @@ Dans la fonction `mt_build_mandelbrot()`
 * C'est la version multithreaded de `build_mandelbrot()`
 * L'idée, c'est de diviser l'espace des complexes à traiter en 4 bandes horizontales (stripes) puis une fois qu'elles ont été traitées, de les joindre en une seule image et de retourner cette dernière
 * En faisant ainsi :
-    * on se simplifie la vie car il n'y a pas d'accès concurrent à une ressource partagée (chaque thread vie sa vie, construit sa bande de pixels dans son coin)
+    * on se simplifie la vie car il n'y a pas d'accès [concurrent]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#concurrency) à une ressource partagée (chaque thread vie sa vie, construit sa bande de pixels dans son coin)
     * L'inconvénient c'est qu'à la fin il va falloir collecter les bandes et les joindre pour construire l'image finale
 * Au début de la fonction, je fixe arbitrairement le nombre de threads à 4 (on verra plus tard si on peut faire mieux)
 * Je détermine donc la hauteur de chaque bande (480/4 par exemple) et la largeur (la même que celle de l'image finale, 640)

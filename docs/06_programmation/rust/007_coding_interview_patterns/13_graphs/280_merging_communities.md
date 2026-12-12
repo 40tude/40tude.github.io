@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_13.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2026-12-12 16:54:30
+last_modified_date : 2026-12-12 22:16:39
 ---
 
 # Merging Communities
@@ -46,7 +46,7 @@ last_modified_date : 2026-12-12 16:54:30
 * O(1) in time because 
     * `find()` with size and path compression optimization branches are very short. It is constant-time in most cases 
     * `get_size()` uses `find()` so it is amortized O(1)
-* O(n) in space because the Union-Find data structure has 2 array of size  `n`. The space for the recursive call stack is amortized O(1) since the branches are very short 
+* O(n) in space because the Union-Find data structure has 2 array of size  `n`. The space for the recursive [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) stack is amortized O(1) since the branches are very short 
 
 
 
