@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 math: mathjax
 date: 2013-09-25 01:21:17
-last_modified_date: 2026-12-12 23:44:18
+last_modified_date: 2026-12-12 23:52:45
 ---
 
 
@@ -24,6 +24,18 @@ last_modified_date: 2026-12-12 23:44:18
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## TL;DR
+{: .no_toc }
+
+* **2013** : je suis énervé. Calculatrices et AlgoBox, c'est non. Il faut faire pratiquer les élèves sur des outils standards. Mon triplet gagnant de l'époque : [Ideone](https://ideone.com/){:target="_blank"} + C++ + Ruby.
+* **2025** : en relisant le billet, je reste globalement d'accord avec ce que je disais, sauf que je propose [ideone.com + Python](https://ideone.com/l/python-3){:target="_blank"} comme ticket gagnant. Je dis ideone.com car si je dis [Google Colab](https://colab.google/){:target="_blank"} j'ai tous les profs qui vont venir manifester devant chez moi, crier au loup, parler de perte de souveraineté, j'en passe et des meilleures.
+* **2026** : je vote pour Python comme langage et [Jupyter](https://jupyter.org/){:target="_blank"} comme environnement. Allez lire ce billet qui parle [d'intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"} par exemple.
+* Heu... Sinon, vous savez si y a encore des maths en première ? Je sais plus trop, j'ai un peu lâché l'affaire.
+
+
 <!-- The first img is NOT lazy -->
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
@@ -33,23 +45,6 @@ last_modified_date: 2026-12-12 23:44:18
 />
 <figcaption>Apprendre à programmer en classe, oui, mais avec quels outils ?</figcaption>
 </figure>
-
-
-
-
-{: .fortytude-title }
->Décembre 2026
->
-> Je vote pour Python comme langage et [Jupyter](https://jupyter.org/){:target="_blank"} comme environnement. Allez lire ce billet qui parle [d'intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"} par exemple.
-
-
-
-
-
-{: .note-title }
->Janvier 2025
->
->Je viens de relire en diagonale ce que j'avais écrit en 2013. Je reste globalement d'accord avec tout ce que je disais sauf qu'aujourd'hui je propose [ideone.com + Python](https://ideone.com/l/python-3){:target="_blank"} comme ticket gagnant. Je dis ideone.com car si je dis [Google Colab](https://colab.google/){:target="_blank"} j'ai tous les profs qui vont venir manifester devant chez moi, crier au loup, parler de perte de souveraineté, j'en passe et des meilleures. Heu... Sinon, vous savez si y a encore des maths en 2025 en première ? Je sais plus trop, j'ai un peu lâché l'affaire.
 
 
 
@@ -156,14 +151,17 @@ C'est dur, c'est sans doute un peu sectaire et cela demanderait un peu plus de d
 
 De loin le langage avec lequel je suis le plus à l'aise alors vérifiez tout ce que je vais dire. Quoi qu'il en soit, c'est du standard de chez standard mais le langage est "vieux". Attention je dis ça avec beaucoup de respect mais bon du côté des fonctions à utiliser ça sent vraiment le sapin... Un exemple ?
 
+{: .note }
+> Dans les codes de ce billet, les commentaires et les messages sont en anglais. C'est mon choix : c'est la langue de la doc, des forums et de la plupart des projets que vous croiserez. Bien sûr, rien ne vous empêche de commenter en français. Le pire qui puisse arriver, c'est de ne **pas** mettre de commentaire du tout.
+
 ```c
 #include <stdio.h>
 
 int main(){
 
-    char name[10] ;
+    char name[10] ;                 // room for 9 characters + the terminating null
 
-    scanf("%s",name);
+    scanf("%s",name);               // no length check: what if the name is longer?
     printf("Hello %s\n", name) ;
     return 0;
 }
@@ -204,17 +202,18 @@ Du calme... Moi, y a une chose qui me gêne : le tout objet. Franchement, je tro
 À titre d'exemple voilà un bout de code pour trouver les racines d'un polynôme de degré 2 (vous noterez au passage que les variables ne sont pas déclarées et n'ont pas, a priori, de type particulier, ce qui va à l'encontre de ce qui est fait dans AlgoBox) :
 
 ```ruby
-def cherche(a, b, c)
-  d = b*b - 4*a*c
+# Print the real roots of a*x^2 + b*x + c
+def find_roots(a, b, c)
+  d = b*b - 4*a*c                   # discriminant
   if (d>=0)
     x1 = (-b + Math.sqrt(d))/(2*a)
     x2 = (-b - Math.sqrt(d))/(2*a)
-    printf("x=%.2f, x=%.2f\n", x1, x2)
+    printf("x1=%.2f, x2=%.2f\n", x1, x2)
   end
 end
 
-cherche(1, 4, 4)
-cherche(1, 2, 4)
+find_roots(1, 4, 4)                 # d = 0: double root, x1 = x2 = -2
+find_roots(1, 2, 4)                 # d < 0: no real root, prints nothing
 ```
 
 
@@ -249,16 +248,17 @@ using namespace std;
 
 int main() {
 
+    // Coefficients of a*x^2 + b*x + c
     double a=1.0;
     double b=4.0;
     double c=4.0;
 
-    double d = b*b - 4*a*c;
+    double d = b*b - 4*a*c;         // discriminant
 
     if (d>=0){
         double x1 = (-b - sqrt(d))/(2*a);
         double x2 = (-b + sqrt(d))/(2*a);
-        cout << "Les solutions sont   : " << x1 << " et " << x2 << endl;
+        cout << "The roots are: " << x1 << " and " << x2 << endl;
     }
 }
 ```
@@ -273,25 +273,27 @@ using namespace std;
 
 int main() {
 
-    cout << "Entrez les 3 coefficients du trinôme : ";
+    // Read the coefficients of a*x^2 + b*x + c
+    cout << "Enter the 3 coefficients of the quadratic: ";
 
     double a, b, c;
     cin >> a >> b >> c;
 
-    double d = b*b - 4*a*c;
-    cout << "Le trinôme a pour discriminant  : " << d << endl;
+    double d = b*b - 4*a*c;         // discriminant
+    cout << "Discriminant: " << d << endl;
 
+    // The sign of the discriminant gives the number of real roots
     if (d<0){
-        cout << "Il n'y a pas de solution dans R" << endl;
+        cout << "No real root" << endl;
     }else if(d==0){
-        cout << "Il y a une unique solution dans R" << endl;
+        cout << "One real root" << endl;
         double x = -b/(2*a);
-        cout << "La solution est      : " << x << endl;
+        cout << "The root is: " << x << endl;
     }else{
-        cout << "Il y a deux solutions dans R" << endl;
+        cout << "Two real roots" << endl;
         double x1 = (-b - sqrt(d))/(2*a);
         double x2 = (-b + sqrt(d))/(2*a);
-        cout << "Les solutions sont   : " << x1 << " et " << x2 << endl;
+        cout << "The roots are: " << x1 << " and " << x2 << endl;
     }
     return 0;
 }
@@ -328,16 +330,17 @@ Je ne demande pas non plus qu'on revienne au programme d'après-guerre. Je dis s
 ```python
 import math
 
+# Coefficients of a*x^2 + b*x + c
 a = 1.0
 b = 4.0
 c = 4.0
 
-d = b**2 - 4*a*c
+d = b**2 - 4*a*c  # discriminant
 
 if d >= 0:
     x1 = (-b - math.sqrt(d)) / (2 * a)
     x2 = (-b + math.sqrt(d)) / (2 * a)
-    print(f"Les solutions sont : {x1} et {x2}")
+    print(f"The roots are: {x1} and {x2}")
 ```
 
 
