@@ -85,3 +85,4 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 | 2026-12-09 | bernoulli | `f522d0f9` | #43 | Erreur corrigée : `dy` dans l'exemple, `u = 1/h` au lieu de `1/y`. Lien Verhulst mort remplacé par Wikipédia. |
 | 2026-12-09 | rust-fp | `11890807` | #44 | Erreur corrigée : boucle démarrant à `len()-2`, "greater than or equal". `book_cover.png` à convertir. |
 | 2026-12-09 | pourcentages | `4141af8d` | #45 | 25 images converties en `<figure>`. Intégrales sans `dt`, "Surface Rouge" au lieu de "Verte", `S_{10-3}`. |
+| 2026-12-12 | algorithmie | `7804101e` | #90 | Modifs de l'auteur commitées avant (`7a420562`). Erreur corrigée : priorité des opérateurs dans le code Ruby. `fortytude-title` sans point, `#ANCHOR` résolu. |
