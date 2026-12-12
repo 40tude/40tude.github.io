@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Lowest Common Ancestor
@@ -53,7 +53,7 @@ We know
 * Rust : come back on `.as_mut()`, `.as_deref()`         -->
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 ## V1
@@ -786,7 +786,7 @@ fn main() {
 * No more unsafe code section
 * No need for ``RefCell`` because the content of the tree is not mutable
 * `Rc::ptr_eq(&node_a, &node_b)`
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 

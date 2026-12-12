@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_02.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Pair Sum - Unsorted
@@ -59,7 +59,7 @@ One pass
 * Add comments in the source code        
  -->
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 
@@ -112,7 +112,7 @@ fn pair_sum_unsorted_two_pass(nums: &[i32], target: i32) -> Option<(usize, usize
 ## One pass
 
 * We can have **one** pass if we fill the hash map and look for the complement at the same time
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 
 
 

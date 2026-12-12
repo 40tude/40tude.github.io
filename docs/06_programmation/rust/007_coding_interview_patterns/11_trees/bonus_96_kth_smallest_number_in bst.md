@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_11.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Kth Smallest Number in a Binary Search Tree
@@ -39,7 +39,7 @@ last_modified_date : 2025-06-22 09:00:00
 
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 ## V1 - Recursive
@@ -157,7 +157,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 **About Rust :**
 * Based on V2 (see ``189_intro.ipynb``) for easy tree building
 * Use an **accumulator**
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 
@@ -389,7 +389,7 @@ fn main() { // no main() if this code runs in a Jupyter cell
 * `let mut stack: Vec<&TreeNode> = Vec::new();`. 
 * We now use a stack of `&TreeNode` rather than `&Box<TreeNode>`
 * Use a ``loop`` to shorten the code
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 

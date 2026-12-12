@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_03.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Remove the kth Last Node From a Linked List
@@ -34,7 +34,7 @@ last_modified_date : 2025-06-22 09:00:00
 * Comments on Rust implementation
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 
@@ -324,7 +324,7 @@ fn remove_kth_last_node(head: Link, k: usize) -> Link {
 trailer_borrow.next = to_remove.borrow().next.clone(); 
 ```
 * There is a cost at runtime because... There is no free lunch.
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 

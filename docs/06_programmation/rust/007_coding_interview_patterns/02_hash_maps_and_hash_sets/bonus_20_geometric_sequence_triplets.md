@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_02.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-25 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Geometric Sequence Triplets
@@ -84,7 +84,7 @@ If **Input:** nums = [2, 1, 2, 4, 8, 8], r = 2 then **Output:** 5
  -->
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 

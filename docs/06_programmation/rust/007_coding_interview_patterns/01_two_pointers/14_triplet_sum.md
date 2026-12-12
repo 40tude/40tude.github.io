@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Triplet Sum
@@ -56,7 +56,7 @@ Here, log is indeed base-2 logarithm
 * Add comments in the source code        
  -->
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 
@@ -136,7 +136,7 @@ fn triplet_sum(mut nums: Vec<i32>) -> Vec<Vec<i32>> {
 ## Use custom types
 
 **About Rust :**
-* <span style="color:lime"><b>Preferred solution?</b></span>
+* <span style="color:#b54708"><b>Preferred solution?</b></span>
 * Pair and Triplet
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 

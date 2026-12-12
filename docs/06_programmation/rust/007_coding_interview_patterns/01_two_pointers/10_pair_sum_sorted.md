@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_01.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Pair Sum - Sorted
@@ -61,7 +61,7 @@ last_modified_date : 2025-06-22 09:00:00
 * Add comments in the source code        
  -->
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 
@@ -172,7 +172,7 @@ fn pair_sum_sorted(nums: &[i32], target: i32) -> Result<(usize, usize), PairNotF
 
 
 ## Returns an `Option<T>` 
-* <span style="color:lime"><b>Preferred solution?</b></span>
+* <span style="color:#b54708"><b>Preferred solution?</b></span>
 * Because not finding a pair may not be considered as an error
 * ``pair_sum_sorted()`` continue to accept reference to array or vector 
 * When found, the 2 indices are returned in a tuple.

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_08.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Median of an Integer Stream
@@ -50,7 +50,7 @@ last_modified_date : 2025-06-22 09:00:00
  -->
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 ## First version
@@ -123,7 +123,7 @@ fn main(){   // no main() if this code runs in a Jupyter cell
 
 ## Other test
 * Check ``.add()`` and the `n <= *self.left_half.peek().unwrap()`
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 
 
 ```rust

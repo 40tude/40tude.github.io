@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Find the Median From Two Sorted Arrays
@@ -64,14 +64,14 @@ Brute force
 * `let (mut left, mut right) = (0, m);`
 * `let l2_index = half_total_len.saturating_sub(l1_index + 1).saturating_sub(1); `
 * `let l1 = nums1.get(l1_index).map_or(f64::NEG_INFINITY, |&x| x as f64);`
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 <!-- <span style="color:red"><b>TODO : </b></span> 
 * Add comments in the source code        
  -->
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_06.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Matrix Search
@@ -62,7 +62,7 @@ Building a flatten ordered array take O(m x n) in time and O(m x n) in space
 **About Rust :**
 * `fn matrix_search(matrix: &[Vec<i32>], target: i32)` rather than `fn matrix_search(matrix: &Vec<Vec<i32>>, target: i32)`
 * `match matrix[r][c].cmp(&target)`
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 * **YES** : tested on the [Rust Playground](https://play.rust-lang.org/)
 
 <!-- <span style="color:red"><b>TODO : </b></span> 
@@ -70,7 +70,7 @@ Building a flatten ordered array take O(m x n) in time and O(m x n) in space
  -->
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 

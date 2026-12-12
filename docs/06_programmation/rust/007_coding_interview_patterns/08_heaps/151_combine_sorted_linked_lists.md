@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/007_coding_interview_patterns/assets/chap_08.w
 parent: "Coding Interview Patterns in Rust"
 #math: mathjax
 date               : 2025-06-22 09:00:00
-last_modified_date : 2025-06-22 09:00:00
+last_modified_date : 2026-12-12 16:54:30
 ---
 
 # Combine Sorted Linked Lists
@@ -49,7 +49,7 @@ last_modified_date : 2025-06-22 09:00:00
  -->
 
 
-<!-- * <span style="color:lime"><b>Preferred solution?</b></span>      -->
+<!-- * <span style="color:#b54708"><b>Preferred solution?</b></span>      -->
 
 
 ## First version
@@ -174,7 +174,7 @@ fn main(){   // no main() if this code runs in a Jupyter cell
 * We may not want to apply the reversed comparaison to the Node because the need is only within the heap. 
 * In a larger application if we compare Node we may want to do the comparaison the right way, not the reversed way
 * We can create a ``HeapNode`` with a specific reversed compare which will be used only in the heap
-* <span style="color:lime"><b>Preferred solution?</b></span> 
+* <span style="color:#b54708"><b>Preferred solution?</b></span> 
 
 
 
