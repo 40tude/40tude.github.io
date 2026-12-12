@@ -6,14 +6,14 @@ image: docs/99_divers/000_gravel_rc_520/assets/image-1-1.webp
 parent: "Divers"
 #math: mathjax
 date: 2023-04-24 23:12:00
-last_modified_date: 2026-12-12 17:44:09
+last_modified_date: 2026-12-12 18:28:49
 ---
 
 # Gravel RC 520
 
 ## Introduction
 
-Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des [roulages moto]({%link docs/07_moto/rsv4_sur_circuit/index.md%}){:target="_blank"}, en ce moment je cours et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
+Je ne suis pas un fan de vélo, je n'y connais rien et je ne pense pas que je vais devenir un passionné. Cela dit, afin d'avoir la forme lors des [roulages moto]({%link docs/07_moto/rsv4_sur_circuit/index.md%}){:target="_blank"}, en ce moment je [cours]({%link docs/99_divers/008_debuter_la_course_a_pied/debuter_la_course_a_pied.md%}) et je marche beaucoup (de mon point de vue en tout cas) et je n'ai pas envie de me blesser. Comme les mairies n'ont plus de sous, elles ne chauffent plus les piscines et donc l'autre alternative en termes de sport "porté" c'était le vélo.
 
 ## La démarche
 
@@ -336,7 +336,7 @@ Sinon j'ai acheté et installé des pédales "réversibles". D'un côté elles s
 
 Je n'ai pas encore trouvé de chaussures. Il n'y a pas de stock dans les magasins (ou alors en 47...) et je n'ai pas le courage d'acheter des chaussures en ligne. Ça me saoule un peu ces histoires d'ailleurs.
 
-Sinon j'ai commandé et installé un support Quad Lock pour le téléphone. Je n'ai même pas cherché ailleurs. J'utilise des Quad Lock sur mes motos et j'en suis très content. J'ai donc commandé direct (j'ai même pris un brassard Quad Lock pour fixer le portable au bras quand je vais courir).
+Sinon j'ai commandé et installé un support Quad Lock pour le téléphone. Je n'ai même pas cherché ailleurs. J'utilise des Quad Lock sur mes motos et j'en suis très content. J'ai donc commandé direct (j'ai même pris un brassard Quad Lock pour fixer le portable au bras quand je vais [courir]({%link docs/99_divers/008_debuter_la_course_a_pied/debuter_la_course_a_pied.md%})).
 
 <div align="center">
 <img src="./assets/20230504_162237-scaled.webp" alt="Support de téléphone Quad Lock bleu fixé sur la potence" width="600" loading="lazy"/>
