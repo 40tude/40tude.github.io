@@ -94,3 +94,4 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 | 2026-12-13 | sos-2-ep0 | `0ac04c0f` | #97 | Lancé par split-article. 41 images en `<figure>` avec légendes. Erreurs corrigées : `--rm`, `bochs.c`, `sos2.bin` (x2). `.gitignore.txt` du script signalé. |
 | 2026-12-13 | dette-france | `77a7fa67` | #98 | Lancé par split-article. 64 liens ciblés, fragments `#:~:text=` retirés, ~50 corrections FR. Signalés : somme 89 vs 99 %, "loi TEPA dès 2018". |
 | 2026-12-13 | windows-10-debloat | `5707fa16` | #99 | Lancé par split-article. 122 images en `<figure>` avec légendes. Erreurs corrigées : CTRL+SHIFT+ESC, tiret de `Checkpoint-Computer`, 4 ancres cassées. Autoliens `<url>` convertis. |
+| 2026-12-13 | crible-eratosthene | `2a7129e3` | #100 | Lancé par split-article. 53 blocs de code typés (`nasm` au lieu de `bash`). Erreurs corrigées : `stdlio.h`, tableau static en BSS (pas le tas), 2^32-1, démonstration ("composé", `<`), `(100-5)/3`. |
