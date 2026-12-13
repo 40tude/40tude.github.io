@@ -11,7 +11,7 @@ twitter:
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:44:01
-last_modified_date: 2026-12-13 23:09:35
+last_modified_date: 2026-12-13 23:13:39
 ---
 
 # {{ page.title }}
@@ -32,6 +32,19 @@ last_modified_date: 2026-12-13 23:09:35
 >
 > * [Épisode 00]({%link docs/06_programmation/c/000_crible_eratosthene/crible_eratosthene.md%}) : le code initial, la mesure précise du temps, puis moins de traitements : on saute les nombres pairs et on s'arrête à la racine de MAXN.
 > * [Épisode 01]({%link docs/06_programmation/c/000_crible_eratosthene/crible_eratosthene_01.md%}) **(vous êtes ici)** : l'organisation des données, le tableau de bits, les macros à la place des fonctions, les bonnes boucles et la dernière version du code.
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## TL;DR
+{: .no_toc }
+
+* Le tableau ne stocke plus les nombres mais un simple drapeau : plus de boucle de remplissage, un tableau `static` est déjà à zéro.
+* Un tableau de bits remplace le tableau d'entiers : plus lent en mode debug, mais en release on passe de 0.134 sec à 0.025 sec.
+* Remplacer les fonctions par des macros n'apporte rien. Ne plus rayer les multiples pairs ni les multiples déjà rayés divise le temps par 2.
+* Une boucle while décroissante et un tableau d'entiers 32 bits finissent le travail : environ 7 ms, soit 65 fois plus vite que la première version en release.
+
 
 
 
@@ -368,28 +381,28 @@ Count : 348513
 
 Ce n'est pas toujours possible. Cela dit ici on a de la chance car on ne fait que des divisions par 8, des divisions modulo 8 et des décalages de bit à gauche. Reprenons le code de SetTo1 et modifions-le petit à petit.
 
-```text
-Pas de modif :
+```c
+// No change
 unsigned int segment = n/8;
 unsigned int offset = n%8;
 Primes[segment] = Primes[segment] | (1<<offset);
 
-Modif 1 :
-unsigned int segment = n>>3;     // une division par 8 c'est 3 décalages à droite
-unsigned int offset = n & (8-1); // parce que 8 est une puissance de deux
+// Change 1
+unsigned int segment = n>>3;     // dividing by 8 is shifting right by 3
+unsigned int offset = n & (8-1); // because 8 is a power of two
 Primes[segment] = Primes[segment] | (1<<offset);
 
-Modif 2 :
+// Change 2
 unsigned int offset = n & 7;
 Primes[n>>3] = Primes[n>>3] | (1<<offset);
 
-Modif 3 :
+// Change 3
 Primes[n>>3] = Primes[n>>3] | (1<<(n&7));
 
-Modif 4 :
+// Change 4
 Primes[n>>3] |= (1<<(n&7));
 
-Modif 5 :
+// Change 5
 *(Primes+(n>>3)) |= (1<<(n&7));
 ```
 

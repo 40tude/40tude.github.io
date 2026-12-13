@@ -11,7 +11,7 @@ twitter:
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:43:01
-last_modified_date: 2026-12-13 23:01:44
+last_modified_date: 2026-12-13 23:13:39
 ---
 
 # {{ page.title }}
@@ -32,6 +32,19 @@ last_modified_date: 2026-12-13 23:01:44
 >
 > * [Épisode 00]({%link docs/06_programmation/c/000_crible_eratosthene/crible_eratosthene.md%}) **(vous êtes ici)** : le code initial, la mesure précise du temps, puis moins de traitements : on saute les nombres pairs et on s'arrête à la racine de MAXN.
 > * [Épisode 01]({%link docs/06_programmation/c/000_crible_eratosthene/crible_eratosthene_01.md%}) : l'organisation des données, le tableau de bits, les macros à la place des fonctions, les bonnes boucles et la dernière version du code.
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## TL;DR
+{: .no_toc }
+
+* Objectif : compter le plus vite possible les nombres premiers inférieurs à 5 000 000 avec le crible d'Ératosthène, en C sous Windows.
+* On chronomètre avec QueryPerformanceCounter et on ne mesure que le calcul, pas les affichages à l'écran.
+* La somme et le nombre de nombres premiers (838 596 693 108 et 348 513) valident chaque version. La somme ne tient pas dans un entier 32 bits : il faut un `unsigned long long`.
+* Sauter les nombres pairs, partir de `i*i` et s'arrêter à $$\sqrt{MAXN}$$ : en mode debug, on passe de 7.57 sec à 1.95 sec.
+
 
 
 
