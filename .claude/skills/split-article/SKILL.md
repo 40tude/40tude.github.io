@@ -52,6 +52,9 @@ continued", TL;DRs, navigation).
 8. **Tracking issue.** In #93, tick the article's box (`gh issue view 93 --json body`, replace
    `- [ ]` by `- [x]` on the line holding the path, `gh issue edit 93 --body-file`), then add a
    comment: commit sha and the episode table (file, words, subject). Bilingual pair: tick both.
+   Before `gh issue edit`, check that the new body differs from the old one by exactly one
+   `- [ ]` -> `- [x]` on the line holding the path (two for a bilingual pair); otherwise stop
+   and report. A silent no-op once left SOS2 Episode 0 unticked.
 9. **Report** in the chat (French), see below.
 10. **Improve the skill.** Propose at most two lessons from this run. Write them to
     `lessons.md` or `checklist.md` only after the user agrees.
