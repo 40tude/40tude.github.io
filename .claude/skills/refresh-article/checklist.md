@@ -137,6 +137,9 @@ Canonical block (VS Code snippet `vid`):
   becomes this block. Keep the video ID and the `start` time.
 * `title` = what the video is (accessibility), `figcaption` = why it is there.
 * An embed before ~1,000 words of text: report it, do not move it.
+* Blocks inside `<!-- ... -->` are left as they are. A regex that converts images or videos
+  must skip them (e.g. a `(?<!<!-- )` lookbehind), and the script asserts the expected
+  number of matches so a commented copy cannot slip through.
 * Before converting, query `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json`
   for each ID: a 200 gives the real video title (use it for `title`); a 403 means the owner
   blocks embedding (or the video is gone): report it in the issue, do not remove the block.

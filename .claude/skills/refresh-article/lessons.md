@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 course-a-pied: the regex converting legacy `<div><iframe>` blocks also caught a
+  commented-out copy (`<!-- <div align="center"><iframe ...> -->`); the script's assert
+  stopped it. Now in checklist section 5.
 * 2026-12-13 crible-eratosthene: auto-tagging bare fences (`text` if the first line starts
   with a digit) mislabeled the C snippet `1<<offset`; old articles also tag assembly as
   `bash`. Review every auto-tagged fence by hand.
