@@ -66,7 +66,6 @@ Si tu es jeune, beau et sportif... Passe ton chemin, cette page n'est pas pour t
 <img src="./assets/img1.webp"
     alt="Coureur athlétique en maillot jaune fluo qui court dans les herbes en montagne"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>On part de zéro : pas besoin de ressembler à ce coureur pour s'y mettre</figcaption>
 </figure>
