@@ -46,7 +46,6 @@ En plus, tout est encore trempé (barnum, matériel, combine, intérieur de casq
 <img src="./assets/img00.webp"
     alt="Barnum noir XLMOTO réparé de fortune sur l'aire plane grise et humide, quelques pilotes abrités dessous."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le barnum tient encore.</figcaption>
 </figure>

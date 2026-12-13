@@ -36,7 +36,6 @@ Au final j'arrive à ça :
 <img src="./assets/img00.webp"
     alt="Cale-pieds réglable en aluminium et sélecteur côté gauche du ZX6R, descendus au maximum"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Côté gauche, descendu au maximum.</figcaption>
 </figure>

@@ -38,7 +38,6 @@ J'ai commencé par emmener encore 12 fois trop de matériel. Cela dit j'avais pr
 <img src="./assets/img00.webp"
     alt="ZX6R dans le garage à côté de bacs plastique, jerrican, rallonge et pieds de barnum prêts à charger"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Encore 12 fois trop de matériel.</figcaption>
 </figure>

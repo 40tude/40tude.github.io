@@ -38,7 +38,6 @@ La raison pour laquelle je me suis intéressé aux commandes reculées, c'est ç
 <img src="./assets/img00.webp"
     alt="Commande reculée gauche de la ZX6R, la tige du sélecteur et la biellette forment un angle loin des 90 degrés"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>L'angle entre la tige et la biellette n'est pas à 90°.</figcaption>
 </figure>

@@ -52,7 +52,6 @@ J'en ai profité aussi pour compléter ma feuille de notes.
 <img src="./assets/img00.webp"
     alt="Plan du circuit du Val de Vienne annoté à la main, notes de freinage, de trajectoire et de points de corde pour chaque virage"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Ma feuille de notes pour le Vigeant.</figcaption>
 </figure>

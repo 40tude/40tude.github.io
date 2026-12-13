@@ -47,7 +47,6 @@ Je ne l'avais jamais fait et finalement ça s'est plutôt bien goupillé. Tiens,
 <img src="./assets/img00.webp"
     alt="Jeu de plaquettes de frein SBS Dual Carbon Racing 838DC dans son emballage, étiquette à 84 euros"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Les plaquettes SBS Dual Carbon.</figcaption>
 </figure>

@@ -44,7 +44,6 @@ Mes enfants m'ont offert un manomètre de précision de chez Prisma (page du rev
 <img src="./assets/img00.webp"
     alt="Manomètre numérique Prisma bleu tenu en main au-dessus d'un pneu, l'écran affiche la pression et la température ambiante."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le manomètre Prisma.</figcaption>
 </figure>

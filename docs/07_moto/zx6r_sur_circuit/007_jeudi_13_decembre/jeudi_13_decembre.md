@@ -40,7 +40,6 @@ Du coup j'ai déplacé le boitier Power Commander V5 (PCV5) mais on en parlera u
 <img src="./assets/img00.webp"
     alt="Boîtiers de l'ECU et du Power Commander sous la boucle arrière de la ZX6R, maintenus par des colliers Rilsan"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>L'état de départ : tout tient avec des Rilsan.</figcaption>
 </figure>

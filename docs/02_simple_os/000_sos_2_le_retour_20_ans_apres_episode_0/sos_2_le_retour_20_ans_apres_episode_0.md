@@ -61,7 +61,6 @@ last_modified_date: 2026-12-13 19:17:47
 <img src="./assets/image-2.webp"
     alt="Logo de SOS Fantômes 2 : le fantôme barré fait un V avec deux doigts, clin d'oeil au 2 de SOS2"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>SOS2, clin d'œil au 2 de SOS Fantômes</figcaption>
 </figure>

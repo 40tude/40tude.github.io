@@ -37,7 +37,6 @@ Ce n'est pas le plus important mais ça y est j'ai le manuel d'atelier sous poch
 <img src="./assets/img00.webp"
     alt="Manuel d'atelier du ZX6R imprimé, rangé sous pochettes plastique dans un classeur posé sur l'établi"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le manuel d'atelier, enfin sur papier.</figcaption>
 </figure>

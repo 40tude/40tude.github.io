@@ -34,7 +34,6 @@ J'exagère à peine... Il s'agit de la seconde vis BTR qui tient le carter de ch
 <img src="./assets/img00.webp"
     alt="Vis BTR du carter de chaîne, la plus proche de la roue arrière, sur le bras oscillant de la ZX6R"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>La vis récalcitrante du carter de chaîne.</figcaption>
 </figure>

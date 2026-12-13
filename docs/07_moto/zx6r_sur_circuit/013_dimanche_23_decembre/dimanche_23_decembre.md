@@ -40,7 +40,6 @@ Voilà les candidates. À gauche on a de la ferraille, au milieu de l'alu et à 
 <img src="./assets/img00.webp"
     alt="Trois pattes de fixation brutes posées sur un torchon avec leur visserie : une en acier, une en alu, une galvanisée"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Les trois candidates avant peinture.</figcaption>
 </figure>

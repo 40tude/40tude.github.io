@@ -38,7 +38,6 @@ Allez, c'est parti, je commence par enlever carénage, selle, réservoir...
 <img src="./assets/img00.webp"
     alt="ZX6R sans carénage, selle ni réservoir sur béquilles dans le garage, haut moteur à nu"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Kawette déshabillée.</figcaption>
 </figure>

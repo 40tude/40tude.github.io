@@ -34,7 +34,6 @@ La veille, Météo France prévoit des éclaircies le matin et malheureusement d
 <img src="./assets/img00.webp"
     alt="Capture de l'application Météo-France pour le samedi 13 mai : soleil le matin, averses orageuses annoncées l'après-midi."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>La prévision de la veille.</figcaption>
 </figure>

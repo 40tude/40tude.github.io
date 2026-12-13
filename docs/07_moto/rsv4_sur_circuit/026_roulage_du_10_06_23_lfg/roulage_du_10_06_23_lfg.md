@@ -48,7 +48,6 @@ Levé 6 h 30, douche, un thé vert à 7 h et départ pour le circuit vers 7 h 15
 <img src="./assets/img00.webp"
     alt="Panneau du Pôle de Loisirs Mécaniques de La Ferté-Gaucher avec le plan du site et la légende des activités."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le plan du pôle mécanique.</figcaption>
 </figure>

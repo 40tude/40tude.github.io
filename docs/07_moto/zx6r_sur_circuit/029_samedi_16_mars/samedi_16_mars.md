@@ -83,7 +83,6 @@ La semaine passée j'ai visionné pas mal de tours de piste sur YouTube et j'ai 
 <img src="./assets/img00.webp"
     alt="Plan du circuit des Écuyers vu du dessus, points de corde et de freinage annotés en rouge et orange"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le plan des Écuyers annoté pendant la préparation.</figcaption>
 </figure>

@@ -34,7 +34,6 @@ J'ai reçu aujourd'hui les entretoises qui vont remplacer avantageusement le mon
 <img src="./assets/img00.webp"
     alt="Entretoise et écrou posés sur un silent bloc de la boucle arrière, l'autre fixation encore sous le chatterton"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le montage initial, à remplacer.</figcaption>
 </figure>

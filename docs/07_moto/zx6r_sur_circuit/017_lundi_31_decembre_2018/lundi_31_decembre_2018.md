@@ -39,7 +39,6 @@ Je suis toujours en attente des pièces commandées et j'ai hâte d'aller chez K
 <img src="./assets/img00.webp"
     alt="Écrou pincé en acier zingué, vu de trois quarts sur fond blanc"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Un écrou pincé M5, pour démonter la selle avec une seule clé.</figcaption>
 </figure>

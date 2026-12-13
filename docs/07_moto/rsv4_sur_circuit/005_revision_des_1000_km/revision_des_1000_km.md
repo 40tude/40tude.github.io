@@ -38,7 +38,6 @@ Sinon, rien à voir avec la révision mais pendant l'attente je suis tombé sur 
 <img src="./assets/img00.webp"
     alt="Aprilia RSV4 dans la file d'attente de la concession, entourée de scooters et de KTM"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Rosalie au milieu des scooters.</figcaption>
 </figure>

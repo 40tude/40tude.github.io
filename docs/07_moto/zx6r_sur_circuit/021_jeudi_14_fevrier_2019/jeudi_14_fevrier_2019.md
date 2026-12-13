@@ -37,7 +37,6 @@ J'ai reçu aujourd'hui la fourche et l'amortisseur arrière de chez [Delcamp Ene
 <img src="./assets/img00.webp"
     alt="Carton ouvert au sol, rempli de papier kraft et de papier bulle autour des éléments de suspension"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le colis de Delcamp Energie à l'arrivée.</figcaption>
 </figure>

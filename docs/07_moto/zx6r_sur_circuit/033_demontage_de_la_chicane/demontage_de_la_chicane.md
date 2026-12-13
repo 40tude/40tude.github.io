@@ -50,7 +50,6 @@ Enfin bref, c'est bon, je sais ce que j'ai comme silencieux.
 <img src="./assets/img00.webp"
     alt="Sortie du silencieux Arrow en carbone du ZX6R, cerclage inox et chicane visibles au centre"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le silencieux Arrow Race-Tech.</figcaption>
 </figure>

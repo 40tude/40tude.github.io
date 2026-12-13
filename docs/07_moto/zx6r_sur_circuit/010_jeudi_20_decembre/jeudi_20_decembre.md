@@ -48,7 +48,6 @@ Quoi qu'il en soit, j'ai pu sortir Kawette pour lui faire prendre un premier cou
 <img src="./assets/img00.webp"
     alt="ZX6R mouillée sur une terrasse après le Karcher, selle protégée par un sac poubelle, béquille arrière maison"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Kawette après son premier coup de Karcher.</figcaption>
 </figure>

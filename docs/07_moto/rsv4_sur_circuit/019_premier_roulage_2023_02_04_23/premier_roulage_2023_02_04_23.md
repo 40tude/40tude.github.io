@@ -46,7 +46,6 @@ Arrivé au circuit à 7 h, il fait encore nuit et 6 °C. Le sol est mouillé, l'
 <img src="./assets/img00.webp"
     alt="Écran de l'autoradio du Duster qui affiche 6 °C et 7 h 08 à l'arrivée au circuit."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>6 °C à 7 h 08.</figcaption>
 </figure>

@@ -41,7 +41,6 @@ Je n'avais pas encore vu mais en nettoyant la moto, j'ai remarqué que sur le s�
 <img src="./assets/img00.webp"
     alt="Sélecteur de vitesse de l'Aprilia RSV4, embout caoutchouc monté sur une came réglable"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>La came réglable du sélecteur.</figcaption>
 </figure>

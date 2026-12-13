@@ -37,7 +37,6 @@ Classiquement, je commence par dévisser le bouchon du bocal. Là, je trouve... 
 <img src="./assets/img00.webp"
     alt="Bouchon du bocal de liquide de frein retourné sur un chiffon, membrane couverte de gouttelettes foncées"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le bouchon du bocal : eau ou Lockheed ?</figcaption>
 </figure>
