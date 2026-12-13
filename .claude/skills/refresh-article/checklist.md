@@ -133,6 +133,9 @@ Canonical block (VS Code snippet `vid`):
   becomes this block. Keep the video ID and the `start` time.
 * `title` = what the video is (accessibility), `figcaption` = why it is there.
 * An embed before ~1,000 words of text: report it, do not move it.
+* Before converting, query `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json`
+  for each ID: a 200 gives the real video title (use it for `title`); a 403 means the owner
+  blocks embedding (or the video is gone): report it in the issue, do not remove the block.
 
 ## 6. Links
 
@@ -169,3 +172,5 @@ Canonical block (VS Code snippet `vid`):
 * Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
   variable, wrong side of an equation).
 * No en dash or em dash added by the skill.
+* Notes typed as consecutive lines with no blank line between them render as one paragraph:
+  turn them into a bullet list (bold label for a numbered sub-topic), without rewording.

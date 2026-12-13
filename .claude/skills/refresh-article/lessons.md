@@ -9,6 +9,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 sucre: YouTube oEmbed check (real titles, 403 = embed blocked) and consecutive
+  note lines collapsing into one paragraph. Both now in checklist sections 5 and 7.
 * 2026-12-13 alimentation-sport: NFD accents in video captions broke exact replacements;
   `grep -P '\xa0'` miscounted NBSPs (matches `à`). Both now in checklist section 7. Author WIP
   (hero placeholder) folded into the refresh commit since it was the start of the same work.
