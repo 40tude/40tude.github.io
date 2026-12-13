@@ -10,7 +10,7 @@ twitter:
   card: summary_large_image
 parent: "Programmation"
 date:               2026-02-15 22:01:00
-last_modified_date: 2026-12-14 00:04:55
+last_modified_date: 2026-12-14 00:12:43
 ---
 
 
@@ -362,84 +362,6 @@ Code reviews, design discussions, internal talks, blog posts, and mentoring are 
 Writing educational material is not just giving back to the community. It is maintaining the profession’s collective competence.
 
 Engineers do not only build systems. They build the people who will maintain them.
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 07 - Conclusion: Keep Teaching, Keep Writing, Keep Explaining
-
-Uncle Bob Martin’s observation that half of all programmers had less than five years of experience was originally a mathematical consequence of rapid exponential growth. For nearly two decades, the data supported that claim. In 2025 and beyond, growth is slowing and the developer population is maturing, so the exact ratio is changing.
-
-But the deeper truth has not changed.
-
-Our industry continuously absorbs new practitioners. Tools, platforms, and practices evolve faster than institutional knowledge can stabilize. Fundamentals must be rediscovered, relearned, and re-explained in every technological generation.
-
-
-<!-- ###################################################################### -->
-### The Responsibility of Technical Educators and Content Creators
-{: .no_toc }
-
-Do not hesitate to revisit so-called basic topics. Do not assume your audience already understands the foundations.
-
-An article about [SOLID principles written for Rust]({%link docs/06_programmation/rust/022_solid/solid_00.md%}){:target="_blank"} does not reach the same audience as one written for C# in 2009, even if the principles are identical. A [modern tutorial on gradient descent]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"} using today’s Python ecosystem connects with readers who would never encounter the 2015 version. A guide to [hexagonal architecture]({%link docs/06_programmation/rust/024_hexagonal/hexagonal_lite.md%}){:target="_blank"} using [NATS and distributed services]({%link docs/06_programmation/rust/026_monolith_to_distributed/monolith_to_distributed.md%}){:target="_blank"} addresses realities that did not exist ten years ago.
-
-Every shift in technology, every new wave of developers, and every geographic expansion of the profession creates a new audience that deserves clear and thoughtful explanations.
-
-Technical education is not just about exploring new territory. It is about making established knowledge accessible and relevant again and again.
-
-
-<!-- ###################################################################### -->
-### A New Educational Challenge: Leading AI Systems
-{: .no_toc }
-
-Education must now prepare developers for roles that did not previously exist.
-
-We need to train team leads of AI agent teams, architects, and managers who understand how to create environments where AI can produce reliable outcomes. Their job is not simply to write code. Their job is to define constraints, validation strategies, and feedback mechanisms so that automated systems deliver results that meet expectations.
-
-This raises an important question.
-
-**How do we teach young developers to become architects and leaders of AI-driven engineering?**
-
-A young architect is not placed in charge of the Jeddah Tower.
-A young architect is not assigned to design a nuclear submarine.
-A young architect is not made responsible for an A380.
-
-They begin with smaller structures. They learn materials, constraints, safety margins, and verification methods. They work under supervision. They study failures. They develop judgment before they are trusted with scale.
-
-The same progression must exist in the age of AI.
-
-We cannot expect someone who has only experimented with prompts or assembled small applications to suddenly orchestrate autonomous agent systems that generate production software. Leading AI requires architectural thinking, testing discipline, traceability, and risk awareness. The complexity has not vanished. It has moved to a higher level of abstraction.
-
-
-<!-- ###################################################################### -->
-### Designing the System That Builds the System
-{: .no_toc }
-
-The modern architect must design:
-
-* The clarity of the specifications that guide the agents
-* The guardrails that constrain their behavior
-* The automated tests that define what "done" means
-* The observability that reveals drift and failure modes
-* The review structures that keep humans meaningfully involved
-
-They are no longer just designing software, they are designing the system that builds the software.
-
-
-<!-- ###################################################################### -->
-### From Teaching Programming to Teaching Supervision of Automation
-{: .no_toc }
-
-Education must evolve from teaching only how to code to teaching how to supervise automated creation.
-
-Developers need to learn how to decompose problems, express verifiable requirements, and construct rigorous validation suites. Practices like test-driven development, incremental delivery, and formal review become even more critical because they are how we align fast AI generation with real-world correctness.
-
-We are no longer just training developers.
-
-We are training engineers who can guide, constrain, and validate machines that build.
 
 
 
