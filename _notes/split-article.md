@@ -43,3 +43,4 @@ Détail complet : `.claude/skills/split-article/checklist.md`.
 | 2026-12-13 | interets-composes | 5 (2225, 3994, 2434, 3989, 3393) | `ccfac8cd` | Refresh avant (`f44c6e14`, #95). Ép. 01 et 03 proches de 4 000 mots à cause de l'enchaînement. |
 | 2026-12-13 | nmap | 3 (3326, 3251, 1933) | `548462d5` | Refresh avant (`3bb7c4fb`, #96). Ép. 02 court : conclusion + bonus en fin de série. 4 renvois internes liés. |
 | 2026-12-13 | sos-2-ep0 | 3 (2474, 3042, 3234) | `81c8ac6d` | Refresh avant (`0ac04c0f`, #97). Déjà épisode 0 de SOS2 : parties `_01`, `_02`, encadré renvoyant à l'Episode 1. Pas de héros en partie 00 (logo juste dessous). |
+| 2026-12-13 | dette-france | 3 (1652, 2706, 2729) | `ea57997d` | Refresh avant (`77a7fa67`, #98). 3 et non 2 : avec 2, un épisode > 4 000 mots. Ép. 02 sans figure : héros = img_02. |
