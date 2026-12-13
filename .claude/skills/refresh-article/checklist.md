@@ -93,9 +93,11 @@ Canonical block (VS Code snippet `fig`):
   sentence right under the image becomes the `<figcaption>`.
 * Convert Markdown images `![alt](path)` to the same block.
 * `style` on `<img>`: `max-width: 100%`, never `width: 100%` (see `_notes/edition.md`).
-* **Hero** = first image of the article when it sits before the first `##` or inside the TL;DR
-  (that is where the template puts it): no `loading="lazy"`. Every other image has it. An
-  article whose first image is far down has no hero: all images lazy.
+* **Hero** = first image of the article when it comes within the first ~300 words of text,
+  whatever the headings above it (`## Table of Contents`, `## Introduction`, TL;DR...): no
+  `loading="lazy"`. Every other image has it. An article whose first image is far down has
+  no hero: all images lazy. (course-a-pied: img1 right under `## Introduction` was wrongly
+  lazy because the old rule said "before the first `##`".)
 * `image:` may differ from the hero (pourcentages uses a chart for OG): keep the author's
   choice, just check the file exists.
 * `alt`: rules of `tools/alt_text/INSTRUCTIONS.md` section 2 (look at the image, article

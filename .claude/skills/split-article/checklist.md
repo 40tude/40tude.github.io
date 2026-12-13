@@ -94,6 +94,8 @@ Order, matching `pourcentages.md`:
 5. Hero figure (episode's `image:`), without `loading="lazy"`; all other figures keep
    `loading="lazy"`. The hero is a copy: the figure also stays in the body. Pick, for
    `image:`, a figure from mid-episode or later so the two copies are far apart.
+   Episode with no hero copy (its first figure is too close to the top, as in episode 00 of
+   course-a-pied): that first figure has no `loading="lazy"` instead.
 6. TOC block, copied from the original (same heading, `- TOC` + `{:toc}`), only if the
    original had one.
 7. Episodes 01 and later: an opening paragraph of 2 to 4 sentences recalling the previous
