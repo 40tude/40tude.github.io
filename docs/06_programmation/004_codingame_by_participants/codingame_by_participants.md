@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CodinGame classement par participants"
 description: "Trier les puzzles CodinGame par nombre de participants : un script Python qui scrape la page, convertit le JSON en CSV et ouvre le tout dans Excel."

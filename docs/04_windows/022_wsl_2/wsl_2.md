@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "WSL 2 - Windows Subsystem for Linux"
 description: "WSL 2 sous Windows 10 : installation, gestion des distributions, 4 façons de lancer un shell, accès aux fichiers et interactions avec Windows."

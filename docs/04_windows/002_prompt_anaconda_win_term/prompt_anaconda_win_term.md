@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Prompt Anaconda dans Win Terminal"
 description: "Ajouter un prompt Anaconda à la liste des terminaux de Windows Terminal, pour ouvrir directement une console dans son environnement virtuel."

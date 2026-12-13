@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Trajectoires de quelques circuits"
 parent: "Motos"

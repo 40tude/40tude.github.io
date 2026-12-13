@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Patch"
 description: "Cheat sheet pour diff et patch sous Linux, parce que je ne me rappelle jamais comment faire : sur un fichier, sur un répertoire, et comparer 2 dossiers."

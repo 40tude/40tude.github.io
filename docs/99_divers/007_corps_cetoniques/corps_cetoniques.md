@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Corps cétoniques : définition, production et cétose"
 description: "C'est quoi, les corps cétoniques ? Comment le foie les fabrique à partir des graisses, les trois molécules, et combien de jours de jeûne avant la cétose."

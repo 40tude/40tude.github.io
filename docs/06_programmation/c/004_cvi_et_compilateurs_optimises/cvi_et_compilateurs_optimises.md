@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CVI et les compilateurs optimisés"
 description: "Le compilateur de CVI n'optimise pas le code release. Comment le compiler avec clang ou MSVC Express depuis l'environnement CVI, en 5 minutes."

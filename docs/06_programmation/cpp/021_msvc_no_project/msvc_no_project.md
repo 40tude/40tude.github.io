@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "MSVC sans projet ni solution"
 description: "Créer un .exe avec Visual Studio sans projet ni solution : un dossier, un main.cpp, un CMakeLists.txt, et Ouvrir un dossier."

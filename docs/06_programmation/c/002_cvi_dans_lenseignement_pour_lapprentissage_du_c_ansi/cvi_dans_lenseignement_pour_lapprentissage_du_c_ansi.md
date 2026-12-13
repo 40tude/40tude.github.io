@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CVI dans l'enseignement pour l'apprentissage du C ANSI"
 description: "Pourquoi LabWindows/CVI est un bon choix pour enseigner le C ANSI : panneaux de fonctions, complétion, environnement protégé et acquisition de données."

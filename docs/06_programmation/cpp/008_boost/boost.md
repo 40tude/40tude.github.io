@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Boost"
 description: "Installer Boost sous Windows avec Visual Studio Express 2012 : premiers tests, construction des bibliothèques, liaison statique, et notes pour Windows 8."

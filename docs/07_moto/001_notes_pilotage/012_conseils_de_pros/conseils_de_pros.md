@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Conseils de pros pour le pilotage moto sur circuit : erreurs et techniques clés"
 description: "Conseils de pilotes et coachs professionnels pour améliorer trajectoires, freinage, vitesse en virage et régularité sur circuit."

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "RS660 sur circuit"
 parent: "Motos"

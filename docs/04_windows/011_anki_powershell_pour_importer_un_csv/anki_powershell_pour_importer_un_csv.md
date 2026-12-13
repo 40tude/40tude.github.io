@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Anki - PowerShell pour importer un .csv"
 description: "Automatiser avec PowerShell la préparation du .csv à importer dans Anki depuis une feuille Excel, y compris avec du code HTML dans les cartes."

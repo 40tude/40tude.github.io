@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "4 méthodes pour traduire une feuille Excel"
 description: "Traduire une feuille Excel du français vers l'anglais : 4 méthodes comparées, Excel, Google Sheets, Google Sheets avec DeepL, et PowerShell avec l'API DeepL."

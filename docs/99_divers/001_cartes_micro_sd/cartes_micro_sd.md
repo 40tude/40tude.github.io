@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Un point sur les cartes microSD"
 description: "microSD, SDHC, SDXC, classes de vitesse, UHS, V30, A1 et A2 : ce que veulent dire tous les logos d'une carte microSD, et lesquels comptent vraiment."

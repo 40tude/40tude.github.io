@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Parcours récursifs de répertoires en C ANSI"
 description: "Parcourir récursivement des répertoires en C ANSI pour traiter les fichiers .c, quand les fonctions de LabWindows/CVI ne savent pas le faire."

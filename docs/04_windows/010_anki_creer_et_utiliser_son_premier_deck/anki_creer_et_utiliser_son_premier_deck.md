@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Anki - Créer et utiliser son premier deck"
 description: "Créer son premier deck Anki à partir de questions et réponses tenues dans Excel : modèle de carte, import .csv, ordre aléatoire et synchronisation."

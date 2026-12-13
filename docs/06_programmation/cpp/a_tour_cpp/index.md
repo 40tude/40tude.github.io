@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "A tour of C++"
 parent: "C++"

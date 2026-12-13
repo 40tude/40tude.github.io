@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++ sur Arduino"
 description: "Programmer un Arduino Uno en C++ depuis une Debian, sans l'IDE Arduino : port série, groupe dialout, puis deux méthodes, avec ou sans la bibliothèque core."

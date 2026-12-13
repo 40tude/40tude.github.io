@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "RSV4 sur circuit"
 parent: "Motos"

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Transformer une application CVI en Serveur ActiveX"
 description: "Transformer une application LabWindows/CVI en serveur ActiveX pour que d'autres applications appellent ses fonctions. Pas à pas, depuis un projet de base."

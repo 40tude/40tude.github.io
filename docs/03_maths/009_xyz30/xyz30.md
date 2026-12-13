@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "x+y+z=30"
 description: "Trouver x + y + z = 30 avec trois nombres impairs : impossible en base 10. Et si on changeait de base ? Un petit problème posé en classe, et ses solutions."

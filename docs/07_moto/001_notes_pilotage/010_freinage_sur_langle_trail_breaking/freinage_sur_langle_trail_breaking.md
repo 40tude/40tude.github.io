@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Trail Braking moto : comment freiner sur l’angle sur circuit"
 description: "Guide du trail braking en moto : relâcher les freins sur l’angle, charger l’avant et mieux tourner."

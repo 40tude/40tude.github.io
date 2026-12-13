@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Short Shift moto sur circuit : quand monter un rapport plus tôt"
 description: "Comprendre quand utiliser le short shifting sur piste pour stabiliser la moto et améliorer les sorties."

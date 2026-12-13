@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Installer une Debian dans VMWare Workstation 12 Player"
 description: "Ma checklist après l'installation d'une Debian 8 dans VMware Workstation 12 Player : les quelques étapes en plus pour avoir une VM vraiment utilisable."

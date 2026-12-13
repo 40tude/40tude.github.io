@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Compiler LUA avec CVI"
 description: "Compiler Lua, langage de script léger écrit en C et facile à embarquer, avec Visual Studio Express 2012 puis avec LabWindows/CVI 2012."

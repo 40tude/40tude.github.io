@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Dérivée et différentielle"
 description: "Dérivée et différentielle avec les mains : l'équation de la tangente, les règles de calcul et quelques exemples pour enfin sentir la différence."

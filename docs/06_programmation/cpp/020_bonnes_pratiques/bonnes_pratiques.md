@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Bonnes pratiques C++"
 description: "Les liens que je garde sous la main sur les bonnes pratiques en C++ : conseils, recommandations et ressources pour apprendre la STL."

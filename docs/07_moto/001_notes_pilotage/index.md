@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Notes de pilotage moto sur circuit"
 description: "Introduction et présentation des chapitres des notes de pilotage moto sur piste."

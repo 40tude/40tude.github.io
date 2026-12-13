@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Equation de la chaînette"
 description: "Quelle courbe décrit un câble électrique entre deux pylônes, et qu'est-ce qu'elle minimise ? La mise en équation de la chaînette, pas à pas."

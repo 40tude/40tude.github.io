@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Trajectoires moto au Vigeant (2/3) — Du Pif-Paf au S du Sanglier"
 description: "Suite du tour commenté du Vigeant : freinage de la ligne droite, chicane Pif-Paf, Le Buisson et S du Sanglier jusqu'à l'entrée du Trop Tard."

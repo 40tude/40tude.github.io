@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Clang pour générer du code assembleur"
 description: "Avec CVI 2013, une ligne de commande clang suffit pour traduire un fichier source C en assembleur et lire ce que produit le compilateur."

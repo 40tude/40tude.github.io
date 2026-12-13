@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Distance la plus courte entre deux points"
 description: "Le plus court chemin entre deux points est la ligne droite. Mais qui sait le prouver ? Une porte d'entrée vers le principe de moindre action."

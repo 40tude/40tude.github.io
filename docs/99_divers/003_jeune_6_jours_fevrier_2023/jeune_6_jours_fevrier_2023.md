@@ -2,6 +2,7 @@
 published: true
 author: 40tude
 # lang: en-US
+lang: fr
 layout: default
 title: "Jeûne de 6 jours : poids, glycémie, cétones et autophagie"
 description: "Retour d’expérience détaillé sur un jeûne prolongé de 6 jours avec suivi du poids, de la glycémie, des cétones et des sensations au quotidien."

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Mon régime Keto"
 description: "Mon régime cétogène au quotidien : glucides comme limite, protéines comme objectif, lipides comme variable d'ajustement. Calculs en grammes et en kcal."

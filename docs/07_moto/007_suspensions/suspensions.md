@@ -2,6 +2,7 @@
 published: false
 author: 40tude
 # lang: en-US
+lang: fr
 layout: default
 title: "Réglage des suspensions moto sur circuit : guide pas à pas pour mesurer et ajuster les réglages essentiels."
 description: "Une méthode structurée pour mesurer et régler ses suspensions avant un track day, avec identification du paramètre clé à surveiller en roulage."

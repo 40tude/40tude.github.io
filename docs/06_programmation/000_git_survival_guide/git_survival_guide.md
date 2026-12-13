@@ -1,5 +1,6 @@
 ---
 published: false
+lang: fr
 layout: default
 title: "Mon Git Survival Guide"
 parent: "Programmation"

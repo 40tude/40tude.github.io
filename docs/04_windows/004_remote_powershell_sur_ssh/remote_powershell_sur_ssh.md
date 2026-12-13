@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Remote PowerShell sur SSH"
 description: "Remote PowerShell sur SSH plutôt que WinRM, dans un workgroup : installer PowerShell, le client et le serveur SSH sur la machine distante, puis tester."

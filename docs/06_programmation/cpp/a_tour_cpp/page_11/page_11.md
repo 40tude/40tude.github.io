@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "A Tour of C++ – Exemple page 011"
 description: "A Tour of C++ de Stroustrup, exemple de la page 11 : un code complet et autonome qui compile en un seul fichier, avec des sorties écran."

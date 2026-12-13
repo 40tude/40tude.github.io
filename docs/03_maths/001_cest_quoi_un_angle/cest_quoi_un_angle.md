@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Angle, tangente et dérivée"
 description: "Trois bateaux qui s'écartent : c'est quoi, au fond, un angle ? De là, la tangente puis la dérivée d'une fonction, avec les mains avant les formules."

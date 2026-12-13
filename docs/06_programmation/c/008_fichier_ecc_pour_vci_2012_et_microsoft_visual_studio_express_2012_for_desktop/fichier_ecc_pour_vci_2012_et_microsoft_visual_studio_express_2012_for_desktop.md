@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Fichier .ecc pour CVI et Visual Studio Express 2012"
 description: "CVI 2012 n'a pas de fichier .ecc pour Visual Studio Express 2012 : celui que j'utilise pour compiler mes codes CVI en release avec MSVC 2012."

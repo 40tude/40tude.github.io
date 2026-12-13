@@ -1,5 +1,6 @@
 ---
 title: 40tude.fr
+lang: fr
 layout: home
 # nav_order: 1
 nav_exclude: true

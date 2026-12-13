@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Minibian sur Raspberry Pi Zero"
 description: "Installer Minibian, une Raspbian allégée, sur un Raspberry Pi Zero : copie de l'image, personnalisation avec chroot et redimensionnement de la partition."

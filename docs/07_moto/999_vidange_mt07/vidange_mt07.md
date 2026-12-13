@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Vidange d'un MT 07"
 description: "Vidange d'une Yamaha MT-07 étape par étape : outillage, pièces, vidange, filtre et joint, remplissage, couples de serrage et conseils pour un travail propre."

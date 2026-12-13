@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "clang-format"
 description: "Formater son code C++ avec clang-format sous Windows : lister les options d'un style de base, sauver sa configuration dans .clang-format, et l'appliquer."

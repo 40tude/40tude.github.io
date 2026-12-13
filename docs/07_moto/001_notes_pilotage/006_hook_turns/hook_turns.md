@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Hook Turn moto sur circuit : resserrer la trajectoire pour sortir plus fort"
 description: "Technique du Hook Turn en pilotage moto : comment resserrer un virage, charger l’avant et améliorer les sorties de courbe sur circuit."

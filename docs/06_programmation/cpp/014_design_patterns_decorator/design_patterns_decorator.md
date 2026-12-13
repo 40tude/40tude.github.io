@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++ Design Patterns - Decorator"
 description: "Le design pattern Decorator en C++, tiré du chapitre 3 de Head First Design Patterns. Le code, en attendant mes notes."

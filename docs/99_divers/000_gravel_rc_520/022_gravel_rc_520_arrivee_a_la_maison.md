@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Gravel RC 520"
 description: "Un vélo gravel pour rester en forme entre deux roulages moto, quand on n'y connaît rien : le choix, la réception, le montage, les réglages, la première sortie."

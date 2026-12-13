@@ -2,6 +2,7 @@
 published: true
 author: 40tude
 # lang: en-US
+lang: fr
 layout: default
 title: "Changement pignon sortie de boite sur Aprilia RS 660"
 description: "Les étapes que j'ai suivi pour changer le pignon de sortie de boîte de la RS 660 Factory"

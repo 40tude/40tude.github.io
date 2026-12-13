@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++/WinRT"
 description: "C++/WinRT pour écrire des applications Windows universelles en vrai C++ standard, sans C++/CX : un premier exemple, puis un source encore plus simple."

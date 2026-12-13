@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++ sur myRIO"
 description: "Programmer un NI myRIO en C++ : machine virtuelle, driver, Eclipse pour NI Linux Real-Time, exemples ANSI C, premier projet et connexion à la cible."

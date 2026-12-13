@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Configurer Remote PowerShell (WinRM) dans un WORKGROUP"
 description: "Remote PowerShell sur WinRM à la maison, sans domaine ni Active Directory : configurer les deux machines, puis se connecter via trusted hosts ou certificat."

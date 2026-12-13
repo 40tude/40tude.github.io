@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Compiler llvm, clang, libc++abi et libc++"
 description: "Compiler LLVM, clang, libc++abi et libc++ sur une Debian Wheezy, tester avec les sanitizers, puis compiler clang avec clang. Notes et pièges rencontrés."

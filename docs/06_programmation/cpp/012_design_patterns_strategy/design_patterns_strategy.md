@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++ Design Patterns - Strategy"
 description: "Le design pattern Strategy en C++, tiré du chapitre 1 de Head First Design Patterns : ce que j'en ai retenu, et un code complet qui compile."

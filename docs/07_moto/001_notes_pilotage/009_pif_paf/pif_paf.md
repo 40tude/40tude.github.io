@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Pif-Paf moto sur circuit : enchaîner les changements de direction rapidement"
 description: "Technique de pilotage pour améliorer timing, transfert et vitesse dans les enchaînements type pif-paf."

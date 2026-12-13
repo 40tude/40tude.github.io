@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Flocon de Koch"
 description: "Un exercice du manuel de maths de ma fille : calculer la surface limite du flocon de Koch, dont le périmètre, lui, est infini. Le raisonnement pas à pas."

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Installer Configurer Raspberry"
 description: "Checklist télégraphique pour installer et configurer un Raspberry Pi tout neuf : Raspbian sur la carte micro SD avec Etcher, maintenance, SSH et VNC."

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Accents et encodage des caractères dans les consoles"
 description: "Afficher correctement les accents dans une console Windows en C et C++11 : pages de code, encodages, et une fonction non documentée du SDK."

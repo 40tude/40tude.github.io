@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Pilotage moto sur circuit : méthode progressive pour rouler plus vite"
 description: "Introduction aux notes de pilotage moto sur piste : trajectoires, freinage, vision et techniques pour progresser méthodiquement."

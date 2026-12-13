@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Exécuter une commande PowerShell au démarrage"
 description: "Lancer une commande PowerShell à chaque ouverture de session avec le Planificateur de tâches. Ici, afficher au hasard une page about_ de l'aide."

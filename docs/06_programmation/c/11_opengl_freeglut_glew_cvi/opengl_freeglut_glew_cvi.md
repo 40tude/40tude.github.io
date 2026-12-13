@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "OpenGL, Freeglut, Glew et CVI"
 description: "Faire tourner de l'OpenGL moderne dans LabWindows/CVI avec Freeglut et GLEW : installation, projet, compilation, édition de liens, et ce qui peut coincer."

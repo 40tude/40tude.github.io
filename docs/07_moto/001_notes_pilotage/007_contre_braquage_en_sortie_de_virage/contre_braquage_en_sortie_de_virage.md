@@ -1,6 +1,7 @@
 ---
 published: true
 author: 40tude
+lang: fr
 layout: default
 title: "Contre-braquage moto sur circuit : tourner plus vite et relever la moto en sortie"
 description: "Comprendre et travailler le contre-braquage pour accélérer la mise sur l’angle et optimiser les sorties de virage."

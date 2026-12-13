@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Programmation"
 # math: mathjax

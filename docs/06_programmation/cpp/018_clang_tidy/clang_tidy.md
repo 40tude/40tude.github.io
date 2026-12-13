@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "clang-tidy"
 description: "Moderniser et vérifier son code C++ avec clang-tidy, qui intègre désormais clang-modernize : premières commandes et liste des vérifications."

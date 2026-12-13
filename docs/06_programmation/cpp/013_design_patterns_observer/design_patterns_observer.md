@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "C++ Design Patterns - Observer"
 description: "Le design pattern Observer en C++, tiré du chapitre 2 de Head First Design Patterns, avec un code source commenté."

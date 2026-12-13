@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "ZX6R sur circuit"
 parent: "Motos"

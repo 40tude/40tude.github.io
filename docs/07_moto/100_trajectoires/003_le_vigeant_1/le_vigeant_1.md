@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Trajectoires moto au Vigeant (1/3) — De la ligne d'arrivée au Trop Vite"
 description: "Freinages, points de corde et repères visuels pour la première zone du Val de Vienne : double droit d'entrée, gauche rapide et enchaînement du Trop Vite."

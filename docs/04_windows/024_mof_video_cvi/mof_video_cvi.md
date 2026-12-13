@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "MOF vidéo CVI"
 description: "Le making of de ma première vidéo YouTube sur LabWindows/CVI : les outils, et les réglages de CamStudio notés pour la prochaine fois."
