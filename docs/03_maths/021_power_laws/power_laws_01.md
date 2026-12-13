@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-04-10 15:01:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 00:21:57
+last_modified_date: 2026-12-14 00:34:22
 ---
 
 
@@ -295,7 +295,7 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 {: .no_toc }
 
 - **Zipf's law:** The $$n$$-th most common word in any large corpus appears with frequency $$\propto 1/n$$. The most common word ("the") appears roughly twice as often as the second most common, three times the third, etc.
-- **City sizes:** In most countries, city population follows $$P(rank) \propto rank^{-1}$$. Paris is roughly 2× Lyon, 3× Marseille as a metropolitan area.
+- **City sizes:** In most countries, city population follows $$P(rank) \propto rank^{-1}$$. France is a known exception: metropolitan Paris is about 5× Lyon, far more than the 2× Zipf predicts.
 - **Wealth distribution:** Top 20% hold ~80% of wealth (Pareto's 80/20 rule). This is a power law with $$\alpha \approx 1.16$$.
 - **Company sizes:** Number of companies with $$n$$ employees $$\propto n^{-\alpha}$$.
 
@@ -314,7 +314,7 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 
 - **Earthquake magnitudes** (Gutenberg-Richter law): $$\log N = a - b \cdot M$$, i.e., $$N \propto 10^{-bM}$$. The number of earthquakes of magnitude $$\geq M$$ follows a power law in energy.
 - **Avalanche sizes, solar flares, forest fire extents.**
-- **Metabolic rate vs body mass:** $$B \propto M^{3/4}$$ (Kleiber's law). An elephant uses ~$$10^4$$ times more energy than a mouse, yet its mass is $$\sim 10^{4.5}$$ times greater. The $$3/4$$ exponent reflects fractal-like vascular network efficiency.
+- **Metabolic rate vs body mass:** $$B \propto M^{3/4}$$ (Kleiber's law). An elephant uses about $$4\,600$$ times ($$\sim 10^{3.7}$$) more energy than a mouse, yet its mass is $$120\,000$$ times ($$\sim 10^{5.1}$$) greater. The $$3/4$$ exponent reflects fractal-like vascular network efficiency.
 - **Coastline length** vs measurement scale (Mandelbrot's fractal work).
 
 
@@ -580,16 +580,18 @@ The code below runs this pipeline on two synthetic datasets: one sampled from a 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
-from scipy import stats
+from scipy import optimize, stats
 
 rng = np.random.default_rng(42)
 xmin = 1.0
 n = 2000
 
 # --- Case 1: true power law (Pareto, alpha=2.5) ---
+# alpha is the exponent of the density p(x) ~ x^-alpha (CSN convention),
+# so the CCDF P(X > x) decays as x^-(alpha-1)
 alpha_true = 2.5
 u = rng.uniform(0, 1, n)
-data_pl = xmin * (1 - u) ** (-1 / alpha_true)
+data_pl = xmin * (1 - u) ** (-1 / (alpha_true - 1))
 
 # --- Case 2: log-normal impostor ---
 data_ln = rng.lognormal(mean=0.0, sigma=1.5, size=n)
@@ -611,7 +613,7 @@ def ks_pvalue(data, xmin, alpha_hat, n_boot=400):
     ks_obs = np.max(np.abs(ecdf - tcdf))
     count = 0
     for _ in range(n_boot):
-        boot = xmin * rng.uniform(0, 1, n) ** (-1 / alpha_hat)
+        boot = xmin * rng.uniform(0, 1, n) ** (-1 / (alpha_hat - 1))
         a_b = mle_alpha(boot, xmin)
         xb = np.sort(boot)
         ecdf_b = np.arange(1, n + 1) / n
@@ -628,10 +630,18 @@ def loglik_pl(data, xmin, alpha):
 
 
 def loglik_ln(data, xmin):
+    """Log-likelihood of a log-normal truncated at xmin, fitted by MLE."""
     x = data[data >= xmin]
-    mu = np.mean(np.log(x))
-    sigma = np.std(np.log(x), ddof=1)
-    return np.sum(stats.lognorm.logpdf(x, s=sigma, scale=np.exp(mu)))
+    lx = np.log(x)
+
+    def nll(p):
+        mu, sigma = p[0], np.exp(p[1])
+        logpdf = stats.norm.logpdf(lx, mu, sigma) - lx
+        # Renormalize: the fitted density only lives above xmin
+        return -(np.sum(logpdf) - len(x) * stats.norm.logsf(np.log(xmin), mu, sigma))
+
+    res = optimize.minimize(nll, [lx.mean(), np.log(lx.std())], method="Nelder-Mead")
+    return -res.fun
 
 
 results = []
@@ -656,7 +666,9 @@ for ax, (data, label, color, a, ks, p, lr) in zip(axes, results):
               color="black", label=f"Power law fit  alpha={a:.2f}")
 
     verdict  = "CONFIRMED" if p >= 0.1 else "REJECTED"
-    lr_label = "PL favored" if lr > 0 else "Log-normal favored"
+    # |LR| below ~2: the two models fit equally well
+    lr_label = ("PL favored" if lr > 2 else
+                "Log-normal favored" if lr < -2 else "inconclusive")
     ax.set_title(
         f"{label}\n"
         f"KS p-value = {p:.2f}  =>  {verdict}\n"
@@ -676,12 +688,14 @@ plt.show()
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img12.webp"
-    alt="Two log-log CCDF plots: Pareto sample follows the fitted line with KS p-value 0.81, log-normal sample bends away with KS p-value 0.00"
+    alt="Two log-log CCDF plots: Pareto sample follows the fitted line with KS p-value 0.81, log-normal sample bends away with KS p-value 0.00 and a likelihood ratio favoring the log-normal"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>CSN test: confirming vs. rejecting a power law</figcaption>
 </figure>
+
+On the right, both tests agree: the KS test rejects the power law and the likelihood ratio clearly favors the log-normal. On the left, the KS test confirms the power law, but the likelihood ratio is close to 0. This is not a bug: a log-normal with a very large $$\sigma$$ looks like a straight line over our range, so the two models fit equally well. Clauset, Shalizi and Newman found the same "inconclusive" verdict on many real datasets. The KS test tells us whether the power law is plausible; the likelihood ratio only tells us which alternative is better when the data can tell them apart.
 
 
 <!-- ###################################################################### -->
@@ -760,7 +774,7 @@ The problem: asset return tails are not Gaussian. Empirical studies consistently
 
 $$P(|r| > k\,\sigma) \sim k^{-3}$$
 
-A "5-sigma event" has probability $$\sim 5^{-3} = 0.8\%$$, or roughly once every four months, not once every 14 000 years. The tails of a power law are incomparably fatter than a Gaussian tail.
+A "5-sigma event" has probability $$\sim 5^{-3} = 0.8\%$$, or roughly once every 125 trading days (about six months), not once every 14 000 years. The tails of a power law are incomparably fatter than a Gaussian tail.
 
 Because $$\alpha = 3 > 2$$, variance is technically finite, so the Gaussian models were not obviously wrong in normal times. But the Gaussian drastically underestimated the probability of extreme moves. When the 2007-2008 crisis hit, VaR models said events with probability $$10^{-7}$$ were occurring week after week. They were not outliers, they were business as usual for a power-law distribution. Banks had set aside nowhere near enough capital to cover those losses, and the rest is history.
 

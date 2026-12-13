@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 00:21:57
+last_modified_date: 2026-12-14 00:34:22
 ---
 
 
@@ -200,7 +200,7 @@ for name, m, b in zip(animals, M, B):
 
 ax.set_xlabel("Body mass M (kg)", fontsize=13)
 ax.set_ylabel("log₁₀(B)  [B in watts]", fontsize=13)
-ax.set_title("log(Metabolic Rate) vs Body Mass — semi-log", fontsize=14)
+ax.set_title("log(Metabolic Rate) vs Body Mass: semi-log", fontsize=14)
 ax.grid(True, alpha=0.3)
 fig.tight_layout()
 plt.show()
@@ -274,7 +274,7 @@ for name, m, b in zip(animals, M, B):
 
 ax.set_xlabel("Body mass $M$ (kg)", fontsize=13)
 ax.set_ylabel("Metabolic rate $B$ (W)", fontsize=13)
-ax.set_title("Kleiber's Law — Metabolic Scaling", fontsize=14)
+ax.set_title("Kleiber's Law: Metabolic Scaling", fontsize=14)
 ax.legend(fontsize=12)
 ax.grid(True, which="both", alpha=0.3)
 fig.tight_layout()
@@ -568,16 +568,18 @@ $$\log_{10} N = \text{const} - \frac{2b}{3} \log_{10} E$$
 
 $$\boxed{N(E) \propto E^{-2b/3}}$$
 
-**It's a power law in energy**, with exponent $$\approx -2b/3 \approx -1.0$$ for $$b \approx 1.5$$.
+**It's a power law in energy**, with exponent $$-2b/3$$. In our table the count drops by a factor $$10^{0.5} \approx 3$$ per unit of magnitude, so $$b = 0.5$$ and the exponent is $$-2b/3 = -1/3$$.
 
 
 <!-- ###################################################################### -->
 ### Step 3: What this means concretely
 {: .no_toc }
 
-$$N(>E) \propto E^{-1}$$
+$$N(>E) \propto E^{-1/3}$$
 
-A quake releasing $$10\times$$ more energy is $$10\times$$ rarer. A quake releasing $$1000\times$$ more energy is $$1000\times$$ rarer. **There is no characteristic earthquake size.** The ratio is always the same. That's **scale invariance** in action.
+A quake releasing $$1000\times$$ more energy is only $$10\times$$ rarer (since $$1000^{1/3} = 10$$). A quake releasing $$10^6\times$$ more energy is only $$100\times$$ rarer. **There is no characteristic earthquake size.** The ratio is always the same. That's **scale invariance** in action.
+
+Real earthquake catalogs give $$b \approx 1$$, hence $$N \propto E^{-2/3}$$: our simplified table exaggerates the tail, but the structure is exactly the same.
 
 The exponential-in-magnitude formula and the power-law-in-energy formula are the **same statement**, just in different variables. The discovery was realizing that magnitude was already a compressed (logarithmic) representation, and that uncompressing it reveals the true power law structure.
 
