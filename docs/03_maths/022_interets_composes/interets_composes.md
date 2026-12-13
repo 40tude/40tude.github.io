@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:02:33
+last_modified_date: 2026-12-13 18:16:29
 ---
 
 
@@ -49,7 +49,7 @@ last_modified_date: 2026-12-13 18:02:33
 
 * Marty a 18 ans et un PEA Jeune : une enveloppe fiscale qui permet, entre autres, d'acheter des actions.
 * Le gain d'un placement s'écrit $$G = M [(1+r)^n - 1]$$. Le montant $$M$$ agit de façon linéaire, le rendement $$r$$ et la durée $$n$$ de façon explosive.
-* En Python, doubler la mise double le gain (9 000 €). Doubler le rendement ou la durée le multiplie par six (27 000 € et 29 000 €).
+* Avec Python on vérifie que doubler la mise double le gain (9 000 €). Doubler le rendement ou la durée le multiplie par six (27 000 € et 29 000 €).
 * Pour quantifier l'influence de chaque paramètre, il faudra des dérivées partielles.
 
 
