@@ -11,7 +11,7 @@ twitter:
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:44:01
-last_modified_date: 2026-12-13 23:01:44
+last_modified_date: 2026-12-13 23:09:35
 ---
 
 # {{ page.title }}
@@ -1264,7 +1264,19 @@ Count : 348513
 <!-- ###################################################################### -->
 ## Conclusion
 
-Pas le temps pour l'instant, on verra plus tard...
+On est parti d'un code naïf qui mettait 0.497 sec en mode release (et 7.57 sec en mode debug) pour trouver les 348 513 nombres premiers inférieurs à 5 000 000. On termine aux alentours de 7 ms. Un facteur 65 environ, sans changer de machine ni d'algorithme : c'est toujours le bon vieux crible d'Ératosthène.
+
+Si je devais ne retenir que quelques idées de ce parcours, ce serait celles-ci :
+
+* **On mesure avant d'optimiser.** Sans QueryPerformanceCounter, on aurait passé notre temps à deviner. Et on mesure ce qui doit l'être : pas les affichages à l'écran.
+* **On vérifie que le résultat reste juste.** La somme et le nombre de nombres premiers nous ont servi de garde-fou à chaque étape. Un code rapide mais faux ne sert à rien.
+* **On commence par faire moins de travail.** Sauter les nombres pairs, s'arrêter à $$\sqrt{MAXN}$$, ne pas rayer deux fois le même multiple : ce sont ces idées qui ont fait gagner le plus, et elles ne dépendent ni du compilateur ni du processeur.
+* **Ensuite seulement, on soigne les données.** Passer d'un tableau d'entiers à un tableau de bits divise la mémoire utilisée par 32 et permet au processeur de travailler davantage dans son cache.
+* **On teste dans les bonnes conditions.** Le tableau de bits était plus lent en mode debug et bien plus rapide en mode release. À l'inverse, remplacer les fonctions par des macros n'a rien fait gagner : le compilateur de Microsoft s'en chargeait sans doute déjà. Il ne faut donc pas tirer de conclusions trop vite, et ne pas hésiter à aller voir le code assembleur généré.
+
+Peut-on aller encore plus loin ? Sans doute. Par exemple, notre tableau de bits réserve encore un bit pour chaque nombre pair alors qu'on ne les regarde jamais. En ne stockant que les nombres impairs, on diviserait à nouveau la mémoire par 2. On pourrait aussi découper le tableau en segments qui tiennent dans le cache, ou répartir le travail sur plusieurs cœurs. Mais ça, ce sera pour une autre fois...
+
+Enfin, si vous refaites l'expérience aujourd'hui, vos chiffres seront différents : les compilateurs et les processeurs ont bien changé depuis MSVC 2010 Express. La démarche, elle, reste la même.
 
 
 
