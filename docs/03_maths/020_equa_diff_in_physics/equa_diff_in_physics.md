@@ -12,15 +12,15 @@ parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:00:00
-last_modified_date: 2026-05-06 09:27:46
+last_modified_date: 2026-12-13 17:17:49
 ---
 
 
 
-# From Derivatives to Action: How Physics Describes Change
+# {{ page.title }}
 {: .no_toc }
 
-Building intuition from local laws, differential equations, and variational principles
+{{ page.description }}
 {: .lead }
 
 
@@ -29,8 +29,6 @@ Building intuition from local laws, differential equations, and variational prin
 <!-- <h2 align="center">
 <span style="color:orange"><b> 🚧 This post is under construction 🚧</b></span>
 </h2> -->
-
-
 
 
 
@@ -78,18 +76,11 @@ A <a href="{%link docs/03_maths/020_equa_diff_in_physics/docs/index.html%}" targ
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img00.webp"
-    alt="Among infinitely many possible trajectories, nature selects the one that extremizes the action."
-    style="width: 100%; height: auto;"
-    loading="lazy"
+    alt="A spaceship flies along a glowing golden trajectory through deep space, among many faint curved paths swirling around it."
+    style="max-width: 100%; height: auto;"
 />
 <figcaption>Among infinitely many possible trajectories, nature selects the one that extremizes the action.</figcaption>
 </figure>
-
-
-
-
-
-
 
 
 
@@ -99,6 +90,7 @@ A <a href="{%link docs/03_maths/020_equa_diff_in_physics/docs/index.html%}" targ
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
 
@@ -121,12 +113,14 @@ A <a href="{%link docs/03_maths/020_equa_diff_in_physics/docs/index.html%}" targ
 <figure style="max-width: 450px; margin-left: auto; margin-right: 0; text-align: center;">
 <img
     src="./assets/img04.webp"
-    alt="Space: the final frontier."
-    style="width: 100%; height: auto;"
+    alt="The starship Enterprise glows in the dark of space, its saucer section marked NCC-1701."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Space: the final frontier.</figcaption>
 </figure>
+
+
 
 
 <!-- ###################################################################### -->
@@ -134,7 +128,7 @@ A <a href="{%link docs/03_maths/020_equa_diff_in_physics/docs/index.html%}" targ
 <!-- ###################################################################### -->
 ## Introduction
 
-March 2026. We’re driving back from a ski trip. It’s past midnight. The highway is almost empty. Everyone else in the car is asleep. It's like when you try to meditate and think about nothing... And your brain does the exact opposite (it is not the first time [it happens]({%link docs/03_maths/000_chainette/000_chainette.md%})). Mine starts wandering. From one idea to another, without any clear direction... until it lands on a surprisingly stubborn question:
+March 2026. We’re driving back from a ski trip. It’s past midnight. The highway is almost empty. Everyone else in the car is asleep. It's like when you try to meditate and think about nothing... And your brain does the exact opposite (it is not the first time [it happens]({%link docs/03_maths/000_chainette/000_chainette.md%}){:target="_blank"}). Mine starts wandering. From one idea to another, without any clear direction... until it lands on a surprisingly stubborn question:
 
 > *Why does physics use so many first- and second-order derivatives?*
 
@@ -172,17 +166,15 @@ Alright, let’s get started!
 
 
 
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Why derivatives and differential equations in physics?
 
 Can we take the time to explain why we so often encounter first- or second-order differential equations, as well as derivatives, in physics formulas? I "understand"
-$$F = ma$$, but I don’t understand how it was derived, from where it comes from... Same thing for the wave equation or heat propagation equation, etc.
+$$F = ma$$, but I don’t understand how it was derived, where it comes from... Same thing for the wave equation or heat propagation equation, etc.
 
-Great question Marty! The short answer is: derivatives appear in physics because nature evolves continuously in time and space, and differential equations express how a system changes locally. But it's worth unpacking this slowly from first principles.
+Great question, Marty! The short answer is: derivatives appear in physics because nature evolves continuously in time and space, and differential equations express how a system changes locally. But it's worth unpacking this slowly from first principles.
 
 
 <!-- ###################################################################### -->
@@ -198,13 +190,15 @@ Most physical phenomena involve change:
 
 Mathematically, the cleanest way to describe change is with a derivative.
 
-For a quantity $$x(t)$$, which express where we are in function of time:
+For a quantity $$x(t)$$, which expresses where we are as a function of time:
 
 * Velocity: $$v = \frac{dx}{dt}$$
 * Acceleration: $$a = \frac{d^2x}{dt^2}$$
 
 So the moment we want to describe motion, derivatives appear naturally.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note**
 {: .no_toc }
 
@@ -213,13 +207,12 @@ I hope this is clear and that you can picture what is going on, because this mat
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img21.webp"
-    alt="Position, speed and acceleration"
-    style="width: 100%; height: auto;"
+    alt="Three-panel infographic: a person walking 1 m per second along a road, a position versus time line whose slope is the velocity, and a driver pushed back into the seat."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Position, speed and acceleration</figcaption>
+<figcaption>Position, speed and acceleration of a walker, step by step</figcaption>
 </figure>
-
 
 
 <!-- ###################################################################### -->
@@ -230,17 +223,19 @@ In physics, most fundamental laws are expressed as differential equations of the
 
 **First-order equations** typically govern "flow" processes or systems where the rate of change depends directly on the current value. A classic example is radioactive decay or heat transfer (Newton’s Law of Cooling), where the rate of change in temperature is proportional to the temperature difference itself. In these cases, the universe is interested in how the "now" dictates the "next moment."
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note**
 {: .no_toc }
 
-You believe these examples are artificial? Ok... What about [percentages?]({%link docs/03_maths/002_pourcentages/pourcentages.md%}) Think to the money your beloved grand-mother put in an account with 1.5% interest. When we say:
+You believe these examples are artificial? Ok... What about [percentages?]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"} Think of the money your beloved grandmother put in an account with 1.5% interest. When we say:
 
 > *We add x% to a sum, and that added amount depends on the current sum*
 
 That’s exactly the idea of "rate of change depends on the current value".
 
-* If you have \$100 and gain 5%, you add $5
-* If you have \$200 and gain 5%, you add $10
+* If you have \$100 and gain 5%, you add \$5
+* If you have \$200 and gain 5%, you add \$10
 
 So the change depends on the current amount. Ok... Now, let's follow the white rabbit and let's write this as a differential equation (just to make sure we are in sync). Let’s call:
 
@@ -272,7 +267,7 @@ Where:
 * $$ S_0 $$: the initial amount (\$100)
 * $$ e^{rt} $$: continuous growth
 
-This is what we call "continuous compounding" and this explains why your banker have a Lamborghini while you own a bicycle.
+This is what we call "continuous compounding" and this explains why your banker has a Lamborghini while you own a bicycle.
 
 In high school, we usually see something like: $$S_n = S_0 (1 + r)^n $$
 
@@ -296,12 +291,7 @@ Furthermore, second-order derivatives account for curvature and restoring forces
 Going beyond the second order is rare in fundamental physics because it would imply that a system's "acceleration" depends on its "jerk" (the rate of change of acceleration), which doesn't typically align with our observations of how energy and momentum are conserved in nature.
 
 
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **First derivative $$ \rightarrow $$ flow / transport**
 {: .no_toc }
 
@@ -320,13 +310,14 @@ Tadaa!
 
 $$\frac{dN}{dt} = -\lambda N$$
 
-This law is local and simple. More atoms means more decay events per second. The formula leads to a exponential decay.
+This law is local and simple. More atoms means more decay events per second. The formula leads to an exponential decay.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 
 ```python
@@ -367,14 +358,15 @@ You should see
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img09.webp"
-    alt="First derivative as rate of change (exponential decay)"
-    style="width: 100%; height: auto;"
+    alt="Plot of N(t) decaying exponentially from 10 toward 0, with its derivative dN/dt rising from -5 toward 0 as a dashed curve."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>First derivative as rate of change (exponential decay)</figcaption>
 </figure>
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Second derivative $$ \rightarrow $$ dynamics / inertia**
 {: .no_toc }
 
@@ -386,11 +378,11 @@ In physics, second-order derivatives are the language of dynamics and they appea
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img07.webp"
-    alt="Newton’s Second Law"
-    style="width: 100%; height: auto;"
+    alt="Sketch of Newton's second law: one person pulling a cart of mass m gives a, two people give 2a, and a doubled mass gives a/2."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Newton’s Second Law</figcaption>
+<figcaption>Newton’s second law: double the force, double the acceleration; double the mass, half the acceleration</figcaption>
 </figure>
 
 <!-- Since acceleration $$a$$ is the derivative of velocity $$v$$, and velocity is the derivative of position $$x$$, we arrive at a second-order differential equation:
@@ -428,7 +420,7 @@ Because of this second-order relationship, an object "remembers" its velocity ev
 
 
 
-**The Contrast: Memory vs. Instantaneous Systems:** To visualize this, imagine a light switch versus a coasting car
+**The Contrast: Memory vs. Instantaneous Systems:** To visualize this, imagine a light switch versus a coasting car.
 
 * No Memory (First-Order): A light switch. The moment you stop applying force, the state is fixed. It doesn't "remember" how fast you flipped it. It is either *on* or *off*.
 * With Memory (Second-Order): A car traveling at 60 km/h. If you take your foot off the gas (zero force), the car doesn't stop instantly. It "remembers" its velocity and continues to move forward. This "stored" information is what we mathematically represent as the second-order derivative.
@@ -445,20 +437,6 @@ Because of this second-order relationship, an object "remembers" its velocity ev
 Again, if the universe were governed by first-order equations ($$F = mv$$), inertia wouldn't exist. The moment you stopped applying a force, an object would instantly stop moving. Because our universe is second-order, objects "remember" their velocity, requiring a counter-force to bring them to rest. This is why second-order equations are essential for describing anything that oscillates, orbits, or survives an impact.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 3. But how did Newton discover $$F = ma$$?
 {: .no_toc }
@@ -466,6 +444,7 @@ Again, if the universe were governed by first-order equations ($$F = mv$$), iner
 Important point: Newton (1687, publication in Principia Mathematica) did not guess the equation randomly. It emerged from experiments plus symmetry principles.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Observations known before Newton**
 {: .no_toc }
 
@@ -474,9 +453,9 @@ Galileo (in 1589+, 100 years before Newton, 100 years!) had already measured tha
 * Objects fall with constant acceleration
 * Motion without forces means constant velocity
 
-Believe it or not, Galileo was the first to measure it experimentally. Launching watermelons from the top of the Pisa tower is certainly a legend. He more certainly used inclined plans (to slow down the falls). Thanks to Aristotle (-350), until then (so, realize it took almost 2_000 years), people assumed the speed of falling bodies was proportional to their weight.
+Believe it or not, Galileo was the first to measure it experimentally. Launching watermelons from the top of the Pisa tower is certainly a legend. He more certainly used inclined planes (to slow down the falls). Thanks to Aristotle (-350), until then (so, realize it took almost 2_000 years), people assumed the speed of falling bodies was proportional to their weight.
 
-Galileo's experiments implies:
+Galileo's experiments imply:
 
 $$a = \text{constant when force is constant}$$
 
@@ -489,12 +468,11 @@ So empirically:
 
 $$a \propto \frac{F}{m}$$
 
-Where the symbol $$\propto$$ means proportional. At the end they came with:
+Where the symbol $$\propto$$ means proportional. In the end, they came up with:
 
 $$F = ma$$
 
 So it is really an empirical law extracted from experiments.
-
 
 
 <!-- ###################################################################### -->
@@ -514,10 +492,7 @@ Nature usually says something like:
 This locality leads directly to derivatives.
 
 
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Example: Heat Flow and Temperature**
 {: .no_toc }
 
@@ -543,17 +518,7 @@ One way to understand the "gradient" is through intuition: imagine standing on a
   So in one dimension, nabla is just the usual derivative.
 
 
-
-
-
-
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note on the Nabla Operator**
 {: .no_toc }
 
@@ -610,37 +575,6 @@ The table below summarizes the most important operations.
   * Curl $$ \rightarrow $$ rotation
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 5. Example: heat equation
 {: .no_toc }
@@ -651,6 +585,8 @@ $$\frac{\partial T}{\partial t} = \kappa \nabla^2 T$$
 
 This looks complicated but comes from two physical statements.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **1 Heat flows from hot to cold**
 {: .no_toc }
 
@@ -662,15 +598,14 @@ $$q$$, the heat flux (energy per unit area per unit time) depends on temperature
 
 Do not hesitate to think in 1D where $$q = -k \frac{dT}{dx}$$
 
-* $$q$$, Heat Flux: This represents the flow of thermal energy (Joules) passing through a unit area ($m^2$) per second ($s$). Its unit is $W/m^2$.
-* $$k$$, Thermal Conductivity: This is a material property. A high $k$ (like copper) means the material conducts heat easily. A low $k$ (like fiberglass) means it is an insulator.
+* $$q$$, Heat Flux: This represents the flow of thermal energy (Joules) passing through a unit area ($$m^2$$) per second ($$s$$). Its unit is $$W/m^2$$.
+* $$k$$, Thermal Conductivity: This is a material property. A high $$k$$ (like copper) means the material conducts heat easily. A low $$k$$ (like fiberglass) means it is an insulator.
 * $$\frac{dT}{dx}$$, Temperature Gradient: This is the change in temperature over a specific distance.
 
 Why is there a negative sign? The negative sign is the mathematical way of saying "heat flows from hot to cold."
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2 Energy is conserved**
 {: .no_toc }
 
@@ -708,22 +643,11 @@ So the second derivative appears because:
 Divergence of gradient, this is the Laplacian ($$ \nabla^2 $$)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note on the Laplacian**
 {: .no_toc }
 
-The symbol $$ \nabla^2 $$ is called the Laplacian. It look mysterious, but it is actually a way to say "divergence of the gradient". In other words:
+The symbol $$ \nabla^2 $$ is called the Laplacian. It looks mysterious, but it is actually a way to say "divergence of the gradient". In other words:
 
 $$ \nabla^2 T = \nabla \cdot (\nabla T) $$
 
@@ -776,11 +700,11 @@ The Laplacian measures how a quantity compares to its surroundings.
 So it captures how things spread out or smooth out over time.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 In the code below we use $$\nabla^2 T \approx T_{\text{up}} + T_{\text{down}} + T_{\text{left}} + T_{\text{right}} - 4 T_{\text{center}}$$ because we don't have a continuous function but a set of discrete values.
 
@@ -866,12 +790,11 @@ Putting both together naturally gives the Laplacian $$\nabla^2 T$$
 * It describes diffusion/spreading
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 This time the function is continuous.
 
@@ -922,8 +845,8 @@ You should see
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img10.webp"
-    alt="The Laplacian measures how a quantity compares to its surroundings"
-    style="width: 100%; height: auto;"
+    alt="Two 3D surface plots: a hot bump T(x, y) on the left, and its Laplacian on the right, a deep negative well ringed by a slightly positive rim."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The Laplacian measures how a quantity compares to its surroundings</figcaption>
@@ -937,56 +860,34 @@ You should see
 * Again, the Laplacian measures how a quantity compares to its surroundings
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 6. Why differential equations appear everywhere?
 {: .no_toc }
 
 Almost every physical theory has three ingredients:
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Locality**
 {: .no_toc }
 
-What happens here depends on nearby values. This translates in derivatives in space
+What happens here depends on nearby values. This translates into derivatives in space.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Continuous time evolution**
 {: .no_toc }
 
-Future depends on current rate of change. This translates derivatives in time
+Future depends on current rate of change. This translates into derivatives in time.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Conservation laws**
 {: .no_toc }
 
 Energy, momentum, charge, mass...
 
 These are expressed mathematically using divergences and derivatives.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1004,10 +905,6 @@ Examples:
 * Wave equation
 * Schrödinger equation (first order in time but second in space)
 * Maxwell equations (effectively second order)
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1074,13 +971,13 @@ That is exactly what a differential equation describes.
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Why the heat equation, the wave equation and the Schrödinger equation look so similar?
 
 Let's go step by step.
-
 
 
 <!-- ###################################################################### -->
@@ -1115,21 +1012,6 @@ In other words, the second derivative tells us how much the quantity at a point 
 In both cases, it’s the local curvature that determines how the system evolves.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 2. The physical meaning of the second spatial derivative
 {: .no_toc }
@@ -1148,10 +1030,12 @@ Graphically:
 
 So the second derivative tells us how different a point is from its surroundings. And many physical processes try to reduce those differences or react to them. That’s why the Laplacian appears everywhere.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 ```python
 import numpy as np
@@ -1190,14 +1074,12 @@ You should see
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img08.webp"
-    alt="Second derivative indicates hills and valleys"
-    style="width: 100%; height: auto;"
+    alt="Plot of u(x) = sin(x) between -5 and 5, with hills shaded orange where u'' is negative and valleys shaded blue where u'' is positive."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Second derivative indicates hills and valleys</figcaption>
 </figure>
-
-
 
 
 <!-- ###################################################################### -->
@@ -1218,10 +1100,6 @@ Interpretation:
 So temperature differences smooth out over time. The Laplacian measures exactly that difference. Result, the system diffuses.
 
 
-
-
-
-
 <!-- ###################################################################### -->
 ### 4. Example 2: waves
 {: .no_toc }
@@ -1232,11 +1110,11 @@ $$
 \frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u
 $$
 
-Don't trust me. Read this [page]({%link docs/03_maths/006_equation_onde_1d/equation_onde_1d.md%}) to see how to derive the previous formula.
+Don't trust me. Read this [page]({%link docs/03_maths/006_equation_onde_1d/equation_onde_1d.md%}){:target="_blank"} to see how to derive the previous formula.
 
 In the case of a vibrating string, the interpretation is different. If a point on the string is curved, tension pulls it back toward equilibrium. More curvature means stronger restoring force. That force produces acceleration, which is why the time derivative is second order.
 
-In others words:
+In other words:
 * Curvature means force
 * Force means acceleration
 
@@ -1247,10 +1125,6 @@ $$
 $$
 
 This produces waves instead of diffusion.
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1271,12 +1145,6 @@ $$
 $$
 
 So again, the spatial curvature determines how the wave function evolves. The mathematics ends up looking surprisingly similar to diffusion or waves.
-
-
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1302,24 +1170,21 @@ Depending on the physics:
 Same mathematical ingredient, different physics.
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 7. Why nature loves local curvature laws?
 {: .no_toc }
 
 There are several deep reasons.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Local interactions**
 {: .no_toc }
 
 Atoms only interact with nearby atoms. So the state at a point depends on neighbors, not the whole universe. The Laplacian is precisely the operator that compares a point to its neighbors.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Symmetry**
 {: .no_toc }
 
@@ -1330,13 +1195,11 @@ Physical laws must be invariant under:
 The simplest operator with those symmetries is the Laplacian.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Energy minimization**
 {: .no_toc }
 
 Many systems evolve to minimize energy. Energy often contains terms like $$ (\nabla u)^2 $$. When we minimize such an energy functional, the resulting equation contains $$ \nabla^2 u $$. So the Laplacian appears naturally from variational principles.
-
-
 
 
 <!-- ###################################################################### -->
@@ -1361,9 +1224,6 @@ So the equations basically say:
 * Quantum: evolve based on neighbor difference
 
 
-
-
-
 <!-- ###################################################################### -->
 ### 9. Why physics equations look "simple"?
 {: .no_toc }
@@ -1384,7 +1244,6 @@ When we write the simplest equation compatible with these principles, we often e
 * Linear terms
 
 Which explains why the same equations appear everywhere.
-
 
 
 <!-- ###################################################################### -->
@@ -1427,11 +1286,11 @@ That’s why the same structures appear in:
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img02.webp"
-    alt="From differential equations to variational principle."
-    style="width: 100%; height: auto;"
+    alt="A planet circled by an ideal orbit with variation vectors and several perturbed paths, around the formula of the action S and its variation tending to 0."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>From differential equations to variational principle.</figcaption>
+<figcaption>From differential equations to the variational principle.</figcaption>
 </figure>
 
 
@@ -1460,6 +1319,8 @@ That’s why the same structures appear in:
 <!-- ###################################################################### -->
 ## A deeper modern perspective
 
+
+<!-- ###################################################################### -->
 ### From differential equations to the variational principle
 {: .no_toc }
 
@@ -1481,7 +1342,7 @@ Quick heads-up before we dive in: don't make the same mistake I did. It’s easy
 
 A variational principle is any statement of the form:
 
-> *The physical solution is the one that makes a certain quantity stationary (usually an extremum this means a minimum or a maximum).*
+> *The physical solution is the one that makes a certain quantity stationary (usually an extremum, meaning a minimum or a maximum).*
 
 Mathematically:
 
@@ -1497,10 +1358,6 @@ So the structure is:
 * We require that small variations do not change it at first order
 
 This idea exists far beyond physics.
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1529,12 +1386,6 @@ In other words:
 This is why the principle of least action is so powerful: it does not replace Newton’s laws. It reformulates them in a way that reveals deeper structure (symmetries, conservation laws, and generalizations to fields).
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 3. Why extremize anything? Extended Cut.
 {: .no_toc }
@@ -1542,6 +1393,7 @@ This is why the principle of least action is so powerful: it does not replace Ne
 There isn’t a single definitive answer, but we can look at it from several complementary angles. Each one sheds light on a different aspect of the idea.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Historical and intuitive perspective: from optics to mechanics**
 {: .no_toc }
 
@@ -1572,11 +1424,7 @@ $$m\ddot{x} = -\nabla V$$
 So this is not a new physical law. It’s a powerful reformulation of existing ones.
 
 
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Mathematical perspective: a compact way to encode local laws**
 {: .no_toc }
 
@@ -1605,13 +1453,7 @@ $$
 So the variational principle is not something foreign to differential equations. It’s another, more global way of expressing them.
 
 
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Physical/philosophical perspective: why an extremum?**
 {: .no_toc }
 
@@ -1656,22 +1498,13 @@ In mechanics, we can reformulate motion as a geodesic problem in a more abstract
 From this viewpoint, extremizing the action generalizes the idea of a "straight line" to more complex spaces.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **4. Summary**
 {: .no_toc }
 
 * **Mathematically**: extremizing an integral is equivalent to enforcing differential equations with boundary conditions. This is a more global formulation.
 * **Physically**: the principle of least action is not more fundamental than Newton’s laws, but it reveals structure, symmetry, and unity.
-* **Quantum mechanically**: the classical path is the one that survives interference—it’s where the action is stationary.
-
-
-
-
-
-
-
-
-
-
+* **Quantum mechanically**: the classical path is the one that survives interference: it’s where the action is stationary.
 
 
 <!-- ###################################################################### -->
@@ -1701,15 +1534,6 @@ It’s extremely powerful but conceptually, it’s just one member of a larger f
 Historically, it was developed by people like Pierre-Louis Maupertuis and later formalized by William Rowan Hamilton.
 
 
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 5. Other variational principles in physics
 {: .no_toc }
@@ -1717,8 +1541,7 @@ Historically, it was developed by people like Pierre-Louis Maupertuis and later 
 There are many important examples that are not phrased as "action minimization", even though some can be reformulated that way.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Fermat’s principle (optics)**
 {: .no_toc }
 
@@ -1740,9 +1563,7 @@ This explains:
 This is actually an action principle for light, but historically it came first and looks different.
 
 
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Principle of minimum potential energy**
 {: .no_toc }
 
@@ -1763,6 +1584,7 @@ Examples:
 No time involved, this is not an "action over time", just a spatial variational principle.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Principle of virtual work**
 {: .no_toc }
 
@@ -1779,8 +1601,7 @@ Interpretation:
 This is another variational formulation of mechanics.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **4. Least dissipation / entropy principles**
 {: .no_toc }
 
@@ -1792,8 +1613,7 @@ In thermodynamics and statistical physics:
 These are variational principles involving irreversible processes, not classical action.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **5. Rayleigh–Ritz method**
 {: .no_toc }
 
@@ -1808,10 +1628,6 @@ Minimizing this gives approximations of energy levels.
 This is a variational method, not a fundamental law, but it uses the same idea.
 
 
-
-
-
-
 <!-- ###################################################################### -->
 ### 6. So what makes the action so special?
 {: .no_toc }
@@ -1819,16 +1635,14 @@ This is a variational method, not a fundamental law, but it uses the same idea.
 This is a good question because, in effect, not all variational principles are equal. The action principle is special because:
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **1. It applies to dynamics (evolution in time)**
 {: .no_toc }
 
 Many variational principles describe equilibrium. The action principle describes how systems evolve in time.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. It is extremely general**
 {: .no_toc }
 
@@ -1840,10 +1654,7 @@ It works for:
 * Quantum theory
 
 
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. It encodes symmetries**
 {: .no_toc }
 
@@ -1860,9 +1671,6 @@ Examples:
 This is a deep structural reason physicists love the action.
 
 
-
-
-
 <!-- ###################################################################### -->
 ### 7. Modern viewpoint
 {: .no_toc }
@@ -1875,10 +1683,7 @@ In modern physics, the hierarchy is roughly:
 
     * Specific Lagrangians for specific theories
 
-So yes the principle of least action is a particular realization of a much broader conceptual framework.
-
-
-
+So yes, the principle of least action is a particular realization of a much broader conceptual framework.
 
 
 <!-- ###################################################################### -->
@@ -1905,9 +1710,6 @@ It’s a very different viewpoint:
 Yet they give the same results.
 
 
-
-
-
 <!-- ###################################################################### -->
 ### 9. Subtle but important point
 {: .no_toc }
@@ -1919,9 +1721,6 @@ Yet they give the same results.
 * Or saddle point
 
 So the correct name is: principle of *stationary action*
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1970,7 +1769,6 @@ Final takeaway:
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -1979,6 +1777,7 @@ Final takeaway:
 Alright, let’s tackle this carefully and make it *actually understandable* at a high school level. We’ll go step by step, with one classic example of stationary action: A particle moving in a straight line (free particle). I’ll explain both the idea and the calculations, without skipping the important reasoning.
 
 
+<!-- ###################################################################### -->
 ### First: Again... What does "stationary action" mean?
 {: .no_toc }
 
@@ -2000,9 +1799,10 @@ The principle says:
 "Stationary" means:
 
 * Not necessarily the smallest,
-* But small variations don’t change it at first order. Think of a marble at the bottom of a bowl. If we do not push to far, the marble remains at the bottom.
+* But small variations don’t change it at first order. Think of a marble at the bottom of a bowl. If we do not push too far, the marble remains at the bottom.
 
 
+<!-- ###################################################################### -->
 ### Key idea (super important)
 {: .no_toc }
 
@@ -2018,6 +1818,7 @@ $$
 We then ask "How does the action change?". If $$ \delta S = 0 $$ then the path is the physical path that we are looking for.
 
 
+<!-- ###################################################################### -->
 ### The example of the free particle in detail
 {: .no_toc }
 
@@ -2025,13 +1826,15 @@ We then ask "How does the action change?". If $$ \delta S = 0 $$ then the path i
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img05.webp"
-    alt="Studying a free particle in space with the principle of least action"
-    style="width: 100%; height: auto;"
+    alt="A glowing particle travels along a straight rail inside a futuristic space observatory labeled stationary action experiment, free particle."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Studying a free particle in space with the principle of least action</figcaption>
 </figure>
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 1: Define the system**
 {: .no_toc }
 
@@ -2048,6 +1851,7 @@ L = \frac{1}{2} m \dot{x}^2
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 2: Write the action**
 {: .no_toc }
 
@@ -2056,6 +1860,7 @@ S = \int_{t_1}^{t_2} \frac{1}{2} m \dot{x}^2 \, dt
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 3: Vary the path**
 {: .no_toc }
 
@@ -2072,6 +1877,7 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 4: Plug into the action**
 {: .no_toc }
 
@@ -2086,10 +1892,11 @@ S(\varepsilon) = \int \frac{1}{2} m \left( \dot{x}^2 + 2\varepsilon \dot{x}\dot{
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 5: Keep only first order terms**
 {: .no_toc }
 
-We can ignore $$ \varepsilon^2 $$. Too small, remember $$0.1 \times 0.1=0.001$$:
+We can ignore $$ \varepsilon^2 $$. Too small, remember $$0.1 \times 0.1=0.01$$:
 
 $$
 S(\varepsilon) \approx \int_{t_1}^{t_2} \frac{1}{2} m \dot{x}^2 \, dt + \varepsilon \int m \dot{x}\dot{\eta} \, dt
@@ -2100,7 +1907,7 @@ $$
 S(\varepsilon) \approx S(0) + \varepsilon \int m \dot{x}\dot{\eta} \, dt
 $$
 
-Now bear with me. By definition, if $$\varepsilon$$ small, we have:
+Now bear with me. By definition, if $$\varepsilon$$ is small, we have:
 
 $$
 \delta S = S(\varepsilon) - S(0)
@@ -2122,12 +1929,7 @@ $$
 $$
 
 
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 6: Integration by parts**
 {: .no_toc }
 
@@ -2152,8 +1954,7 @@ $$
 $$
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 7: Key conclusion: Tadaa!**
 {: .no_toc }
 
@@ -2173,12 +1974,13 @@ $$
 Straight-line motion at constant speed. That is exactly Newton’s first law.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
 The following script generates several candidate paths between the same two endpoints and computes the action for each. The physical path (straight line, $$a = 0$$) is the one with the minimum action.
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 ```python
 import numpy as np
@@ -2224,8 +2026,8 @@ You should see
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img20.webp"
-    alt="Among all candidate paths, the physical straight-line path has the minimum action"
-    style="width: 100%; height: auto;"
+    alt="Left, five candidate paths from (0,0) to (1,1) for a free particle; right, a bar chart of their actions where the straight path, a = 0, has the lowest value."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Among all candidate paths, the physical straight-line path has the minimum action</figcaption>
@@ -2236,18 +2038,7 @@ You should see
 * This is the variational principle made visible: nature selects the path that minimizes the action
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note about Integration by Parts**
 {: .no_toc }
 
@@ -2257,13 +2048,13 @@ Let’s start from something we definitely "should" know: $$\frac{d}{dt}(uv) = u
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/owfbV6-euBE"
-    title="Dérivée de la somme et du produit de fonctions "
+    title="Dérivée de la somme et du produit de fonctions (1/2)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
 <figcaption style="text-align: center;">
-    Dérivée de la somme et du produit de fonctions.
+    A refresher (in French) on the derivative of a product, the starting point of integration by parts.
 </figcaption>
 </figure>
 
@@ -2291,7 +2082,7 @@ $$
 uv = \int u'v \, dt + \int uv' \, dt
 $$
 
-Let's cleanup our bedroom. It comes:
+Let's clean up our bedroom. It comes:
 
 
 $$
@@ -2345,50 +2136,31 @@ And that’s exactly what we needed.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## I'm still in high school, can you show me another example?
 
 
+<!-- ###################################################################### -->
 ### Let's look at a particle in gravity
 {: .no_toc }
 
-Because, now it gets more interesting.
+Because now it gets more interesting.
 
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img06.webp"
-    alt="Studying a particle in gravity with the principle of least action"
-    style="width: 100%; height: auto;"
+    alt="The same space observatory, where the particle now bends around a massive object, with an inset comparing a straight trajectory and a parabolic one."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Studying a particle in gravity with the principle of least action</figcaption>
 </figure>
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 1: Define energies**
 {: .no_toc }
 
@@ -2411,6 +2183,7 @@ L = \frac{1}{2} m \dot{x}^2 - mgx
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 2: Action**
 {: .no_toc }
 
@@ -2419,6 +2192,7 @@ S = \int \left( \frac{1}{2} m \dot{x}^2 - mgx \right) dt
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 3: Vary the path**
 {: .no_toc }
 
@@ -2435,6 +2209,7 @@ $$ \dot{x} \rightarrow \dot{x} + \varepsilon \dot{\eta} $$
 <!-- $$ x \rightarrow x + \varepsilon \eta $$ -->
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 4: Plug in**
 {: .no_toc }
 
@@ -2449,6 +2224,7 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 5: Compute variation**
 {: .no_toc }
 
@@ -2457,6 +2233,7 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 6: Integration by parts again**
 {: .no_toc }
 
@@ -2508,7 +2285,7 @@ $$
 So we are left with:
 
 $$
-\int m \dot{x}\dot{\eta} , dt = - \int m \ddot{x} \eta \, dt
+\int m \dot{x}\dot{\eta} \, dt = - \int m \ddot{x} \eta \, dt
 $$
 
 Now substitute back into the variation:
@@ -2518,16 +2295,7 @@ $$
 $$
 
 
-
-
-
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 7: Final condition**
 {: .no_toc }
 
@@ -2538,6 +2306,7 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Final result: Tadaa!**
 {: .no_toc }
 
@@ -2578,13 +2347,13 @@ That’s exactly the equation of a falling object.
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Why do we call it Action in Physics?
 
-This a good question Marty and this actually goes straight into the history and philosophy of physics.
-
+This is a good question, Marty, and this actually goes straight into the history and philosophy of physics.
 
 
 <!-- ###################################################################### -->
@@ -2603,9 +2372,6 @@ At the time, physics was still heavily influenced by philosophical ideas like:
 So "action" was meant to sound like:
 
 > *How much "doing" or "effort" happens during a motion.*
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -2629,7 +2395,6 @@ So already, action was something that:
 * Measures something like "quantity of motion × distance"
 
 
-
 <!-- ###################################################################### -->
 ### 3. Who formalized it?
 {: .no_toc }
@@ -2648,7 +2413,6 @@ $$
 and turned "action" into a central, precise mathematical object.
 
 
-
 <!-- ###################################################################### -->
 ### 4. Why the name stuck?
 {: .no_toc }
@@ -2663,7 +2427,6 @@ Even today, physicists sometimes loosely interpret action as:
 
 * "How much dynamical activity happens along a path"
 * or "The cost of a trajectory"
-
 
 
 <!-- ###################################################################### -->
@@ -2682,7 +2445,6 @@ And in quantum mechanics (as we noticed with Feynman), it becomes even more fund
 So "action" is really:
 
 > *The quantity that controls how nature evolves, both classically and quantum mechanically.*
-
 
 
 <!-- ###################################################################### -->
@@ -2720,6 +2482,8 @@ So "action" is really:
 <!-- ########################################### -->
 <!-- ########################################### -->
 <!-- ########################################### -->
+
+
 
 
 <!-- ###################################################################### -->
@@ -2780,7 +2544,7 @@ So, instead of following the forces at each instant as with $$F = ma$$, we can t
 More precisely, in classical mechanics, the action $$S$$ is a functional, a quantity that depends on the whole path a system takes between two times:
 
 $$
-S[q(t)] = \int_{t_1}^{t_2} L(q, \dot{q}, t)  dt
+S[q(t)] = \int_{t_1}^{t_2} L(q, \dot{q}, t) \, dt
 $$
 
 where $$L = T - V$$ is the Lagrangian, $$T$$ is kinetic energy, $$V$$ is potential energy, and $$q(t)$$ describes the configuration of the system over time.
@@ -2792,7 +2556,6 @@ $$
 $$
 
 This yields Euler–Lagrange equations, which are exactly Newton’s laws in disguise.
-
 
 
 <!-- ###################################################################### -->
@@ -2810,7 +2573,6 @@ If we tried $$T + V$$, the Euler–Lagrange equations would lead to completely w
 So it’s not arbitrary. It’s derived to make Newton’s laws emerge from a variational principle.
 
 
-
 <!-- ###################################################################### -->
 ### 4. Why minimize (or make stationary) instead of maximize?
 {: .no_toc }
@@ -2821,23 +2583,13 @@ So it’s not arbitrary. It’s derived to make Newton’s laws emerge from a va
 So the focus is on "stationary" not strictly "minimum" or "least".
 
 
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 5. Why not the difference of squares or other functions?
 {: .no_toc }
 
 * The Lagrangian is chosen to be linear in energies $$T - V$$ because it matches Newtonian dynamics.
 * Using $$T + V$$ or $$(T - V)^2$$ gives different Euler–Lagrange equations that do not reproduce physical trajectories.
-* It turns out that (T - V) is the simplest combination leading to second-order differential equations in time, which is what we observe for real motion.
-
-
-
+* It turns out that $$T - V$$ is the simplest combination leading to second-order differential equations in time, which is what we observe for real motion.
 
 
 <!-- ###################################################################### -->
@@ -2850,7 +2602,6 @@ So the focus is on "stationary" not strictly "minimum" or "least".
 * So the action $$S$$ is not just "something we made up"; it arises naturally from trying to express mechanics in terms of variational principles, which is elegant and generalizable (to fields, quantum mechanics, relativity...).
 
 
-
 <!-- ###################################################################### -->
 ### 7. Summary
 {: .no_toc }
@@ -2859,30 +2610,6 @@ So the focus is on "stationary" not strictly "minimum" or "least".
 2. We look for stationary points of $$S$$, not strictly minima, because the actual physical path makes $$\delta S = 0$$.
 3. Other choices like $$ T + V $$ or $$ T^2 - V^2 $$ fail to give the correct equations of motion.
 4. Historically, it comes from the effort to express mechanics as a global extremum principle, starting with Maupertuis and culminating in Hamilton’s formulation.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -2901,13 +2628,16 @@ As we said, the key idea comes from the Pierre-Louis Maupertuis principle, later
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 1. Define the action
 {: .no_toc }
 
 We introduce a quantity called the action:
 
 $$
-S = \int_{t_1}^{t_2} L(x,\dot x,t),dt
+S = \int_{t_1}^{t_2} L(x,\dot x,t) \, dt
 $$
 
 where:
@@ -2936,6 +2666,9 @@ $$
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 2. The principle of stationary action
 {: .no_toc }
 
@@ -2964,6 +2697,9 @@ where:
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 3. Compute how the action changes
 {: .no_toc }
 
@@ -2986,13 +2722,16 @@ $$
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 4. Remove the derivative on $$\dot{\eta}$$
 {: .no_toc }
 
 We integrate by parts:
 
 $$
-\int \frac{\partial L}{\partial \dot x}\dot\eta dt = \left[\frac{\partial L}{\partial \dot x}\eta \right]_{t_1}^{t_2} - \int\frac{d}{dt}\left(\frac{\partial L}{\partial \dot x} \right)\eta dt
+\int \frac{\partial L}{\partial \dot x}\dot\eta \, dt = \left[\frac{\partial L}{\partial \dot x}\eta \right]_{t_1}^{t_2} - \int\frac{d}{dt}\left(\frac{\partial L}{\partial \dot x} \right)\eta \, dt
 $$
 
 The boundary term vanishes because:
@@ -3004,13 +2743,16 @@ $$
 So the variation becomes
 
 $$
-\delta S = \int \left(\frac{\partial L}{\partial x} - \frac{d}{dt} \frac{\partial L} {\partial \dot x} \right) \eta(t) dt
+\delta S = \int \left(\frac{\partial L}{\partial x} - \frac{d}{dt} \frac{\partial L} {\partial \dot x} \right) \eta(t) \, dt
 $$
 
 
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 5. Euler–Lagrange equation
 {: .no_toc }
 
@@ -3027,6 +2769,9 @@ This is the Euler–Lagrange equation.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 6. Insert the Lagrangian
 {: .no_toc }
 
@@ -3037,7 +2782,7 @@ L = \frac12 m\dot x^2 - V(x)
 $$
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **First term**
 {: .no_toc }
 
@@ -3052,7 +2797,7 @@ $$
 $$
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Second term**
 {: .no_toc }
 
@@ -3065,6 +2810,9 @@ $$
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 7. The resulting equation
 {: .no_toc }
 
@@ -3097,6 +2845,9 @@ Which is exactly Newton’s second law.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 8. Why this is profound
 {: .no_toc }
 
@@ -3114,6 +2865,9 @@ This framework generalizes to almost all physics:
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 9. Intuition for why the action works
 {: .no_toc }
 
@@ -3131,6 +2885,9 @@ In some sense, the system "finds" the most economical path in spacetime.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 10. Summary
 {: .no_toc }
 
@@ -3193,8 +2950,8 @@ $$
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img01.webp"
-    alt="Different paths to get back to base, but only one is the most efficient."
-    style="width: 100%; height: auto;"
+    alt="An astronaut on a rocky alien ridge looks at many glowing paths winding through a canyon toward a lit doorway, one of them brighter than the others."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Different paths to get back to base, but only one is the most efficient.</figcaption>
@@ -3219,8 +2976,6 @@ $$
 <!-- ########################################### -->
 <!-- ########################################### -->
 <!-- ########################################### -->
-
-
 
 
 
@@ -3338,12 +3093,13 @@ $$
 The mass oscillates back and forth with angular frequency $$\omega$$. No constant acceleration here -- a completely different physical behavior from free fall, yet obtained with exactly the same variational procedure.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note with Python**
 {: .no_toc }
 
 The following script plots the position, kinetic energy, and potential energy of the harmonic oscillator over time. Notice how $$T$$ and $$V$$ constantly exchange energy while the total $$E = T + V$$ remains perfectly constant.
 
-Copy the code below in a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/)
+Copy the code below into a [Jupyter Notebook](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 ```python
 import numpy as np
@@ -3383,8 +3139,8 @@ You should see
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img19.webp"
-    alt="Harmonic oscillator: kinetic and potential energy exchange while total energy stays constant"
-    style="width: 100%; height: auto;"
+    alt="Plot of a harmonic oscillator: position x(t) as a cosine, kinetic and potential energies trading places as dashed curves, total energy as a flat black line."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Harmonic oscillator: kinetic and potential energy exchange while total energy stays constant</figcaption>
@@ -3398,11 +3154,11 @@ You should see
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img17.webp"
-    alt="Studying mass-spring system with the principle of least action"
-    style="width: 100%; height: auto;"
+    alt="The space observatory now holds a coiled spring apparatus, with panels showing kinetic and potential energy, a sine wave, L = T - V and m x'' + k x = 0."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Studying mass-spring system with the principle of least action</figcaption>
+<figcaption>Studying a mass-spring system with the principle of least action</figcaption>
 </figure>
 
 
@@ -3430,6 +3186,7 @@ You should see
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -3437,7 +3194,6 @@ You should see
 
 
 <!-- Ok... So using the action principle let's work through the reasoning step by step for a ball falling vertically under gravity. We will keep things simple and clear. -->
-
 
 
 <!-- ###################################################################### -->
@@ -3468,7 +3224,6 @@ L = T - V = \frac{1}{2} m \dot{h}^2 - m g h
 $$
 
 
-
 <!-- ###################################################################### -->
 ### 2. Derive the Euler-Lagrange equation
 {: .no_toc }
@@ -3476,13 +3231,14 @@ $$
 Let us take the time to explain where the Euler-Lagrange equation comes from.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Starting idea**
 {: .no_toc }
 
 We have the action principle:
 
 $$
-S[h(t)] = \int_{t_1}^{t_2} L(h, \dot{h}) , dt
+S[h(t)] = \int_{t_1}^{t_2} L(h, \dot{h}) \, dt
 $$
 
 The ball "chooses" the path $$h(t)$$ that makes $$S$$ stationary with respect to small variations of the path.
@@ -3505,18 +3261,14 @@ $$
 That is, the derivative of the action with respect to this small variation is zero.
 
 
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Expand**
 {: .no_toc }
 
 Substitute $$L$$:
 
 $$
-S[h+\epsilon \eta] = \int_{t_1}^{t_2} L(h + \epsilon \eta, \dot{h} + \epsilon \dot{\eta}) dt
+S[h+\epsilon \eta] = \int_{t_1}^{t_2} L(h + \epsilon \eta, \dot{h} + \epsilon \dot{\eta}) \, dt
 $$
 
 Differentiate with respect to $$\epsilon$$ and evaluate at $$\epsilon = 0$$:
@@ -3526,29 +3278,24 @@ $$
 $$
 
 
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Integration by parts**
 {: .no_toc }
 
 We want to eliminate $$\dot{\eta}$$ and keep only $$\eta$$. We integrate the second term by parts:
 
 $$
-\int_{t_1}^{t_2} \frac{\partial L}{\partial \dot{h}} \dot{\eta} , dt = \left[ \frac{\partial L}{\partial \dot{h}} \eta \right]_{t_1}^{t_2} - \int_{t_1}^{t_2} \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{h}} \right) \eta  dt
+\int_{t_1}^{t_2} \frac{\partial L}{\partial \dot{h}} \dot{\eta} \, dt = \left[ \frac{\partial L}{\partial \dot{h}} \eta \right]_{t_1}^{t_2} - \int_{t_1}^{t_2} \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{h}} \right) \eta \, dt
 $$
 
 Since $$\eta(t_1) = \eta(t_2) = 0$$, the boundary term vanishes. What remains is:
 
 $$
-\delta S = \int_{t_1}^{t_2} \left( \frac{\partial L}{\partial h} - \frac{d}{dt} \frac{\partial L}{\partial \dot{h}} \right) \eta  dt = 0
+\delta S = \int_{t_1}^{t_2} \left( \frac{\partial L}{\partial h} - \frac{d}{dt} \frac{\partial L}{\partial \dot{h}} \right) \eta \, dt = 0
 $$
 
 
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **4. Arbitrariness of $$\eta$$**
 {: .no_toc }
 
@@ -3569,30 +3316,6 @@ In summary:
 3. Integration by parts yields a condition on $$h(t)$$: the Euler-Lagrange equation.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### 3. Write the Euler-Lagrange equation
 {: .no_toc }
@@ -3600,7 +3323,7 @@ In summary:
 
 The action principle says:
 $$
-\delta S = \delta \int_{t_1}^{t_2} L(h, \dot{h}) dt = 0
+\delta S = \delta \int_{t_1}^{t_2} L(h, \dot{h}) \, dt = 0
 $$
 
 The Euler-Lagrange equation we just derived says:
@@ -3620,7 +3343,6 @@ m \ddot{h} - (- m g) = 0 \quad \Rightarrow \quad m \ddot{h} + m g = 0 \quad \Rig
 $$
 
 Exactly the vertical acceleration under gravity.
-
 
 
 <!-- ###################################################################### -->
@@ -3695,17 +3417,20 @@ So we are no longer minimizing a path... We are minimizing how fields behave eve
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img18.webp"
-    alt="How Maxwell's equations can be derived from a variational principle?"
-    style="width: 100%; height: auto;"
+    alt="A field observatory in space showing intertwined red and blue E and B waves, with panels contrasting a chaotic field configuration and a stable one."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>How Maxwell's equations can be derived from a variational principle?</figcaption>
+<figcaption>From paths to fields: the same variational principle gives Maxwell's equations</figcaption>
 </figure>
 
 
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 1. From particles to fields
 {: .no_toc }
 
@@ -3725,9 +3450,7 @@ We varied this function and obtained an equation of motion. In electromagnetism,
 So instead of a curve, we are dealing with objects that fill space.
 
 
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Why not vary $$\mathbf{E}$$ and $$\mathbf{B}$$ directly?**
 {: .no_toc }
 
@@ -3736,13 +3459,12 @@ At first glance, it would seem natural to vary $$\mathbf{E}$$ and $$\mathbf{B}$$
 * They are not independent.
     * Faraday’s law: $$ \nabla \times \mathbf{E} = - \frac{\partial \mathbf{B}}{\partial t}$$
     * Ampère-Maxwell law: $$ \nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0 \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} $$
-* They must satisfy certain constraints (again, a consequence of the Faraday’s law).
+* They must satisfy certain constraints (again, a consequence of Faraday’s law).
 
 This makes the variational calculation messy in practice.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **A smarter choice: Add a level of indirection in the form of potentials**
 {: .no_toc }
 
@@ -3762,10 +3484,11 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note**
 {: .no_toc }
 
-The introduction of $$\mathbf{A}$$ and $$\phi$$ is not magic, this is lot of work, try and errors. Let's take some time to understand what happened (my shortenend version)
+The introduction of $$\mathbf{A}$$ and $$\phi$$ is not magic, this is a lot of work, trial and error. Let's take some time to understand what happened (my shortened version)
 
 <!-- Historically, $$\mathbf{A}$$ and $$\phi$$ were defined from $$ \mathbf{E} $$ and $$ \mathbf{B} $$. Indeed, in classical electromagnetism, the potentials are introduced because of structural properties of the fields, as encoded in Maxwell's equations. -->
 
@@ -3787,7 +3510,7 @@ At this stage we can say:
 * $$\mathbf{A}$$ is a mathematical construction
 
 
-Now let's focus on the Faraday’s law which says:
+Now let's focus on Faraday’s law which says:
 
 $$
 \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}
@@ -3803,7 +3526,7 @@ $$
 \nabla \times \left( \mathbf{E} + \frac{\partial \mathbf{A}}{\partial t} \right) = 0
 $$
 
-A vector field with zero curl is a gradient. So $$\mathbf{E} + \frac{\partial \mathbf{A}}{\partial t}$$ is the gradient of "something". Let's call this "something" $$\phi$$. We can write :
+A vector field with zero curl is a gradient. So $$\mathbf{E} + \frac{\partial \mathbf{A}}{\partial t}$$ is the gradient of "something". Let's call this "something" $$\phi$$. We can write:
 
 $$
 \mathbf{E} + \frac{\partial \mathbf{A}}{\partial t} = -\nabla \phi
@@ -3830,48 +3553,13 @@ Summary of the classical view:
 
 * $$ \mathbf{A} $$ and $$ \phi $$ are designed from $$ \mathbf{E}, \mathbf{B} $$
 * They exist because of:
-  * Gauss's law: $$ \nabla \cdot \mathbf{B} = 0 $$
+  * Gauss's law for magnetism: $$ \nabla \cdot \mathbf{B} = 0 $$
   * Faraday's law: $$ \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t} $$
 
 So initially we can say that fields are "real", potentials are "derived tools".
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Why is this useful?**
 {: .no_toc }
 
@@ -3892,6 +3580,9 @@ And something remarkable happens. Indeed, two of Maxwell’s equations are alrea
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 2. The electromagnetic action
 {: .no_toc }
 
@@ -3901,13 +3592,13 @@ $$
 S = \int L \, d^3x \, dt
 $$
 
-Here, $$L$$ is no longer just a Lagrangian. It is a Lagrangian density (energy per unit volume). Watch out. We have $$L \, d^3x$$, this is a Lagrangian density mutlitplied bt a volume $$\rightarrow$$ Lagrangian.
+Here, $$L$$ is no longer just a Lagrangian. It is a Lagrangian density (energy per unit volume). Watch out. We have $$L \, d^3x$$, this is a Lagrangian density multiplied by a volume $$\rightarrow$$ Lagrangian.
 
 
 The electromagnetic Lagrangian density is:
 
 $$
-L = \frac{\epsilon_0}{2}(E^2 - c^2 B^2) - \rho \phi - \mathbf{J}\cdot \mathbf{A}
+L = \frac{\epsilon_0}{2}(E^2 - c^2 B^2) - \rho \phi + \mathbf{J}\cdot \mathbf{A}
 $$
 
 where:
@@ -3916,6 +3607,7 @@ where:
 * $$\mathbf{J}$$ = current density
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Let’s slow down and interpret each term**
 {: .no_toc }
 
@@ -3926,7 +3618,7 @@ This is crucial.
 | $$\frac{\epsilon_0}{2}E^2$$      | Energy stored in the electric field                   |
 | $$-\frac{\epsilon_0}{2}c^2 B^2$$ | Energy stored in the magnetic field                   |
 | $$-\rho \phi$$                   | Interaction between charges and the scalar potential  |
-| $$-\mathbf{J}\cdot \mathbf{A}$$  | Interaction between currents and the vector potential |
+| $$+\mathbf{J}\cdot \mathbf{A}$$  | Interaction between currents and the vector potential |
 
 
 So the action contains:
@@ -3940,6 +3632,9 @@ This plays the same role as $$L = T - V$$ in mechanics, but for fields. The term
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 3. Apply the variational principle
 {: .no_toc }
 
@@ -3960,6 +3655,7 @@ $$
 $$
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **What does “varying a field” mean?**
 {: .no_toc }
 
@@ -3975,10 +3671,7 @@ and asking:
 And once we answer the question, the physical fields (the reality) are the ones that make the action stationary $$ \delta S = 0 $$.
 
 
-
-
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **The field Euler–Lagrange equation**
 {: .no_toc }
 
@@ -4023,6 +3716,9 @@ This is the field version of the Euler–Lagrange equation.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 4. Vary the scalar potential
 {: .no_toc }
 
@@ -4049,6 +3745,9 @@ This is Gauss’s law. So one Maxwell equation comes directly from the requireme
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 5. Vary the vector potential
 {: .no_toc }
 
@@ -4063,6 +3762,7 @@ Again, after a (long but systematic) calculation, we obtain:
 $$
 \nabla \times \mathbf{B} -
 \frac{1}{c^2} \frac{\partial \mathbf{E}}{\partial t}
+=
 \mu_0 \mathbf{J}
 $$
 
@@ -4072,6 +3772,9 @@ This is the Ampère–Maxwell law. Now we have two equations out of four.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 6. The other two equations appear automatically
 {: .no_toc }
 
@@ -4101,7 +3804,7 @@ $$
 
 
 * This is Gauss’s law for magnetism.
-* It is not derived, it is automatically true (because how $$ A $$ was designed)
+* It is not derived, it is automatically true (because of how $$\mathbf{A}$$ was designed)
 
 
 
@@ -4116,6 +3819,7 @@ Take the curl:
 $$
 \nabla \times \mathbf{E}=
 -\nabla \times (\nabla \phi)
+-
 \frac{\partial}{\partial t}(\nabla \times \mathbf{A})
 $$
 
@@ -4141,6 +3845,9 @@ This is Faraday’s law.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 7. The four Maxwell equations. Tadaa!
 {: .no_toc }
 
@@ -4184,6 +3891,9 @@ Smoking!
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 8. Why this is conceptually powerful?
 {: .no_toc }
 
@@ -4191,8 +3901,7 @@ Smoking!
 The variational approach reveals deep structure.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **1. Symmetry**
 {: .no_toc }
 
@@ -4209,7 +3918,7 @@ $$
 This symmetry explains charge conservation.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **2. Relativity**
 {: .no_toc }
 
@@ -4218,7 +3927,7 @@ The electromagnetic action is naturally written in relativistic form.
 That is why electromagnetism fits perfectly with special relativity.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **3. Field theory structure**
 {: .no_toc }
 
@@ -4236,6 +3945,9 @@ So Maxwell theory is actually the first modern field theory.
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 9. A beautiful consequence: light
 {: .no_toc }
 
@@ -4267,13 +3979,16 @@ Which turned out to be exactly the speed of light. This is how Maxwell predicted
 
 
 <!-- ########################################### -->
+
+
+<!-- ###################################################################### -->
 ### 10. Summary
 {: .no_toc }
 
 Just like $$F=ma$$ comes from extremizing
 
 $$
-S=\int (T-V),dt
+S=\int (T-V) \, dt
 $$
 
 Maxwell’s equations come from extremizing the electromagnetic field action
@@ -4320,6 +4035,7 @@ Nature seems to follow a universal rule:
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -4345,14 +4061,12 @@ $$
 The classical path emerges as the one for which contributions from neighboring paths add constructively, while "odd" paths cancel out by interference.
 
 
-
 <!-- ###################################################################### -->
 ### 2. Intuition
 {: .no_toc }
 
 * Classically, $$\delta S = 0$$ selects the real/physical path.
 * Quantum mechanically, all paths exist, but the classical path corresponds to the maximum of constructive interference, which explains why classical laws emerge at large scales.
-
 
 
 <!-- ###################################################################### -->
@@ -4363,31 +4077,6 @@ The action principle can be seen as the "classical limit" of the Feynman path in
 
 * Both start from the same idea: an action associated with each path.
 * The difference: classically one path is chosen; quantum mechanically all paths are summed over.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -4415,7 +4104,7 @@ $$
 
 This is not just a computational trick. It is a different way of thinking about physical law. Nature does not push particles forward with forces. It selects trajectories globally, as if evaluating all possibilities at once and choosing the one that balances kinetic and potential energy in the most efficient way.
 
-From that single principle, Newton's laws, Maxwell's equations, and the Schrodinger equation all fall out. Emmy Noether (watch the video below) then showed that the symmetries of the action are the deepest reason conservation laws exist: time invariance gives energy conservation, spatial invariance gives momentum conservation. The structure runs very deep.
+From that single principle, Newton's laws, Maxwell's equations, and the Schrödinger equation all fall out. Emmy Noether (watch the video below) then showed that the symmetries of the action are the deepest reason conservation laws exist: time invariance gives energy conservation, spatial invariance gives momentum conservation. The structure runs very deep.
 
 And here is what I find genuinely striking: this same logic shows up far outside physics.
 
@@ -4430,74 +4119,77 @@ The highway is still out there, mostly empty, the night still quiet. But the que
 
 
 
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Webliography
 
+
+<!-- ###################################################################### -->
 ### US
 {: .no_toc }
+
 * ...
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
     src="./assets/img15.webp"
-    alt="A Student's Guide to Maxwell's Equations"
-    style="width: 100%; height: auto;"
+    alt="Cover of the book A Student's Guide to Maxwell's Equations by Daniel Fleisch, Cambridge, with a radio dish and two Maxwell equations."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>A Student's Guide to Maxwell's Equations</figcaption>
+<figcaption>A Student's Guide to Maxwell's Equations, Daniel Fleisch</figcaption>
 </figure>
 
 
+<!-- ###################################################################### -->
 ### FR
 {: .no_toc }
+
 Your favorite browser should be able to translate if needed.
 
-* [Forme intégrale et différentielle de la loi de Gauss]({%link docs/03_maths/013_gauss_forme_integrale_differentielle/gauss_forme_integrale_et_differentielle.md%})
-* [Chainette]({%link docs/03_maths/000_chainette/000_chainette.md%})
-* [Equation Différentielle du 1er Ordre]({%link docs/03_maths/003_equations_differentielles_premier_ordre/003_equations_differentielles_premier_ordre.md%})
-* [Equation de Bernoulli]({%link docs/03_maths/004_equation_de_bernoulli/004_equation_de_bernoulli.md%})
-* [Dérivées et Différentielles]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%})
-* [Equation d'onde]({%link docs/03_maths/006_equation_onde_1d/equation_onde_1d.md%})
-* [Distance la plus courte entre 2 points]({%link docs/03_maths/014_distance_entre_2_points/distance_la_plus_courte_entre_2_points.md%})
-* [Gradient Descent in 1, 2 or N dimensions]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%})
-* [The Energy-Position equation](https://cleonis.nl/physics/phys256/energy_position_equation.php). It is part of a set of 3 articles.
+* [Forme intégrale et différentielle de la loi de Gauss]({%link docs/03_maths/013_gauss_forme_integrale_differentielle/gauss_forme_integrale_et_differentielle.md%}){:target="_blank"}
+* [Chaînette]({%link docs/03_maths/000_chainette/000_chainette.md%}){:target="_blank"}
+* [Équation Différentielle du 1er Ordre]({%link docs/03_maths/003_equations_differentielles_premier_ordre/003_equations_differentielles_premier_ordre.md%}){:target="_blank"}
+* [Équation de Bernoulli]({%link docs/03_maths/004_equation_de_bernoulli/004_equation_de_bernoulli.md%}){:target="_blank"}
+* [Dérivées et Différentielles]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%}){:target="_blank"}
+* [Équation d'onde]({%link docs/03_maths/006_equation_onde_1d/equation_onde_1d.md%}){:target="_blank"}
+* [Distance la plus courte entre 2 points]({%link docs/03_maths/014_distance_entre_2_points/distance_la_plus_courte_entre_2_points.md%}){:target="_blank"}
+* [Gradient Descent in 1, 2 or N dimensions]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}
+* [The Energy-Position equation](https://cleonis.nl/physics/phys256/energy_position_equation.php){:target="_blank"}. It is part of a set of 3 articles.
 
 
 <figure style="max-width: 560px; margin: auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
       src="https://www.youtube.com/embed/MIeYz6aMBbk"
-      title="Le principe de moindre action - Passe-science #6"
+      title="Le principe de Moindre Action - Passe-science #6"
       style="position: absolute; inset: 0; width: 100%; height: 100%;"
       allowfullscreen>
     </iframe>
   </div>
   <figcaption style="text-align: center;">
-    Le principe de moindre action - Passe-science #6
+    A French video on the principle of least action, a good companion to this article.
   </figcaption>
 </figure>
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
     src="./assets/img14.webp"
-    alt="Les principes variationnels en physique"
-    style="width: 100%; height: auto;"
+    alt="Cover of the French book Les principes variationnels en physique by Jean-Louis Basdevant, Vuibert, with a particle detector photo."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Les principes variationnels en physique</figcaption>
+<figcaption>Les principes variationnels en physique, Jean-Louis Basdevant (in French)</figcaption>
 </figure>
 
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
     src="./assets/img11.webp"
-    alt="Lumière et Matière"
-    style="width: 100%; height: auto;"
+    alt="Cover of the French edition of Richard Feynman's QED, Lumière et matière, une étrange histoire, showing a soap bubble reflecting trees."
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Lumière et Matière</figcaption>
+<figcaption>Lumière et matière, Richard Feynman (French edition of QED)</figcaption>
 </figure>
