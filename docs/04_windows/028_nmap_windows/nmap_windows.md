@@ -12,7 +12,7 @@ parent: "Windows"
 # nav_order: 36
 date:               2026-11-16 12:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-11-19 11:23:00
+last_modified_date: 2026-12-13 18:21:40
 ---
 
 
@@ -46,24 +46,17 @@ last_modified_date: 2026-11-19 11:23:00
 * Depuis la 4G, l'opérateur peut répondre "open" à la place de la cible (21, 80, 443, 554…). Avant de croire un port ouvert, scanner une adresse qui n'existe pas.
 * L'intérieur compte quand même : la plupart des attaques domestiques partent d'une machine déjà derrière la box (PC infecté, objet connecté douteux, Wi-Fi faible).
 * Ne scanner que ce qui nous appartient.
-* Ne pas hésiter à coller les sorties des commandes dans Claude et à demander de l'aide pour "traduire"
+* Ne pas hésiter à coller les sorties des commandes dans Claude et à demander de l'aide pour "traduire".
 
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
     alt="Une box internet vue comme une forteresse, avec un radar qui balaye le réseau local"
-    style="width: 100%; height: auto;"
-    loading="lazy"
+    style="max-width: 100%; height: auto;"
 />
 <figcaption>Ma box est-elle vraiment une forteresse ?</figcaption>
 </figure>
-
-
-
-
-
-
 
 
 
@@ -73,9 +66,9 @@ last_modified_date: 2026-11-19 11:23:00
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
-
 
 
 
@@ -102,6 +95,7 @@ Pas besoin d'être un expert en sécurité. Il faut juste savoir ouvrir un termi
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -116,7 +110,6 @@ Si tu veux t'entraîner sur une cible extérieure autorisée, les auteurs de Nma
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -125,8 +118,9 @@ Si tu veux t'entraîner sur une cible extérieure autorisée, les auteurs de Nma
 
 <!-- ###################################################################### -->
 ### Windows natif plutôt que WSL2
+{: .no_toc }
 
-Je te conseille d'installer Nmap directement sous Windows, avec l'installeur officiel : le fichier `nmap-<version>-setup.exe` sur [nmap.org/download](https://nmap.org/download.html).
+Je te conseille d'installer Nmap directement sous Windows, avec l'installeur officiel : le fichier `nmap-<version>-setup.exe` sur [nmap.org/download](https://nmap.org/download.html){:target="_blank"}.
 
 Mon premier réflexe était d'utiliser `winget`. Mauvaise idée. Avant d'installer quoi que ce soit, regarde la version proposée :
 
@@ -137,7 +131,7 @@ winget show Insecure.Nmap
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/img01a.webp"
     alt="winget show Insecure.Nmap propose la version 7.80"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>winget propose encore Nmap 7.80</figcaption>
@@ -151,15 +145,15 @@ Si tu l'as déjà installé via `winget`, désinstalle-le d'abord :
 winget uninstall Insecure.Nmap
 ```
 
-Ensuite, tu vas sur [nmap.org](https://nmap.org/) et tu cliques sur Download. Là, tu récupères la dernière version disponible pour Windows.
+Ensuite, tu vas sur [nmap.org](https://nmap.org/){:target="_blank"} et tu cliques sur Download. Là, tu récupères la dernière version disponible pour Windows.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img01b.webp"
-    alt="Récupération de la dernière version de Nmap depuis le site web"
-    style="width: 100%; height: auto;"
+    alt="Page de téléchargement de nmap.org, avec le lien nmap-7.993-setup.exe encadré en rouge"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Récupération de la dernière version de Nmap depuis le site web</figcaption>
+<figcaption>L'installeur Windows se récupère directement sur nmap.org</figcaption>
 </figure>
 
 Enfin, tu lances l'installeur en acceptant les options par défaut. Il ajoute aussi :
@@ -170,27 +164,24 @@ Enfin, tu lances l'installeur en acceptant les options par défaut. Il ajoute au
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
-    alt="Installation de Nmap, Npcap et Zenmap sous Windows 11"
-    style="width: 100%; height: auto;"
+    alt="Installeur Nmap, choix des composants : Nmap Core Files, Npcap, Ncat, Nping et Zenmap cochés"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Installation de Nmap, Npcap et Zenmap sous Windows 11</figcaption>
+<figcaption>Les composants proposés par défaut suffisent</figcaption>
 </figure>
-
 
 
 <!-- ---------------------------------------------------------------------- -->
 #### Pourquoi pas sous WSL2 ?
+{: .no_toc }
+
 Par défaut, WSL2 tourne derrière un réseau virtuel en NAT. Il ne voit donc pas vraiment ton réseau local et les scans bas niveau y fonctionnent mal. Si tu tiens absolument à Linux, il faut activer le mode réseau `mirrored` de WSL. Ça marche, mais le Nmap natif reste plus simple.
-
-
-
-
-
 
 
 <!-- ###################################################################### -->
 ### PowerShell en administrateur
+{: .no_toc }
 
 Sans droits administrateur, Nmap ne peut pas forger ses propres paquets. Il se rabat alors sur des méthodes plus lentes et moins précises, et il ne voit pas les adresses MAC des appareils. Donc : clic droit sur Windows Terminal, "Exécuter en tant qu'administrateur".
 
@@ -205,12 +196,11 @@ nmap --version
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
     alt="nmap --version dans un terminal PowerShell administrateur"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Nmap est installé et répond</figcaption>
 </figure>
-
 
 
 
@@ -221,9 +211,9 @@ nmap --version
 ## Partie 1 : le réseau vu de l'intérieur
 
 
-
 <!-- ###################################################################### -->
 ### Repérer ton réseau
+{: .no_toc }
 
 La commande `ipconfig` te donne ton adresse et celle de ta passerelle (la box).
 
@@ -236,23 +226,23 @@ Si ton adresse ressemble à `192.168.1.x` avec un masque `255.255.255.0`, alors 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img03.webp"
     alt="Sortie de ipconfig : adresse IPv4, masque et passerelle"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Adresse IPv4, masque et passerelle</figcaption>
 </figure>
 
 
-
 <!-- ---------------------------------------------------------------------- -->
 #### Ça veut dire quoi `192.168.1.0/24` ?
+{: .no_toc }
 
 Les 24 premiers bits de l'adresse IP sont bloqués pour identifier le réseau, laissant les 8 derniers bits libres pour les appareils. Ces 8 bits offrent 254 adresses utilisables allant de 192.168.1.1 à 192.168.1.254, car la première et la dernière adresse sont réservées.
 
 
-
 <!-- ###################################################################### -->
 ### Inventorier les appareils
+{: .no_toc }
 
 On commence par une simple découverte des machines, sans scanner les ports :
 
@@ -268,18 +258,16 @@ Prends le temps de mettre un nom sur chaque ligne. Un appareil que tu n'arrives 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img04.webp"
     alt="Résultat de nmap -sn : liste des appareils du réseau local"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Inventaire des appareils du réseau local</figcaption>
 </figure>
 
 
-
-
-
 <!-- ###################################################################### -->
 ### Scanner les ports et identifier les services
+{: .no_toc }
 
 Ensuite, on regarde quels ports sont ouverts, puis on demande à Nmap d'identifier les services, leurs versions et le système d'exploitation.
 
@@ -305,13 +293,13 @@ Commencer par la box (`192.168.1.1` ici) est une bonne idée. C'est l'appareil l
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img05.webp"
     alt="Résultat de nmap -A sur la box : ports, services et versions"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Services et versions exposés par la box</figcaption>
 </figure>
 
-Une fois nettoyé voilà ce que l'on peut étudier :
+Une fois nettoyé, voilà ce que l'on peut étudier :
 
 ```powershell
 ❯ nmap -A -T4 192.168.1.1
@@ -359,13 +347,9 @@ Pour lire ce résultat, et tous ceux qui suivent, il faut savoir que Nmap classe
 | `open`     | Un service écoute                                | À chaque fois : est-ce que je l'ai voulu ? |
 
 
-
-
-
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Remarques
+{: .no_toc }
 
 - **53 (DNS), 80 et 443 (interface d'administration)** : rien d'anormal pour une box vue du réseau local.
 - **Le port 80 répond aussi en HTTP simple** : c'est un des points de la liste « ce qui doit alerter ». Ici le risque est faible, puisque ce n'est visible que depuis le réseau local. Il vaut mieux quand même se connecter à l'interface en `https://`.
@@ -374,13 +358,9 @@ Pour lire ce résultat, et tous ceux qui suivent, il faut savoir que Nmap classe
 - **« Ingram Micro Services »** : c'est le fabricant associé au préfixe de l'adresse MAC, pas forcément la marque de la box. Il faut donc se calmer si on ne retrouve pas la marque de la box.
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Chercher les vulnérabilités connues
+{: .no_toc }
 
 Nmap embarque un moteur de scripts, NSE (Nmap Scripting Engine). La catégorie `vuln` regroupe des scripts qui testent des vulnérabilités connues.
 
@@ -392,10 +372,9 @@ nmap --script vuln 192.168.1.10
 C'est plus intrusif que les scans précédents. Certains scripts envoient de vraies requêtes d'exploitation (sans charge malveillante, mais quand même). Du coup, cible une machine précise plutôt que tout le réseau, et évite de le faire sur un NAS en pleine sauvegarde.
 
 
-
-
 <!-- ###################################################################### -->
 ### Ce qui doit nous alerter
+{: .no_toc }
 
 Quand tu relis les résultats, voilà ce qui doit faire lever un sourcil :
 
@@ -407,12 +386,9 @@ Quand tu relis les résultats, voilà ce qui doit faire lever un sourcil :
 * des **versions de firmware anciennes** repérées par `-sV`
 
 
-
-
-
-
 <!-- ###################################################################### -->
 ### Test sur un portable sous Linux
+{: .no_toc }
 
 ```powershell
 # On va taper un vieux Dell Latitude sous Linux
@@ -436,12 +412,10 @@ Nmap done: 1 IP address (1 host up) scanned in 46.69 seconds
 ```
 
 
-
-
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Remarques
+{: .no_toc }
+
 Rien d'alarmant sur ce scan. En revanche, il pose une question utile : as-tu besoin de Samba sur ce portable ?
 
 **Ce que montre le scan**
@@ -454,10 +428,9 @@ Rien d'alarmant sur ce scan. En revanche, il pose une question utile : as-tu bes
 - **Les deux « Could not negotiate a connection »** : ces scripts datent de 2010 à 2012 et parlent SMBv1. Les versions récentes de Samba désactivent SMBv1 par défaut, donc la conversation échoue. Ce n'est pas une preuve d'absence de faille, mais c'est plutôt bon signe : SMBv1 est coupé.
 
 
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Pour aller plus loin, depuis Windows
+{: .no_toc }
 
 Je peux saisir par exemple :
 
@@ -471,22 +444,21 @@ nmap -p 445 --script smb-protocols 192.168.1.30
 # SSH authentication methods (password should ideally be absent)
 nmap -p 22 --script ssh-auth-methods --script-args ssh.user=root 192.168.1.30
 ```
-Alors, je vois
+Alors, je vois :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img05a.webp"
     alt="Versions de SSH et Samba, protocoles SMB et méthodes d'authentification SSH du portable Linux"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Versions, protocoles SMB et authentification SSH du portable Linux</figcaption>
 </figure>
 
 
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Pour aller plus loin, sous Linux
+{: .no_toc }
 
 Je peux saisir :
 
@@ -503,25 +475,12 @@ Dans `/etc/ssh/sshd_config` je vois que 2 lignes sensibles sont toujours comment
 * `#PermitRootLogin prohibit-password`
 
 
-En fait tout ça est conforme à l'installation de ma config Linux qui est expliquée sur cette [page]({%link docs/05_linux/012_install_config_mint/install_config.md%})
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+En fait tout ça est conforme à l'installation de ma config Linux qui est expliquée sur cette [page]({%link docs/05_linux/012_install_config_mint/install_config.md%}){:target="_blank"}.
 
 
 <!-- ###################################################################### -->
 ### Test sur l'imprimante de la maison
+{: .no_toc }
 
 Je vois :
 
@@ -549,32 +508,26 @@ Pendant le scan l'imprimante a imprimé 2 pages avec des signes cabalistiques. C
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img05b.webp"
-    alt="Les 2 feuilles imprimées pendant le nmap --script vuln 192.168.1.17"
-    style="width: 100%; height: auto;"
+    alt="Deux feuilles couvertes de caractères incohérents, posées sur le clavier d'un portable"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Les 2 feuilles imprimées pendant le nmap --script vuln 192.168.1.17</figcaption>
+<figcaption>Les 2 feuilles imprimées par l'imprimante pendant le scan vuln</figcaption>
 </figure>
-
-
-
 
 
 <!-- ---------------------------------------------------------------------- -->
 #### Pourquoi l'imprimante a imprimé ?
+{: .no_toc }
+
 - **Port 9100 (`jetdirect`), l'impression « brute » :** l'imprimante imprime tout ce qu'elle reçoit sur ce port, sans vérification ni authentification.
 - **Les scripts NSE de la catégorie `vuln` envoient des requêtes de test sur les ports ouverts.** L'imprimante a reçu ces octets sur le 9100 et les a imprimés tels quels, d'où les signes cabalistiques.
-- **La détection de version (`-sV`, `-A`) évite ce problème :** elle exclut par défaut les ports 9 100 à 9 107 pour cette raison (directive `Exclude` du fichier `nmap-service-probes`). Les scripts lancés par `--script vuln` ne suivent pas cette exclusion. Du moins, c'est l'explication la plus probable ; je n'ai pas identifié lequel a déclenché l'impression.
-
-
-
-
-
-
+- **La détection de version (`-sV`, `-A`) évite ce problème :** elle exclut par défaut les ports 9100 à 9107 pour cette raison (directive `Exclude` du fichier `nmap-service-probes`). Les scripts lancés par `--script vuln` ne suivent pas cette exclusion. Du moins, c'est l'explication la plus probable ; je n'ai pas identifié lequel a déclenché l'impression.
 
 
 <!-- ---------------------------------------------------------------------- -->
 #### Comment l'éviter ?
+{: .no_toc }
 
 ```powershell
 # Skip raw printing ports
@@ -582,27 +535,19 @@ nmap --script vuln --exclude-ports 9100-9107 192.168.1.17
 ```
 
 
-
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Que dit le résultat ?
+{: .no_toc }
+
 - **80/tcp (interface web) :** aucune faille XSS ni CSRF détectée. Ce n'est pas une garantie, ces scripts ne testent que quelques cas.
 - **515/tcp (LPD) et 9100/tcp :** n'importe quel appareil du réseau local peut imprimer sans authentification. C'est normal pour une imprimante domestique, mais ces ports ne doivent jamais apparaître dans le scan externe.
 
 
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Suivre le réseau dans le temps
+{: .no_toc }
 
-Il vaut mieux se déplacer dans un répertoire temporaire pour faire ses premiers tests
+Il vaut mieux se déplacer dans un répertoire temporaire pour faire ses premiers tests.
 
 ```powershell
 cd $env:TEMP
@@ -617,10 +562,10 @@ nmap -sV -T4 -oA audit_2026-11-16 192.168.1.0/24
 ```
 
 
-
-
 <!-- ---------------------------------------------------------------------- -->
 #### Remarques
+{: .no_toc }
+
 Ci-dessus la ligne `-A` est en commentaire, car lorsque j'utilise `ndiff` ensuite, ça part en vrille (bug dans un script Python, je crois). Du coup, je me rabats sur l'option `-sV`.
 
 
@@ -631,11 +576,11 @@ ls audit*
 
 <figure style="max-width: 826px; margin: auto; text-align: center;">
 <img src="./assets/img05c.webp"
-    alt="Les 3 fichiers générés avec nmap -oA"
-    style="width: 100%; height: auto;"
+    alt="ls audit* liste trois fichiers : audit_2026-11-16.gnmap, .nmap et .xml"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Les 3 fichiers générés avec nmap -oA</figcaption>
+<figcaption>Un scan, trois formats de sortie</figcaption>
 </figure>
 
 Tu obtiens trois fichiers : `.nmap` (lisible), `.gnmap` (facile à filtrer) et `.xml`. C'est le XML qui nous intéresse. Un mois plus tard, tu refais le même scan et tu compares avec `ndiff` :
@@ -649,7 +594,7 @@ ndiff audit_2026-11-16.xml audit_2026-11-16_2.xml
 <!-- <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img06.webp"
     alt="Comparaison de deux scans avec ndiff"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>ndiff : ce qui a changé entre deux scans</figcaption>
@@ -710,35 +655,25 @@ C'est LA question que je me posais en regardant la vidéo. La réponse : vu de l
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07.webp"
     alt="Schéma : la box entre Internet et le réseau local, ce qu'elle bloque et ce qu'elle laisse passer"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Ce que la box bloque, et ce qu'elle laisse passer</figcaption>
 </figure>
 
 
-
-
-
-
 <!-- ###################################################################### -->
 ### Pourquoi la box protège
+{: .no_toc }
 
 Par défaut, la box bloque toutes les connexions qui viennent d'Internet sans avoir été demandées depuis chez toi. Quand ton PC va sur un site web, la box se souvient de la demande et laisse passer la réponse. En revanche, si quelqu'un frappe à la porte sans avoir été invité, la box ne sait pas à qui transmettre et elle rejette la demande.
 
 Résultat : quelqu'un à l'extérieur ne voit que la box elle-même, pas tes appareils.
 
 
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Les vraies failles côté extérieur
+{: .no_toc }
 
 Ce sont les exceptions à cette règle. Celles que tu as ouvertes toi-même, parfois sans le savoir :
 
@@ -749,15 +684,9 @@ Ce sont les exceptions à cette règle. Celles que tu as ouvertes toi-même, par
 * **Les services de la box elle-même** : administration à distance, serveur de fichiers, VPN, etc.
 
 
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Pourquoi l'intérieur compte quand même
+{: .no_toc }
 
 **C'est LE truc que je n'avais pas vraiment compris**
 
@@ -774,13 +703,12 @@ Donc la vidéo n'avait pas tort. Il manquait juste l'autre moitié du sujet.
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Partie 2 : le réseau vu de l'extérieur
 
-Scanner depuis chez toi ne montre pas ce que voit Internet. Pour ça il faut scanner ton adresse IP publique depuis une **autre** connexion. Deux solutions simples :
+Scanner depuis chez toi ne montre pas ce que voit Internet. Pour ça, il faut scanner ton adresse IP publique depuis une **autre** connexion. Deux solutions simples :
 
 * partager la connexion 4G ou 5G de ton téléphone avec ton PC
 * louer un petit serveur virtuel (VPS) pour quelques euros par mois
@@ -788,14 +716,9 @@ Scanner depuis chez toi ne montre pas ce que voit Internet. Pour ça il faut sca
 Je pars sur la première option, c'est gratuit et on a tous un téléphone dans la poche.
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Récupérer tes adresses publiques
+{: .no_toc }
 
 Depuis chez toi, connecté normalement, note :
 
@@ -807,11 +730,11 @@ curl.exe -4 ifconfig.me
 
 <figure style="max-width: 703px; margin: auto; text-align: center;">
 <img src="./assets/img07a.webp"
-    alt="Mon IPv4 publique avec curl.exe -4 ifconfig.me"
-    style="width: 100%; height: auto;"
+    alt="curl.exe -4 ifconfig.me renvoie l'adresse IPv4 publique, partiellement floutée"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Mon IPv4 publique avec curl.exe -4 ifconfig.me</figcaption>
+<figcaption>L'adresse IPv4 publique, telle qu'Internet la voit</figcaption>
 </figure>
 
 Avec une IPv4 dynamique, l'adresse peut changer. Il faut penser à refaire ce relevé juste avant le scan.
@@ -822,8 +745,11 @@ Avec une IPv4 dynamique, l'adresse peut changer. Il faut penser à refaire ce re
 curl.exe -6 ifconfig.me
 ```
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Remarque
+{: .no_toc }
+
 Si tu obtiens ceci :
 
 ```powershell
@@ -843,7 +769,7 @@ Get-NetRoute -AddressFamily IPv6 -DestinationPrefix '::/0'
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07b.webp"
     alt="Le PC n'a que des adresses IPv6 fe80:: et aucune route par défaut"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Le PC n'a que des adresses fe80:: et aucune route ::/0</figcaption>
@@ -857,11 +783,11 @@ Si tu ne vois que des adresses commençant par `fe80::` (adresses locales au lie
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07c.webp"
-    alt="Vérifier la connectivité IPv6 au niveau de la box"
-    style="width: 100%; height: auto;"
+    alt="Livebox, menu Réseau, onglet IPv6 : case Activer la connectivité IPv6 cochée et préfixe affiché"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Vérifier la connectivité IPv6 au niveau de la box</figcaption>
+<figcaption>Côté box, l'IPv6 est bien activé</figcaption>
 </figure>
 
 
@@ -872,11 +798,11 @@ Get-NetAdapterBinding -ComponentID ms_tcpip6 | Select-Object Name, Enabled
 ```
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07d.webp"
-    alt="Vérifier la connectivité IPv6 au niveau du PC"
-    style="width: 100%; height: auto;"
+    alt="Get-NetAdapterBinding : IPv6 à False sur la carte Wi-Fi, à True sur la carte Ethernet"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Vérifier la connectivité IPv6 au niveau du PC</figcaption>
+<figcaption>Côté PC, c'est la carte Wi-Fi qui a l'IPv6 désactivé</figcaption>
 </figure>
 
 Si la carte utilisée (ici `Wi-Fi`) affiche `False`, c'est elle qui bloque. Pour la réactiver, dans un terminal administrateur :
@@ -888,15 +814,9 @@ Enable-NetAdapterBinding -Name 'Wi-Fi' -ComponentID ms_tcpip6
 C'est mon cas : la Livebox a bien l'IPv6 activé, mais il est désactivé sur la carte Wi-Fi de mon PC. Je ne vais pas l'activer maintenant : **dans la suite, je reste en IPv4**. Si tu as l'IPv6 chez toi, note quand même les adresses : la logique du scan reste la même. J'ai finalement fait le test IPv6 un peu plus tard, tout est raconté dans la partie "Et l'IPv6 ?" plus bas.
 
 
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Se placer à l'extérieur
+{: .no_toc }
 
 Coupe le Wi-Fi de la maison sur ton PC, puis connecte-le au partage de connexion de ton téléphone. C'est indispensable : si tu restes sur ton réseau, la box répond "de l'intérieur" et le résultat est complètement faussé.
 
@@ -907,20 +827,16 @@ Si tu fais aussi l'IPv6, vérifie que ta connexion mobile en a bien une. C'est g
 <figure style="max-width: 482px; margin: auto; text-align: center;">
 <img src="./assets/img08.webp"
     alt="Le PC connecté au partage de connexion 4G/5G du téléphone"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Se placer à l'extérieur avec le partage de connexion du téléphone</figcaption>
 </figure>
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Lancer les scans
+{: .no_toc }
 
 Toujours dans un PowerShell administrateur. L'option `-Pn` est importante : une box bien configurée ne répond pas au `ping`, et sans cette option Nmap la croirait éteinte et s'arrêterait là.
 
@@ -951,8 +867,8 @@ Le scan des 65 535 ports peut prendre un moment sur une connexion mobile. Va te 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img08a.webp"
-    alt="Scan complet des 65 535 ports TCP depuis l'extérieur"
-    style="width: 100%; height: auto;"
+    alt="nmap -Pn -T4 -p- sur l'IP publique : ports 80 et 443 open, 5 ports closed, tout le reste filtered"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Scan complet des 65 535 ports TCP depuis l'extérieur</figcaption>
@@ -973,7 +889,8 @@ Les 2 ports ouverts sont à vérifier tout de suite avec :
 nmap -Pn -sV -p 80,443 $ip4
 ```
 
-Je vois
+Je vois :
+
 ```powershell
 nmap -Pn -sV -p 80,443 $ip4
 Starting Nmap 7.993 ( https://nmap.org ) at 2026-11-17 11:30 +0100
@@ -994,7 +911,7 @@ Cela veut dire que Nmap n'a pas réussi à identifier ces services. Le `?` aprè
 curl.exe -v --max-time 10 "http://$ip4"
 ```
 
-```
+```text
 * Established connection to 83.x.x.x (83.x.x.x port 80) from 10.x.x.x port 1131
 …
 curl: (52) Empty reply from server
@@ -1002,15 +919,18 @@ curl: (52) Empty reply from server
 
 La connexion TCP aboutit puis le serveur la ferme sans rien répondre. Sur 443, c'est pareil : la négociation TLS va jusqu'au bout, ensuite le serveur ferme proprement sans envoyer de page. Quelque chose écoute bien, mais refuse de parler à un inconnu.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Remarque : des résultats qui changent d'une minute à l'autre
+{: .no_toc }
+
 En relançant un scan juste après, je trouve 443 en `filtered`. Ensuite, avec un scan en connexion complète (`-sT`, comme le ferait un navigateur), 80 et 443 redeviennent `open` :
 
 ```powershell
 nmap -Pn -sT -p 80,443 --reason $ip4
 ```
 
-```
+```text
 PORT    STATE SERVICE REASON
 80/tcp  open  http    syn-ack
 443/tcp open  https   syn-ack
@@ -1018,15 +938,18 @@ PORT    STATE SERVICE REASON
 
 L'explication la plus probable : la box a une protection anti-scan. Après une rafale de paquets SYN (le scan par défaut de Nmap en administrateur), elle ignore temporairement l'adresse qui scanne. Une vraie connexion, elle, passe. Morale : si un résultat te paraît bizarre, relance avec `-sT` et attends quelques minutes entre deux scans complets.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Identifier le service avec son certificat
+{: .no_toc }
+
 Sur 443, le serveur présente son certificat pendant la négociation TLS, avant toute authentification. Nmap sait le lire :
 
 ```powershell
 nmap -Pn -sT -p 443 --script ssl-cert $ip4
 ```
 
-```
+```text
 443/tcp open  https
 | ssl-cert: Subject: commonName=xxxxxx-Livebox Fibre-xxxxxxxxxxxx/organizationName=Orange/countryName=FR
 | Subject Alternative Name: IP Address:192.168.1.1
@@ -1042,27 +965,24 @@ Le risque est limité, puisque la box ferme la connexion sans rien afficher. Mai
 Au passage, le certificat donne le modèle de la box et son numéro de série (masqué ici). N'importe qui peut le lire de la même façon.
 
 
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Et l'IPv6 ?
+{: .no_toc }
 
 Plus haut, j'avais dit que je restais en IPv4. Ayé, j'ai trouvé deux minutes pour faire le test en IPv6 avec le PC Windows. Je vais être honnête : je ne l'ai pas réussi du premier coup. Voilà tout ce que j'ai fait, erreurs comprises, parce qu'elles sont instructives.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Premier essai : je scanne mon propre PC
+{: .no_toc }
+
 Comme l'IPv6 était désactivé sur la carte Wi-Fi du PC, j'ai branché un câble réseau sur la box pour récupérer une adresse IPv6 sur la carte Ethernet. Ensuite, comme pour l'IPv4 : Wi-Fi du téléphone coupé, partage de connexion activé, PC connecté au téléphone en Wi-Fi. Et j'ai scanné l'adresse IPv6 que `ipconfig` me donnait :
 
 ```powershell
 nmap -6 -Pn -T4 2a01:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:6969
 ```
 
-```
+```text
 Nmap scan report for 2a01xxxx….ipv6.abo.wanadoo.fr (2a01:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:6969)
 Host is up (0.000084s latency).
 Not shown: 996 closed tcp ports (reset)
@@ -1081,8 +1001,10 @@ Au premier coup d'œil, c'est la panique : SMB (445) ouvert sur Internet ! En r�
 
 Et débrancher le câble n'aurait pas suffi. Dès que le PC quitte la maison, cette adresse n'existe plus, et le scan dirait "filtered" partout simplement parce qu'il n'y a plus personne. **La machine qu'on scanne doit rester à la maison, et celle qui scanne doit en être sortie.** Ce ne peut pas être la même.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### La bonne configuration
+{: .no_toc }
 
 Il faut donc deux machines :
 
@@ -1093,7 +1015,7 @@ Sur le portable Linux, `ip -6 addr show scope global` affiche deux adresses en `
 
 Je lance le scan depuis le PC Windows :
 
-```
+```text
 setup_target: failed to determine route to 2a01:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:c918
 WARNING: No targets were specified, so 0 hosts scanned.
 ```
@@ -1110,11 +1032,14 @@ curl.exe -6 ifconfig.me
 
 Si `curl.exe -6` échoue alors que l'IPv6 est activé sur la carte, c'est la connexion mobile qui n'en fournit pas. Sur un Samsung, ça se règle dans Paramètres > Connexions > Réseaux mobiles > Noms des points d'accès : le protocole APN doit être sur `IPv4/IPv6`.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Le résultat… et le piège de l'opérateur
+{: .no_toc }
+
 Cette fois, ça passe :
 
-```
+```text
 nmap -6 -Pn -T4 2a01:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:c918
 Nmap scan report for 2a01xxxx….ipv6.abo.wanadoo.fr (2a01:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:c918)
 Host is up (0.035s latency).
@@ -1134,7 +1059,7 @@ La latence de 35 ms confirme qu'on passe bien par la 4G. Les 996 ports `filtered
 nmap -6 -Pn -T4 --reason -p 21,80,443,554 2a01:xxxx:xxxx:xxxx::dead:beef
 ```
 
-```
+```text
 Host is up, received user-set (0.025s latency).
 
 PORT    STATE SERVICE REASON
@@ -1152,8 +1077,11 @@ Et retiens la méthode, elle sert partout : **avant de croire un port `open` vu 
 
 Ça m'oblige aussi à relire honnêtement la partie IPv4 : les ports 80 et 443 "ouverts" de la Livebox sont peut-être, eux aussi, d'abord une réponse du proxy. Cela pourrait expliquer les résultats qui changent d'une minute à l'autre. En revanche, le certificat lu sur 443 est bien celui de la Livebox : derrière le proxy, c'est bien elle qui répond. La conclusion sur l'interface d'administration joignable depuis Internet tient donc toujours. Si tu veux vérifier chez toi, fais le même test en IPv4 sur une adresse publique au hasard (`nmap -Pn --reason -p 21,80,443,554 1.2.3.4`) et compare les TTL.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Je garde l'IPv6 sur le Wi-Fi
+{: .no_toc }
+
 Le test terminé, je me suis posé la question : je remets le Wi-Fi du PC en IPv4 seul, ou non ? Je le **garde en IPv6**, pour plusieurs raisons :
 
 * **C'est la configuration normale de Windows.** Microsoft déconseille de désactiver l'IPv6, certains composants du système comptent dessus. La carte Ethernet l'avait déjà, c'était la carte Wi-Fi qui faisait exception (un vieux réglage dont je ne me souviens même plus).
@@ -1164,25 +1092,9 @@ Le test terminé, je me suis posé la question : je remets le Wi-Fi du PC en IPv
 Si le test avait montré un vrai port ouvert sur le portable Linux, la bonne réaction n'aurait pas été de couper l'IPv6 sur le PC, mais de corriger le pare-feu IPv6 dans l'interface de la box. C'est la suite.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Corriger dans l'interface de la box
+{: .no_toc }
 
 Pour chaque port ouvert que tu n'as pas voulu, va vérifier dans l'interface de la box :
 
@@ -1196,8 +1108,8 @@ Les menus changent d'une box à l'autre, mais on retrouve à peu près toujours 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img10.webp"
-    alt="Interface de la box : réglages UPnP"
-    style="width: 100%; height: auto;"
+    alt="Livebox, onglet UPnP : service UPnP IGD activé, aucune redirection en cours"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Les réglages à vérifier dans l'interface de la box</figcaption>
@@ -1205,8 +1117,10 @@ Les menus changent d'une box à l'autre, mais on retrouve à peu près toujours 
 
 Ensuite, refais le scan externe pour confirmer que les corrections ont bien été prises en compte.
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Mon cas
+{: .no_toc }
 
 J'ai fait le tour des onglets de la Livebox :
 
@@ -1225,20 +1139,12 @@ Pour l'UPnP, je le **garde**. Je l'avoue, c'est surtout par flemme. Si j'avais u
 Pourquoi ça vaut le coup ? Parce que l'UPnP, c'est exactement le scénario de la partie "Pourquoi l'intérieur compte quand même" : un appareil infecté derrière la box peut demander lui-même l'ouverture d'un port, sans rien te demander. Et ça, le scan externe ne le verra que le jour où ça arrive.
 
 
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Deux précautions
+{: .no_toc }
 
 * Ne scanne que **ta propre** adresse. Je sais, je me répète.
 * Évite les scans trop agressifs (`-T5`, scans massifs en boucle) sur le réseau mobile, ton opérateur pourrait couper ta connexion. Les réglages ci-dessus suffisent largement. Et attends quelques minutes entre deux scans complets, sinon la protection anti-scan de la box peut fausser les résultats.
-
 
 
 
@@ -1254,8 +1160,7 @@ Vu de l'extérieur, la box ne laisse passer que ce qu'on lui a demandé de laiss
 
 Vu de l'intérieur, c'est une autre histoire. La menace la plus probable n'enfonce pas la porte, elle est déjà dans la maison : un PC qui a ouvert la mauvaise pièce jointe, une caméra à 15 euros qui discute avec un serveur à l'autre bout du monde. Le scan interne te montre ce que cette machine pourrait atteindre.
 
-Du coup une petite alarme mensuelle dans le calendrier avec, dans la description la procédure à suivre (passer par le téléphone, le nom du script à lancer…). Un petit script PowerShell qui lance l'audit, garde uniquement les 2 derniers et lance `ndiff`. On devrait être bon. Le script et le mode d'emploi sont dans le bonus, à la fin du billet.
-
+Du coup, une petite alarme mensuelle dans le calendrier avec, dans la description, la procédure à suivre (passer par le téléphone, le nom du script à lancer…). Un petit script PowerShell qui lance l'audit, garde uniquement les 2 derniers et lance `ndiff`. On devrait être bon. Le script et le mode d'emploi sont dans le bonus, à la fin du billet.
 
 
 
@@ -1265,15 +1170,14 @@ Du coup une petite alarme mensuelle dans le calendrier avec, dans la description
 <!-- ###################################################################### -->
 ## Webliographie
 
-* [Nmap, page de téléchargement](https://nmap.org/download.html)
-* [Nmap, guide de référence (man page)](https://nmap.org/book/man.html)
-* [NSE, la liste des scripts](https://nmap.org/nsedoc/)
-* [ndiff](https://nmap.org/ndiff/)
-* [Npcap](https://npcap.com/)
-* [WSL, modes réseau (dont `mirrored`)](https://learn.microsoft.com/en-us/windows/wsl/networking)
-* [scanme.nmap.org](http://scanme.nmap.org/), la cible autorisée pour s'entraîner
-* [PowerShell, les stratégies d'exécution](https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_execution_policies)
-
+* [Nmap, page de téléchargement](https://nmap.org/download.html){:target="_blank"}
+* [Nmap, guide de référence (man page)](https://nmap.org/book/man.html){:target="_blank"}
+* [NSE, la liste des scripts](https://nmap.org/nsedoc/){:target="_blank"}
+* [ndiff](https://nmap.org/ndiff/){:target="_blank"}
+* [Npcap](https://npcap.com/){:target="_blank"}
+* [WSL, modes réseau (dont `mirrored`)](https://learn.microsoft.com/en-us/windows/wsl/networking){:target="_blank"}
+* [scanme.nmap.org](http://scanme.nmap.org/){:target="_blank"}, la cible autorisée pour s'entraîner
+* [PowerShell, les stratégies d'exécution](https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_execution_policies){:target="_blank"}
 
 
 
@@ -1286,10 +1190,9 @@ Du coup une petite alarme mensuelle dans le calendrier avec, dans la description
 Pas besoin d'être expert en PowerShell pour suivre cette partie. Il suffit de faire les étapes dans l'ordre.
 
 
-
-
 <!-- ###################################################################### -->
 ### Ce que fait le script
+{: .no_toc }
 
 Le script **Invoke-NmapAudit.ps1** (disponible plus bas) fait en une commande ce qu'on a fait à la main dans ce billet :
 
@@ -1303,10 +1206,9 @@ Le script **Invoke-NmapAudit.ps1** (disponible plus bas) fait en une commande ce
 Le script ne modifie rien sur ton réseau ni sur ta box. Il lance Nmap, range des fichiers et en supprime d'anciens, uniquement dans ses propres dossiers.
 
 
-
-
 <!-- ###################################################################### -->
 ### Étape 1 : créer le dossier et y mettre le script
+{: .no_toc }
 
 On met tout au même endroit : le script et ses résultats. Dans un terminal PowerShell (**pas besoin d'être administrateur** pour cette étape) :
 
@@ -1317,7 +1219,7 @@ New-Item -ItemType Directory -Path "$HOME\nmap-audits" -Force
 
 `$HOME`, c'est ton dossier personnel, par exemple `C:\Users\toto`. Le dossier sera donc `C:\Users\toto\nmap-audits`.
 
-Ensuite, télécharge le script : clic droit sur ce lien [Invoke-NmapAudit.ps1](./assets/Invoke-NmapAudit.ps1), "Enregistrer le lien sous…", et choisis le dossier `nmap-audits` qu'on vient de créer.
+Ensuite, télécharge le script : clic droit sur ce lien [Invoke-NmapAudit.ps1](./assets/Invoke-NmapAudit.ps1){:target="_blank"}, "Enregistrer le lien sous…", et choisis le dossier `nmap-audits` qu'on vient de créer.
 
 Tu peux aussi le faire en ligne de commande :
 
@@ -1327,10 +1229,9 @@ Invoke-WebRequest -Uri "https://www.40tude.fr/docs/04_windows/028_nmap_windows/a
 ```
 
 
-
-
 <!-- ###################################################################### -->
 ### Étape 2 : la sécurité, parce que le script vient du web
+{: .no_toc }
 
 Bonne question à se poser : **ne jamais lancer un script téléchargé sans savoir ce qu'il fait**. Y compris le mien. Il y a trois choses à faire.
 
@@ -1344,10 +1245,10 @@ edit "$HOME\nmap-audits\Invoke-NmapAudit.ps1"
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img11.webp"
     alt="Relecture du script Invoke-NmapAudit.ps1 dans Edit"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Relecture du script Invoke-NmapAudit.ps1 dans Edit</figcaption>
+<figcaption>On lit le script avant de le lancer</figcaption>
 </figure>
 
 
@@ -1375,10 +1276,9 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 Surtout pas de `Bypass` ou de `Unrestricted` "pour que ça marche". `RemoteSigned` autorise tes propres scripts et ceux que tu as explicitement débloqués, et c'est tout.
 
 
-
-
 <!-- ###################################################################### -->
 ### Étape 3 : lancer l'audit interne
+{: .no_toc }
 
 Depuis la maison, dans un **PowerShell administrateur** (WIN + X puis A) :
 
@@ -1399,10 +1299,9 @@ Compte quelques minutes. Au premier lancement, le script te dit qu'il n'a rien �
 L'audit interne ne se fait qu'en IPv4, même si tu as l'IPv6. Ce n'est pas un oubli : tes appareils ont tous aussi une adresse IPv4, donc l'inventaire est complet. Et un réseau IPv6 local contient des milliards de milliards d'adresses, impossible à balayer une par une.
 
 
-
-
 <!-- ###################################################################### -->
 ### Étape 4 : lancer l'audit externe
+{: .no_toc }
 
 1. À la maison, relève ton adresse publique : `curl.exe -4 ifconfig.me`
 1. Sur le téléphone, **coupe le Wi-Fi** (garde les données mobiles) et active le partage de connexion
@@ -1416,8 +1315,11 @@ L'audit interne ne se fait qu'en IPv4, même si tu as l'IPv6. Ce n'est pas un ou
 
 Remplace `83.x.x.x` par ton adresse. Le scan des 65 535 ports prend plusieurs minutes en 4G. Si tu sors encore par la box (Wi-Fi de la maison oublié sur le PC **ou** sur le téléphone), le script le voit et s'arrête avec le message "you are still on the home network".
 
+
 <!-- ---------------------------------------------------------------------- -->
 #### Et si tu as l'IPv6 ?
+{: .no_toc }
+
 Alors cette étape est **indispensable** en IPv6 aussi. En IPv6, il n'y a pas de NAT : chaque appareil de la maison a sa propre adresse publique. Seul le pare-feu IPv6 de la box le protège. Scanner l'IPv4 ne dit rien sur l'IPv6.
 
 **À la maison, relève les adresses IPv6** de la box et des appareils importants (PC, NAS, caméra…) :
@@ -1444,19 +1346,19 @@ Ce qu'il faut voir dans le résultat : des ports `filtered` partout sur les appa
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img11a.webp"
-    alt="Resultats de l'audit IPv4 externe"
-    style="width: 100%; height: auto;"
+    alt="Audit externe IPv4 lancé avec Invoke-NmapAudit.ps1 : quelques ports open, durée de 1697 secondes"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Resultats de l'audit IPv4 externe</figcaption>
+<figcaption>Premier audit externe : près d'une demi-heure en 4G</figcaption>
 </figure>
 
 Bien voir le 1697 secondes tout en bas… Donc pas de panique si ça prend du temps.
 
 
-
 <!-- ###################################################################### -->
 ### Étape 5 : lire le résultat
+{: .no_toc }
 
 * **"No difference since the previous audit."** : rien n'a changé. Parfait.
 * **Des différences** : elles s'affichent avec des `-` (avant) et des `+` (maintenant). Relis la section "Suivre le réseau dans le temps" pour les interpréter. Le plus souvent, c'est du bruit : un téléphone absent, un libellé de version qui change. Ce qui compte, c'est un **nouveau port ouvert sur un appareil stable**, un **appareil inconnu**, et en externe, **n'importe quel nouveau port `open`**.
@@ -1466,10 +1368,9 @@ Dans le doute, colle le contenu du fichier `.diff.txt` dans Claude.
 Si tu veux garder plus d'historique, par exemple les 12 derniers mois, ajoute `-Keep 12`.
 
 
-
-
 <!-- ###################################################################### -->
 ### Étape 6 : ajouter un rappel dans le calendrier
+{: .no_toc }
 
 Crée un événement récurrent, le second lundi du mois par exemple, et colle le texte ci-dessous dans la description. Assure-toi que ton calendrier garde bien la mise en page du message collé. Ce n'est pas le cas avec Google Calendar.
 
@@ -1512,10 +1413,10 @@ Une vingtaine de minutes par mois, café compris.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img12.webp"
-    alt="Planification mensuelle avec rappel la veille par mail."
-    style="width: 100%; height: auto;"
+    alt="Événement Google Agenda récurrent le deuxième lundi du mois, rappel par e-mail la veille, procédure dans la description"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Planification mensuelle avec rappel la veille par mail.</figcaption>
+<figcaption>Un rappel mensuel, avec la procédure dans la description</figcaption>
 </figure>
 
