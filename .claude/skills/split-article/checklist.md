@@ -14,7 +14,8 @@ label is given in brackets. The article language is its `lang` front matter.
     `<slug>_01.md`, `_02.md` (so `errors_06.md` -> `errors_06_01.md`).
   * Titles: `<series title> - 06.00`, `- 06.01`...
   * The callout lists the sub-episodes only, plus one line pointing to the series' first
-    episode. The other episodes of the series are not modified.
+    episode (to the next episode when the article is itself the first, e.g. SOS2 Episode 0).
+    The other episodes of the series are not modified.
 * **Draft** (`published: false`): split it like the others; new episodes are drafts too.
 
 ## 2. Planning the cut

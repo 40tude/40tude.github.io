@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 sos-2-ep0: `separators.py` already adds a blank line after `{: .no_toc }`;
+  a manual "blank line before the list" fix under a heading then fails to match. Run the
+  script first, then write the replacements against its output.
 * 2026-12-13 interets-composes: 488 NBSPs, all intended French typography before `% € : ?`
   (not a WordPress import). Now in checklist section 7.
 * 2026-12-13 equa-diff: the `\, \mathrm{d}t` rule was ambiguous (convert all or fix missing
