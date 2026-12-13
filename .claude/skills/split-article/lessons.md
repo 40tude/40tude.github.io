@@ -5,7 +5,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Open questions
 
-(none)
+* 2026-12-13 equa-diff (author): the "To be continued" paragraphs all open with "In
+  [Episode 0N]...". Same message, more varied openings? No proposal yet.
 
 ## Lessons
 

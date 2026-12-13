@@ -24,8 +24,10 @@ continued", TL;DRs, navigation).
    * `git status --short <folder>`: uncommitted changes in the article folder, stop and ask.
      Never `git add -A` (the OneDrive repo holds unrelated edits).
    * `words2read <article>`: under ~3,600 words (3,000 + 20%), stop and say so.
-   * Not on a branch other than `master` and the user did not ask for `master`: fine either
-     way, just state the branch in the report.
+   * Work on a branch `split/<scope>`: on `master`, create it (`git switch -c split/<scope>`);
+     if it exists, switch to it. Already on another branch: stay there and say so. Never
+     split on `master` itself. Uncommitted unrelated edits follow the switch: harmless, as
+     long as nothing is added with `-A`.
 2. **Refresh first.** If the article is not in the history table of `_notes/refresh-article.md`,
    invoke the `refresh-article` skill on it (Skill tool) and let it run to its end (its own
    commit; its follow-up issue waits for the user's OK, the only expected pause). Re-read the
@@ -54,7 +56,12 @@ continued", TL;DRs, navigation).
 10. **Improve the skill.** Propose at most two lessons from this run. Write them to
     `lessons.md` or `checklist.md` only after the user agrees.
 11. **Log the run** in the history table of `_notes/split-article.md` (date, scope, episodes,
-    commit, one-line remark).
+    commit, one-line remark), commit it (`notes: log <scope> refresh and split`), and the
+    skill files changed at step 10 in a separate `chore:` commit.
+12. **Merge and publish**, only after the author has reread locally and explicitly said to
+    merge and push: `git switch master`, `git merge --ff-only split/<scope>`, `git push`
+    (push = publish), `git branch -d split/<scope>`. `master` moved meanwhile and the
+    fast-forward fails: stop and ask (rebase or merge commit).
 
 ## Report
 
@@ -64,4 +71,4 @@ Short, telegraphic, in French:
 * What was repaired (anchors in other articles, footnotes, heroes).
 * What the author should reread first: the glue prose (callout summaries, recaps, TL;DRs).
 * **Leçons proposées** : the step 10 proposals.
-* Commit hashes (refresh, split) and branch.
+* Commit hashes (refresh, split) and branch. End by asking whether to merge and push (step 12).
