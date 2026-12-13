@@ -5,13 +5,13 @@ lang: fr
 layout: default
 title: "Crible d’Ératosthène - 00"
 description: "Le crible d'Ératosthène en C pour apprendre à optimiser : mesurer le temps avec précision, sauter les nombres pairs, s'arrêter à la racine de N."
-image: docs/06_programmation/c/000_crible_eratosthene/assets/img1.webp
+image: docs/06_programmation/c/000_crible_eratosthene/assets/img00_00.webp
 twitter:
   card: summary_large_image
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:43:01
-last_modified_date: 2026-12-13 23:13:39
+last_modified_date: 2026-12-13 23:37:13
 ---
 
 # {{ page.title }}
@@ -46,14 +46,12 @@ last_modified_date: 2026-12-13 23:13:39
 * Sauter les nombres pairs, partir de `i*i` et s'arrêter à $$\sqrt{MAXN}$$ : en mode debug, on passe de 7.57 sec à 1.95 sec.
 
 
-
-
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img1.webp"
-    alt="Console crible affichant les nombres premiers inférieurs à 100, de 2 à 97"
+<img src="./assets/img00_00.webp"
+    alt="Deux étudiants des années 80, hilares devant un PC IBM ; l'une tient un chronomètre, l'écran affiche QueryPerformanceCounter et 1.95 sec"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Sortie du code initial avec MAXN = 100 : les 25 nombres premiers inférieurs à 100.</figcaption>
+<figcaption>Épisode 00 : chronomètre en main, on mesure avant d'optimiser.</figcaption>
 </figure>
 
 
@@ -532,7 +530,7 @@ On peut sans doute aller un peu plus loin. En effet, si on teste i*i par rapport
 {: .no_toc }
 
 
-Le **théorème fondamental de l'arithmétique** indique que tout nombre entier naturel $$ n > 1 $$ peut s'écrire de manière unique comme le produit de nombres premiers : 
+Le **théorème fondamental de l'arithmétique** indique que tout nombre entier naturel $$ n > 1 $$ peut s'écrire de manière unique comme le produit de nombres premiers :
 
 
 $$
@@ -547,7 +545,7 @@ $$
 (C_1) \quad \sqrt{n} < p_i \leq n
 $$
 
-Tu notes au passage que cette condition est un peu "bizarre". On veut confirmer qu'on ne va pas chercher des nombres premiers au-delà de $$\sqrt{n}$$ mais on fait l'hypothèse que les nombres premiers qui composent $$n$$ sont plus grands que $$\sqrt{n}$$. 
+Tu notes au passage que cette condition est un peu "bizarre". On veut confirmer qu'on ne va pas chercher des nombres premiers au-delà de $$\sqrt{n}$$ mais on fait l'hypothèse que les nombres premiers qui composent $$n$$ sont plus grands que $$\sqrt{n}$$.
 
 T’inquiète paupiette. En fait c'est une ruse. On va justement montrer que l'hypothèse précédente est fausse et donc que sa contraposée est vraie.
 
@@ -560,19 +558,19 @@ $$
 Avec un certain entier $$ b > 1 $$. Mais alors, $$ b $$ divise aussi $$ n $$ et on a :
 
 $$
-b = \frac{n}{p} 
+b = \frac{n}{p}
 $$
 
 Comme $$p$$ respecte $$ C_1 $$, on a $$\sqrt{n} < p \leq n$$
 
 $$
-b = \frac{n}{p} < \frac{n}{\sqrt{n}} 
+b = \frac{n}{p} < \frac{n}{\sqrt{n}}
 $$
 
-Au final : 
+Au final :
 
 $$
-b < \sqrt{n} = \frac{n}{\sqrt{n}} 
+b < \sqrt{n} = \frac{n}{\sqrt{n}}
 $$
 
 Dans ces conditions, cela veut dire que $$ n $$ (qui est composé) possède un diviseur $$b > 1$$ inférieur à $$ \sqrt{n} $$, donc au moins un facteur premier inférieur à $$ \sqrt{n} $$, ce qui est une contradiction avec l'hypothèse de départ $$ C_1 $$.
@@ -643,6 +641,15 @@ Count : 348513
 ```
 
 
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img00_01.webp"
+    alt="Trois étudiants des années 80 se tapent dans la main devant un tableau noir où l'on lit « Sauter les pairs ! » et « Racine de N ! »"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Sauter les nombres pairs et s'arrêter à la racine de MAXN : de 7.57 sec à 1.95 sec en mode debug.</figcaption>
+</figure>
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->

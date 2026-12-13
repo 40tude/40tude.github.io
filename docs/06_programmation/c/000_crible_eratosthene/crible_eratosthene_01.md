@@ -5,13 +5,13 @@ lang: fr
 layout: default
 title: "Crible d’Ératosthène - 01"
 description: "Suite du crible d'Ératosthène en C : réorganiser les données, passer à un tableau de bits, des macros, des boucles while, et passer sous les 10 ms."
-image: docs/06_programmation/c/000_crible_eratosthene/assets/img1.webp
+image: docs/06_programmation/c/000_crible_eratosthene/assets/img01_00.webp
 twitter:
   card: summary_large_image
 parent: "ANSI C"
 math: mathjax
 date: 2012-05-18 02:44:01
-last_modified_date: 2026-12-13 23:13:39
+last_modified_date: 2026-12-13 23:37:13
 ---
 
 # {{ page.title }}
@@ -46,14 +46,12 @@ last_modified_date: 2026-12-13 23:13:39
 * Une boucle while décroissante et un tableau d'entiers 32 bits finissent le travail : environ 7 ms, soit 65 fois plus vite que la première version en release.
 
 
-
-
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img1.webp"
-    alt="Console crible affichant les nombres premiers inférieurs à 100, de 2 à 97"
+<img src="./assets/img01_00.webp"
+    alt="Trois étudiants des années 80 dans un labo d'électronique brandissent un afficheur rouge « &lt; 10 ms! » ; l'écran affiche des bits et 0.007441 sec"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Point de départ de la série : la sortie du code initial avec MAXN = 100.</figcaption>
+<figcaption>Épisode 01 : bits, macros et boucles pour passer sous les 10 ms.</figcaption>
 </figure>
 
 
@@ -1270,6 +1268,15 @@ Count : 348513
 ```
 
 
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img01_01.webp"
+    alt="Trois étudiants des années 80 fêtent un trophée devant un afficheur « &lt; 10 ms : optimisé ! » et un écran listant SetTo1(n) et GetBit(n)"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Environ 7 ms à l'arrivée : 65 fois plus rapide que la première version en release.</figcaption>
+</figure>
 
 
 <!-- ###################################################################### -->
