@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 crible-eratosthene: auto-tagging bare fences (`text` if the first line starts
+  with a digit) mislabeled the C snippet `1<<offset`; old articles also tag assembly as
+  `bash`. Review every auto-tagged fence by hand.
 * 2026-12-13 windows-10-debloat: bare autolinks `<https://...>` take no `{:target}`. Now in
   checklist section 6.
 * 2026-12-13 dette-france: "90% (89 = 50 + 26 + 23)" sums to 99 and the summary table to

@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 crible-eratosthene: single-figure article; episode 00's hero copies img1, which
+  sits ~400 words below in the body (sos-2-ep0 skipped the hero for the same reason). Second
+  time: candidate rule "no hero in an episode whose only figure is close to the top".
 * 2026-12-13 windows-10-debloat: `words2read` 0.2.0 did not strip multi-line `<img>` and
   `<iframe>` tags (alt, style, title counted): 8,928 words instead of 6,089 after the
   refresh, so 3 episodes (2,476, 2,118, 1,995 words) where 2 would have done. Fixed in
