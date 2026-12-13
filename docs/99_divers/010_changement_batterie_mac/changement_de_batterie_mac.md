@@ -12,7 +12,7 @@ parent: "Divers"
 # nav_order: 3
 #math: mathjax
 date: 2016-06-04 00:02:09
-last_modified_date: 2026-12-13 15:36:51
+last_modified_date: 2026-12-13 15:38:01
 ---
 
 # {{ page.title }}
@@ -31,7 +31,7 @@ last_modified_date: 2026-12-13 15:36:51
 
 Symptômes : MacBook Pro 15'4 A1382 A1286 Core i7 (Début 2011. Fin 2011. Mi 2012). En fait kernel_task est à 400 % ou un truc comme ça dans le moniteur système. Je ne peux rien faire. Cela dit, quand je remets la batterie originale tout fonctionne bien.
 
-Sous El Capitain, boot en mode recovery (`CMD+R` au boot) puis pour désactiver le system integration protection, dans un shell, taper :
+Sous El Capitan, boot en mode recovery (`CMD+R` au boot) puis pour désactiver le system integration protection, dans un shell, taper :
 
 ```bash
 csrutil disable
