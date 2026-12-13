@@ -80,6 +80,7 @@ Order, matching `pourcentages.md`:
 ```
 
    English: `## Episode 00`, "This post is a series of **3 episodes**.", `**(you are here)**`.
+   French article that says "tu" to the reader: `**(tu es ici)**`, to keep its voice.
    The callout is identical in every episode except the "you are here" marker. No
    `{:target="_blank"}` on series links (same tab when moving through the series).
 4. TL;DR: only if the original had one. Each episode gets its own TL;DR (3 to 5 bullets) about
@@ -126,6 +127,8 @@ Order, matching `pourcentages.md`:
 
 * **Anchors inside the article**: a `[text](#anchor)` whose target section moved to another
   episode becomes `[text]({%link docs/<path>/<slug>_0N.md%}#anchor)`.
+* **Anchor form**: plain accented text works (`#pourquoi-lintérieur-compte-quand-même`,
+  `#et-lipv6-` for `Et l'IPv6 ?`), no URL encoding needed. Check the ids in the built HTML.
 * **Anchors from other articles**: `grep -rn "<slug>.md *%}#" docs` (also with spaces inside
   `{% link ... %}`). Each link whose section moved: point it to the right episode. These files
   go into the split commit.

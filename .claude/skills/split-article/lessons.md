@@ -10,6 +10,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 nmap: "(tu es ici)" in a "tu" article; accented anchors work unencoded. Both now
+  in checklist sections 4 and 7.
 * 2026-12-13 interets-composes: glue added ~400 words per episode, pushing episodes 01 and 03
   to 3,990 words. Now in checklist section 2.
 * 2026-12-13 equa-diff: the hero figure duplicated a body figure a few paragraphs below
