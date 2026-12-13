@@ -12,7 +12,7 @@ twitter:
 parent: "Divers"
 #math: mathjax
 date               : 2025-08-31 07:01:00
-last_modified_date : 2026-12-13 19:27:56
+last_modified_date : 2026-12-13 22:05:30
 ---
 
 # {{ page.title }}
@@ -120,7 +120,9 @@ Si l’on cumule les déficits de ces dernières années (ce qui correspond à l
 * Il s’agit de dépenses nouvelles sans recettes en face. Cela regroupe par exemple des revalorisations sectorielles ou des investissements publics non financés par ailleurs.
 
 
-Quoi qu'il en soit, avec uniquement 3 postes on explique 90% (89 = 50 + 26 + 23) de la dette publique sur la période 2017-2025. Du coup, si on veut parler de la dette, c'est pas la peine de perdre son temps à essayer de comprendre les autres sources. On en reparlera quand il n'y aura plus que ça à résoudre. Pour l'instant concentrons-nous sur ce qui compte. 
+Quoi qu'il en soit, avec uniquement 3 postes on explique 90 % (89 = 40 + 26 + 23) de la dette publique sur la période 2017-2025. Du coup, si on veut parler de la dette, c'est pas la peine de perdre son temps à essayer de comprendre les autres sources. On en reparlera quand il n'y aura plus que ça à résoudre. Pour l'instant concentrons-nous sur ce qui compte. 
+
+**Note :** Pourquoi 40 et pas 50 ? Les retraites seules pèsent bien la moitié du total (-420 Mds€ sur 2017-2023), mais les autres branches de la Sécurité sociale (famille, chômage...) dégagent environ +80 Mds€ d'excédents sur la même période. Une fois les deux compensés, l'ensemble des régimes sociaux pèse 40 % ([ifrap.org](https://www.ifrap.org/budget-et-fiscalite/les-crises-successives-sont-responsables-de-26-de-la-dette-francaise-accumulee-depuis-2017){:target="_blank"}).
 
 Allez, on va suivre le lapin blanc. On va faire pareil mais pour chacun des 3 postes précédents : on va les décomposer en sous-postes et ne retenir que les plus importants qui comptent cumulativement pour 80% environ.
 

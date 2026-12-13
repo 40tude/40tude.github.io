@@ -12,7 +12,7 @@ twitter:
 parent: "Divers"
 #math: mathjax
 date               : 2025-08-31 07:02:00
-last_modified_date : 2026-12-13 19:27:56
+last_modified_date : 2026-12-13 22:05:30
 ---
 
 # {{ page.title }}
@@ -216,6 +216,7 @@ Après le blabla, des résultats! Maintenant qu'on sait de quoi on parle, l'idé
 | Dépenses de crise            | ~26 %               | ~260 Mds€                |
 | Allègements fiscaux/sociaux  | ~23 %               | ~230 Mds€                |
 | Autres dépenses              | ~10 %               | ~100 Mds€                |
+| Excédents autres branches    | ~-9 %               | ~-90 Mds€                |
 | **Total**                    | **100 %**           | **≈ 1000 Mds€**          |
 
 
