@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "rvalue references et move semantics"
 description: "Les rvalue references et la move semantics de C++11 expliquées à partir d'un code source commenté en détail, tel que je crois les avoir comprises."

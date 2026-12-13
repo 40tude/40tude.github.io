@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 layout: default
 title: "Bindings en Rust : Bien Plus Que de Simples Variables - 01"
 description: "Rust, épisode 1 : parler de binding plutôt que de variable, immutable n'est pas const, où placer mut. Exemple tiré de l'exercice Rustlings move_semantics3."

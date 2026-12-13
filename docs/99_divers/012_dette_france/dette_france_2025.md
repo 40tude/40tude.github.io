@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 # lang: en-US
 layout: default
 title: "Dette française : 80/20 pour identifier les vrais responsables"

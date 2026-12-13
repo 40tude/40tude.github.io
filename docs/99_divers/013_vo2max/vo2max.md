@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 # lang: en-US
 layout: default
 title: "VO2Max, l'essentiel"

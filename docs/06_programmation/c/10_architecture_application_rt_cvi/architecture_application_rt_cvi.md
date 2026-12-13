@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Architecture d'application temps réel avec CVI"
 description: "Une architecture pour applications temps réel avec LabWindows/CVI : interface graphique et code de l'hôte Windows, code de la cible RT, puis mise en œuvre."

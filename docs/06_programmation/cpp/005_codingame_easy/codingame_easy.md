@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CodinGame, puzzles faciles en C++"
 description: "Mes solutions commentées en C++ aux puzzles faciles de CodinGame : Power of Thor, The Descent, Temperatures, Mars Lander, ASCII Art, Chuck Norris..."

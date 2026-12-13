@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 layout: default
 title: "Découvrir un circuit moto : repères, trajectoires et premier roulage"

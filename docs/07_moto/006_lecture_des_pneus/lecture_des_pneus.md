@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 # lang: en-US
 layout: default

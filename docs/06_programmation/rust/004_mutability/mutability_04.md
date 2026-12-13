@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 layout: default
 title: "Bindings en Rust : Bien Plus Que de Simples Variables - 04"
 description: "Rust, épisode 4 : références mutables, règle des références, reborrow implicite, durées de vie (lifetimes) et variations autour de mut."

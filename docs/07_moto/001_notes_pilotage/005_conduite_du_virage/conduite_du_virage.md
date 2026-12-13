@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 layout: default
 title: "Conduite de virage moto sur circuit : trajectoire, pivot et remise des gaz"

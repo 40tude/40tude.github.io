@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Première journée sur circuit : le planning session par session à imprimer et garder en poche"
 description: "Six sessions, un objectif par session, une feuille A4. Tout pour tirer le meilleur de ta première journée de roulage sans se noyer dans la théorie."

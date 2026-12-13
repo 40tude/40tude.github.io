@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Loi binomiale"
 description: "La loi binomiale reprise de zéro : quand l'utiliser, comment comprendre sa formule et s'en souvenir, avec un exemple typique et un problème Testarossa ou café."

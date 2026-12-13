@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 layout: default
 title: "Freinage moto sur circuit : technique, pression et vitesse d’entrée"

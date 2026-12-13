@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 layout: default
 title: "Bindings en Rust : Bien Plus Que de Simples Variables - 03"
 description: "Rust, épisode 3 : la règle d'ownership, move contre copie, le trait Copy, et pourquoi le nouveau propriétaire peut rendre un binding mutable."

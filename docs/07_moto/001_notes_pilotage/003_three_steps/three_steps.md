@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 layout: default
 title: "Trajectoire moto sur circuit : méthode Three Steps et décomposition du virage"

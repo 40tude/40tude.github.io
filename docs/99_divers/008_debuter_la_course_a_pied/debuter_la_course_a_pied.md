@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Débuter la course à pied"
 description: "Débuter la course à pied en partant de zéro : progression en 5/5, 10/10, 5/15 puis 30 minutes, l'équipement minimum, et surtout sortir dès aujourd'hui."

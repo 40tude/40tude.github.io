@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CodinGame, puzzles moyens en C++"
 description: "Mes solutions commentées en C++ aux puzzles moyens de CodinGame, comme Skynet: the Virus et Heat Detector."

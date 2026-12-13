@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "SOS2 Episode 0"
 description: "Simple OS, l'OS 32 bits de Linux Mag (2004), redémarré 20 ans après avec Docker, QEMU, Grub 2 et NASM, sans tout réécrire. Installation et premier boot."

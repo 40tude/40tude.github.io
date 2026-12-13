@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 layout: default
 title: "Mon Git Survival Guide"
 description: "Mon aide-mémoire Git pour les moments de panique : revenir en arrière, récupérer un projet, renommer un dépôt, gros fichiers et secrets commités par erreur."

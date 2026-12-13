@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "CodinGame, puzzles en C++"
 description: "Découverte de CodinGame, une plateforme de puzzles de programmation en C, C++, Python, Java... Et où trouver mes solutions en C++ et en Python."

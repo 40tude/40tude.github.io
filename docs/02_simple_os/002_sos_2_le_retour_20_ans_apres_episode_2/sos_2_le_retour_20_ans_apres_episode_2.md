@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "SOS2 Episode 2"
 description: "SOS2, épisode 2 : faire tourner le code du 2e article de Linux Mag dans Docker et QEMU, d'abord avec l'assembleur GAS d'origine, puis traduit en NASM."

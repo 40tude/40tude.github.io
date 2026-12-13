@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Dipôle électrique"
 description: "Le dipôle électrique tracé avec Grapher sous macOS : potentiel, approximations, équipotentielles, champ électrique et lignes de champ."

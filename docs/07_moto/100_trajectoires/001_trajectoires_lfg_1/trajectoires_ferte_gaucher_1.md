@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 title: "Trajectoires moto à La Ferté Gaucher (Partie 1) : Guide complet du tracé sud"
 description: "Analyse virage par virage pour améliorer vos trajectoires et vos chronos sur le circuit rapide"

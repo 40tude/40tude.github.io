@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 author: 40tude
 layout: default
 title: "Accélération moto sur circuit : ouvrir les gaz avec méthode"

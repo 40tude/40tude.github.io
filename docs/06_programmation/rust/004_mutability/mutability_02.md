@@ -1,5 +1,6 @@
 ---
 published: true
+lang: fr
 layout: default
 title: "Bindings en Rust : Bien Plus Que de Simples Variables - 02"
 description: "Rust, épisode 2 : passage de paramètres, stack et heap, pourquoi un vecteur est en 2 morceaux et pourquoi un binding lie un nom à un état."
