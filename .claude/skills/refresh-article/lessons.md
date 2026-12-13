@@ -9,6 +9,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 interets-composes: 488 NBSPs, all intended French typography before `% € : ?`
+  (not a WordPress import). Now in checklist section 7.
 * 2026-12-13 equa-diff: the `\, \mathrm{d}t` rule was ambiguous (convert all or fix missing
   ones); unused images in `assets/` went unnoticed until the split. Both now in checklist
   sections 7 and 4.

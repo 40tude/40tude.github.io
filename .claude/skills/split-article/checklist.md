@@ -24,6 +24,8 @@ label is given in brackets. The article language is its `lang` front matter.
 * Target ~3,000 words per episode, balanced across episodes. N = round(total / 3,000), at
   least 2. An episode between 2,000 and 4,000 words is acceptable when it keeps a subject
   whole.
+* Count ~400 words of glue per episode in the plan (5-item callout, TL;DR, recap, "À suivre",
+  table): a 3,600-word section ends near 4,000 once published.
 * A single `##` section longer than ~4,000 words is never cut: its episode goes over the
   limit. Go on without stopping, and say so in the plan, the report and the #93 comment.
 * Each episode must have one clear subject that fits in one line.

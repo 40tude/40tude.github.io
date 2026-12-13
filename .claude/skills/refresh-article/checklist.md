@@ -173,6 +173,8 @@ Canonical block (VS Code snippet `vid`):
   Normalize to NFC at the same time: the import may hold decomposed accents (NFD, `e` +
   U+0301) that make exact `(old, new)` replacements fail. Count NBSPs in Python
   (`s.count('\xa0')`), never with `grep -P '\xa0'`: it also matches the second byte of `à`.
+  NBSPs before `% € : ; ? !` are intended French typography (recent articles are full of
+  them): keep them, and keep them in replacement text too.
 * Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
   variable, wrong side of an equation).
 * No en dash or em dash added by the skill.
