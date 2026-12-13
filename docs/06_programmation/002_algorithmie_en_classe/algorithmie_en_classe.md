@@ -11,7 +11,7 @@ twitter:
 parent: "Programmation"
 math: mathjax
 date: 2013-09-25 01:21:17
-last_modified_date: 2026-12-13 00:30:09
+last_modified_date: 2026-12-13 14:42:04
 ---
 
 
@@ -30,9 +30,8 @@ last_modified_date: 2026-12-13 00:30:09
 ## TL;DR
 {: .no_toc }
 
-* **2013** : je suis énervé. Calculatrices et AlgoBox, c'est non. Il faut faire pratiquer les élèves sur des outils standards. Mon triplet gagnant de l'époque : [Ideone](https://ideone.com/){:target="_blank"} + C++ + Ruby.
-* **2025** : en relisant le billet, je reste globalement d'accord avec ce que je disais, sauf que je propose [ideone.com + Python](https://ideone.com/l/python-3){:target="_blank"} comme ticket gagnant. Je dis ideone.com car si je dis [Google Colab](https://colab.google/){:target="_blank"} j'ai tous les profs qui vont venir manifester devant chez moi, crier au loup, parler de perte de souveraineté, j'en passe et des meilleures.
-* **2026** : je vote pour Python comme langage et [Jupyter](https://jupyter.org/){:target="_blank"} comme environnement. Allez lire ce billet qui parle [d'intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"} par exemple.
+* **2013** : je suis énervé. Calculatrices et AlgoBox, c'est non. Il faut faire pratiquer les élèves sur des outils standards. Mon couplet gagnant de l'époque : [Ideone](https://ideone.com/){:target="_blank"} + C++.
+* **2026** : je viens de relire le billet. Je vote pour Python comme langage et [Jupyter](https://jupyter.org/){:target="_blank"} comme environnement. Allez lire ce billet qui parle [d'intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"} par exemple.
 * Heu... Sinon, vous savez si y a encore des maths en première ? Je sais plus trop, j'ai un peu lâché l'affaire.
 
 
@@ -344,10 +343,41 @@ if d >= 0:
 ```
 
 {: .new }
-2026 : Il n'y a que les idiots qui ne changent pas d'avis. Du coup alors que je l'utilisais sans le recommander, dorénavant, je vote le binôme (Jupyter, Python). Allez, c'est cadeau, le même code dans un notebook Jupyter. Le texte, les formules, le code et le résultat (y compris la parabole) sont au même endroit.
+2026 : Il n'y a que les idiots qui ne changent pas d'avis. Du coup alors que je l'utilisais sans le recommander, dorénavant, je vote pour le binôme (Jupyter, Python). Allez, c'est cadeau, le même code dans un notebook Jupyter. Le texte, les formules, le code et le résultat (y compris la parabole) sont au même endroit.
 
-* Le notebook qui accompagne ce billet c'est [second_degre.ipynb](assets/second_degre.ipynb). Faites un clic droit et choisissez l'option "Enregistrer le lien sous".
-* Pour installer ce qu'il faut (VS Code, `uv`, Python), suivez les instructions du billet sur les [intérêts composés]({%link docs/03_maths/022_interets_composes/interets_composes.md%}#%C3%A0-propos-du-notebook-python){:target="_blank"}. Il suffit de remplacer `interets_composes.ipynb` par `second_degre.ipynb`.
+Pour jouer avec, vous avez besoin de 3 fichiers. Pour chacun, faites un clic droit sur le lien et choisissez l'option « Enregistrer le lien sous » :
+
+* [second_degre.ipynb](assets/second_degre.ipynb) : le notebook qui accompagne ce billet.
+* [README.md](assets/README.md) : le mode d'emploi. Il explique comment exécuter le notebook en ligne dans JupyterLab, ou en local dans VS Code sous Windows. Pour VS Code, je ne fais aucune supposition sur ce que vous avez déjà installé : on part de zéro.
+* [setup_notebook.ps1](assets/setup_notebook.ps1) : un script PowerShell qui fait toute l'installation locale à votre place. Ne lui faites pas confiance les yeux fermés : **lisez-le** avant de l'exécuter. Il est commenté et le README explique comment le lancer.
+
+### En ligne, dans JupyterLab
+{: .no_toc }
+
+C'est de loin le plus simple : rien à installer, un navigateur suffit. On ouvre JupyterLab depuis le site de [Jupyter](https://jupyter.org/){:target="_blank"}, on y dépose le notebook, on choisit le kernel `Pyodide` et c'est parti. Le Python tourne directement dans le navigateur. Les détails sont dans le README.
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img04.webp"
+    alt="JupyterLab dans le navigateur : à gauche la liste des fichiers avec second_degre.ipynb sélectionné, à droite le notebook avec le titre, l'algorithme et ses formules, puis le début de la fonction Python find_roots."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le même notebook dans JupyterLab, sans rien installer.</figcaption>
+</figure>
+
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img05.webp"
+    alt="Cellule matplotlib exécutée dans JupyterLab et le graphique produit : trois paraboles, deux racines marquées pour la bleue, une racine double pour l'orange, aucune pour la verte."
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Les paraboles s'affichent aussi dans le navigateur.</figcaption>
+</figure>
+
+### En local, dans VS Code
+{: .no_toc }
+
+Si vous préférez avoir les fichiers sur votre machine, suivez le README. Soit vous laissez le script `setup_notebook.ps1` tout faire (télécharger le notebook, installer `uv` et VS Code, créer l'environnement Python, ouvrir le notebook), soit vous suivez la méthode manuelle, étape par étape, pour comprendre ce qui se passe.
 
 Voilà à quoi ça ressemble dans VS Code. Le prof peut rédiger les exercices et laisser des blancs dans le code pour l'élève. Ce dernier exécute les cellules une par une avec `SHIFT+ENTER`. Pas de projet à créer, pas de compilation.
 
@@ -360,7 +390,7 @@ Voilà à quoi ça ressemble dans VS Code. Le prof peut rédiger les exercices e
 <figcaption>L'algorithme et sa traduction en Python, l'un sous l'autre.</figcaption>
 </figure>
 
-* Par exemple ici on peut tester différent cas, voir se que cela donne etc.
+* Par exemple ici on peut tester différents cas, voir ce que cela donne, etc.
 
 <figure style="max-width: 760px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
