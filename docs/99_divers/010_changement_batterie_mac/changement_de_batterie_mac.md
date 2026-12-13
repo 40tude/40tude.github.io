@@ -12,7 +12,7 @@ parent: "Divers"
 # nav_order: 3
 #math: mathjax
 date: 2016-06-04 00:02:09
-last_modified_date: 2026-12-13 15:32:54
+last_modified_date: 2026-12-13 15:36:51
 ---
 
 # {{ page.title }}
@@ -23,10 +23,10 @@ last_modified_date: 2026-12-13 15:32:54
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt="Describe the image here"
+    alt="Batterie de remplacement pour MacBook Pro 15 pouces 2011, vue de biais sous film plastique, avec sa nappe de connexion"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>Une batterie de remplacement pour MacBook Pro 15 pouces (A1382)</figcaption>
 </figure>
 
 Symptômes : MacBook Pro 15'4 A1382 A1286 Core i7 (Début 2011. Fin 2011. Mi 2012). En fait kernel_task est à 400 % ou un truc comme ça dans le moniteur système. Je ne peux rien faire. Cela dit, quand je remets la batterie originale tout fonctionne bien.
@@ -68,11 +68,11 @@ Dernier reboot. Normalement c'est bon.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
-    alt="Describe the image here"
+    alt="Kit de batterie de remplacement Lizone pour MacBook Pro 15 pouces : la batterie, sa boite et deux tournevis"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>Un kit de remplacement générique : batterie et tournevis fournis</figcaption>
 </figure>
 
 
