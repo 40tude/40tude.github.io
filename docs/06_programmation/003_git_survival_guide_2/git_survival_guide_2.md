@@ -9,7 +9,7 @@ parent: "Programmation"
 nav_order: 1
 #math: mathjax
 date:               2024-11-29 15:00:00
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-13 16:44:32
 ---
 
 
@@ -31,7 +31,7 @@ C'est la seconde version de ce [billet]({%link docs/06_programmation/000_git_sur
 ## Introduction
 {: .no_toc }
 
-Je met noir sur blanc, une fois pour toute, deux ou trois trucs qui me mettent toujours plus ou moins en panique. Je sens que ça va se transformer en ``cheat sheet`` cette histoire...
+Je mets noir sur blanc, une fois pour toutes, deux ou trois trucs qui me mettent toujours plus ou moins en panique. Je sens que ça va se transformer en ``cheat sheet`` cette histoire...
 
 
 <div align="center">
