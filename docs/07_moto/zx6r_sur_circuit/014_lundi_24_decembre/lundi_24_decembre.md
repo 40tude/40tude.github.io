@@ -34,7 +34,6 @@ Rien de spécial à dire sauf que ça fait plus propre à l'avant...
 <img src="./assets/img00.webp"
     alt="Avant de la ZX6R sans carénage, redresseur et bocal de récupération sur leurs pattes peintes en noir"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Les pattes peintes, montées à l'avant.</figcaption>
 </figure>

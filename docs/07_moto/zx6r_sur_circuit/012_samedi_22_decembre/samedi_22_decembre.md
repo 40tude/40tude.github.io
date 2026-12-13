@@ -34,7 +34,6 @@ J'ai reçu ce matin de la part de Gentlemen Riders la tige de 230 mm pour le sé
 <img src="./assets/img00.webp"
     alt="Commande reculée gauche de la ZX6R avec sa nouvelle tige de sélecteur de 230 mm, moto sur béquille arrière"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>La nouvelle tige de 230 mm est en place.</figcaption>
 </figure>

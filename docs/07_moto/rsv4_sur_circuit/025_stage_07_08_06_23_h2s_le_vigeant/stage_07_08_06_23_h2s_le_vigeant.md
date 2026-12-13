@@ -48,7 +48,6 @@ Prévision du 31 mai
 <img src="./assets/img00.webp"
     alt="Capture de Météo-France du 31 mai pour Le Vigeant : risque d'orages le mercredi 7 juin, avec 17 à 26 degrés."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Prévision du 31 mai.</figcaption>
 </figure>

@@ -37,7 +37,6 @@ Afin de ne pas perdre trop de temps, j'ai commandé le kit et les durites chez [
 <img src="./assets/img00.webp"
     alt="Kit de réparation de maître-cylindre Tourmax dans son blister : piston, ressort, joints, circlip et soufflet"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le kit de rénovation du maître-cylindre.</figcaption>
 </figure>

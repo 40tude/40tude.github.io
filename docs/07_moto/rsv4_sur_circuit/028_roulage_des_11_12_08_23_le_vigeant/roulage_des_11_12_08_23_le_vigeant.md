@@ -33,7 +33,6 @@ C'était les "wacances"...
 <img src="./assets/img00.webp"
     alt="Pieds nus allongés sur un transat au bord d'une piscine bordée de palmiers et de parasols, sous un ciel bleu."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Les wacances.</figcaption>
 </figure>

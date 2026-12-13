@@ -48,7 +48,6 @@ Il faut commencer par enlever la selle. Ensuite il y a 3 vis à démonter. Pour 
 <img src="./assets/img00.webp"
     alt="Sous la selle du RSV4, une clé à pipe de 10 sur l'écrou de fixation du support de plaque, à côté de la batterie."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Côté selle, la clé de 10.</figcaption>
 </figure>

@@ -40,7 +40,6 @@ Sympa, le mécano a pris le temps de prendre des photos et de me les envoyer.
 <img src="./assets/img00.webp"
     alt="Côté droit de la ZX6R à l'atelier Kawasaki : réservoir noir, carénage vert et blanc, silencieux Arrow"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Kawette déposée chez Kawa pour son check-up.</figcaption>
 </figure>

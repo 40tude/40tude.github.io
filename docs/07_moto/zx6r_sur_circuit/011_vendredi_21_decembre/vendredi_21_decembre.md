@@ -34,7 +34,6 @@ Rien de bien extraordinaire ce soir mais je continue à découvrir la moto. J'ai
 <img src="./assets/img00.webp"
     alt="Bocal de récupération en plastique translucide fixé par un collier Rilsan à côté d'un boîtier, sous la grille de radiateur"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le bocal reste fixé au Rilsan.</figcaption>
 </figure>

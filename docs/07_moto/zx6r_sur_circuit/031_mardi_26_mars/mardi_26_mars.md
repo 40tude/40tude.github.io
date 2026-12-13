@@ -51,7 +51,6 @@ Après il y a 3 niveaux de "soupleté" : SC0, SC1 et SC2 qui vont respectivement
 <img src="./assets/img00.webp"
     alt="Paire de pneus Pirelli Diablo Supercorsa avant et arrière montés sur jantes, photo de catalogue"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Pirelli Diablo Supercorsa V1.</figcaption>
 </figure>

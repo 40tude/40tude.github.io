@@ -56,7 +56,6 @@ Allez, je vous présente Kawette dans sa version originale.
 <img src="./assets/img00.webp"
     alt="Kawasaki ZX6R verte et noire sanglée sur une remorque moto MIL orange, garée dans la rue le jour de son arrivée"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Kawette telle que je l'ai achetée, encore sur la remorque.</figcaption>
 </figure>

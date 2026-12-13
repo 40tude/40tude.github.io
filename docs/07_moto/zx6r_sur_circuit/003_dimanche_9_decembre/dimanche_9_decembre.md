@@ -43,7 +43,6 @@ Pour le reste, le démontage de la selle fait apparaître un montage un peu part
 <img src="./assets/img00.webp"
     alt="Fixation arrière du dosseret de selle emmaillotée de chatterton noir sur la boucle arrière en aluminium"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le montage du dosseret, version chatterton.</figcaption>
 </figure>

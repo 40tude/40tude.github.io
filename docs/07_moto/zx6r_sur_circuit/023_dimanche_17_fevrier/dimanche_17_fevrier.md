@@ -34,7 +34,6 @@ Je suis allé chercher une paire de pneus hier matin. 310 € montés... C'est p
 <img src="./assets/img00.webp"
     alt="Étiquette jaune Dunlop GP Racer D212 120/70 ZR 17 gomme M collée sur un pneu avant neuf"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le pneu avant, en gomme M.</figcaption>
 </figure>

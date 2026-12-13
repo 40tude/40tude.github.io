@@ -49,7 +49,6 @@ Il faudra donc que je retire le dosseret pour mettre la batterie en surveillance
 <img src="./assets/img00.webp"
     alt="Logement sous la selle de l'Aprilia RSV4, plaque noire et vis de selle où se range le câble de charge"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Là où se range le câble pendant les roulages.</figcaption>
 </figure>

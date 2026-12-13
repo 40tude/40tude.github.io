@@ -36,7 +36,6 @@ Le 22, levé de bonne heure, tout est chargé rapidement. Du coup je décolle de
 <img src="./assets/img00.webp"
     alt="Vue panoramique de l'aire plane du Vigeant presque vide en fin d'après-midi, sous un grand ciel bleu."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le premier sur l'aire plane.</figcaption>
 </figure>

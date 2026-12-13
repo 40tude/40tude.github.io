@@ -36,7 +36,6 @@ Plan B, on passe à la fibre. Ça fait 40 ans que j'en ai pas fait...
 <img src="./assets/img00.webp"
     alt="Tissu de fibre de verre blanc étalé sur l'établi, quelques repères de découpe tracés au stylo bleu"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le tissu de verre, prêt à être découpé.</figcaption>
 </figure>

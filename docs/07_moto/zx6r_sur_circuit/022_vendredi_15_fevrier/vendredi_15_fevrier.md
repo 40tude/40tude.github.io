@@ -34,7 +34,6 @@ Ce soir je me suis attaqué à la fourche. Là aussi, un vrai bonheur. Le seul t
 <img src="./assets/img00.webp"
     alt="Extrait du manuel d'atelier Kawasaki, installation de la fourche : le tube dépasse de 5 mm du té supérieur"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le manuel demande 5 mm de dépassement.</figcaption>
 </figure>

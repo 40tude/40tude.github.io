@@ -84,7 +84,6 @@ Comme quoi il ne faut présager de rien... Jamais. En effet, après avoir démon
 <img src="./assets/img00.webp"
     alt="Carter de pignon de sortie de boîte tenu à la main, un bord ébréché et mâchouillé"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le carter de PSB démonté, avec son bord mâchouillé.</figcaption>
 </figure>

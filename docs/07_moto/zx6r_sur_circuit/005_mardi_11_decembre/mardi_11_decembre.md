@@ -34,7 +34,6 @@ Je vais dans les jouets des enfants et je mets la main sur un Lego. Je le prends
 <img src="./assets/img00.webp"
     alt="Brique Lego Duplo noire posée sur une page imprimée du manuel d'atelier de la ZX6R"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>La matière première : un Lego noir.</figcaption>
 </figure>

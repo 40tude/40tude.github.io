@@ -37,7 +37,6 @@ Le matériel que j'ai commandé est arrivé cette semaine. Je passe sur l'huile 
 <img src="./assets/img00.webp"
     alt="Lève-roue avant rouge Kooroom en forme de U posé sur le carrelage du garage"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le lève-roue avant Kooroom.</figcaption>
 </figure>

@@ -39,7 +39,6 @@ Lors du [stage du 13 mai dernier]({%link docs/07_moto/rsv4_sur_circuit/022_stage
 <img src="./assets/img00.webp"
     alt="Pied de barnum démonté tenu dans la paume de la main, avec son petit ressort et son cliquet à remettre en place."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Réparation du pied de barnum.</figcaption>
 </figure>

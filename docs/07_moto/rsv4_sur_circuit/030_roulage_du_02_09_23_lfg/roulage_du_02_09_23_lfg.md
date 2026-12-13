@@ -43,7 +43,6 @@ En fait, j'inspecte les plaquettes par l'AR
 <img src="./assets/img00.webp"
     alt="Étrier Brembo avant du RSV4 vu de près, les plaquettes visibles entre les pistons, inspectées par l'arrière."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Inspection des plaquettes.</figcaption>
 </figure>

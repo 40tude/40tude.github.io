@@ -34,7 +34,6 @@ Mardi j'avais appelé [Paris Nord Moto](https://parisnordmoto.com/){:target="_bl
 <img src="./assets/img00.webp"
     alt="Étiquette Dunlop GP Racer D212 180/55 ZR 17 gomme E sur le pneu arrière neuf"
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Le pneu arrière, en gomme E cette fois.</figcaption>
 </figure>

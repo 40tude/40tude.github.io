@@ -34,7 +34,6 @@ J'en avais parlé un peu sur [cette page]({%link docs/07_moto/rsv4_sur_circuit/0
 <img src="./assets/img00.webp"
     alt="Face intérieure du bas de carénage du RSV4, démonté et propre, sans la moindre trace d'huile après l'intervention du garage."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Plus de micro-fuite.</figcaption>
 </figure>

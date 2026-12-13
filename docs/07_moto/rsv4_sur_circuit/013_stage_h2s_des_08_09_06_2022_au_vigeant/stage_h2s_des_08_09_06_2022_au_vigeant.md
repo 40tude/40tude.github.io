@@ -55,7 +55,6 @@ Préparation de la moto : pneus, plaquettes AV... Les détails sont à [lire dan
 <img src="./assets/img00.webp"
     alt="Roue arrière du RSV4 posée au sol avec son pneu Diablo Supercorsa neuf, sa couronne et son disque, devant un compresseur rouge."
     style="max-width: 100%; height: auto;"
-    loading="lazy"
 />
 <figcaption>Pneus neufs, la moto est prête.</figcaption>
 </figure>
