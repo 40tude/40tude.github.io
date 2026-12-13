@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 windows-10-debloat: the refresh turned 122 images into `<figure>` blocks and
+  `words2read` counts their markup: 5,443 words became 8,928, so 3 episodes instead of 2.
+  Recount after the refresh and plan on that figure.
 * 2026-12-13 dette-france: 2 episodes left one over 4,000 words whatever the cut, so 3
   were made (episode 00 at 1,652 words); episode 02 had no figure (hero reuses img_02).
   Both now in checklist sections 2 and 3.

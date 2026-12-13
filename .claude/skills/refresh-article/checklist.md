@@ -149,6 +149,8 @@ Canonical block (VS Code snippet `vid`):
 * `http://` URLs: switch to `https://` when the site supports it.
 * Dead link or URL shortener: replace with the obvious canonical page (Wikipedia, official
   doc) when there is one; otherwise report it.
+* Bare autolinks `<https://...>` cannot carry `{:target}`: turn them into
+  `[https://...](https://...){:target="_blank"}`.
 * Strip Chrome text fragments `#:~:text=...` from URLs: they are long, fragile, and their
   parentheses break the Markdown link.
 * When adding the target with a regex, remember `{% link ... %}` contains spaces: check
