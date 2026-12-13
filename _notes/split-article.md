@@ -40,3 +40,4 @@ Détail complet : `.claude/skills/split-article/checklist.md`.
 | Date | Scope | Épisodes | Commit | Remarque |
 |---|---|---|---|---|
 | 2026-12-13 | equa-diff | 5 (4337, 3360, 3345, 2247, 2882) | `17fac950` | Refresh avant (`d90e8b55`, #94). Ép. 00 > 4 000 mots (section insécable). Héros dupliqués dans le corps. |
+| 2026-12-13 | interets-composes | 5 (2225, 3994, 2434, 3989, 3393) | `ccfac8cd` | Refresh avant (`f44c6e14`, #95). Ép. 01 et 03 proches de 4 000 mots à cause de l'enchaînement. |

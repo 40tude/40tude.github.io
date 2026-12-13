@@ -89,3 +89,4 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 | 2026-12-13 | alimentation-sport | `2d5d640b` | #91 | Hero ajouté par l'auteur intégré au commit. NBSP + accents NFD (WordPress). Pas d'erreur de contenu ; nutrition simplifiée signalée. |
 | 2026-12-13 | sucre | `ddde9cb7` | #92 | 18 vidéos converties (titres via oEmbed), 2 embeds bloqués (403). Lien OMS mort remplacé. Dates INSERM/coût obésité signalées. |
 | 2026-12-13 | equa-diff | `d90e8b55` | #94 | Lancé par split-article. 18 alts réécrits. Erreurs corrigées : 0.1x0.1, signe J.A du lagrangien EM, `=` et `-` manquants (Maxwell). |
+| 2026-12-13 | interets-composes | `f44c6e14` | #95 | Lancé par split-article. 22 légendes réécrites (copie des alts). Erreur corrigée : "récupérer 4 516 €" (c'est le gain). Insécables FR conservées. |
