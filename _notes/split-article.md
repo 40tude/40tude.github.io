@@ -1,0 +1,41 @@
+# Skill split-article
+
+Skill Claude Code qui découpe un article de plus de ~3 000 mots en série d'épisodes. Créé le 2026-12-13. Suivi des articles à découper : issue #93 (label `series-split`).
+
+
+## Utilisation
+
+```text
+/split-article docs/03_maths/020_equa_diff_in_physics/equa_diff_in_physics.md
+```
+
+Un article par passage. Si l'article n'a jamais été rafraîchi, le skill lance d'abord `/refresh-article` (commit séparé). Rien n'est poussé.
+
+
+## Conventions
+
+* Mêmes répertoire et assets. Le fichier d'origine garde son nom et devient l'épisode 00 (pas de lien externe cassé). Les suivants : `<slug>_01.md`, `<slug>_02.md`...
+* Article déjà épisode d'une série : sous-épisodes (`errors_06.md` -> `errors_06_01.md`), titres `- 06.00`, `- 06.01`.
+* Paire bilingue : découpée aux mêmes endroits, un commit par langue.
+* En haut : callout `{: .note }` qui liste les épisodes, "(vous êtes ici)".
+* TL;DR par épisode seulement si l'article d'origine en avait un.
+* En bas : `## À suivre`, puis tableau Précédent / Suivant. Pas de "précédent" sur l'épisode 00 ; le dernier renvoie à l'épisode 00.
+* `nav_order` +.1, +.2 ; `date` +1 min par épisode ; une image `image:` différente par épisode.
+
+Détail complet : `.claude/skills/split-article/checklist.md`.
+
+
+## Fichiers
+
+```text
+.claude/skills/split-article/
+    SKILL.md            déroulé d'un passage
+    checklist.md        toutes les règles, avec les blocs de référence
+    lessons.md          erreurs des passages précédents + questions ouvertes
+```
+
+
+## Historique des passages
+
+| Date | Scope | Épisodes | Commit | Remarque |
+|---|---|---|---|---|
