@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 equa-diff: the `\, \mathrm{d}t` rule was ambiguous (convert all or fix missing
+  ones); unused images in `assets/` went unnoticed until the split. Both now in checklist
+  sections 7 and 4.
 * 2026-12-13 sucre: YouTube oEmbed check (real titles, 403 = embed blocked) and consecutive
   note lines collapsing into one paragraph. Both now in checklist sections 5 and 7.
 * 2026-12-13 alimentation-sport: NFD accents in video captions broke exact replacements;

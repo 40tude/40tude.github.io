@@ -104,6 +104,8 @@ Canonical block (VS Code snippet `fig`):
   Never a copy of the alt.
 * Image files: `.webp` expected. A `.png`/`.jpg` is reported, not converted (the conversion
   needs the author's choice of quality).
+* Files in `assets/` referenced nowhere in the article (thumbnails `*_thumb.webp` aside):
+  list them in the issue, do not delete them.
 
 ## 5. Videos
 
@@ -163,7 +165,9 @@ Canonical block (VS Code snippet `vid`):
 * Math written as plain text in a sentence (`yn` for y to the n) goes into `$$...$$`.
 * In math: `\ln`, `\sin`, `\exp` rather than `ln`, `sin`; `\cdot` rather than `*` for a product
   (only inside `$$...$$`: `*` outside is Markdown).
-* Integrals carry their `\, \mathrm{d}t`.
+* Integrals carry their differential with a thin space: add `\, dt` where it is missing or
+  broken (`, dt`, `  dt`). Keep the article's existing notation (`dt` or `\mathrm{d}t`): do
+  not convert every integral.
 * Stray non-breaking spaces (U+00A0) left by the WordPress import, inside formulas or between
   words, become regular spaces. They show up in the diff as lines that look unchanged.
   Normalize to NFC at the same time: the import may hold decomposed accents (NFD, `e` +

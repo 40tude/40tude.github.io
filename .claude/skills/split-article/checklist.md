@@ -24,6 +24,8 @@ label is given in brackets. The article language is its `lang` front matter.
 * Target ~3,000 words per episode, balanced across episodes. N = round(total / 3,000), at
   least 2. An episode between 2,000 and 4,000 words is acceptable when it keeps a subject
   whole.
+* A single `##` section longer than ~4,000 words is never cut: its episode goes over the
+  limit. Go on without stopping, and say so in the plan, the report and the #93 comment.
 * Each episode must have one clear subject that fits in one line.
 * Words per section: write each `##` section to its own file in `$env:TEMP\40tude_split\` and
   run `words2read` on it. `words2read` is the reference: if it counts badly, report it, do
@@ -42,8 +44,8 @@ label is given in brackets. The article language is its `lang` front matter.
     title otherwise.
   * `description`: one per episode, about that episode, 70 to 160 characters, one line, no
     `<...>`. Episode 00 gets a new one too.
-  * `image`: a different image per episode, taken from the episode's own figures (its first
-    figure, unless another one is clearly more representative). Episode 00 keeps its image.
+  * `image`: a different image per episode, taken from the episode's own figures (a figure
+    from mid-episode or later, the most representative one; see section 4). Episode 00 keeps its image.
     The path must exist.
   * `nav_order`: original value + `.1`, `.2`... (`2` -> `2.1`, `2.2`). Sub-episodes: append
     one more digit (`2.1` -> `2.11`, `2.12`). No `nav_order` in the original: none in the
@@ -81,7 +83,8 @@ Order, matching `pourcentages.md`:
 4. TL;DR: only if the original had one. Each episode gets its own TL;DR (3 to 5 bullets) about
    that episode only. Episode 00 keeps the original bullets that concern its content.
 5. Hero figure (episode's `image:`), without `loading="lazy"`; all other figures keep
-   `loading="lazy"`.
+   `loading="lazy"`. The hero is a copy: the figure also stays in the body. Pick, for
+   `image:`, a figure from mid-episode or later so the two copies are far apart.
 6. TOC block, copied from the original (same heading, `- TOC` + `{:toc}`), only if the
    original had one.
 7. Episodes 01 and later: an opening paragraph of 2 to 4 sentences recalling the previous
