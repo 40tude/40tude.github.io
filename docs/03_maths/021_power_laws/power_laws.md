@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-11-30 22:44:36
+last_modified_date: 2026-12-14 00:19:59
 ---
 
 
@@ -33,8 +33,6 @@ last_modified_date: 2026-11-30 22:44:36
 
 
 
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -42,7 +40,7 @@ last_modified_date: 2026-11-30 22:44:36
 {: .no_toc }
 
 * A **power law** looks like $$y = C \cdot x^{\alpha}$$.
-* $$\alpha$$ determines whether a system has a meaningful average or variance. When  $$\alpha \leq 2$$, average behavior becomes unstable, making models based on “typical” outcomes unreliable and increasing the risk of catastrophic surprises in areas like policy, infrastructure, and finance.
+* $$\alpha$$ determines whether a system has a meaningful average or variance. When $$\alpha \leq 2$$, average behavior becomes unstable, making models based on “typical” outcomes unreliable and increasing the risk of catastrophic surprises in areas like policy, infrastructure, and finance.
 * **Scale invariance**: doubling $$x$$ always multiplies $$y$$ by the same factor ($$2^{\alpha}$$), no matter where we start. Exponentials don't have this property.
 * **The log-log diagnostic**: plot $$\log y$$ vs $$\log x$$. A straight line means power law. The slope is the exponent $$\alpha$$.
 * **Heavy tail**: the probability of extreme events decays much slower than an exponential. Catastrophic earthquakes, financial crashes and viral content are all far more likely than a Gaussian or exponential model would predict.
@@ -58,18 +56,11 @@ last_modified_date: 2026-11-30 22:44:36
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt="Muahaha… I don’t rule the world. I just control the tail."
-    style="width: 100%; height: auto;"
-    loading="lazy"
+    alt="A bald villain in a grey suit strokes a hairless cat in a pink lair, flanked by armed women in pink dresses and henchmen in sunglasses"
+    style="max-width: 100%; height: auto;"
 />
 <figcaption>Muahaha… I don’t rule the world. I just control the tail.</figcaption>
 </figure>
-
-
-
-
-
-
 
 
 
@@ -79,6 +70,7 @@ last_modified_date: 2026-11-30 22:44:36
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
 
@@ -95,23 +87,22 @@ Lorem... -->
 
 
 
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Example 1: Kleiber's Law (Metabolic Rate vs Body Mass)
 
 
-
 <!-- ###################################################################### -->
 ### The Setup
 {: .no_toc }
 
-In the 1930s, [Max Kleiber](https://en.wikipedia.org/wiki/Max_Kleiber) was measuring how much oxygen different animals consume per day (from mice to cows). He had a simple, practical question: **if I double an animal's body mass, how much more food does it need?**
+In the 1930s, [Max Kleiber](https://en.wikipedia.org/wiki/Max_Kleiber){:target="_blank"} was measuring how much oxygen different animals consume per day (from mice to cows). He had a simple, practical question: **if I double an animal's body mass, how much more food does it need?**
 
 The naive hypothesis, the "obvious" one, was linear: twice the mass $$\rightarrow$$ twice the energy. Some biologists argued for a $$2/3$$ exponent, based on surface-area reasoning (heat loss scales with surface, surface scales as $$M^{2/3}$$).
 
 Like Galileo before him, Kleiber just… measured things.
-
 
 
 <!-- ###################################################################### -->
@@ -129,18 +120,19 @@ Like Galileo before him, Kleiber just… measured things.
 | Elephant | 3000 | 1100 |
 
 
-
 <!-- ###################################################################### -->
 ### Step 1: Plot linearly. It's a mess.
 {: .no_toc }
 
 On linear axes, the elephant dominates everything and we can't see structure in the small animals at all. We notice it's "some kind of curve" but can't say more.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note**
 {: .no_toc }
 
-* Feel free to copy and paste the code of this article, online, in a [Jupyter Notebook](https://jupyter.org/)
-* Otherwise you can download a notebook [here](assets/power_laws.ipynb). It contains all the sample code.
+* Feel free to copy and paste the code of this article, online, in a [Jupyter Notebook](https://jupyter.org/){:target="_blank"}
+* Otherwise you can download a notebook [here](assets/power_laws.ipynb){:target="_blank"}. It contains all the sample code.
 
 
 ```python
@@ -168,17 +160,15 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img01.webp"
-    alt="Mouse, Rat, Cat, and Dog are all crushed into the bottom-left corner while Elephant dominates"
-    style="width: 100%; height: auto;"
+    alt="Linear scatter plot of metabolic rate versus body mass: mouse, rat, cat and dog crushed into the bottom-left corner, elephant far top right"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Mouse, Rat, Cat, and Dog are all crushed into the bottom-left corner while Elephant dominates</figcaption>
+<figcaption>On linear axes, the elephant dominates and the small animals vanish in a corner</figcaption>
 </figure>
 
 
-With the help of the graph, we immediately *see* the problem: data for small animals are packed into the bottom-left corner while Elephant are on the other side of the scale. We can't zoom on small animals without "loosing" larger ones. That's exactly the visual motivation for switching to another scaling.
-
-
+With the help of the graph, we immediately *see* the problem: data for small animals are packed into the bottom-left corner while the elephant is on the other side of the scale. We can't zoom on small animals without "losing" larger ones. That's exactly the visual motivation for switching to another scaling.
 
 
 <!-- ###################################################################### -->
@@ -213,18 +203,15 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img02.webp"
-    alt="The points still curve on semi-log graph"
-    style="width: 100%; height: auto;"
+    alt="Semi-log plot of log10 of metabolic rate versus body mass, the seven animals follow a curve, not a straight line"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>The points still curve on semi-log graph</figcaption>
+<figcaption>On a semi-log plot the points still curve: not an exponential</figcaption>
 </figure>
 
 
-The small animals are more visible now, but the points still curve. This confirms this isn't an exponential relationship (which would appear as a straight line here)
-
-
-
+The small animals are more visible now, but the points still curve. This confirms this isn't an exponential relationship (which would appear as a straight line here).
 
 
 <!-- ###################################################################### -->
@@ -293,20 +280,14 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img03.webp"
-    alt="Haha moment with the log-log graph?"
-    style="width: 100%; height: auto;"
+    alt="Log-log plot of metabolic rate versus body mass, the seven animals from mouse to elephant aligned on a dashed fitted line"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Haha moment with the log-log graph?
-</figcaption>
+<figcaption>Aha moment: on log-log axes the points fall on a straight line</figcaption>
 </figure>
 
 Now the points fall on a straight line. This is our moment of discovery.
-
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -321,6 +302,8 @@ Linear regression on all 7 log-log points gives $$\hat{\alpha} \approx 0.74$$, i
 
 $$\boxed{B \approx 0.8 \cdot M^{3/4}}$$ -->
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 4.1: A quick estimate of the slope**
 {: .no_toc }
 
@@ -330,19 +313,23 @@ $$\hat{\alpha}_{\text{rough}} = \frac{\Delta \log B}{\Delta \log M} = \frac{\log
 
 This tells us the slope is *somewhere around* 0.72 but we only used 2 points out of 7, so it's a rough estimate.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 4.2: A better estimate using all the data**
 {: .no_toc }
 
 A linear regression on all 7 log-log points uses every animal, not just the extremes, so it's more reliable. It gives:
 
-$$\hat{\alpha} = 0.74, \qquad \hat{b} = -0.10$$
+$$\hat{\alpha} = 0.72, \qquad \hat{b} = 0.56$$
 
-where the fitted line is $$\log B = \hat{b} + \hat{\alpha} \cdot \log M$$, i.e. $$\log B = -0.10 + 0.74 \cdot \log M$$.
+where the fitted line is $$\log B = \hat{b} + \hat{\alpha} \cdot \log M$$, i.e. $$\log B = 0.56 + 0.72 \cdot \log M$$. This is the dashed line of the log-log figure above: $$10^{0.56} \approx 3.6$$, hence $$B = 3.60 \, M^{0.72}$$ in its legend.
 
-#### **Step 4.3: Why do we write $$3/4$$ instead of $$0.74$$?**
+
+<!-- ---------------------------------------------------------------------- -->
+#### **Step 4.3: Why do we write $$3/4$$ instead of $$0.72$$?**
 {: .no_toc }
 
-Both 0.72 (rough) and 0.74 (regression) are *empirical estimates*. They come from a small, noisy dataset and carry some uncertainty. The true slope could reasonably be anything between about 0.70 and 0.78.
+Both 0.72 (rough) and 0.72 (regression) are *empirical estimates*. They come from a small, noisy dataset and carry some uncertainty. The true slope could reasonably be anything between about 0.70 and 0.78.
 
 The fraction $$3/4 = 0.75$$ sits right in the middle of that range. Physicists and biologists prefer it because:
 
@@ -351,30 +338,33 @@ The fraction $$3/4 = 0.75$$ sits right in the middle of that range. Physicists a
 
 So $$3/4$$ is not a third, different value, it's the theoretical "round number" that our noisy estimates are consistent with.
 
-#### **Step 4.4: From the intercept to the prefactor 0.8**
+
+<!-- ---------------------------------------------------------------------- -->
+#### **Step 4.4: From the intercept to the prefactor 3.4**
 {: .no_toc }
 
-The regression gives us the equation in log-space:
+Once the slope is set to $$3/4$$, the intercept must be recomputed: the best line of slope $$3/4$$ through our 7 points passes through their center of gravity $$(\overline{\log M}, \overline{\log B})$$, which gives $$\overline{\log B} - \frac{3}{4}\overline{\log M} \approx 0.53$$. The equation in log-space is:
 
-$$\log B = -0.10 + \frac{3}{4}\log M$$
+$$\log B = 0.53 + \frac{3}{4}\log M$$
 
 We need to convert this back to an ordinary equation $$B = C \cdot M^{3/4}$$. Taking the log of both sides of that ordinary equation gives $$\log B = \log C + \frac{3}{4}\log M$$, so by comparison:
 
-$$\log C = -0.10$$
+$$\log C = 0.53$$
 
 To find $$C$$, we "undo" the logarithm (base 10):
 
-$$C = 10^{-0.10} \approx 0.79 \approx 0.8$$
+$$C = 10^{0.53} \approx 3.39 \approx 3.4$$
 
-We can check on a calculator: $$10^{-0.10} = 0.794...$$
+We can check on a calculator: $$10^{0.53} = 3.388...$$
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### **Step 4.5: Final result**
 {: .no_toc }
 
-$$\boxed{B \approx 0.8 \cdot M^{3/4}}$$
+$$\boxed{B \approx 3.4 \cdot M^{3/4}}$$
 
-where $$B$$ is in watts, $$M$$ is in kilograms, and $$0.8$$ is not a mysterious constant, it's simply $$10^{\text{intercept}} = 10^{-0.10}$$.
-
+where $$B$$ is in watts, $$M$$ is in kilograms, and $$3.4$$ is not a mysterious constant, it's simply $$10^{\text{intercept}} = 10^{0.53}$$. Quick check for a 70 kg human: $$3.4 \cdot 70^{3/4} \approx 82$$ W, exactly the value of the table.
 
 
 <!-- ###################################################################### -->
@@ -411,22 +401,18 @@ Let's compute this for each hypothesis:
 | Hypothesis | Exponent $$\alpha$$ | Predicted ratio $$120\,000^{\,\alpha}$$ | Observed ratio | How far off? |
 |---|---|---|---|---|
 | Linear ("metabolism proportional to mass") | 1.0 | $$120\,000^{1.0} = 120\,000$$ | 4,580 | **26× too high** |
-| Surface area (Rubner's law) | 0.67 | $$120\,000^{0.67} \approx 2\,420$$ | 4,580 | **1.9× too low** |
-| **Kleiber's law** | **0.75** | $$120\,000^{0.75} \approx 5\,530$$ | **4,580** | **1.2× too high** |
+| Surface area (Rubner's law) | 2/3 | $$120\,000^{2/3} \approx 2\,430$$ | 4,580 | **1.9× too low** |
+| **Kleiber's law** | **0.75** | $$120\,000^{0.75} \approx 6\,450$$ | **4,580** | **1.4× too high** |
 
 How to read this table: if the elephant-to-mouse metabolic ratio is really about 4 580, then:
 
 - The **linear** model ($$\alpha = 1$$) predicts 120 000. It overshoots by a factor of 26. It's wildly wrong because it assumes a big animal is just a "scaled-up small animal" with no efficiency gain.
-- The **surface area** model ($$\alpha = 2/3$$) predicts 2 420. It undershoots by almost half. It's in the right ballpark but systematically too low.
-- **Kleiber's** model ($$\alpha = 3/4$$) predicts 5 530. It overshoots by only about 20%. With just two noisy data points, that's remarkably close.
+- The **surface area** model ($$\alpha = 2/3$$) predicts 2 430. It undershoots by almost half. It's in the right ballpark but systematically too low.
+- **Kleiber's** model ($$\alpha = 3/4$$) predicts 6 450. It overshoots by only about 40%. With just two noisy data points, that's remarkably close.
 
 None of the three is exact, which is normal: real biological data is noisy, and the mouse and elephant don't sit perfectly on any theoretical line. But $$\alpha = 3/4$$ is clearly the best of the three.
 
 **Why this is convincing beyond just two animals:** When biologists extend this analysis from bacteria ($$10^{-13}$$ W) to blue whales ($$10^{4}$$ W), spanning roughly **27 orders of magnitude** in body mass, the $$3/4$$ exponent continues to hold. A pattern that survives across such an enormous range is very unlikely to be a coincidence; it points to a universal structural constraint on how organisms distribute energy.
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -438,17 +424,10 @@ The $$\frac{3}{4}$$ exponent was a mystery for 60 years. In 1997, West, Brown & 
 
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Example 2: Gutenberg-Richter Law (Earthquake Magnitudes)
-
-
 
 
 <!-- ###################################################################### -->
@@ -458,10 +437,6 @@ The $$\frac{3}{4}$$ exponent was a mystery for 60 years. In 1997, West, Brown & 
 In the 1940s, Beno Gutenberg and Charles Richter were cataloguing California earthquakes. They had counts of earthquakes per year at each magnitude level. The question: **is there a pattern in how often large vs small quakes occur?**
 
 The engineering hope was that large earthquakes were rare "anomalies", exponentially rare, like failures in most engineered systems, so we could define a "maximum credible earthquake." Spoiler alert: that hope was wrong.
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -503,12 +478,11 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img04.webp"
-    alt="Same story as the metabolic data in linear scale where the small magnitudes crush everything else."
-    style="width: 100%; height: auto;"
+    alt="Linear scatter plot of earthquakes per year versus magnitude 2 to 8, counts drop from 1000 to near zero"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Same story as the metabolic data in linear scale where the small magnitudes crush everything else.
-</figcaption>
+<figcaption>Same story as the metabolic data: on linear axes the small magnitudes crush everything else</figcaption>
 </figure>
 
 
@@ -553,12 +527,11 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img05.webp"
-    alt="The points fall on a perfect straight line."
-    style="width: 100%; height: auto;"
+    alt="Semi-log plot of log10 of earthquakes per year versus magnitude, seven points on a straight descending line"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>The points fall on a perfect straight line.
-</figcaption>
+<figcaption>On a semi-log plot the points fall on a perfect straight line</figcaption>
 </figure>
 
 
@@ -569,10 +542,6 @@ plt.show()
 $$\log_{10} N = 3 - 0.5 \cdot M \implies N = 10^{3 - 0.5M} = 10^3 \cdot 10^{-0.5M}$$
 
 Wait, that looks like an **exponential in $$M$$**, not a power law! Case closed?
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -596,8 +565,6 @@ $$\boxed{N(E) \propto E^{-2b/3}}$$
 **It's a power law in energy**, with exponent $$\approx -2b/3 \approx -1.0$$ for $$b \approx 1.5$$.
 
 
-
-
 <!-- ###################################################################### -->
 ### Step 3: What this means concretely
 {: .no_toc }
@@ -609,11 +576,11 @@ A quake releasing $$10\times$$ more energy is $$10\times$$ rarer. A quake releas
 The exponential-in-magnitude formula and the power-law-in-energy formula are the **same statement**, just in different variables. The discovery was realizing that magnitude was already a compressed (logarithmic) representation, and that uncompressing it reveals the true power law structure.
 
 
+<!-- ---------------------------------------------------------------------- -->
 #### **Side Note**
 {: .no_toc }
 
-**"Heavy tail"** is a precise mathematical concept: it means the tail of the distribution decays slower than any exponential. Formally, for a heavy-tailed distribution, $\lim_{x \to \infty} e^{\lambda x} \cdot P(X > x) = \infty$ for all $\lambda > 0$. Power laws satisfy this. The tail is "heavy" because it carries more probability mass than you'd expect — extreme events are rare but not *as* rare as an exponential would predict.
-
+**"Heavy tail"** is a precise mathematical concept: it means the tail of the distribution decays slower than any exponential. Formally, for a heavy-tailed distribution, $$\lim_{x \to \infty} e^{\lambda x} \cdot P(X > x) = \infty$$ for all $$\lambda > 0$$. Power laws satisfy this. The tail is "heavy" because it carries more probability mass than we'd expect: extreme events are rare but not *as* rare as an exponential would predict.
 
 
 <!-- ###################################################################### -->
@@ -723,23 +690,13 @@ print("That is the sense in which the tail is 'heavy'.")
 ```
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img loading="lazy" src="./assets/img11.webp"
-    alt="Heavy Tail > Exponential"
-    style="width: 100%; height: auto;"
+<img src="./assets/img11.webp"
+    alt="Semi-log plot of tail probability versus event size, the exponential tail drops as a straight line while the power-law tail stays far above"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Heavy Tail > Exponential</figcaption>
+<figcaption>The heavy tail stays orders of magnitude above the exponential one</figcaption>
 </figure>
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -751,7 +708,7 @@ print("That is the sense in which the tail is 'heavy'.")
 
 Both previous examples follow the same narrative, the same story:
 
-1. **Measure without assumptions**. Just collect $$(x_i, y_i)$$ pairs (usually, harder than anticipited)
+1. **Measure without assumptions**. Just collect $$(x_i, y_i)$$ pairs (usually, harder than anticipated)
 2. **Plot linearly**. See a curve, gain intuition about scale
 3. **Try log-linear**. Test the exponential hypothesis explicitly
 4. **Try log-log**. If this straightens, we have a power law candidate
@@ -761,18 +718,6 @@ Both previous examples follow the same narrative, the same story:
 8. **Watch for hidden variables**. Like Richter's magnitude being already logarithmic
 
 The moment of discovery is always **step 4**. The log-log plot snapping into a straight line when everything else was a curve. That's the "aha" moment we will remember.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -797,25 +742,17 @@ The crucial structural difference: in a power law, $$x$$ is the **base**. In an 
 
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Starting Simple: Concrete Calculations
 
 
-
-
 <!-- ###################################################################### -->
 ### Power law examples we already know
 {: .no_toc }
 
-**Area of a circle:** $$A = \pi r^2$$ \rightarrow$$ exponent $$\alpha = 2$$
+**Area of a circle:** $$A = \pi r^2 \rightarrow$$ exponent $$\alpha = 2$$
 
 **Volume of a sphere:** $$V = \frac{4}{3}\pi r^3 \rightarrow$$ exponent $$\alpha = 3$$
 
@@ -860,11 +797,11 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img06.webp"
-    alt="The semi-log y-axis makes the contrast dramatic."
-    style="width: 100%; height: auto;"
+    alt="Semi-log plot comparing x squared and e to the x for x from 1 to 20, the exponential rises as a straight line far above the power law"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>The semi-log y-axis makes the contrast dramatic.</figcaption>
+<figcaption>The semi-log y-axis makes the contrast dramatic</figcaption>
 </figure>
 
 <!-- $$e^x$$ shoots up as a straight line while $$x^2$$ curves upward only very slightly. This clearly shows that exponential functions always outperform power laws when $$x$$ is large. -->
@@ -872,13 +809,6 @@ plt.show()
 The exponential **annihilates** the power law for large $$x$$. This is the fundamental theorem of comparing these two families: **exponentials always eventually dominate power laws**, no matter how large $$\alpha$$ is.
 
 But for small $$x$$, or when $$\alpha$$ is large, power laws can look like exponentials locally and this is a source of much confusion.
-
-
-
-
-
-
-
 
 
 
@@ -965,19 +895,14 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img07.webp"
-    alt="Describe the image here"
-    style="width: 100%; height: auto;"
+    alt="Two panels: y equals x squared where doubling x gives times 4 from both starting points, y equals e to the 0.5x where doubling gives times 2.7 or times 12.2"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>Scale invariance: same ratio for the power law, ratio that depends on x for the exponential</figcaption>
 </figure>
 
 On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether we start at $$x=2$$ or $$x=5$$. That's **scale invariance**. On the right, the same doubling produces very different ratios depending on where we start. The exponential breaks scale invariance.
-
-
-
-
-
 
 
 
@@ -986,8 +911,6 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Where Power Laws Appear?
-
-
 
 
 <!-- ###################################################################### -->
@@ -1000,15 +923,12 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 - **Company sizes:** Number of companies with $$n$$ employees $$\propto n^{-\alpha}$$.
 
 
-
 <!-- ###################################################################### -->
 ### Internet & Networks
 {: .no_toc }
 
 - **Web links:** Most pages have few inbound links; a tiny number (Google, Wikipedia) have billions. Distribution: $$P(k) \propto k^{-\gamma}$$, with $$\gamma \approx 2.1$$ for the web.
 - **Degree distribution** in social networks (Facebook friends, Twitter followers).
-
-
 
 
 <!-- ###################################################################### -->
@@ -1021,7 +941,6 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 - **Coastline length** vs measurement scale (Mandelbrot's fractal work).
 
 
-
 <!-- ###################################################################### -->
 ### Information & Language
 {: .no_toc }
@@ -1032,17 +951,10 @@ On the left, both red arrows show the same ×4 ratio (since $$2^2 = 4$$) whether
 
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## How to Distinguish a Power Law from an Exponential?
-
-
 
 
 <!-- ###################################################################### -->
@@ -1104,18 +1016,17 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img08.webp"
-    alt="The log-log trick"
-    style="width: 100%; height: auto;"
+    alt="Two panels comparing 2x to the 1.5 and 2e to the 0.15x: straight power law on the log-log plot, straight exponential on the log-linear plot"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>The log-log trick</figcaption>
+<figcaption>The log-log trick: each family becomes a straight line on its own axes</figcaption>
 </figure>
 
 
 
 * Left panel: on a log-log plot the power law is a perfect straight line while the exponential curves upward.
 * Right panel: on a log-linear plot the roles swap. The exponential becomes the straight line. That's the diagnostic trick in one glance.
-
 
 
 <!-- ###################################################################### -->
@@ -1127,10 +1038,6 @@ plt.show()
 | Linear-linear | Curve | Curve |
 | **Log-log** | **Straight line**  | Curves |
 | **Log-linear** | Curves | **Straight line**  |
-
-
-
-
 
 
 <!-- ###################################################################### -->
@@ -1168,11 +1075,11 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img09.webp"
-    alt="Raw data"
-    style="width: 100%; height: auto;"
+    alt="Linear scatter plot of five points, x equals 1, 2, 4, 8, 16 and y from 3 to 768, rising more and more steeply"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Raw data</figcaption>
+<figcaption>Raw data of the worked example, on linear axes</figcaption>
 </figure>
 
 
@@ -1221,11 +1128,11 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img10.webp"
-    alt="Describe the image here"
-    style="width: 100%; height: auto;"
+    alt="Log-log plot of the five data points on a dashed fitted line with slope 2.0 and intercept 0.48, confirming y equals 3x squared"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>I'm a legend</figcaption>
+<figcaption>On log-log axes the slope gives the exponent, the intercept gives the constant</figcaption>
 </figure>
 
 
@@ -1241,8 +1148,6 @@ Now contrast with exponential data: $$y = 2 \cdot 3^x$$
 Here when $$x$$ **increases by 1** (additive), $$y$$ **multiplies by 3** (constant ratio). For a power law, we need a multiplicative step in $$x$$ to get a constant ratio in $$y$$. That's the operational test.
 
 
-
-
 <!-- ###################################################################### -->
 ### The "ratio test" in practice
 {: .no_toc }
@@ -1253,14 +1158,10 @@ Here when $$x$$ **increases by 1** (additive), $$y$$ **multiplies by 3** (consta
 
 
 
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Fitting: How to Determine That a Phenomenon Follows a Power Law
-
 
 
 <!-- ###################################################################### -->
@@ -1270,19 +1171,15 @@ Here when $$x$$ **increases by 1** (additive), $$y$$ **multiplies by 3** (consta
 Let's plot our data on log-log axes. If it looks linear, we have a candidate.
 
 
-
-
 <!-- ###################################################################### -->
 ### Step 2: Linear regression on log-transformed data
 {: .no_toc }
 
 $$\log y = \alpha \log x + \log C$$
 
-Run ordinary least square (OLS) on $$(\log x_i, \log y_i)$$ pairs. The slope gives $$\hat{\alpha}$$, the intercept gives $$\log \hat{C}$$.
+Run ordinary least squares (OLS) on $$(\log x_i, \log y_i)$$ pairs. The slope gives $$\hat{\alpha}$$, the intercept gives $$\log \hat{C}$$.
 
 **Caution:** This minimizes error in log-space, which implicitly assumes multiplicative (relative) errors, not additive ones. Fine for many natural phenomena, but check our assumptions.
-
-
 
 
 <!-- ###################################################################### -->
@@ -1292,6 +1189,7 @@ Run ordinary least square (OLS) on $$(\log x_i, \log y_i)$$ pairs. The slope giv
 A landmark paper showed that **"looks linear on log-log" is necessary but not sufficient**. Many distributions that look like power laws on a log-log plot are actually log-normal or stretched exponential.
 
 More rigorous approach:
+
 1. Estimate $$x_{min}$$ (the lower cutoff, below which the power law doesn't hold)
 2. Use **Maximum Likelihood Estimation** to estimate $$\alpha$$:
 
@@ -1401,13 +1299,12 @@ plt.show()
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img12.webp"
-    alt="CSN Test: Confirming vs. Rejecting a Power Law"
-    style="width: 100%; height: auto;"
+    alt="Two log-log CCDF plots: Pareto sample follows the fitted line with KS p-value 0.81, log-normal sample bends away with KS p-value 0.00"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>CSN Test: Confirming vs. Rejecting a Power Law</figcaption>
+<figcaption>CSN test: confirming vs. rejecting a power law</figcaption>
 </figure>
-
 
 
 <!-- ###################################################################### -->
@@ -1417,7 +1314,7 @@ plt.show()
 Power law distributions with $$\alpha \leq 2$$ have **infinite variance**. With $$\alpha \leq 1$$, even the mean is infinite. This section explains why, step by step and shows the consequences with an example.
 
 
-
+<!-- ---------------------------------------------------------------------- -->
 #### **The density function**
 {: .no_toc }
 
@@ -1428,8 +1325,7 @@ $$f(x) = \frac{\alpha}{x_{\min}} \left(\frac{x}{x_{\min}}\right)^{-(\alpha+1)}, 
 This is the Pareto distribution. The exponent on the density is $$-(\alpha+1)$$, one unit steeper than the tail, because differentiating $$x^{-\alpha}$$ gives $$\alpha x^{-(\alpha+1)}$$.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Why the mean can be infinite ($$\alpha \leq 1$$)**
 {: .no_toc }
 
@@ -1449,8 +1345,7 @@ Now let $$A \to +\infty$$:
 **What does "infinite mean" feel like in practice?** Draw $$n$$ samples and compute their average. The average does not settle around a fixed value as $$n$$ grows; instead, every now and then, an astronomically large value appears and jerks the average upward. There is no "typical" observation and no reliable center of gravity.
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **Why the variance can be infinite ($$\alpha \leq 2$$)**
 {: .no_toc }
 
@@ -1465,7 +1360,8 @@ Same reasoning: this integral converges if and only if $$1 - \alpha < -1$$, i.e.
 - If $$1 < \alpha \leq 2$$: mean exists, but variance is **infinite**. The central limit theorem does not apply. Sample averages converge, but agonizingly slowly, and fluctuations remain huge.
 
 
-#### **Summary table:**
+<!-- ---------------------------------------------------------------------- -->
+#### **Summary table**
 {: .no_toc }
 
 | Condition | Mean | Variance |
@@ -1475,8 +1371,7 @@ Same reasoning: this integral converges if and only if $$1 - \alpha < -1$$, i.e.
 | $$\alpha \leq 1$$ | **infinite** | **infinite** |
 
 
-
-
+<!-- ---------------------------------------------------------------------- -->
 #### **The 2008 financial crisis: a concrete illustration**
 {: .no_toc }
 
@@ -1495,15 +1390,12 @@ Because $$\alpha = 3 > 2$$, variance is technically finite, so the Gaussian mode
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Can We Convert Between Power Law and Exponential?
 
 <!-- This is a subtle and interesting question. -->
-
-
 
 
 <!-- ###################################################################### -->
@@ -1519,19 +1411,13 @@ That's a power law in $$t$$! So: **an exponential in $$x$$ is a power law in $$e
 This means log-normal data will appear as a power law if we accidentally plot it on the wrong axes (a very common mistake).
 
 
-
-
-
-
 <!-- ###################################################################### -->
 ### Practically: when does this matter?
 {: .no_toc }
 
 In **network growth models**, preferential attachment (new nodes connect to existing nodes proportionally to their degree) generates power-law degree distributions. If instead growth were random (each new node equally likely to connect to any existing node), we would get an exponential distribution. The mechanism determines the law.
 
-In **machine learning**: learning curves often follow a power law in the number of training samples: $$\text{error} \propto n^{-\alpha}$$. This has become crucial for **scaling laws** in large language models (Chinchilla, GPT-4 scaling). The implication is that we can extrapolate performance from small experiments — if the log-log relationship is linear, we can predict what a 10× larger model will do.
-
-
+In **machine learning**: learning curves often follow a power law in the number of training samples: $$\text{error} \propto n^{-\alpha}$$. This has become crucial for **scaling laws** in large language models (Chinchilla, GPT-4 scaling). The implication is that we can extrapolate performance from small experiments: if the log-log relationship is linear, we can predict what a 10× larger model will do.
 
 
 
@@ -1550,6 +1436,7 @@ We can use a power law when:
 - We are dealing with **rank-frequency** relationships (words, cities, firms)
 
 We should prefer an exponential when:
+
 - There's a **constant per-unit-time probability** of an event (Poisson process $$\rightarrow$$ exponential waiting times)
 - There's a **characteristic scale** (half-life, mean free path, time constant)
 - The system has a **maximum** or **saturation** (logistic growth, not pure exponential, but related)
@@ -1579,37 +1466,13 @@ From Kleiber's metabolic measurements in the 1930s to the scaling laws now used 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Webliography
 
 
-* [Percentage and exponential growth]({%link docs/03_maths/002_pourcentages/pourcentages.md%})
+* [Percentage and exponential growth]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"}
 
 
 <!-- * [Link to a web page](https://cleonis.nl/physics/phys256/energy_position_equation.php).
@@ -1625,7 +1488,7 @@ From Kleiber's metabolic measurements in the 1930s to the scaling laws now used 
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">Krachs Boursiers & Tremblements De Terre</figcaption>
+<figcaption style="text-align: center;">Stock market crashes and earthquakes: power laws explained by ScienceEtonnante (in French)</figcaption>
 </figure>
 
 
@@ -1633,12 +1496,12 @@ From Kleiber's metabolic measurements in the 1930s to the scaling laws now used 
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/HBluLfX2F_k?start=0"
-    title="What is a power law?"
+    title="You've (Likely) Been Playing The Game Of Life Wrong"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;">What is a power law?</figcaption>
+<figcaption style="text-align: center;">Veritasium on power laws, heavy tails and why the average misleads</figcaption>
 </figure>
 
 
