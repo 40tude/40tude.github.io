@@ -42,3 +42,4 @@ Détail complet : `.claude/skills/split-article/checklist.md`.
 | 2026-12-13 | equa-diff | 5 (4337, 3360, 3345, 2247, 2882) | `17fac950` | Refresh avant (`d90e8b55`, #94). Ép. 00 > 4 000 mots (section insécable). Héros dupliqués dans le corps. |
 | 2026-12-13 | interets-composes | 5 (2225, 3994, 2434, 3989, 3393) | `ccfac8cd` | Refresh avant (`f44c6e14`, #95). Ép. 01 et 03 proches de 4 000 mots à cause de l'enchaînement. |
 | 2026-12-13 | nmap | 3 (3326, 3251, 1933) | `548462d5` | Refresh avant (`3bb7c4fb`, #96). Ép. 02 court : conclusion + bonus en fin de série. 4 renvois internes liés. |
+| 2026-12-13 | sos-2-ep0 | 3 (2474, 3042, 3234) | `81c8ac6d` | Refresh avant (`0ac04c0f`, #97). Déjà épisode 0 de SOS2 : parties `_01`, `_02`, encadré renvoyant à l'Episode 1. Pas de héros en partie 00 (logo juste dessous). |

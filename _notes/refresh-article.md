@@ -91,3 +91,4 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 | 2026-12-13 | equa-diff | `d90e8b55` | #94 | Lancé par split-article. 18 alts réécrits. Erreurs corrigées : 0.1x0.1, signe J.A du lagrangien EM, `=` et `-` manquants (Maxwell). |
 | 2026-12-13 | interets-composes | `f44c6e14` | #95 | Lancé par split-article. 22 légendes réécrites (copie des alts). Erreur corrigée : "récupérer 4 516 €" (c'est le gain). Insécables FR conservées. |
 | 2026-12-13 | nmap | `3bb7c4fb` | #96 | Lancé par split-article. 11 alts précisés, 10 légendes réécrites (copie des alts). 7 blocs de code sans langage passés en `text`. |
+| 2026-12-13 | sos-2-ep0 | `0ac04c0f` | #97 | Lancé par split-article. 41 images en `<figure>` avec légendes. Erreurs corrigées : `--rm`, `bochs.c`, `sos2.bin` (x2). `.gitignore.txt` du script signalé. |
