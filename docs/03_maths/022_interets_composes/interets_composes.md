@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-06 23:40:25
+last_modified_date: 2026-12-13 17:59:55
 ---
 
 
@@ -50,17 +50,10 @@ last_modified_date: 2026-12-06 23:40:25
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
     alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
-    style="width: 100%; height: auto;"
-    loading="lazy"
+    style="max-width: 100%; height: auto;"
 />
 <figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
 </figure>
-
-
-
-
-
-
 
 
 
@@ -70,8 +63,10 @@ last_modified_date: 2026-12-06 23:40:25
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
+
 
 
 
@@ -79,9 +74,12 @@ last_modified_date: 2026-12-06 23:40:25
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Prérequis
+
 * Normalement un niveau de maths de terminale scientifique devrait suffire
 * Si par moment, vous pensez que vous êtes dépassé, sautez la série d'égalités, rejoignez le prochain paragraphe. J'essaie à chaque fois d'expliquer en français ce que nous racontent les équations. Vous en retiendrez toujours quelque chose.
-* Je vous conseille très sérieusement d'avoir lu cette [page]({%link docs/03_maths/002_pourcentages/pourcentages.md%}) **AVANT** de commencer à lire celle-ci.
+* Je vous conseille très sérieusement d'avoir lu cette [page]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"} **AVANT** de commencer à lire celle-ci.
+
+
 
 
 <!-- ###################################################################### -->
@@ -91,8 +89,9 @@ last_modified_date: 2026-12-06 23:40:25
 
 Sur les liens suivants, faites un clic droit et choisissez l'option "Enregistrez le lien sous".
 
-* Le notebook qui accompagne ce billet c'est [interets_composes.ipynb](assets/interets_composes.ipynb)
-* Prenez le temps de lire le fichier [README.md](assets/README.md) qui contient les instructions pour installer tout ce dont vous avez besoin pour pouvoir exécuter le notebook Python dans la joie et la bonne humeur. Je ne peux pas le faire à votre place. Je ne fais aucune supposition sur les outils dont vous disposez déjà. Du coup, j'explique comment installer `VSCode`, `uv`, etc.
+* Le notebook qui accompagne ce billet c'est [interets_composes.ipynb](assets/interets_composes.ipynb){:target="_blank"}
+* Prenez le temps de lire le fichier [README.md](assets/README.md){:target="_blank"} qui contient les instructions pour installer tout ce dont vous avez besoin pour pouvoir exécuter le notebook Python dans la joie et la bonne humeur. Je ne peux pas le faire à votre place. Je ne fais aucune supposition sur les outils dont vous disposez déjà. Du coup, j'explique comment installer `VSCode`, `uv`, etc.
+
 
 
 
@@ -101,13 +100,13 @@ Sur les liens suivants, faites un clic droit et choisissez l'option "Enregistrez
 <!-- ###################################################################### -->
 ## Introduction
 
-Y a deux ans, j'étais allé chez Mamie et à l'occasion de mon 16e anniversaire on avait fêté ce dernier à sa manière. Je vais pas me plaindre, j'étais sorti de là avec 5 500 € de plus sur mon compte. Si tu ne me crois pas, ou si tu te poses des questions à propos des pourcentages, vas lire cet [excellent article]({%link docs/03_maths/002_pourcentages/pourcentages.md%}).
+Y a deux ans, j'étais allé chez Mamie et à l'occasion de mon 16e anniversaire on avait fêté ce dernier à sa manière. Je vais pas me plaindre, j'étais sorti de là avec 5 500 € de plus sur mon compte. Si tu ne me crois pas, ou si tu te poses des questions à propos des pourcentages, va lire cet [excellent article]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"}.
 
 Cette année c'est bizarre. Comme mon école est loin et que je ne rentre plus à la maison qu'un week-end sur deux, on a fêté mes 18 ans en petit comité avec un peu de retard. Ensuite, assez tard dans la soirée Mamie m'a envoyé un message WhatsApp un peu énigmatique me demandant de venir la voir ce matin à 10:00 avec mon PC portable…
 
 Je suis très proche de ma grand-mère alors ni une ni deux, à 10:00 pétante, je sonne à sa porte.
 
-Salut Marty chéri. Je sais que tu as un truc de prévu ce midi avec tes potes alors, on va faire court et efficace. Tiens, prends un café et assieds-toi là. Alléluia, il va pleuvoir des grenouilles demain mais pour une fois ton père m'a écouté… La semaine dernière il t'a ouvert un [PEA Jeune](https://www.yomoni.fr/apprendre/pea-jeune). En deux mots c'est une enveloppe fiscale. Arrête de me regarder avec ces yeux-là, tu vas voir c'est simple. En gros, tu vas pouvoir l'utiliser pour acheter, entre autres, des actions. Tu ne pourras pas y déposer plus de 20 k€ mais même si un jour tes intérêts font que la somme montant+dividende va au-delà de ce montant, ce ne sera pas un problème. En effet, seuls les versements sont limités à 20 k€, pas la somme totale. Mais bon, à ce stade on s'en fout car à mon avis tu ne seras pas concerné. Quand tu quitteras fiscalement le foyer fiscal de tes parents (t'es pas un Tanguy, rassure-moi, tu vas partir avant tes 25 ans) il sera automatiquement transformé en PEA. Là ce sera cool car il ne perdra pas son antériorité, tu pourras le garder toute ta vie, y déposer jusqu'à 150 k€ et comme il aura plus de 5 ans, les taxes à payer quand tu sortiras de l'argent seront, un peu, allégées.
+Salut Marty chéri. Je sais que tu as un truc de prévu ce midi avec tes potes alors, on va faire court et efficace. Tiens, prends un café et assieds-toi là. Alléluia, il va pleuvoir des grenouilles demain mais pour une fois ton père m'a écouté… La semaine dernière il t'a ouvert un [PEA Jeune](https://www.yomoni.fr/apprendre/pea-jeune){:target="_blank"}. En deux mots c'est une enveloppe fiscale. Arrête de me regarder avec ces yeux-là, tu vas voir c'est simple. En gros, tu vas pouvoir l'utiliser pour acheter, entre autres, des actions. Tu ne pourras pas y déposer plus de 20 k€ mais même si un jour tes intérêts font que la somme montant+dividende va au-delà de ce montant, ce ne sera pas un problème. En effet, seuls les versements sont limités à 20 k€, pas la somme totale. Mais bon, à ce stade on s'en fout car à mon avis tu ne seras pas concerné. Quand tu quitteras fiscalement le foyer fiscal de tes parents (t'es pas un Tanguy, rassure-moi, tu vas partir avant tes 25 ans) il sera automatiquement transformé en PEA. Là ce sera cool car il ne perdra pas son antériorité, tu pourras le garder toute ta vie, y déposer jusqu'à 150 k€ et comme il aura plus de 5 ans, les taxes à payer quand tu sortiras de l'argent seront, un peu, allégées.
 
 Ok Mamie, super, mais j'ai rien compris…
 
@@ -115,11 +114,9 @@ T'es bien le fils de ton père ! Gentil mais il percute pas vite. Bon, alors l�
 
 Moi, ce que je veux voir avec toi ce matin, c'est comprendre comment ça marche afin que tu puisses en tirer le meilleur. Et tu vas voir que c'est encore une question d'intérêts composés.
 
-Alors mon p'tit gars… Est-ce que tu te rappelles le marché que je t'avais proposé y a 2 ans et le raisonnement que tu avais dû poser afin de me répondre ? Tu avais le choix entre 1 000 € tout de suite ou la somme correspondant à 1 000 € placé à 5 % pendant 35 ans.
+Alors mon p'tit gars… Est-ce que tu te rappelles le marché que je t'avais proposé y a 2 ans et le raisonnement que tu avais dû poser afin de me répondre ? Tu avais le choix entre 1 000 € tout de suite ou la somme correspondant à 1 000 € placés à 5 % pendant 35 ans.
 
 Tu m'étonnes. Bien sûr que je m'en rappelle. Je crois que c'est LA formule que je n'oublierai jamais…
-
-
 
 
 
@@ -131,7 +128,7 @@ Tu m'étonnes. Bien sûr que je m'en rappelle. Je crois que c'est LA formule que
 
 C'était un truc du style :
 
-$$V_n = V_0 * (1 + 5\%)^n$$
+$$V_n = V_0 \cdot (1 + 5\%)^n$$
 
 Dans lequel $$V_n$$ c'était la valeur au bout de $$n$$ années, $$V_0$$ le montant initial et $$n$$ le nombre d'années. Tu vois, je m'en rappelle comme si c'était hier. Mais bon pourquoi tu me poses la question ?
 
@@ -141,10 +138,10 @@ Ben oui… Je vais partir de l'égalité précédente. Ensuite, j'ai envie d'éc
 
 $$
 \begin{align*}
-\textrm{Montant final} &= \textrm{Montant initial} * (1 + 5\%)^n \\
+\textrm{Montant final} &= \textrm{Montant initial} \cdot (1 + 5\%)^n \\
 \textrm{Gain} &= \textrm{Montant final} - \textrm{Montant initial} \\
-\textrm{Gain} &= \textrm{Montant initial} * (1 + 5\%)^n - \textrm{Montant initial} \\
-G &= M * (1 + 5\%)^n - M \\
+\textrm{Gain} &= \textrm{Montant initial} \cdot (1 + 5\%)^n - \textrm{Montant initial} \\
+G &= M \cdot (1 + 5\%)^n - M \\
 G &= M [(1 + 5\%)^n - 1] \\
 G &= M [(1 + r\%)^n - 1] \\
 G &= M [(1 + r)^n - 1]
@@ -157,11 +154,11 @@ OK Marty. Imagine que pour tes 18 ans je te donne 1000 € à placer sur ton PE
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img01.webp"
-    alt="Marty écrit un script Python pour sa Mamie"
-    style="width: 100%; height: auto;"
+    alt="Un jeune homme en doudoune rouge tape sur un ordinateur portable, sa grand-mère le regarde en souriant"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Marty écrit un script Python pour sa Mamie</figcaption>
+<figcaption>Marty, son PC et sa Mamie : les travaux pratiques commencent</figcaption>
 </figure>
 
 
@@ -183,10 +180,10 @@ print(f"Gain          : {G:,.2f} €".replace(",", " "))
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
     alt="Calcul du gain de 1 000 € placés à 5% sur 35 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Calcul du gain de 1 000 € placés à 5 % sur 35 ans</figcaption>
+<figcaption>Le cas de référence : environ 4 516 € de gain en 35 ans</figcaption>
 </figure>
 
 Mamie, c'est pas pour me vanter mais l'honneur est sauf. On retrouve bien les 5 500 € de mes 16 ans mais ici comme on imagine que la mise de fond est de 1 000 €, à la fin le gain est de 4 500 € environ.
@@ -219,10 +216,10 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img03.webp"
     alt="Évolution du gain de 1 000 € placés à 5% sur 35 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Évolution du gain de 1 000 € placés à 5 % sur 35 ans</figcaption>
+<figcaption>Le gain grossit lentement au début, puis de plus en plus vite</figcaption>
 </figure>
 
 
@@ -232,33 +229,33 @@ Super. Maintenant, on peut commencer à discuter. Tiens, affiche-moi les 3 graph
 1. le rendement (10 % au lieu de 5)
 1. la durée (70 ans au lieu de 35)
 
-Voilà ce que je vois. Respectivement 9 000 €, 27 000 € et 29 000 €
+Voilà ce que je vois. Respectivement 9 000 €, 27 000 € et 29 000 €.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img04.webp"
     alt="Évolution du gain de 2 000 € placés à 5% sur 35 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Évolution du gain de 2 000 € placés à 5 % sur 35 ans</figcaption>
+<figcaption>Doubler la mise double le gain : environ 9 000 €</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img06.webp"
     alt="Évolution du gain de 1 000 € placés à 10% sur 35 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Évolution du gain de 1 000 € placés à 10 % sur 35 ans</figcaption>
+<figcaption>Doubler le rendement multiplie le gain par six : environ 27 000 €</figcaption>
 </figure>
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img05.webp"
     alt="Évolution du gain de 1 000 € placés à 5% sur 70 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Évolution du gain de 1 000 € placés à 5 % sur 70 ans</figcaption>
+<figcaption>Doubler la durée multiplie le gain par six et demi : environ 29 000 €</figcaption>
 </figure>
 
 
@@ -278,38 +275,25 @@ Mouai… Normalement c'est possible. On a vu ça en physique et mon prof qui lui
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07.webp"
-    alt="Dérivées partielles en snowboard"
-    style="width: 100%; height: auto;"
+    alt="Un snowboardeur au sommet d'une colline enneigée, une flèche jaune vers le nord (+y) et une flèche rouge vers l'ouest (+x)"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Dérivées partielles en snowboard</figcaption>
+<figcaption>Dérivées partielles en snowboard : on ne fait bouger qu'une coordonnée à la fois</figcaption>
 </figure>
 
 Allez, c'est parti.
 
 
-
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 1. Le gain d'un placement à intérêts composés s'écrit $$G = M \left[ (1+r)^n - 1 \right]$$ avec $$M$$ le montant initial, $$r$$ le rendement annuel (0.05 pour 5 %) et $$n$$ le nombre d'années.
 
 1. Les 3 paramètres n'ont pas la même influence sur le gain. Le montant a une influence linéaire. Le rendement et la durée semblent avoir un effet beaucoup plus important mais similaire entre eux.
 
 1. Pour quantifier l'influence de chaque paramètre on va devoir calculer les dérivées partielles.
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -326,9 +310,9 @@ G = M \left[ (1+r)^n - 1 \right]
 $$
 
 
-
 <!-- ###################################################################### -->
 ### Qu'est-ce qui se passe si le montant varie ?
+{: .no_toc }
 
 Je réécris l'équation sous la forme
 
@@ -367,17 +351,12 @@ $$
 
 Et tu comprends ça comment mon petit Marty ?
 
-Ben… Je me dis que si $$r$$ et $$n$$ sont des constantes, 5 % et 35 ans par exemple, alors le membre de droite de l'égalité est constant lui aussi. Ici, avec les valeurs précédentes il vaut 4.5160. Y a pas de surprise. On avait $$ y = K x$$. La pente c'est $$K$$ (4.5160). Le gain varie linéairement avec le montant. Si on injecte 1000 € au début, on va récupérer 4 516 € à la fin. Plus important, cela explique pourquoi quand on double le montant au départ (2000 € vs 1000 € par exemple) à la fin, on a "juste" doublé le gain.
-
-
-
-
-
-
+Ben… Je me dis que si $$r$$ et $$n$$ sont des constantes, 5 % et 35 ans par exemple, alors le membre de droite de l'égalité est constant lui aussi. Ici, avec les valeurs précédentes il vaut 4.5160. Y a pas de surprise. On avait $$ y = K x$$. La pente c'est $$K$$ (4.5160). Le gain varie linéairement avec le montant. Si on injecte 1000 € au début, on va gagner 4 516 € à la fin. Plus important, cela explique pourquoi quand on double le montant au départ (2000 € vs 1000 € par exemple) à la fin, on a "juste" doublé le gain.
 
 
 <!-- ###################################################################### -->
 ### Qu'est-ce qui se passe si le rendement varie ?
+{: .no_toc }
 
 Je pars de l'équation
 
@@ -470,10 +449,13 @@ $$
 C'est comme le compteur de la voiture. Si tu roules à 90 km/h pendant une minute, tu ne fais pas 90 km. Tu fais $$90/60 = 1.5$$ km. Le compteur donne une vitesse "par heure", la dérivée donne une pente "par 100 % de rendement". Dans les deux cas, il faut ramener ça à la durée, ou à la variation, qui nous intéresse. C'est ce que montre la colonne "Pente / point" : à 5 %, un point de rendement en plus rapporte environ 1 839 € de plus au bout de 35 ans.
 
 <!-- ---------------------------------------------------------------------  -->
+
+
+<!-- ---------------------------------------------------------------------- -->
 #### Note
 {: .no_toc }
 
-Je le redis pour ceux qui dorment au fond de la classe. Si c'est un peu la panique à propos des dérivées, différentielles et autres tangentes à la coubevous pouvez lire cette [page](https://www.40tude.fr/docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.html)
+Je le redis pour ceux qui dorment au fond de la classe. Si c'est un peu la panique à propos des dérivées, différentielles et autres tangentes à la courbe, vous pouvez lire cette [page]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%}){:target="_blank"}.
 
 Mouai. Et comment je sais que ton truc est juste ?
 
@@ -528,11 +510,11 @@ print(f"f({x1}) = {vrai:g}, tangente en x = {x1} : {estim:g}, erreur = {erreur:g
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img07_5.webp"
-    alt="La tangente sous-estime une courbe qui accélère"
-    style="width: 100%; height: auto;"
+    alt="La parabole y = x², sa tangente en x = 2 et, en x = 3, l'écart vertical en rouge entre la courbe et la tangente"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>La tangente sous-estime une courbe qui accélère</figcaption>
+<figcaption>Sur une courbe qui accélère, la tangente reste en dessous : la dérivée sous-estime</figcaption>
 </figure>
 
 
@@ -596,10 +578,10 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img08.webp"
     alt="Gain de 1 000 € placés sur 35 ans selon le rendement, avec la tangente en r = 5%"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Gain de 1 000 € placés sur 35 ans selon le rendement, avec la tangente en r = 5 %</figcaption>
+<figcaption>Près de 5 % la tangente colle à la courbe, plus loin elle la sous-estime</figcaption>
 </figure>
 
 C'est graphique mais bon Marty, comment on lit ça ?
@@ -617,10 +599,13 @@ Cette fois-ci, en abscisse on n'a plus les années mais le rendement, de 0 % à
 
 
 <!-- ---------------------------------------------------------------------  -->
+
+
+<!-- ---------------------------------------------------------------------- -->
 #### Note
 {: .no_toc }
 
-Si c'est la panique à propos de l'équation de la droite qui porte la dérivée, tu peux lire cet excellent [article](https://www.40tude.fr/docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.html)
+Si c'est la panique à propos de l'équation de la droite qui porte la dérivée, tu peux lire cet excellent [article]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%}){:target="_blank"}.
 
 
 
@@ -631,13 +616,9 @@ Et maintenant Mamie, le plus intéressant. Pose ton doigt sur $$r=6\%$$ en absci
 On voit aussi que la tangente reste partout **sous** la courbe (la courbe est convexe). C'est pour ça que l'approximation par la dérivée est toujours un peu trop pessimiste ici. Enfin, si on s'éloigne trop de 5 %, la tangente raconte n'importe quoi. Vers la gauche elle finit même par passer sous zéro, ce qui n'a aucun sens pour un gain. La dérivée c'est un outil local, un zoom autour d'un point. Pour des petites variations elle est top, pour des grandes variations il vaut mieux refaire le calcul complet.
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Qu'est-ce qui se passe si la durée varie ?
+{: .no_toc }
 
 Je pars de l'équation
 
@@ -657,7 +638,7 @@ $$
 
 Du coup la dérivée de $$y$$ c'est la dérivée de $$M \,(1+r)^x$$ car la dérivée de $$M$$ par rapport à $$x$$ c'est 0. Mais bon, je suis coincé car je cherche la dérivée par rapport à $$x$$ d'un truc de la forme $$K^x$$ et ça, je sais pas faire. Mamie ? Une idée ?
 
-Non, débrouille-toi tout seul t'es un grand garçon. Je veux bien admettre que vous êtes de plus en plus nuls au point d'être quasiment dernier au classement [PISA](https://www.planetegrandesecoles.com/classement-pisa-france-resultats) mais bon, faut pas pousser.
+Non, débrouille-toi tout seul t'es un grand garçon. Je veux bien admettre que vous êtes de plus en plus nuls au point d'être quasiment derniers au classement [PISA](https://www.planetegrandesecoles.com/classement-pisa-france-resultats){:target="_blank"} mais bon, faut pas pousser.
 
 OK, ok, ok… Te fâche pas. Le truc dont je me souviens c'est que s'il y a une puissance, faut utiliser les logs. Oui mais moi, j'ai $$K^x$$. Le log de ce truc-là ne m'arrange pas, je vais me retrouver avec $$\ln(K^x)$$… Moi ce que je veux c'est avoir un truc qui vaut $$K^x$$.
 
@@ -677,7 +658,6 @@ $$
 \frac{\partial y}{\partial x} &= M \, e^{\ln(1+r)^x} \, \frac{\partial (x\ln(1+r))}{\partial x} \\
 \frac{\partial y}{\partial x} &= M \, (1+r)^x \, \frac{\partial (x\ln(1+r))}{\partial x} \\
 \frac{\partial y}{\partial x} &= M \, (1+r)^x \, \ln(1+r) \\
-
 \end{align*}
 $$
 
@@ -760,7 +740,7 @@ OK. Et si tu lis le tableau de haut en bas ?
 
 La colonne "dG/dn" double à peu près tous les 14 ou 15 ans : 49 € au départ, 101 € à 15 ans, 211 € à 30 ans, 438 € à 45 ans, 911 € à 60 ans. Et je peux même le calculer. Doubler $$(1+r)^n$$ revient à avoir $$n \ln(1+r) = \ln 2$$ soit $$n = \ln 2 / \ln(1.05) \approx 14.2$$ ans.
 
-Ah ! Ça, de mon temps, on appelait ça [la règle du 70]({%link docs/03_maths/002_pourcentages/pourcentages.md%}#la-règle-du-70). Rappelle-toi Barbara, on en a parlé à ton [anniversaire]({%link docs/03_maths/002_pourcentages/pourcentages.md%}). Tu divises 70 par le rendement en pourcent et tu as le temps de doublement : $$70/5 = 14$$ ans. Pas besoin de logarithme, juste un crayon et le dos d'une enveloppe.
+Ah ! Ça, de mon temps, on appelait ça [la règle du 70]({%link docs/03_maths/002_pourcentages/pourcentages.md%}#la-r%C3%A8gle-du-70){:target="_blank"}. Rappelle-toi Barbara, on en a parlé à ton [anniversaire]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"}. Tu divises 70 par le rendement en pourcent et tu as le temps de doublement : $$70/5 = 14$$ ans. Pas besoin de logarithme, juste un crayon et le dos d'une enveloppe.
 
 Trop fort… Du coup ça veut dire que la première année m'a rapporté 50 € alors que la 70ᵉ m'en rapportera plus de 1 500. Les 35 premières années rapportent 4 516 € et les 35 suivantes $$29\,426 - 4\,516 = 24\,910$$ €. Cinq fois plus pour la même durée !
 
@@ -802,10 +782,10 @@ plt.show()
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img09.webp"
     alt="Gain de 1 000 € placés à 5% selon la durée, avec la tangente en n = 35 ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Gain de 1 000 € placés à 5 % selon la durée, avec la tangente en n = 35 ans</figcaption>
+<figcaption>Pour une année de plus la tangente suffit, pour 35 années de plus elle se trompe de moitié</figcaption>
 </figure>
 
 C'est le même principe que pour le rendement. On bloque la mise (1 000 €) et le rendement (5 %) et on ne laisse bouger que la durée $$n$$.
@@ -829,26 +809,18 @@ On a 3 paramètres ($$M$$, $$r$$ et $$n$$). On a fait un premier test en les dou
 
 Ça m'aurait étonné…
 
-Sérieux, Marty, tes formules, tes graphes tout ça c'est super et je suis vraiment très fier de toi. Le truc, et tu aurais dû soulever le problème tout seul, c'est qu'on ne compare pas des pommes avec des pommes. En fait, on a doublé le nombre d'années puis doublé le rendement pour finalement comparer l'impact sur le gain. Je pense qu'il serait plus "honnête" de faire varier chacun des paramètres (($$M$$, $$r$$ et $$n$$)) de 1 % puis de constater lequel de ces leviers a le plus d'impact sur le gain. Comprends tu mon problème ?
-
-
+Sérieux, Marty, tes formules, tes graphes tout ça c'est super et je suis vraiment très fière de toi. Le truc, et tu aurais dû soulever le problème tout seul, c'est qu'on ne compare pas des pommes avec des pommes. En fait, on a doublé le nombre d'années puis doublé le rendement pour finalement comparer l'impact sur le gain. Je pense qu'il serait plus "honnête" de faire varier chacun des paramètres ($$M$$, $$r$$ et $$n$$) de 1 % puis de constater lequel de ces leviers a le plus d'impact sur le gain. Comprends-tu mon problème ?
 
 
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 1. La dérivée partielle du gain par rapport au montant initial est une constante et donc le gain varie linéairement avec ce dernier.
 
 1. La dérivée partielle du gain par rapport au rendement n'est pas constante. Elle augmente très vite avec $$r$$. Un point de rendement en plus vaut d'autant plus que le rendement est déjà élevé (491 € à 1 %, 8 942 € à 10 %, avec 1 000 € sur 35 ans).
 
 1. La dérivée partielle du gain par rapport à la durée est proportionnelle à ce qu'il y a déjà sur le compte. Une année de plus rapporte environ $$r$$ % du montant accumulé. Elle croît de façon exponentielle et double à peu près tous les $$70/r$$ ans (14 ans à 5 %). Ce sont donc les dernières années qui rapportent le plus : il faut commencer tôt et ne pas toucher au placement.
-
-
-
-
-
-
-
 
 
 
@@ -890,9 +862,9 @@ E_x = \frac{\partial G}{\partial x} \cdot \frac{x}{G}
 $$
 
 
-
 <!-- ###################################################################### -->
 ### Élasticité du montant
+{: .no_toc }
 
 On avait
 
@@ -919,14 +891,9 @@ $$
 C'est utile à savoir mais c'est pas très excitant, allez, on passe au suivant.
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Élasticité du taux
+{: .no_toc }
 
 On avait
 
@@ -971,22 +938,9 @@ $$
 Je trouve $$G_{05} = 1000 (1.05^{35} - 1) = 4516$$ et $$G_{0505} = 1000 (1.0505^{35} - 1) = 4608$$ ce qui veut dire que le gain a augmenté de $$2.05\%$$.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 ### Élasticité de la durée
+{: .no_toc }
 
 On avait
 
@@ -1108,13 +1062,13 @@ Et le graphe ressemble à ça :
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img09_5.webp"
     alt="Élasticités du rendement et de la durée en fonction de la durée du placement, à 5%"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Élasticités du rendement et de la durée en fonction de la durée du placement, à 5 %</figcaption>
+<figcaption>Rendement et durée font presque jeu égal, quelle que soit la durée</figcaption>
 </figure>
 
-Ok Marty et tu commente ça comment ?
+Ok Marty, et tu commentes ça comment ?
 
 Je remarque que :
 1. Les deux courbes sont quasiment l'une sur l'autre, et ce, quelle que soit la durée. Le faible écart qu'on a trouvé à 35 ans n'était donc pas particulier.
@@ -1135,7 +1089,7 @@ Donc selon tes calculs, Marty, faire varier la durée de placement ou la valeur 
 <!-- ******************************************* -->
 
 
-Là, je sais pas trop quoi te dire Mamie. C'est vrai qu'avec nos valeurs, on a trouvé $$E_r=2.04$$ et $$E_n=2.09$$ mais bon… Les comparer… Ah si je me rappelle ce que nous a dit notre prof de Physique l'autre jour. Il nous a parlé de la [loi de Weber-Fechner](https://fr.wikipedia.org/wiki/Loi_de_Weber-Fechner) et du fait qu'on est plus sensible aux rapports qu'aux différences. Par exemple entre 1 et 2 on voit la différence alors qu'entre 20 et 21 on ne la voit plus.
+Là, je sais pas trop quoi te dire Mamie. C'est vrai qu'avec nos valeurs, on a trouvé $$E_r=2.04$$ et $$E_n=2.09$$ mais bon… Les comparer… Ah si je me rappelle ce que nous a dit notre prof de Physique l'autre jour. Il nous a parlé de la [loi de Weber-Fechner](https://fr.wikipedia.org/wiki/Loi_de_Weber-Fechner){:target="_blank"} et du fait qu'on est plus sensible aux rapports qu'aux différences. Par exemple entre 1 et 2 on voit la différence alors qu'entre 20 et 21 on ne la voit plus.
 
 Bref, pour comparer des valeurs on fait leur rapport. Bon, hé ben évaluons le rapport $$\frac{E_n}{E_r}$$.
 
@@ -1144,7 +1098,6 @@ Je commence en collant les expressions qu'on a précédemment déterminées :
 $$
 \begin{align*}
 \frac{E_n}{E_r} &= \frac{\frac{n \, (1+r)^n \ln(1+r)}{(1+r)^n - 1}}{\frac{n \, r \, (1+r)^{n-1}}{(1+r)^n - 1 }}\\
-
 \frac{E_n}{E_r} &= \frac{n \, (1+r)^n \ln(1+r)}{n \, r \, (1+r)^{n-1}}\\
 \frac{E_n}{E_r} &= \frac{(1+r) \ln(1+r)}{r}\\
 \frac{E_n}{E_r} &= \frac{(1+r)}{r} \cdot \ln(1+r)\\
@@ -1168,7 +1121,7 @@ $$
 
 Là, pour le coup, c'est assez violent, mais bon, "de tête", je peux évaluer $$\frac{E_n}{E_r} \approx 1.05$$. Oui, on est "loin" des $$1.025$$ mais bon, là aussi c'est homogène et en tout cas cela explique que les élasticités du rendement $$r$$ et de la durée $$n$$ sont du même ordre de grandeur.
 
-"Loin"… Mon petit Marty, tu as jeté le terme en $$\frac{x^2}{2}$$ à la poubelle un peu vite. Tu as dit toi-même qu'il était tout petit. Mais tout petit par rapport à quoi ? Ramasse le et refais le calcul pour voir.
+"Loin"… Mon petit Marty, tu as jeté le terme en $$\frac{x^2}{2}$$ à la poubelle un peu vite. Tu as dit toi-même qu'il était tout petit. Mais tout petit par rapport à quoi ? Ramasse-le et refais le calcul pour voir.
 
 Ok, ok… Je garde les deux premiers termes du développement limité : $$\ln(1+r) \approx r - \frac{r^2}{2}$$. Du coup :
 
@@ -1193,30 +1146,18 @@ Enfin… Le rendement tu le subis, c'est pas tout à fait vrai. Tu en subis une 
 
 Heu… Mamie, je vois l'heure qui tourne et j'ai toujours rien compris à ton histoire d'actions et de PEA…
 
-J'y viens j'y viens mon lapin. Mais avant ça j'ai besoin que tu écrives un petit script Python dans lequel je veux pouvoir simuler des frais **annuels** (attention, le mot est important) qui viendraient en soustraction du rendement. Idéalement, mais ça je sais que tu sais faire, je voudrais que tu affiches la courbe de gain sans frais et la courbe de gain avec frais. Fais simple prend 0.5 % de frais par an par exemple.
-
-
+J'y viens, j'y viens mon lapin. Mais avant ça j'ai besoin que tu écrives un petit script Python dans lequel je veux pouvoir simuler des frais **annuels** (attention, le mot est important) qui viendraient en soustraction du rendement. Idéalement, mais ça je sais que tu sais faire, je voudrais que tu affiches la courbe de gain sans frais et la courbe de gain avec frais. Fais simple, prends 0.5 % de frais par an par exemple.
 
 
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 1. Les dérivées partielles ont des unités différentes. Les comparer c'est comparer des $$kg$$ avec des $$ms^{-1}$$. On compare leurs élasticités $$E_x = \frac{\partial G}{\partial x} \cdot \frac{x}{G}$$ qui répondent à la question : si $$x$$ augmente de 1 %, de combien de % augmente le gain ?
 
 1. L'élasticité du montant vaut 1 : +1 % de mise donne +1 % de gain. Avec 1 000 € placés à 5 % sur 35 ans, les élasticités du rendement et de la durée valent environ 2 ($$E_r \approx 2.04$$ et $$E_n \approx 2.09$$) : +1 % sur l'un ou l'autre donne environ +2 % de gain.
 
 1. Le rapport $$\frac{E_n}{E_r} = \frac{(1+r)\ln(1+r)}{r} \approx 1 + \frac{r}{2}$$ ne dépend que du rendement. En relatif, rendement et durée font match nul. Mais la durée on la choisit alors que le rendement, on le subit : il faut commencer à épargner tôt, très tôt.
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -1276,10 +1217,10 @@ Qui affiche ce graphique
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img10.webp"
     alt="Gain de 1 000 € placés à 5% sur 35 ans, avec et sans 0.5% de frais annuels"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Gain de 1 000 € placés à 5 % sur 35 ans, avec et sans 0.5 % de frais annuels</figcaption>
+<figcaption>0.5 % de frais annuels coûtent 849 €, soit 19 % du gain</figcaption>
 </figure>
 
 
@@ -1303,34 +1244,34 @@ Mais bon, on va garder ta phrase.
 {: .fortytude-title }
 > Note
 >
->Le livre de John C. BOGLE sur [Amazon](https://amzn.eu/d/0iV9ZL8S). Il existe en version audio, en français…
+>Le livre de John C. BOGLE sur [Amazon](https://amzn.eu/d/0iV9ZL8S){:target="_blank"}. Il existe en version audio, en français…
 
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img src="./assets/img11.webp"
-    alt="Common Sense Investing"
-    style="width: 100%; height: auto;"
+    alt="Couverture du livre The Little Book of Common Sense Investing de John C. Bogle, édition du 10e anniversaire"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Common Sense Investing</figcaption>
+<figcaption>Le livre de John C. Bogle d'où vient l'exemple qui suit</figcaption>
 </figure>
 
 
-J'ai parlé du livre de BOGLE. À l'occasion lis-le. Mais sinon dans le chapitre 4, il prend l'exemple de 10 000$, placés 50 ans à 7 % par an avec 2 % de frais annuels. Tu peux changer les paramètres de ton script et confirmer qu'on retrouve ses chiffres
+J'ai parlé du livre de BOGLE. À l'occasion lis-le. Mais sinon dans le chapitre 4, il prend l'exemple de 10 000$, placés 50 ans à 7 % par an avec 2 % de frais annuels. Tu peux changer les paramètres de ton script et confirmer qu'on retrouve ses chiffres.
 
 Je suis assez confiant. Tiens voilà ce que j'obtiens. Le titre du graphe parle d'€ mais c'est pas le plus important :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img12.webp"
     alt="Gains pour 10 000$ placés 50 ans à 7% par an avec 2% de frais annuels"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Gains pour 10 000$ placés 50 ans à 7 % par an avec 2 % de frais annuels</figcaption>
+<figcaption>On retrouve les chiffres de Bogle : 2 % de frais consomment 63 % du gain</figcaption>
 </figure>
 
 C'est parfait. Dans le livre il parle de 294 k$ et 114 k$ mais c'est parce qu'il parle de la somme totale et pas uniquement du gain. Du coup, nous sommes complètement raccord avec lui. Bravo.
 
-Un dernier point. Tu as noté que dans ce cas, les coûts ont consommé **63 % du gain**. On en revient à ce que tu disais tout à l'heure. L'investisseur (celui qui investi, toi, moi)
+Un dernier point. Tu as noté que dans ce cas, les coûts ont consommé **63 % du gain**. On en revient à ce que tu disais tout à l'heure. L'investisseur (celui qui investit, toi, moi)
 1. il apporte 100 % de capital (10 000$ ici),
 1. il assume tous les risques. Imagine que l'argent est placé sur des actions qui montent et qui descendent. La banque n'assume aucun risque. Si les actions baissent c'est toi qui perds et qui paie les frais,
 1. il n'accède pas à son argent pendant 50 ans, il ne fait aucun retrait pour bénéficier au maximum des intérêts composés.
@@ -1341,7 +1282,7 @@ Et tu te rappelles ce que je te disais tout à l'heure ? Le rendement, tu en su
 
 Oui mais Mamie là, tu exagères… 2 % de frais annuels personne ne va signer ça. Non ?
 
-Détrompe-toi Marty. Tu dis ça parce que je t'ai mis le nez dedans ce matin et que tu en as pris conscience (bravo). Mais, entre nous, qui prend le temps d'ouvrir Excel pour faire une espèce de simulation. Qui cherche un site Web pour faire les calculs d'intérêts et de frais composés que nous avons fait. Tout le monde se dit que 2 % c'est 2 € de frais si je place 100 € mais personne ne réalise vraiment que ça c'est vrai uniquement pour la première année et qu'ensuite ça se cumule.
+Détrompe-toi Marty. Tu dis ça parce que je t'ai mis le nez dedans ce matin et que tu en as pris conscience (bravo). Mais, entre nous, qui prend le temps d'ouvrir Excel pour faire une espèce de simulation ? Qui cherche un site Web pour faire les calculs d'intérêts et de frais composés que nous avons faits ? Tout le monde se dit que 2 % c'est 2 € de frais si je place 100 € mais personne ne réalise vraiment que ça c'est vrai uniquement pour la première année et qu'ensuite ça se cumule.
 
 Tiens, j'ai cru comprendre que tu étais assez proche de la petite Jennifer PARKER. Sa mère est venue me voir le mois dernier car son banquier voulait lui faire signer un contrat et elle voulait mon avis. Regarde, j'ai fait une photocopie d'une partie du document :
 
@@ -1349,10 +1290,10 @@ Tiens, j'ai cru comprendre que tu étais assez proche de la petite Jennifer PARK
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img13.webp"
     alt="Extrait d'un relevé de contrat d'assurance vie : performance brute, frais de gestion et performance finale des supports en unités de compte"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Exemple de contrat</figcaption>
+<figcaption>Le contrat proposé à la mère de Jennifer : 1.33 % de frais pour 2.96 % de performance brute</figcaption>
 </figure>
 
 Maintenant que je sais ce que tu sais, je peux te poser la question : qu'est-ce que tu regardes en premier, qu'est-ce que tu notes ?
@@ -1370,14 +1311,14 @@ Du coup, je trouve très bien que toutes les informations soient écrites noir s
 Eh, Marty, on est en 2026. Du coup voilà ce que j'ai montré à Mme PARKER :
 
 * Une photocopie pour avoir une version PDF
-* Copier coller dans ChatGPT ou Claude pour lui demander son avis
+* Copier-coller dans ChatGPT ou Claude pour lui demander son avis
 
 Tiens regarde ce que cela donne. Sa réponse est beaucoup plus longue mais bon c'est clair, les frais sont élevés, trop élevés.
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/img14.webp"
     alt="Réponse d'un assistant IA qui analyse les frais du contrat : 1.33% de frais annuels absorbent près de 45% de la performance brute"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>L'avis d'un assistant IA sur les frais du contrat</figcaption>
@@ -1388,17 +1329,13 @@ Du coup, j'ai conseillé à la "manman" de la belle Jennifer de trouver un contr
 Bon allez, maintenant que tu sais de quoi on parle, on va parler de ton PEA, tu vas voir ça va être court.
 
 
-
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 * **Si tu prêtes ton argent, tu prêtes attention aux frais.**
 * Les frais se composent comme les intérêts, mais à l'envers. Chez BOGLE, 2 % de frais annuels sur 50 ans consomment 63 % du gain.
 * Le rendement brut, tu le subis, le rendement net (brut moins les frais) tu le pilotes.
-
-
-
-
 
 
 
@@ -1423,21 +1360,21 @@ Pourquoi "Jeune" ? Parce que pour ouvrir un PEA classique il faut être majeur 
 
 Pourquoi en ligne ? Pour limiter les frais bien sûr ! En plus je suis persuadée qu'à moyen terme (10-20 ans) les banques classiques vont disparaître. Aux yeux de leurs DAF qui gèrent avec une feuille Excel, leurs réseaux d'agences coûtent trop cher, localement les conseillers ne peuvent plus prendre de décision sans consulter "le siège", elles sont lentes, pas compétitives… En plus, elles investissent toutes dans des banques en ligne. C'est un signe qui ne trompe pas.
 
-Pourquoi PEA ? Parce que comparé à un livret A qui en 2026 rapporte péniblement [1.6 %](https://www.magnolia.fr/placement/produits-epargne/reglementes/livret-a/historique) sans risque, dans un PEA, tu peux acheter des actions. C'est plus risqué mais sur les 20 dernières années, en moyenne annuelle, on parle de plus de 10 % par an pour le S&P 500 (hors dividendes réinvestis) et de 6 % pour le CAC 40 Français (là aussi hors dividendes réinvestis).
+Pourquoi PEA ? Parce que comparé à un livret A qui en 2026 rapporte péniblement [1.6 %](https://www.magnolia.fr/placement/produits-epargne/reglementes/livret-a/historique){:target="_blank"} sans risque, dans un PEA, tu peux acheter des actions. C'est plus risqué mais sur les 20 dernières années, en moyenne annuelle, on parle de plus de 10 % par an pour le S&P 500 (hors dividendes réinvestis) et de 6 % pour le CAC 40 Français (là aussi hors dividendes réinvestis).
 
 Bref, un PEA Jeune dans une banque en ligne. Je crois qu'il a ouvert ça chez Boursobank mais on s'en fiche ce serait pareil chez les autres.
 
 En plus, depuis les années 90 (c'est pas tout jeune non plus, je sais) les investisseurs comme toi et moi peuvent investir sur des paniers d'actions. En fait, tu achètes une "action" qui "recopie" les variations du CAC40 ou du S&P 500 par exemple. Ça c'est super car si une des 500 actions du S&P 500 se casse la figure, l'indice ne s'écroule pas complètement. En plus, ni toi ni moi n'y connaissons quoi que ce soit, il y a donc très peu de chance pour qu'on déniche, achète et garde une action de l'Apple ou du NVIDIA "de d'en" 20 ans.
 
-Sinon, bonne nouvelle, les frais annuels des ETF sont en général faibles (0.5 %, 0.05 %). Tiens regardes ce que je peux afficher sur le site [JustETF](https://www.justetf.com/fr/search.html?search=ETFS&sortOrder=asc&sortField=ter&productGroup=epg-longOnly&ls=XPAR&pea=true&distributionPolicy=distributionPolicy-accumulating&fsg=more100&resetPage=true) après un filtrage rapide :
+Sinon, bonne nouvelle, les frais annuels des ETF sont en général faibles (0.5 %, 0.05 %). Tiens, regarde ce que je peux afficher sur le site [JustETF](https://www.justetf.com/fr/search.html?search=ETFS&sortOrder=asc&sortField=ter&productGroup=epg-longOnly&ls=XPAR&pea=true&distributionPolicy=distributionPolicy-accumulating&fsg=more100&resetPage=true){:target="_blank"} après un filtrage rapide :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img15.webp"
     alt="Exemples d'ETF éligibles au PEA, classés par frais."
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Exemples d'ETF éligibles au PEA, classés par frais.</figcaption>
+<figcaption>Des ETF éligibles au PEA avec des frais annuels très faibles</figcaption>
 </figure>
 
 Prends le temps de lire la quatrième colonne… Ça laisse rêveur. Non ?
@@ -1446,46 +1383,45 @@ Enfin avec une banque en ligne, généralement les frais des passages d'ordres s
 
 Si tu compares, par exemple, avec ce que propose la Caisse d'Épargne (ce serait similaire avec une autre banque classique) tu vas découvrir que les passages d'ordres coûtent entre 0.5 % (via internet) ou carrément 1.2 % quand l'ordre est passé depuis l'agence.
 
-En plus il y a des droits de garde qui sont facturés au semestre et dont le taux dépend, bien sûr, du montant. Vas-y, explique-moi en quoi une ligne dans une base de données où il y a écrit 100 k€ coûte plus cher à garder qu'une autre ligne sur laquelle il y a écrit 10 k€. Ils se fichent de nous. Ne me crois pas. Vas vérifier par toi même sur cette
-[page](https://www.boursedescredits.com/guide-pea-caisse-epargne-avis-frais-courtage-conditions-pea-6681.php) par exemple.
+En plus il y a des droits de garde qui sont facturés au semestre et dont le taux dépend, bien sûr, du montant. Vas-y, explique-moi en quoi une ligne dans une base de données où il y a écrit 100 k€ coûte plus cher à garder qu'une autre ligne sur laquelle il y a écrit 10 k€. Ils se fichent de nous. Ne me crois pas. Va vérifier par toi-même sur cette [page](https://www.boursedescredits.com/guide-pea-caisse-epargne-avis-frais-courtage-conditions-pea-6681.php){:target="_blank"} par exemple.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img16.webp"
-    alt="Les frais du PEA chez Caisse d'Epargne selon BourseDesCrédit au 17/10/26"
-    style="width: 100%; height: auto;"
+    alt="Les frais du PEA à la Caisse d'Épargne selon BourseDesCrédits au 17/10/26"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Les frais du PEA chez Caisse d'Epargne selon BourseDesCrédit au 17/10/26</figcaption>
+<figcaption>Dans une banque classique, courtage et droits de garde s'ajoutent aux frais</figcaption>
 </figure>
 
 Bref un PEA Jeune, dans une banque en ligne dans lequel tu achètes des ETF. On va choisir ces derniers "capitalisants". Cela veut dire que les dividendes sont tout de suite réinvestis. Cela permet de bénéficier des intérêts composés. Comme les rendements $$r$$ sont élevés, qu'il y a peu de frais et que tu vas laisser du temps au temps ça devrait bien se passer.
 
 Tu n'y connais rien donc à titre d'exemple, je te propose de faire très simple et de choisir ce que font pas mal de gens :
 
-* Un ETF qui réplique l'indice des capitalisations des plus grandes sociétés des pays développés (code [ISIN FR001400U5Q4](https://www.amundietf.fr/fr/professionnels/produits/equity/amundi-pea-monde-msci-world-ucits-etf/fr001400u5q4) par exemple).
-* Un ETF qui réplique l'indice des capitalisations des plus grandes sociétés des pays émergents (code [ISIN FR0013412020](https://www.amundietf.fr/fr/professionnels/produits/equity/amundi-pea-emergent-msci-emerging-esg-transition-ucits-etf-acc/fr0013412020)).
+* Un ETF qui réplique l'indice des capitalisations des plus grandes sociétés des pays développés (code [ISIN FR001400U5Q4](https://www.amundietf.fr/fr/professionnels/produits/equity/amundi-pea-monde-msci-world-ucits-etf/fr001400u5q4){:target="_blank"} par exemple).
+* Un ETF qui réplique l'indice des capitalisations des plus grandes sociétés des pays émergents (code [ISIN FR0013412020](https://www.amundietf.fr/fr/professionnels/produits/equity/amundi-pea-emergent-msci-emerging-esg-transition-ucits-etf-acc/fr0013412020){:target="_blank"}).
 * Je te propose de les répartir en 80/20.
 
-Juste pour s'amuser… Avant que tu n'arrives, je suis allé sur le site [TradingView](https://fr.tradingview.com/) et j'ai regardé l'historique de l'ETF qui s'appelle "Amundi MSCI World Swap UCITS ETF (CW8)" et dont le code ISIN est LU1681043599. Il est capitalisant et il a été créé le 16 juin 2009. Sa valeur au départ, à l'ouverture était de 81.24 et sa valeur à la fermeture le 02 novembre 2026 était de 708.80.
+Juste pour s'amuser… Avant que tu n'arrives, je suis allée sur le site [TradingView](https://fr.tradingview.com/){:target="_blank"} et j'ai regardé l'historique de l'ETF qui s'appelle "Amundi MSCI World Swap UCITS ETF (CW8)" et dont le code ISIN est LU1681043599. Il est capitalisant et il a été créé le 16 juin 2009. Sa valeur au départ, à l'ouverture était de 81.24 et sa valeur à la fermeture le 02 novembre 2026 était de 708.80.
 
 Peux-tu me calculer le taux de croissance annualisé (CAGR) s'il te plaît ?
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img17.webp"
-    alt="L'historique de Amundi MSCI World Swap UCITS ETF (CW8) - ISIN:LU1681043599"
-    style="width: 100%; height: auto;"
+    alt="Graphique mensuel en chandeliers de l'ETF Amundi MSCI World Swap (CW8) sur TradingView, de 81.24 en 2009 à 708.80 en novembre 2026"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>L'historique de Amundi MSCI World Swap UCITS ETF (CW8) - ISIN:LU1681043599</figcaption>
+<figcaption>L'ETF CW8 de juin 2009 à novembre 2026 : de 81.24 à 708.80</figcaption>
 </figure>
 
-Du coup, je sais même pas ce que c'est que le CAGR. Je vais sur [Wikipédia](https://en.wikipedia.org/wiki/Compound_annual_growth_rate) et je vois :
+Du coup, je sais même pas ce que c'est que le CAGR. Je vais sur [Wikipédia](https://en.wikipedia.org/wiki/Compound_annual_growth_rate){:target="_blank"} et je vois :
 
 $$
 CAGR = (\frac{\textrm{Valeur finale}}{\textrm{Valeur initiale}})^{\frac{1}{n}} - 1
 $$
 
-En fait le CAGR c'est rien d'autre que le rendement composé équivalent. À la fin on pourra dire qu'entre 2009 et 2026 tout s'est passé comme si on avait bénéficié d'un rendement composé de x % et ce même si entre temps l'indice a connu des hauts et des bas.
+En fait le CAGR c'est rien d'autre que le rendement composé équivalent. À la fin on pourra dire qu'entre 2009 et 2026 tout s'est passé comme si on avait bénéficié d'un rendement composé de x % et ce même si entre-temps l'indice a connu des hauts et des bas.
 
 Maintenant, il faut que je sois prudent car j'ai des dates de jour précis. Donc j'utilise le web et je trouve qu'entre le 16/06/2009 et le 02/11/2026 inclus il y a 6 349 jours. Pour convertir ça en années je dois diviser par 365.25 à cause des années bissextiles. Du coup, j'arrive à :
 
@@ -1495,7 +1431,7 @@ $$
 
 Waouh ! 13 % par an pendant 17 ans ! Mamie, faut tout mettre là-dessus, tout de suite !
 
-Doucement cow-boy. Regarde la date de départ : juin 2009. Ça ne te dit rien ? Non, bien sûr, tu avais quoi, 1 an… En 2008 il y a eu la crise des subprimes et les bourses mondiales ont perdu autour de 40 % (les banques ont perdu 400 milliards de dollars toutes seules, comme des grandes). À l'occasion lis le livre ou regarde le film [The Big Short](https://fr.wikipedia.org/wiki/The_Big_Short_:_Le_Casse_du_si%C3%A8cle) (il est disponible sur Netflix. Édifiant).
+Doucement cow-boy. Regarde la date de départ : juin 2009. Ça ne te dit rien ? Non, bien sûr, tu avais quoi, 1 an… En 2008 il y a eu la crise des subprimes et les bourses mondiales ont perdu autour de 40 % (les banques ont perdu 400 milliards de dollars toutes seules, comme des grandes). À l'occasion lis le livre ou regarde le film [The Big Short](https://fr.wikipedia.org/wiki/The_Big_Short_:_Le_Casse_du_si%C3%A8cle){:target="_blank"} (il est disponible sur Netflix. Édifiant).
 
 Quoi qu'il en soit, le point le plus bas a été touché en mars 2009. Autrement dit, ton ETF débute quasiment au fond du trou. Forcément, quand on part du sous-sol, la vue depuis le toit est spectaculaire. Si on avait lancé le calcul début 2008, juste avant la chute, le CAGR aurait été bien plus modeste. En plus, l'indice est calculé en dollars et sur la période le dollar s'est apprécié face à l'euro, ce qui a gonflé un peu la performance vue depuis la France.
 
@@ -1516,20 +1452,21 @@ Allez, montre-moi ce que cela donnerait avec le graphe précédent mais dans le 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img18.webp"
     alt="Gain de 5 500 € placés à 10% sur 52 ans, avec et sans 0.2% de frais annuels"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Gain de 5 500 € placés à 10 % sur 52 ans, avec et sans 0.2 % de frais annuels</figcaption>
+<figcaption>5 500 € pendant 52 ans à 10 % : environ 700 k€ de gain, frais déduits</figcaption>
 </figure>
 
 
-J'y crois pas Mamie. On arrive à 700 k€ de gain, et encore, c'est après les frais. Si je meurs à 100 ans ça veut dire que je vais avoir un complément de retraite d'environ $$\frac{700000}{30*12}\approx 2000$$ €. Ça va être la fête à l'EHPAD !
+J'y crois pas Mamie. On arrive à 700 k€ de gain, et encore, c'est après les frais. Si je meurs à 100 ans ça veut dire que je vais avoir un complément de retraite d'environ $$\frac{700000}{30 \cdot 12}\approx 2000$$ €. Ça va être la fête à l'EHPAD !
 
 Oui, mais non… On en parle tout de suite.
 
 
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 * Un PEA (Jeune) dans une banque en ligne : accès aux actions, pas de frais de courtage ni de droits de garde.
 * Des ETF plutôt que des actions en direct : un panier de centaines de sociétés, donc du risque dilué et des frais annuels très faibles (0.05 % à 0.5 %).
@@ -1539,18 +1476,6 @@ Oui, mais non… On en parle tout de suite.
 * Pour une simulation, prendre un rendement inférieur au rendement historique (10 % au lieu de 13 %) : c'est une **marge de sécurité**.
 * Un rendement moyen de 10 % cache des années à -30 %. Les intérêts composés ne fonctionnent que si on ne vend pas en pleine panique. Pendant un krach, la meilleure chose à faire c'est souvent rien.
 * 5 500 € à 10 % pendant 52 ans avec 0.2 % de frais génèrent environ 700 k€ de gain. Les frais mangent quand même 70 k€ (9 % du gain).
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -1571,16 +1496,16 @@ Je sais pas pourquoi mais je me doutais que tu allais caler là-dessus. Mais bon
 
 Oui, bien sûr, comme tout le monde.
 
-Non, moi j'y vais pas et c'est pour ça que je me sens jeune et belle. Plus sérieusement, j'ai vérifié ce matin et sauf erreur de ma part le prix moyen d'un menu en France a grimpé d'environ 40 % en cinq ans, passant d'environ 6 € ou 7 € avant 2021 à une fourchette comprise entre 10 € et 12 € en 2026. Tiens fais-toi plaisir va lire cette [page](https://restopilot.ai/blog/40-sur-le-menu-kebab-en-cinq-ans/) et note que 40 % sur 5 ans c'est 7 % par an annualisé. Alors, le Mozart du Python, une idée, une pensée…
+Non, moi j'y vais pas et c'est pour ça que je me sens jeune et belle. Plus sérieusement, j'ai vérifié ce matin et sauf erreur de ma part le prix moyen d'un menu en France a grimpé d'environ 40 % en cinq ans, passant d'environ 6 € ou 7 € avant 2021 à une fourchette comprise entre 10 € et 12 € en 2026. Tiens fais-toi plaisir va lire cette [page](https://restopilot.ai/blog/40-sur-le-menu-kebab-en-cinq-ans/){:target="_blank"} et note que 40 % sur 5 ans c'est 7 % par an annualisé. Alors, le Mozart du Python, une idée, une pensée…
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img19.webp"
     alt="+40 % sur le menu kebab en cinq ans"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>+40 % sur le menu kebab en cinq ans</figcaption>
+<figcaption>Le menu kebab, un indicateur d'inflation très parlant</figcaption>
 </figure>
 
 C'est vrai que ça commence à coûter une blinde le kebab. Ayé, j'ai trouvé. La hausse du coût de la vie, l'inflation tous ces trucs-là.
@@ -1589,17 +1514,17 @@ Hé oui, mon pauv' monsieur, la vie est chère. En 2020, avec un billet de 20 �
 
 Il en va de même pour la retraite des vieux comme moi ou des profs. Si le montant des retraites ou les salaires de l'administration ne sont pas revalorisés lorsque les prix montent (et ils montent toujours) les gens n'ont plus les moyens de remplir leur caddie comme avant, ils partent moins longtemps en vacances, ils n'épargnent plus, ils commencent à faire des crédits et tombent entre les griffes de Cetelem et consorts…
 
-As-tu une idée de l'inflation en 2026 en France ? Tiens va lire cette [page](https://www.insee.fr/fr/statistiques/9107965). Tu peux ne pas être d'accord mais l'INSEE annonce 3.4 % sur un an (d'octobre 25 à octobre 26). Je te rappelle que le Livret A rapporte en moyenne 1.6 % sur 2026.
+As-tu une idée de l'inflation en 2026 en France ? Tiens va lire cette [page](https://www.insee.fr/fr/statistiques/9107965){:target="_blank"}. Tu peux ne pas être d'accord mais l'INSEE annonce 3.4 % sur un an (d'octobre 25 à octobre 26). Je te rappelle que le Livret A rapporte en moyenne 1.6 % sur 2026.
 
-Sinon j'imagine aisément que tu as aucune idée de l'inflation ces dernières années ? Pour le coup, va lire cette autre [page](https://www.insee.fr/fr/statistiques/4268033), tu y verras ce superbe graphique :
+Sinon j'imagine aisément que tu as aucune idée de l'inflation ces dernières années ? Pour le coup, va lire cette autre [page](https://www.insee.fr/fr/statistiques/4268033){:target="_blank"}, tu y verras ce superbe graphique :
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img20.webp"
     alt="Évolution annuelle moyenne de l'indice des prix à la consommation 2000-2025"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Évolution annuelle moyenne de l'indice des prix à la consommation 2000-2025</figcaption>
+<figcaption>L'inflation en France depuis 2000 : autour de 2 % en moyenne, avec un pic en 2022-2023</figcaption>
 </figure>
 
 Ce qui est très important à comprendre c'est que
@@ -1611,7 +1536,7 @@ Ok Mamie, mais concrètement, je calcule ça comment ?
 
 Avec ce que tu sais déjà, mon grand. Tiens, 1 000 € d'il y a 35 ans, avec 2 % d'inflation par an, ça vaut combien aujourd'hui ?
 
-Ben ce sont les intérêts composés, mais pour les prix : $$1\,000 \times 1.02^{35} \approx 2\,000$$ €. Il faut 2 000 € aujourd'hui pour acheter ce qu'on achetait avec 1 000 € il y a 35 ans. Et c'est logique, la [règle du 70]({%link docs/03_maths/002_pourcentages/pourcentages.md%}#la-règle-du-70) dit que les prix doublent en $$70/2 = 35$$ ans !
+Ben ce sont les intérêts composés, mais pour les prix : $$1\,000 \times 1.02^{35} \approx 2\,000$$ €. Il faut 2 000 € aujourd'hui pour acheter ce qu'on achetait avec 1 000 € il y a 35 ans. Et c'est logique, la [règle du 70]({%link docs/03_maths/002_pourcentages/pourcentages.md%}#la-r%C3%A8gle-du-70){:target="_blank"} dit que les prix doublent en $$70/2 = 35$$ ans !
 
 Bien. Et dans l'autre sens ? Si dans 35 ans, tu as 2 000 € sur ton compte ?
 
@@ -1649,20 +1574,20 @@ Mamie, ça y est j'ai enfin terminé. Je ne te montre pas le script mais voilà 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img21.webp"
     alt="Simulation du PEA de Marty de 18 à 100 ans : capital en euros courants et constants, puis complément de retraite mensuel net"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Le PEA de Marty de 18 à 100 ans : capital et complément de retraite</figcaption>
 </figure>
 
 * Au tout début, jusqu'à la fin de mes études il n'y a que les 5500 € qui travaillent sur le PEA
-* À 23 ans, avec 2500 € net, mes premiers DCA valent 25 € (un abonnement téléphonique ou 2 kébabs complets)
+* À 23 ans, avec 2500 € net, mes premiers DCA valent 25 € (un abonnement téléphonique ou 2 kebabs complets)
 * Ensuite mon salaire augmente un peu plus que l'inflation (2.5 % vs 2.0 %)
 * L'automatisation du DCA fait que je ne me rends compte de rien (1 % reste 1 %)
-* À 70 ans le montant du PEA s'élève à plus de 1 M€ constant bien que je n'ai versé qu'un peu moins de 32 k€
+* À 70 ans le montant du PEA s'élève à plus de 1 M€ constant bien que je n'aie versé qu'un peu moins de 32 k€
 * Ensuite, je retire 4 % par an. Mon premier complément mensuel sera, en euros constants, de 1000 € et le dernier de 2 700 €. C'est normal car le capital restant travaille plus que ce que je ne retire. Du coup mon PEA continue de progresser.
 
-C'est trop cool. Je vais rouler en fauteuil roulant plaquée or !
+C'est trop cool. Je vais rouler en fauteuil roulant plaqué or !
 
 Mouai… Calme-toi mon petit Antonelli parce qu'il y a encore quelques réglages à faire. Par exemple, là tout se passe comme si tu gardais tes actions jusqu'au bout mais en fait passé un certain âge, on souhaite sécuriser son capital. On diminue la part en actions et on investit dans des obligations, des fonds euros, des trucs et des machins qui rapportent moins mais qui sanctuarisent une partie de ton épargne. Imagine un krach de -40 % l'année de tes 71 ans, au moment où tu commences à vivre de ton capital. Ça ferait beaucoup moins rire à l'EHPAD.
 
@@ -1689,11 +1614,9 @@ Tiens, pour que tu puisses jouer avec tout ça sans toucher au script, voilà un
 </figure>
 
 
-
-
-
 <!-- ###################################################################### -->
 ### Ce qu'il faut retenir
+{: .no_toc }
 
 * L'inflation est un ennemi silencieux : à 2 % par an, les prix doublent en 35 ans. Un placement doit rapporter nettement plus que l'inflation, sinon on s'appauvrit.
 * Euros courants vs euros constants : pour comparer des montants séparés de plusieurs décennies, il faut raisonner en euros constants (corrigés de l'inflation) : $$V_{\textrm{constant}} = \frac{V_{\textrm{courant}}}{(1+i)^n}$$.
@@ -1751,30 +1674,13 @@ Et si un jour quelqu'un te vend un placement "sans risque" à 8 % par an, avec 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## Webliographie
 
 * Une formidable vidéo (la meilleure du web, c'est sûr) qui parle de la dérivation de $$a^x$$.
-  * Il y a d'autres vidéos sur la [chaîne](https://www.youtube.com/@frbaucop) à propos de la dérivation et de ses applications.
+  * Il y a d'autres vidéos sur la [chaîne](https://www.youtube.com/@frbaucop){:target="_blank"} à propos de la dérivation et de ses applications.
   * Il y a même une seconde vidéo qui montre comment dériver $$a^x$$ différemment (oups, je l'avais oublié).
 
 
@@ -1782,7 +1688,7 @@ Et si un jour quelqu'un te vend un placement "sans risque" à 8 % par an, avec 
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/zYY7hyGGsaE?start=0"
-    title="Une façon de dériver a^x"
+    title="Dérivée de l'exponentielle | (a^x)'"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -1793,8 +1699,8 @@ Et si un jour quelqu'un te vend un placement "sans risque" à 8 % par an, avec 
 </figure>
 
 
-* [Pourcentages, croissance, gestion des ressources…]({%link docs/03_maths/002_pourcentages/pourcentages.md%})
-* [Dérivée et différentielle]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%})
+* [Pourcentages, croissance, gestion des ressources…]({%link docs/03_maths/002_pourcentages/pourcentages.md%}){:target="_blank"}
+* [Dérivée et différentielle]({%link docs/03_maths/005_derivee_differentielle/005_derivee_differentielle.md%}){:target="_blank"}
 * Une version du billet [sous forme de slides]({%link docs/03_maths/022_interets_composes/slides/docs/slides.html%}){:target="_blank"} à voir en ligne.
 
 
