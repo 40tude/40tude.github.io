@@ -9,6 +9,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 dette-france: "90% (89 = 50 + 26 + 23)" sums to 99 and the summary table to
+  109 %; caught by chance. Now in checklist section 7.
 * 2026-12-13 sos-2-ep0: `separators.py` already adds a blank line after `{: .no_toc }`;
   a manual "blank line before the list" fix under a heading then fails to match. Run the
   script first, then write the replacements against its output.

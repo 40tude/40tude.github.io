@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 dette-france: 2 episodes left one over 4,000 words whatever the cut, so 3
+  were made (episode 00 at 1,652 words); episode 02 had no figure (hero reuses img_02).
+  Both now in checklist sections 2 and 3.
 * 2026-12-13 sos-2-ep0: article already episode 0 of its series, so the callout's series line
   points to episode 1. Now in checklist section 1.
 * 2026-12-13 nmap: "(tu es ici)" in a "tu" article; accented anchors work unencoded. Both now

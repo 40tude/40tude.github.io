@@ -177,6 +177,8 @@ Canonical block (VS Code snippet `vid`):
   them): keep them, and keep them in replacement text too.
 * Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
   variable, wrong side of an equation).
+* Check that percentages presented as a whole add up (sums in the text, totals of tables).
+  A wrong sum is reported, not fixed, when it is unclear which figure is wrong.
 * No en dash or em dash added by the skill.
 * Notes typed as consecutive lines with no blank line between them render as one paragraph:
   turn them into a bullet list (bold label for a numbered sub-topic), without rewording.

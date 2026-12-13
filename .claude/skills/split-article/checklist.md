@@ -27,6 +27,9 @@ label is given in brackets. The article language is its `lang` front matter.
   whole.
 * Count ~400 words of glue per episode in the plan (5-item callout, TL;DR, recap, "À suivre",
   table): a 3,600-word section ends near 4,000 once published.
+* No cut with N episodes keeps every episode under ~4,000 words once the glue is added: use
+  N + 1, even if one episode then falls under 2,000 words. Say so in the plan and the #93
+  comment.
 * A single `##` section longer than ~4,000 words is never cut: its episode goes over the
   limit. Go on without stopping, and say so in the plan, the report and the #93 comment.
 * Each episode must have one clear subject that fits in one line.
@@ -49,7 +52,9 @@ label is given in brackets. The article language is its `lang` front matter.
     `<...>`. Episode 00 gets a new one too.
   * `image`: a different image per episode, taken from the episode's own figures (a figure
     from mid-episode or later, the most representative one; see section 4). Episode 00 keeps its image.
-    The path must exist.
+    The path must exist. An episode with no figure of its own reuses a figure from an
+    earlier episode (for `image:` and the hero); say so in the report and suggest a new
+    figure in the follow-up issue.
   * `nav_order`: original value + `.1`, `.2`... (`2` -> `2.1`, `2.2`). Sub-episodes: append
     one more digit (`2.1` -> `2.11`, `2.12`). No `nav_order` in the original: none in the
     episodes.
