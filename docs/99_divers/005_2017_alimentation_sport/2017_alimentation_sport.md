@@ -4,7 +4,7 @@ author: 40tude
 lang: fr
 layout: default
 title: "2017 - alimentation et sport"
-description: "Ce que j'essayais de respecter en 2017 côté alimentation et activité physique : pas de sucre ajouté, cuisine maison, et du sport régulier. Résumé en 5 points."
+description: "Ce que j'essaie de respecter en 2017 côté alimentation et activité physique : pas de sucre ajouté, cuisine maison, et du sport régulier. Résumé en 5 points."
 image: docs/99_divers/005_2017_alimentation_sport/assets/img00.webp
 twitter:
   card: summary_large_image

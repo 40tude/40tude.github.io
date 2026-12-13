@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-13 alimentation-sport: NFD accents in video captions broke exact replacements;
+  `grep -P '\xa0'` miscounted NBSPs (matches `à`). Both now in checklist section 7. Author WIP
+  (hero placeholder) folded into the refresh commit since it was the start of the same work.
 * 2026-12-12 algorithmie: CS vocabulary links (#82) have no target; accented heading anchors
   are URL-encoded. Both now in checklist section 6. Author WIP edits found at preflight:
   committed first as a separate commit, on the author's choice.

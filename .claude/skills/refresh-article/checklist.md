@@ -163,6 +163,9 @@ Canonical block (VS Code snippet `vid`):
 * Integrals carry their `\, \mathrm{d}t`.
 * Stray non-breaking spaces (U+00A0) left by the WordPress import, inside formulas or between
   words, become regular spaces. They show up in the diff as lines that look unchanged.
+  Normalize to NFC at the same time: the import may hold decomposed accents (NFD, `e` +
+  U+0301) that make exact `(old, new)` replacements fail. Count NBSPs in Python
+  (`s.count('\xa0')`), never with `grep -P '\xa0'`: it also matches the second byte of `à`.
 * Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
   variable, wrong side of an equation).
 * No en dash or em dash added by the skill.
