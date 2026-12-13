@@ -10,6 +10,8 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 power-laws: a Bash heredoc writing the split script tripped the `rm` safety
+  check (false positive). Write throwaway scripts with the Write tool, then run them.
 * 2026-12-14 50-percent-dev: the article held two `## 07 - Conclusion` sections (an old
   draft and its rewrite, both published). While planning, look for duplicate `##` sections
   (same number, close titles) and ask the author which to keep before cutting.

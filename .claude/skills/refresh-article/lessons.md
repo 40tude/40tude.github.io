@@ -9,6 +9,11 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 power-laws: two numeric errors in the Kleiber example (a power miscomputed in a
+  table, regression values contradicting the figure legend). Recompute every number of a
+  table or derivation (`uv run`) and compare it with the values shown in figure legends.
+* 2026-12-14 power-laws: a Bash heredoc writing a Python script tripped the `rm` safety check
+  (false positive). Write throwaway scripts with the Write tool, then run them.
 * 2026-12-14 50-percent-dev: the active YouTube embed had lost the `start=3059` of its
   commented-out predecessor. When a commented copy of an embed sits next to the active one,
   compare their `start` and report a difference.
