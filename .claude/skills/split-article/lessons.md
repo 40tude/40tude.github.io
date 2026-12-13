@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 50-percent-dev: the article held two `## 07 - Conclusion` sections (an old
+  draft and its rewrite, both published). While planning, look for duplicate `##` sections
+  (same number, close titles) and ask the author which to keep before cutting.
 * 2026-12-13 crible-eratosthene: single-figure article; episode 00's hero copies img1, which
   sits ~400 words below in the body (sos-2-ep0 skipped the hero for the same reason). Second
   time: candidate rule "no hero in an episode whose only figure is close to the top".

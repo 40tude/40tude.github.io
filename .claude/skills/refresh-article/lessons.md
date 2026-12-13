@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 50-percent-dev: the active YouTube embed had lost the `start=3059` of its
+  commented-out predecessor. When a commented copy of an embed sits next to the active one,
+  compare their `start` and report a difference.
 * 2026-12-13 course-a-pied: the regex converting legacy `<div><iframe>` blocks also caught a
   commented-out copy (`<!-- <div align="center"><iframe ...> -->`); the script's assert
   stopped it. Now in checklist section 5.
