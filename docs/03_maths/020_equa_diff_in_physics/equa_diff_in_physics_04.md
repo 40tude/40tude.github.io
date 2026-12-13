@@ -12,7 +12,7 @@ parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:04:00
-last_modified_date: 2026-12-13 17:23:30
+last_modified_date: 2026-12-13 17:43:04
 ---
 
 
@@ -100,7 +100,7 @@ But there is one big conceptual jump:
 So we are no longer minimizing a path... We are minimizing how fields behave everywhere.
 
 
-<figure style="max-width: 600px; margin: auto; text-align: center;">
+<!-- <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img18.webp"
     alt="A field observatory in space showing intertwined red and blue E and B waves, with panels contrasting a chaotic field configuration and a stable one."
@@ -108,7 +108,7 @@ So we are no longer minimizing a path... We are minimizing how fields behave eve
     loading="lazy"
 />
 <figcaption>From paths to fields: the same variational principle gives Maxwell's equations</figcaption>
-</figure>
+</figure> -->
 
 
 

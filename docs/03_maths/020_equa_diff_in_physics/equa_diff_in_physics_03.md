@@ -12,7 +12,7 @@ parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:03:00
-last_modified_date: 2026-12-13 17:23:30
+last_modified_date: 2026-12-13 17:43:04
 ---
 
 
@@ -417,7 +417,7 @@ $$
 
 
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
+<!-- <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img01.webp"
     alt="An astronaut on a rocky alien ridge looks at many glowing paths winding through a canyon toward a lit doorway, one of them brighter than the others."
@@ -425,7 +425,7 @@ $$
     loading="lazy"
 />
 <figcaption>Different paths to get back to base, but only one is the most efficient.</figcaption>
-</figure>
+</figure> -->
 
 
 

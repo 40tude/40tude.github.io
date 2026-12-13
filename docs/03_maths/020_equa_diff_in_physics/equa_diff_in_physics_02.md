@@ -12,7 +12,7 @@ parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:02:00
-last_modified_date: 2026-12-13 17:23:30
+last_modified_date: 2026-12-13 17:43:04
 ---
 
 
@@ -139,7 +139,7 @@ We then ask "How does the action change?". If $$ \delta S = 0 $$ then the path i
 {: .no_toc }
 
 
-<figure style="max-width: 600px; margin: auto; text-align: center;">
+<!-- <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img05.webp"
     alt="A glowing particle travels along a straight rail inside a futuristic space observatory labeled stationary action experiment, free particle."
@@ -147,7 +147,7 @@ We then ask "How does the action change?". If $$ \delta S = 0 $$ then the path i
     loading="lazy"
 />
 <figcaption>Studying a free particle in space with the principle of least action</figcaption>
-</figure>
+</figure> -->
 
 
 <!-- ---------------------------------------------------------------------- -->
