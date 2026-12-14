@@ -9,6 +9,12 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 architecture-rt-cvi: WordPress left `<b>...</b>` inside two code blocks, where
+  they render literally. Grep fenced blocks for HTML tags (`<b>`, `<i>`, `<br>`) and remove
+  them.
+* 2026-12-14 architecture-rt-cvi: the text said StartCallback sends the command "to the host"
+  instead of "to the target". In client/server articles, check the direction of every
+  send/receive described in the prose against the code.
 * 2026-12-14 gradient-descent-nd: a matrix product in a worked example was wrong (21.5 shown
   as 18), and the commented-out "by hand" check beside it repeated the same error. Recompute
   every matrix/vector product of a worked example with numpy (`uv run --with numpy`), and
