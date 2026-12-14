@@ -3,13 +3,13 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 00
-description: "Rust error handling, part 0: why Rust cares so much about errors, and setting up the development environment. A beginner-friendly conversation."
+description: "Rust error handling, episode 00: why Rust has no exceptions, setting up VS Code to debug, and a first look at Result. A beginner-friendly conversation."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:24:27
+last_modified_date : 2026-12-14 17:26:15
 ---
 
 <!--
@@ -18,10 +18,10 @@ TODO:
 -->
 
 
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -37,64 +37,40 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## This is Episode 00
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) **(you are here)**: Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
 
 ## TL;DR
 {: .no_toc }
 
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
-
 * The code is on [GitHub](https://github.com/40tude/err_for_blog_post).
-
-* **Rust has no exceptions:**
-    * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-    * **recoverable** errors (handled with the `Result<T, E>` type).
-    * **unrecoverable** errors (handled by panicking using `panic!()`).
-    * We must explicitly handle errors.
-
-* **`Result<T, E>` enum:**
-    * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-    * Represents either success (`Ok(T)`) or error (`Err(E)`).
-    * Use `match` expression or [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) like `.unwrap()/.expect()` (which `panic!()` on error).
-    * Prefer `.expect()` with a meaningful message.
-
-* **`?` operator for propagation:**
-    * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-    * To propagate errors upward with a lite [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic).
-    * Only works in [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) returning a compatible `Result<T, E>` (or `Option<T>` ).
-    * When `main()` returns `Result<T, E>` we can use `?` here
-
-* **`Option<T>` vs `Result<T, E>`:**
-    * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-    * Use **`Option<T>`** when the **absence** of a value is not an error (e.g., no search result) and no error info is needed.
-    * Use **`Result<T, E>`** when an operation **can fail** in an exceptional way and we need to convey an error message or reason.
-
-* **When to panic:**
-    * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-    * On bugs or invalid states in **our code** (e.g. asserting [invariant]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#invariant)).
-    * If failure is possible in normal operation (e.g. invalid user input...), return a `Result<T, E>`.
-    * Library code should avoid panicking on recoverable errors, bubbles them up and let the caller decide.
-
-* **Custom error types:**
-    * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-    * For sophisticated libraries or binaries.
-    * Define our own error types to represent various error kinds in one type.
-    * Implementing `std::error::Error` (=> impl `fmt::Display` and `#[derive(Debug)]`)
-    * Use pattern matching or helper methods like `.map_err()` (or the `From` trait implementation) to convert std lib errors into our custom error and return it with `?`
-
-* **`anyhow` and `thiserror`**
-    * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-    * **`anyhow`** in **binaries** when we don’t need a public, fine-grained error type and just want easy error propagation with `.context("blah blah blah")`.
-    * **`thiserror`** in **libraries** when we need custom error types without writing all implementations for `Display`, `Debug`, `From` trait and `Error`.
-    * Don’t mix them blindly (anyhow inside the lib, thiserror API of the lib)
-
-* **From Experimentation to Production:**
-    * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-    * Key Concepts
-    * 3 experimental prototypes, 1 template
-
-* **Steps to Production:**
-    * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
-    * From Experimentation to Production (including testing) in 7 steps
+* 3 parts, colored like ski slopes: 🟢 easy, 🔵 intermediate, 🔴 difficult. New to Rust? Part 1 (Episodes 00 to 02) is enough
+* Rust has no exceptions: **recoverable** errors -> `Result<T, E>`, **unrecoverable** errors -> `panic!()`
+* The compiler won't let us ignore a `Result<T, E>`: we handle it or we deliberately crash
+* Before writing a function, ask "can it fail?" If yes, return `Result<T, E>` (or `Option<T>`)
+* `panic = "abort"` in `[profile.release]`: no unwinding, no cleanup, smaller binary
+* Debug in VS Code: CodeLLDB or MSVC + `command-variable`, `F9` breakpoint, `F5` run, `F10` step
+* `File::open()` returns a `Result<File, io::Error>`, not a `File`
+* `match` is an expression: it destructures the `Result<T, E>` and its value can be assigned
+* `panic!()` has the "never" type `!`: the `Err` arm never returns
+* `io::Result<T>` is a type alias for `Result<T, io::Error>`: `F12` or the std docs tell us
 
 <!--
 * **Keep in mind**
@@ -115,25 +91,11 @@ fn main() -> Result<()> {
 ```
 -->
 
+
 <div align="center">
-<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
-
-
-
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 
@@ -169,9 +131,34 @@ Last week I start reading `The Basics of Bitcoins and Blockchains` ([AMZN](https
 </div>
 
 
-In Part 3, there is a section `Why Alice and Bob`. Believe it or not, I then discovered where [they came from](https://en.wikipedia.org/wiki/Alice_and_Bob).
+In the third part of the book, there is a section `Why Alice and Bob`. Believe it or not, I then discovered where [they came from](https://en.wikipedia.org/wiki/Alice_and_Bob).
 
 I like to write in a conversational tone, so let's imagine a discussion between Bob and Alice and let's see how it goes...
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## How This Series Is Organized
+
+Like on ski slopes, colors tell the difficulty. The series has **3 parts**, spread over **7 episodes**:
+
+| Part | Level | Episodes | What we learn | For whom |
+|------|-------|----------|---------------|----------|
+| 🟢 Part 1: The Fundamentals | Easy | [00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}), [01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}), [02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}) | Recoverable vs unrecoverable errors, `Result<T, E>`, the `?` operator, `Option<T>` vs `Result<T, E>`, when to `panic!()` | Everyone |
+| 🔵 Part 2: Custom Error Types | Intermediate | [03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}), [04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}) | Custom error enums, the `Error` trait, the `anyhow` and `thiserror` crates | Those who write libraries or bigger programs |
+| 🔴 Part 3: From Experimentation to Production | Difficult | [05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}), [06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}) | A code template for experiments, then 7 steps to production: modules, `lib.rs`, re-exports, a custom error enum, tests | Those who want their weekend projects to grow up |
+
+{: .important }
+> Just starting with Rust? Read Part 1 (Episodes [00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) to [02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})), then stop. Write code, meet your first errors, and come back for Parts 2 and 3 later. One exception: the Experimentation half of Part 3 ([Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})) only needs Part 1, and it gives us a code template we can use right away in our own experiments.
+
+Each section ends with a **summary** and **exercises**. The code of the examples is in the [GitHub repo](https://github.com/40tude/err_for_blog_post), presented in the setup below.
 
 
 

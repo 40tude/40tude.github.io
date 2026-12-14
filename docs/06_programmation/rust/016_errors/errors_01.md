@@ -3,21 +3,19 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 01
-description: "Rust error handling, part 1: the Result type for recoverable errors, and propagating errors with the ? operator."
+description: "Rust error handling, episode 01: the Result type for recoverable errors, unwrap vs expect, and propagating errors with the ? operator."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 321
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 17:26:15
 ---
 
-
-
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -33,25 +31,45 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## This is Episode 01
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}) **(you are here)**: The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
+
+## TL;DR
+{: .no_toc }
+
+* `Result<T, E>` is an enum: `Ok(T)` or `Err(E)`
+* `match` forces us to handle both cases
+* `.unwrap()` = the value or a panic. Prefer `.expect("meaningful message")`
+* No panic: `.unwrap_or_default()`, `.unwrap_or_else(|| ...)`
+* Inspect the error with `error.kind()` (e.g. `ErrorKind::NotFound`) to recover differently
+* `?` = unwrap on `Ok`, early return on `Err`
+* `?` only in a function returning a compatible `Result<T, E>` (or `Option<T>`). No mixing without conversion (`.ok()`, `.ok_or()`)
+* `?` converts the error with the `From` trait
+* `main()` can return `Result<(), Box<dyn Error>>`, so `?` works in `main()` too
+* Keep in mind: `type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;`
+
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450"/><br/>
 <span>Let's have a beginner-friendly conversation on Errors, Results, Options, and beyond.</span>
 </div>
 
-
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 

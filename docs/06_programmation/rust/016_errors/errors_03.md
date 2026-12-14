@@ -3,21 +3,19 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 03
-description: "Rust error handling, part 3: custom error types, and how to handle errors in larger programs."
+description: "Rust error handling, episode 03: custom error types, the Error trait, map_err, and errors across modules in larger programs."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 323
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 17:26:15
 ---
 
-
-
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -33,6 +31,35 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## This is Episode 03
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}) **(you are here)**: Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
+
+## TL;DR
+{: .no_toc }
+
+* Custom error type = usually an `enum`, one variant per kind of failure
+* Each enum variant is also a constructor: `ConfigError::Io` works like a function `io::Error -> ConfigError`
+* `std::error::Error` requires `Debug` (`#[derive(Debug)]`) and `Display` (written by hand), then an empty `impl Error`
+* `.map_err(ConfigError::Io)?` converts, then propagates
+* The caller handles one error type and can `match` on its variants
+* A module (or a library) defines its error type, `main()` only deals with it
+* `Box<dyn Error>` = catch-all for applications, a concrete type for libraries
 
 
 <div align="center">
@@ -41,18 +68,6 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 </div>
 
 
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 ## Table of Contents

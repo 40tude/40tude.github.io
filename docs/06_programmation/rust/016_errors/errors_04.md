@@ -3,21 +3,19 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 04
-description: "Rust error handling, part 4: when and why to use the anyhow and thiserror crates, and how they fit together."
+description: "Rust error handling, episode 04: when and why to use the anyhow and thiserror crates, and refactoring a binary into a library."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 324
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 17:26:15
 ---
 
-
-
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -33,6 +31,36 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## This is Episode 04
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}) **(you are here)**: `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
+
+## TL;DR
+{: .no_toc }
+
+* `anyhow` for binaries (mnemonic: **A**nyhow, **A**pplication), `thiserror` for libraries
+* `anyhow::Result<T>` = `Result<T, anyhow::Error>`: any error converts with `?`
+* `.context("...")` and `.with_context(|| format!(...))` make error messages actionable
+* With `anyhow`, finding the kind of error requires `.downcast_ref::<io::Error>()`
+* `thiserror`: `#[derive(Error)]`, `#[error("...")]` writes `Display`, `#[from]` writes `From`
+* Refactor one step at a time: single-file binary -> `mod my_api` + consumer -> `thiserror`
+* Typed errors in the public API, `anyhow` in the application code: don't mix them blindly
+* 🔵 Part 2 ends here, with its exercises
 
 
 <div align="center">
@@ -41,18 +69,6 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 </div>
 
 
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 ## Table of Contents
@@ -638,6 +654,23 @@ fn main() -> Result<(), ConfigError> {
 1. **Add Context with `anyhow`:** Write a small binary that reads a file and parses JSON, returning `anyhow::Result<()>`. Add `.context(reading file)` and `.context(parsing JSON)` to the respective fallible operations. Run it with a missing file and with invalid JSON to see the difference in error messages with the added context.
 
 1. **Design Choice:** Given a package that has both a library crate (`my_lib`) and a binary crate (`my_cli`) in a Cargo workspace, decide how we would structure error handling across both. Hint: `my_lib` exposes typed errors with `thiserror`, while `my_cli` depends on `my_lib` and uses `anyhow` in `main` to convert `my_lib::Error` into `anyhow::Error` using `?` and print user-friendly messages.
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## To Be Continued
+
+{: .important }
+> This is the end of 🔵 Part 2. We can now design our own error types, by hand or with `thiserror`, and we know when `anyhow` is the better choice.
+
+In [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}) we start 🔴 Part 3: on a Saturday night, Alice experiments, then takes her code to production.
 
 
 

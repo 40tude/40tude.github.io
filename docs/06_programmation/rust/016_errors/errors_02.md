@@ -3,21 +3,19 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 02
-description: "Rust error handling, part 2: Option vs Result, how to choose the right type, and when to panic!() or not."
+description: "Rust error handling, episode 02: Option vs Result, how to choose the right type, and when to panic!() or not. End of Part 1."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 322
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 17:26:15
 ---
 
-
-
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -33,6 +31,37 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 ## This is Episode 02
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}) **(you are here)**: `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
+
+## TL;DR
+{: .no_toc }
+
+* `Option<T>`: absence of a value, a normal case, no reason given
+* `Result<T, E>`: a failure, with its reason in `E`
+* Key question: is the absence of a value an error or an expected case?
+* The return type is a message to the other developers
+* `.ok()` turns a `Result<T, E>` into an `Option<T>` and drops the error. `.map_err()` lets us log it first
+* `panic!()` for bugs and broken invariants in **our code**, `Result<T, E>` for expected failures
+* Libraries return errors and (almost) never panic: the caller decides
+* Many `.unwrap()` = code smell. If we panic, we panic with a helpful message
+* 🟢 Part 1 ends here, with its exercises
 
 
 <div align="center">
@@ -41,18 +70,6 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 </div>
 
 
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 ## Table of Contents
@@ -468,6 +485,23 @@ But that’s an advanced detail. The key point is: `panic!()` = crash. Use with 
 * For each, decide if it should return an error (`Result::Err`) or panic. Explain your reasoning. Hint: as a library function, it should likely return errors for anything that can go wrong due to external factors or bad input, rather than panicking. Panics should be reserved for something like an invariant violation **inside** the library.
 
 3. **Deliberate Panic:** Write a small program that deliberately panics (for example, by indexing an array out of bounds or using `panic!()` directly with a message). Run it to see what the panic message and backtrace look like. Enable backtrace by running the program with `RUST_BACKTRACE=1` environment variable (under WIN11 you can use `$env:RUST_BACKTRACE=1; cargo run -p u_are_errors --example my_panic_code` in a terminal).
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## To Be Continued
+
+{: .important }
+> This is the end of 🟢 Part 1. We now know how to handle, propagate and choose our errors in everyday Rust. Just starting with Rust? Stop here, practice, and come back later for Parts 2 and 3. Or jump to [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): its experiments only need Part 1.
+
+In [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}) we start 🔵 Part 2 and Alice designs her own error types.
 
 
 

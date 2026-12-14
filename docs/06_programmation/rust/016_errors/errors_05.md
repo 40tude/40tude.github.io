@@ -3,21 +3,19 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 05
-description: "Rust error handling, part 5: error management while experimenting, from generic errors in Hello World to tests and custom error messages."
+description: "Rust error handling, episode 05: a code template for experiments, from Hello World to custom error messages."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 325
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 17:26:15
 ---
 
-
-
-# Rust Error Handling, Demystified
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly conversation on Errors, Results, Options, and beyond.
+{{ page.description }}
 {: .lead }
 
 
@@ -29,9 +27,40 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 
 
 
+
 ## This is Episode 05
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+>
+> **🔵 Part 2: Custom Error Types**
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+>
+> **🔴 Part 3: From Experimentation to Production**
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}) **(you are here)**: A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+
+
+
+
+## TL;DR
+{: .no_toc }
+
+* Gall's law: a complex system that works evolved from a simple system that worked
+* Experiment template: `pub type Error = Box<dyn std::error::Error>;` then `pub type Result<T> = std::result::Result<T, Error>;`
+* Two aliases = one level of indirection: `Error` can change later without touching `Result<T>`
+* `main()` returns `Result<()>`: `?` everywhere
+* `Err("message".into())`: `&str` and `String` become `Box<dyn Error>` thanks to `From`
+* `.map_err(|why| format!("... {why}"))?` replaces the error with a custom message
+* `From<A> for B` gives `Into<B> for A` for free
+* Iterator adapters (`.filter_map()`, `.filter()`) don't return a `Result`: no `?` after them
 
 
 <div align="center">
@@ -40,18 +69,6 @@ A beginner-friendly conversation on Errors, Results, Options, and beyond.
 </div>
 
 
-
-
-
-### Posts
-{: .no_toc .text-delta }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
 
 
 ## Table of Contents
@@ -103,7 +120,6 @@ Do you agree?
 <!-- ###################################################################### -->
 
 ## Key Concepts
-{: .no_toc }
 
 **Bob:** Have you ever heard about the [Gall’s law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#galls-law)? No? It translates in words your intuition. Indeed you feel the Force but you also feel that, ideally, your sample code will evolve. The law says (read it with a strong voice like in the film The Ten Commandments): "A complex system that works is invariably found to have evolved from a simple system that worked..."
 
@@ -666,7 +682,8 @@ In Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## Summary – Experimentation
+### Summary – Experimentation
+{: .no_toc }
 
 {: .new-title }
 > Summary – Experimentation
@@ -696,7 +713,41 @@ In Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for 
 
 
 
+
+### Exercises – Experimentation
+{: .no_toc }
+
+1. You have this code
+    ```rust
+    use std::fs;
+
+    fn main()  {
+        let content = fs::read_to_string("config.txt");
+        println!("{:?}", content);
+    }
+    ```
+    Apply what we discussed in the section Experimentation and use the "template" of our toolbox.
+
+1. **Custom messages:** Start from `ex303.rs`.
+    * In `list_files()`, return an error with a custom message when the path is an empty string (`""`). Use `.into()`.
+    * Then, on the `read_dir()` line, replace the bare `?` with `.map_err()` so that the message also tells which path failed (use `format!()`).
+    * Run it with an empty path, an empty folder and a non-existent folder. Compare the 3 messages.
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## To Be Continued
+
 **Bob:** It's showtime! Let's transition to production.
+
+In [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}) Alice takes her last experiment and, one step at a time, turns it into production code.
 
 
 
