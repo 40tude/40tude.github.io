@@ -37,8 +37,9 @@
       input.focus();
     } else if (e.key === 'Escape' && t === input) {
       /* The theme's focusout handler throws when focus goes nowhere (relatedTarget null),
-         so its search overlay stays: remove it here. No // comments: the HTML is compressed
-         onto one line. */
+         so its search overlay stays: remove it here. Reported upstream:
+         https://github.com/just-the-docs/just-the-docs/issues/1911 (drop this line once fixed).
+         No // comments: the HTML is compressed onto one line. */
       input.value = '';
       input.blur();
       document.documentElement.classList.remove('search-active');
