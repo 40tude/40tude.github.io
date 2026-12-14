@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 ollama: 5 forward references ("below", "later", "at the end of the article")
+  pointed across the cut. Before building, grep the article for `below|later|above|end of
+  the article|plus loin|ci-dessous|à la fin` to apply checklist section 5 systematically.
 * 2026-12-14 premier-contact: the article belongs to a series of named files (snowboard),
   with a series list at the top and a previous/next line at the bottom, but is not a
   numbered episode: plain `_01` split, not sub-episodes. The series list stays in episode

@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 ollama: a recent article had escaped the alt text backfill (alts under 60
+  characters, identical to their captions). Such alts mean the article is not covered:
+  view every image and rewrite alt and caption.
 * 2026-12-14 sos-2-ep1 (author): every link opens in a new tab, with two exceptions only:
   CS vocabulary links (#82), and navigation between the parts of a split post (callout at
   the top, opening paragraph, "À suivre", navigation table at the bottom), which stays in
