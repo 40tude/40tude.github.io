@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 324
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -326,20 +326,130 @@ Examples:
 
 1. Can you find `Option<T>` in the std lib documentation?
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   `Option<T>` is an enum of the `std::option` module: [std::option::Option](https://doc.rust-lang.org/std/option/enum.Option.html){:target="_blank"}. It has two variants, `None` and `Some(T)`. Among its methods we find `ok_or()`, which turns an `Option<T>` into a `Result<T, E>`.
+
+   </details>
+
 1. **Design Decisions:** For each of the following scenarios, decide whether `Option<T>` or `Result<T, E>` is more appropriate as a return type and briefly explain why:
-* A function `find_user(username: &str) -> ???` that searches a database for a user and either returns a User object or indicates the user was not found.
-* A function `read_config(path: &str) -> ???` that reads a configuration file and returns a configuration object. (What if the file is missing or has invalid contents?)
-* A function `index_of(text: &str, ch: char) -> ???` that returns the index of a character in a string, or something if the char isn’t present.
+   * A function `find_user(username: &str) -> ???` that searches a database for a user and either returns a User object or indicates the user was not found.
+   * A function `read_config(path: &str) -> ???` that reads a configuration file and returns a configuration object. (What if the file is missing or has invalid contents?)
+   * A function `index_of(text: &str, ch: char) -> ???` that returns the index of a character in a string, or something if the char isn’t present.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   * `find_user(username: &str) -> Option<User>`: not finding a user is a normal answer, not a failure. If the database itself can fail (connection lost...), we combine both: `Result<Option<User>, DbError>`.
+   * `read_config(path: &str) -> Result<Config, ConfigError>`: a missing file or an invalid content is a failure, and the caller wants to know which one.
+   * `index_of(text: &str, ch: char) -> Option<usize>`: the character is there or not, there is nothing more to say. By the way, this is what `str::find()` returns.
+
+   </details>
 
 1. **Converting `Option<T>` to `Result<T,E>`:** Write a function `get_env_var(name: &str) -> Result<String, String>` that tries to read an environment variable and returns an error message if it’s not set.
-* `std::env::var(name)` actually returns a `Result`, but pretend it gave us an `Option<String>`
-* How would we convert that `Option<T>` to a `Result<T, E>`?
-* We can use `.ok_or(error message)` on the `Option<T>` to turn a `None` into an `Err`
+   * `std::env::var(name)` actually returns a `Result`, but pretend it gave us an `Option<String>`
+   * How would we convert that `Option<T>` to a `Result<T, E>`?
+   * We can use `.ok_or(error message)` on the `Option<T>` to turn a `None` into an `Err`
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep04_ex03_get_env_var.rs
+   // cargo run -p u_are_errors --example ep04_ex03_get_env_var
+
+   fn get_env_var(name: &str) -> Result<String, String> {
+       let value: Option<String> = std::env::var(name).ok(); // pretend std::env::var() gives an Option
+       value.ok_or(format!("Environment variable {name} is not set")) // None becomes Err(message)
+   }
+
+   fn main() {
+       match get_env_var("PATH") {
+           Ok(value) => println!("PATH is set ({} characters)", value.len()),
+           Err(e) => println!("{e}"),
+       }
+       match get_env_var("SURELY_NOT_SET_42") {
+           Ok(value) => println!("SURELY_NOT_SET_42 = {value}"),
+           Err(e) => println!("{e}"),
+       }
+   }
+   ```
+
+   Note that `.ok_or()` builds its argument even when the `Option` is `Some`. With an expensive argument such as `format!()`, `.ok_or_else(|| format!(...))` builds it only when needed. The code is in [ep04_ex03_get_env_var.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep04_ex03_get_env_var.rs){:target="_blank"}.
+
+   </details>
 
 1. **Mixing `Option<T>` and `Result<T,E>`:** Sometimes we have to deal with both. Imagine a function that tries to get a configuration value from either an environment variable or a config file: `fn get_config_value(key: &str) -> Result<Option<String>, ConfigError>`. This returns `Ok(Some(val))` if found, `Ok(None)` if not found in either place, or `Err(e)` if an error occurred (like file read error).
-* Outline how we would implement this: we might first try env var (which gives `Option`), then file (`Result`), and combine them
-* Don’t worry about full code. Focus on how you’d handle the types
-* This is to think about how to combine `Option<T>` and `Result` logically
+   * Outline how we would implement this: we might first try env var (which gives `Option`), then file (`Result`), and combine them
+   * Don’t worry about full code. Focus on how you’d handle the types
+   * This is to think about how to combine `Option<T>` and `Result` logically
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   The outline:
+
+   * First, the environment variable. Its absence is normal: an `Option`. If it is `Some`, we return `Ok(Some(value))`.
+   * Then, the file. Reading it can fail: a `Result`. A missing file only means "not found here" (`Ok(None)`), any other I/O error goes back to the caller (`Err`).
+   * Finally, the key in the file: an `Option` again, wrapped in `Ok()`.
+
+   Even if full code is not required, here is one:
+
+   ```rust
+   // ep04_ex04_config_value.rs
+   // cargo run -p u_are_errors --example ep04_ex04_config_value
+
+   use std::fs;
+   use std::io::{self, ErrorKind};
+
+   #[derive(Debug)]
+   enum ConfigError {
+       Io(io::Error),
+   }
+
+   impl std::fmt::Display for ConfigError {
+       fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+           match self {
+               ConfigError::Io(e) => write!(f, "cannot read the config file: {e}"),
+           }
+       }
+   }
+
+   impl std::error::Error for ConfigError {}
+
+   fn get_config_value(key: &str) -> Result<Option<String>, ConfigError> {
+       // 1. Environment variable: absence is normal, so an Option is enough
+       if let Some(value) = std::env::var(key).ok() {
+           return Ok(Some(value));
+       }
+
+       // 2. Config file: reading it can fail, so a Result
+       //    A missing file only means "not found here", a real I/O error is an Err
+       let content = match fs::read_to_string("00_u_are_errors/app.conf") {
+           Ok(content) => content,
+           Err(e) if e.kind() == ErrorKind::NotFound => return Ok(None),
+           Err(e) => return Err(ConfigError::Io(e)),
+       };
+
+       // 3. Look for a "key = value" line: an Option again, wrapped in Ok
+       let value = content
+           .lines()
+           .filter_map(|line| line.split_once('='))
+           .find(|(k, _)| k.trim() == key)
+           .map(|(_, v)| v.trim().to_string());
+       Ok(value)
+   }
+
+   fn main() {
+       println!("{:?}", get_config_value("PATH").map(|v| v.is_some())); // Ok(true): from the environment
+       println!("{:?}", get_config_value("port")); // Ok(None) as long as app.conf does not exist
+   }
+   ```
+
+   The code is in [ep04_ex04_config_value.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep04_ex04_config_value.rs){:target="_blank"}.
+
+   </details>
 
 
 

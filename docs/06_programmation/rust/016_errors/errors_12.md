@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 332
 date               : 2025-09-20 18:12:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -445,6 +445,8 @@ mod test {
     // ! cwd is 06_project/ NOT 018_err_for_blog_post/ (workspace)
     #[test]
     fn test_empty_folder() {
+        // Git does not track empty folders: after a clone, ./empty does not exist
+        std::fs::create_dir_all("./empty").expect("Should create ./empty");
         let result = list_files("./empty");
         assert!(matches!(result, Err(Error::CantListEmptyFolder)));
     }
@@ -485,6 +487,8 @@ mod test {
     }
 }
 ```
+
+* In `test_empty_folder()`, `create_dir_all()` creates the `empty` folder if it is missing (Git does not track empty folders, so it does not exist after a clone) and does nothing if it is already there. Without this line, `list_files()` would return an `Error::Io` and the test would fail.
 
 
 Here is what you should see after: `cargo test -p step_06`
@@ -544,32 +548,211 @@ Here is what you should see after: `cargo test -p step_06`
 {: .no_toc }
 
 1. You have this code
-    ```rust
-    fn main() -> Result<(), Box<dyn std::error::Error>> {
-        let mut input = String::new();
-        std::io::stdin().read_line(&mut input)?;
-        let n: u32 = input.trim().parse()?;
-        println!("Factorial : {}", factorial(n));
-        Ok(())
-    }
+   ```rust
+   fn main() -> Result<(), Box<dyn std::error::Error>> {
+       let mut input = String::new();
+       std::io::stdin().read_line(&mut input)?;
+       let n: u32 = input.trim().parse()?;
+       println!("Factorial : {}", factorial(n));
+       Ok(())
+   }
 
-    fn factorial(n: u32) -> u32 {
-        match n {
-            0 | 1 => 1,
-            _ => n * factorial(n - 1),
-        }
-    }
-    ```
-    * Structure this package by creating:
-    * `lib.rs` file with a math module.
-    * A `math.rs` file containing the `factorial()` function.
-    * An `error.rs` file with a custom `Result` type.
-    * Ensure that `main.rs` uses the library and handles errors via the custom `Result` type.
+   fn factorial(n: u32) -> u32 {
+       match n {
+           0 | 1 => 1,
+           _ => n * factorial(n - 1),
+       }
+   }
+   ```
+   * Structure this package by creating:
+   * `lib.rs` file with a math module.
+   * A `math.rs` file containing the `factorial()` function.
+   * An `error.rs` file with a custom `Result` type.
+   * Ensure that `main.rs` uses the library and handles errors via the custom `Result` type.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   `Cargo.toml` has no dependency. `lib.rs`:
+
+   ```rust
+   // lib.rs
+   pub mod error;
+   pub mod math;
+
+   // re-export lib from crate root
+   pub use self::error::{Error, Result};
+   ```
+
+   `error.rs`:
+
+   ```rust
+   // error.rs
+   pub type Error = Box<dyn std::error::Error>;
+   pub type Result<T> = std::result::Result<T, Error>;
+   ```
+
+   `math.rs`:
+
+   ```rust
+   // math.rs
+
+   pub fn factorial(n: u32) -> u32 {
+       match n {
+           0 | 1 => 1,
+           _ => n * factorial(n - 1),
+       }
+   }
+
+   #[cfg(test)]
+   mod test {
+       use super::*;
+
+       #[test]
+       fn test_factorial() {
+           assert_eq!(factorial(0), 1);
+           assert_eq!(factorial(1), 1);
+           assert_eq!(factorial(5), 120);
+       }
+   }
+   ```
+
+   `main.rs`:
+
+   ```rust
+   // main.rs
+   // cargo run -p ep12_ex01_factorial
+
+   use ep12_ex01_factorial::Result;
+   use ep12_ex01_factorial::math::factorial;
+
+   fn main() -> Result<()> {
+       let mut input = String::new();
+       std::io::stdin().read_line(&mut input)?;
+       let n: u32 = input.trim().parse()?;
+       println!("Factorial : {}", factorial(n));
+       Ok(())
+   }
+   ```
+
+   ```powershell
+   echo 5 | cargo run -p ep12_ex01_factorial
+   ```
+
+   The package is in [ep12_ex01_factorial](https://github.com/40tude/err_for_blog_post/tree/main/02_production/ep12_ex01_factorial){:target="_blank"}.
+
+   </details>
 
 1. **A new error code:** Start from `06_project`.
-    * Add a variant `TooManyFiles { count: usize, max: usize }` to the `Error` enum in `error.rs`, with an `#[error(...)]` message that shows both values.
-    * Give `list_files()` a second parameter `max: usize` and return this variant when the folder holds more files than `max`.
-    * Write a test that checks this variant with `matches!()`, as in `test_empty_folder()`.
+   * Add a variant `TooManyFiles { count: usize, max: usize }` to the `Error` enum in `error.rs`, with an `#[error(...)]` message that shows both values.
+   * Give `list_files()` a second parameter `max: usize` and return this variant when the folder holds more files than `max`.
+   * Write a test that checks this variant with `matches!()`, as in `test_empty_folder()`.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   `error.rs`:
+
+   ```rust
+   // error.rs
+   use thiserror::Error;
+
+   pub type Result<T> = std::result::Result<T, Error>;
+
+   // Custom error type for the project
+   // This design allows us to handle both custom business logic errors and system-level I/O errors through the same error type
+   // With `thiserror`, we can attach per-variant messages and automatic conversions (`#[from]`) without writing the boilerplate manually
+   #[derive(Debug, Error)]
+   pub enum Error {
+       // The folder exists but is empty
+       // `Display` comes from the `#[error]` attribute.
+       #[error("⛔ Cannot list an empty folder")]
+       CantListEmptyFolder,
+
+       // The folder holds more files than the caller accepts
+       // The fields of the variant can be used in the message
+       #[error("⛔ Too many files: {count} (max {max})")]
+       TooManyFiles { count: usize, max: usize },
+
+       // Wraps I/O errors (e.g. file not found, permission denied, etc.)
+       // `#[from]` gives us `From<std::io::Error> for Error` automatically.
+       #[error(transparent)]
+       // #[error("⛔ I/O error: {0}")]
+       Io(#[from] std::io::Error),
+   }
+   ```
+
+   `listing.rs`:
+
+   ```rust
+   // listing.rs
+
+   use crate::{Error, Result};
+
+   pub fn list_files(path: &str, max: usize) -> Result<Vec<String>> {
+       let files: Vec<String> = std::fs::read_dir(path)?
+           .filter_map(|re| re.ok())
+           .filter(|e| e.file_type().map(|ft| ft.is_file()).unwrap_or(false))
+           .filter_map(|e| e.file_name().into_string().ok())
+           .collect();
+       if files.is_empty() {
+           return Err(Error::CantListEmptyFolder);
+       }
+       if files.len() > max {
+           return Err(Error::TooManyFiles { count: files.len(), max });
+       }
+       Ok(files)
+   }
+
+   #[cfg(test)]
+   mod test {
+
+       use super::*;
+
+       // ! cwd is ep12_ex02_too_many_files/ NOT 018_err_for_blog_post/ (workspace)
+       #[test]
+       fn test_empty_folder() {
+           // Git does not track empty folders: after a clone, ./empty does not exist
+           std::fs::create_dir_all("./empty").expect("Should create ./empty");
+           let result = list_files("./empty", 10);
+           assert!(matches!(result, Err(Error::CantListEmptyFolder)));
+       }
+
+       // The current folder holds 2 files (Cargo.lock, Cargo.toml)
+       #[test]
+       fn test_too_many_files() {
+           let result = list_files(".", 1);
+           assert!(matches!(result, Err(Error::TooManyFiles { count: 2, max: 1 })));
+       }
+
+       #[test]
+       fn test_non_existing_folder() {
+           let result = list_files("./non_existent_folder", 10);
+           match result {
+               Err(Error::Io(_)) => {} // ok, this is an I/O error
+               other => panic!("Expected Error::Io, got {:?}", other),
+           }
+       }
+
+       // Cannot be sure of the order
+       // Cannot be sure other files are not added
+       // Just checks both files are present
+       #[test]
+       fn test_current_folder_contains_expected_files() {
+           let files = list_files(".", 10).expect("Should list current directory");
+           assert!(files.contains(&"Cargo.toml".to_string()));
+           assert!(files.contains(&"Cargo.lock".to_string()));
+       }
+   }
+   ```
+
+   ```powershell
+   cargo test -p ep12_ex02_too_many_files
+   ```
+
+   In `matches!()`, `TooManyFiles { count: 2, max: 1 }` checks the variant *and* the values of its fields. The package, with its `main.rs`, is in [ep12_ex02_too_many_files](https://github.com/40tude/err_for_blog_post/tree/main/02_production/ep12_ex02_too_many_files){:target="_blank"}.
+
+   </details>
 
 
 

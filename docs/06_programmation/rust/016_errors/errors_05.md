@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 325
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -210,11 +210,140 @@ But that’s an advanced detail. The key point is: `panic!()` = crash. Use with 
 
 1. **Spot the Panic:** Take a piece of code (perhaps one of our previous exercise solutions) where we used `.unwrap()` or `.expect()`. What would happen if that line did encounter an error? Is it truly a scenario that should crash the program? Modify the code to handle the error with a `Result<T, E>` if appropriate. If you decide to keep the `.unwrap()`, justify why it is OK (for example, if it’s in a test or if logic guarantees the `Result<T, E>` is `Ok()`).
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   We take `parse_number_expect()` from [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}). If the user types `forty-two`, the program crashes. A bad input is not a bug: the program should not crash, so we return the `Result`.
+
+   On the other hand, `"42".parse().unwrap()` on a literal is OK: the logic guarantees `Ok()`.
+
+   ```rust
+   // ep05_ex01_spot_the_panic.rs
+   // cargo run -p u_are_errors --example ep05_ex01_spot_the_panic
+
+   use std::num::ParseIntError;
+
+   // Before (Episode 02): text.parse::<i32>().expect("Failed to parse number")
+   // A bad input typed by a user is not a bug: it should not crash the program
+   fn parse_number(text: &str) -> Result<i32, ParseIntError> {
+       text.parse::<i32>()
+   }
+
+   fn main() {
+       for text in ["42", "forty-two"] {
+           match parse_number(text) {
+               Ok(n) => println!("'{text}' -> {n}"),
+               Err(e) => println!("'{text}' -> error: {e}"),
+           }
+       }
+
+       // Here .unwrap() is OK: the literal is valid, the logic guarantees Ok()
+       let answer: i32 = "42".parse().unwrap();
+       println!("answer = {answer}");
+   }
+   ```
+
+   The code is in [ep05_ex01_spot_the_panic.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep05_ex01_spot_the_panic.rs){:target="_blank"}.
+
+   </details>
+
 2. **Design a Robust Function:** Imagine you’re writing a library function `fn send_email(address: &str, body: &str) -> Result<(), SendError>`.
-* Come up with two or three different reasons it might fail (e.g., invalid address format, network outage).
-* For each, decide if it should return an error (`Result::Err`) or panic. Explain your reasoning. Hint: as a library function, it should likely return errors for anything that can go wrong due to external factors or bad input, rather than panicking. Panics should be reserved for something like an invariant violation **inside** the library.
+   * Come up with two or three different reasons it might fail (e.g., invalid address format, network outage).
+   * For each, decide if it should return an error (`Result::Err`) or panic. Explain your reasoning. Hint: as a library function, it should likely return errors for anything that can go wrong due to external factors or bad input, rather than panicking. Panics should be reserved for something like an invariant violation **inside** the library.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   * **Invalid address format:** bad input, the caller can fix it. `Err(SendError::InvalidAddress)`.
+   * **Network outage:** the outside world, the caller can retry later. `Err(SendError::NetworkUnavailable)`.
+   * **Message too large:** bad input again. `Err(SendError::MessageTooLarge { size, max })`.
+   * **Broken internal invariant** (the library reaches a state its own code should make impossible): this is a bug in the library, a `panic!()` is acceptable.
+
+   ```rust
+   // ep05_ex02_send_email.rs
+   // cargo run -p u_are_errors --example ep05_ex02_send_email
+
+   use std::fmt;
+
+   // Every failure caused by the input or by the outside world is a variant
+   #[derive(Debug)]
+   enum SendError {
+       InvalidAddress(String), // bad input: the caller can fix it
+       NetworkUnavailable,     // outside world: the caller can retry later
+       MessageTooLarge { size: usize, max: usize }, // bad input again
+   }
+
+   impl fmt::Display for SendError {
+       fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+           match self {
+               SendError::InvalidAddress(a) => write!(f, "invalid address: {a}"),
+               SendError::NetworkUnavailable => write!(f, "network unavailable"),
+               SendError::MessageTooLarge { size, max } => write!(f, "message too large: {size} bytes (max {max})"),
+           }
+       }
+   }
+
+   const MAX_BODY_SIZE: usize = 64;
+
+   fn send_email(address: &str, body: &str) -> Result<(), SendError> {
+       if !address.contains('@') {
+           return Err(SendError::InvalidAddress(address.to_string()));
+       }
+       if body.len() > MAX_BODY_SIZE {
+           return Err(SendError::MessageTooLarge { size: body.len(), max: MAX_BODY_SIZE });
+       }
+       if address.ends_with("@offline.com") {
+           return Err(SendError::NetworkUnavailable); // simulated network outage
+       }
+       // An invariant violation inside the library would be a bug: a panic is fine there
+       // For example: assert!(!address.is_empty()); after a check that already rejected empty addresses
+       println!("Email sent to {address}");
+       Ok(())
+   }
+
+   fn main() {
+       let long_body = "x".repeat(100);
+       let cases = [
+           ("bob@example.com", "Hello"),
+           ("bob.example.com", "Hello"),
+           ("bob@example.com", long_body.as_str()),
+           ("bob@offline.com", "Hello"),
+       ];
+       for (address, body) in cases {
+           if let Err(e) = send_email(address, body) {
+               println!("Could not send the email: {e}");
+           }
+       }
+   }
+   ```
+
+   The code is in [ep05_ex02_send_email.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep05_ex02_send_email.rs){:target="_blank"}.
+
+   </details>
 
 3. **Deliberate Panic:** Write a small program that deliberately panics (for example, by indexing an array out of bounds or using `panic!()` directly with a message). Run it to see what the panic message and backtrace look like. Enable backtrace by running the program with `RUST_BACKTRACE=1` environment variable (under WIN11 you can use `$env:RUST_BACKTRACE=1; cargo run -p u_are_errors --example my_panic_code` in a terminal).
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep05_ex03_deliberate_panic.rs
+   // $env:RUST_BACKTRACE=1; cargo run -p u_are_errors --example ep05_ex03_deliberate_panic
+
+   fn main() {
+       let v = vec![1, 2, 3];
+       let i = v.len(); // one past the end: a bug in our code
+       println!("{}", v[i]); // panics: index out of bounds
+   }
+   ```
+
+   ```powershell
+   $env:RUST_BACKTRACE=1; cargo run -p u_are_errors --example ep05_ex03_deliberate_panic
+   ```
+
+   The message gives the file, the line and the reason (`index out of bounds: the len is 3 but the index is 3`). With `RUST_BACKTRACE=1`, it is followed by the list of the function calls that led to the panic. We look for the first lines that mention our own files. To come back to the default behavior: `Remove-Item Env:RUST_BACKTRACE`. The code is in [ep05_ex03_deliberate_panic.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep05_ex03_deliberate_panic.rs){:target="_blank"}.
+
+   </details>
 
 
 

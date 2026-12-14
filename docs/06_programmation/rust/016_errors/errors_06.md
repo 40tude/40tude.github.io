@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -472,9 +472,271 @@ We could also catch the error in `main` with a `match` instead, and print someth
 
 1. **Define and Use a Custom Error:** Create an enum `MyError` with variants for two different error scenarios (for example, `MyError::EmptyInput` and `MyError::BadFormat(std::num::ParseIntError)`). Implement `std::fmt::Display` for `MyError` to provide human-readable messages. Then write a function `parse_nonempty_int(s: &str) -> Result<i32, MyError>` that returns an error if the input string is empty (`EmptyInput`) or if parsing to int fails (`BadFormat`). Use `?` and appropriate conversions (`map_err`) inside the function. Test it with various inputs (empty string, non-numeric, numeric).
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep06_ex01_parse_nonempty_int.rs
+   // cargo run -p u_are_errors --example ep06_ex01_parse_nonempty_int
+
+   use std::fmt;
+   use std::num::ParseIntError;
+
+   #[derive(Debug)]
+   enum MyError {
+       EmptyInput,
+       BadFormat(ParseIntError),
+   }
+
+   impl fmt::Display for MyError {
+       fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+           match self {
+               MyError::EmptyInput => write!(f, "input is empty"),
+               MyError::BadFormat(e) => write!(f, "bad format: {e}"),
+           }
+       }
+   }
+
+   impl std::error::Error for MyError {}
+
+   fn parse_nonempty_int(s: &str) -> Result<i32, MyError> {
+       if s.is_empty() {
+           return Err(MyError::EmptyInput);
+       }
+       let n = s.parse::<i32>().map_err(MyError::BadFormat)?; // ParseIntError -> MyError
+       Ok(n)
+   }
+
+   fn main() {
+       for s in ["", "abc", "42"] {
+           match parse_nonempty_int(s) {
+               Ok(n) => println!("'{s}' -> {n}"),
+               Err(e) => println!("'{s}' -> error: {e}"),
+           }
+       }
+   }
+   ```
+
+   `.map_err(MyError::BadFormat)` works because a tuple variant is also a function that takes the `ParseIntError` and returns a `MyError`. The code is in [ep06_ex01_parse_nonempty_int.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep06_ex01_parse_nonempty_int.rs){:target="_blank"}.
+
+   </details>
+
 2. **Combine Two Error Types:** Suppose we have two functions `fn get_data() -> Result<String, io::Error>` and `fn parse_data(data: &str) -> Result<Data, ParseError>`. Write a new function `fn load_data() -> Result<Data, LoadError>` where `LoadError` is our custom enum that has variants for IO and Parse errors. In `load_data`, call `get_data()` and `parse_data()` using `?`, converting their errors into `LoadError` (we can implement `From<io::Error>` and `From<ParseError>` for `LoadError` or use `map_err`). Then try using `load_data()` in a `main` that prints different messages depending on which error occurred (hint: use `match e { LoadError::Io(e) => ..., LoadError::Parse(e) => ... }`).
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   We write a small `parse_data()` that reads one integer per line, and we implement `From` for both errors so that `?` converts them.
+
+   ```rust
+   // ep06_ex02_load_data.rs
+   // cargo run -p u_are_errors --example ep06_ex02_load_data
+
+   use std::fmt;
+   use std::io;
+
+   #[derive(Debug)]
+   struct Data {
+       values: Vec<i32>,
+   }
+
+   #[derive(Debug)]
+   struct ParseError {
+       line: usize,
+   }
+
+   impl fmt::Display for ParseError {
+       fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+           write!(f, "invalid number on line {}", self.line)
+       }
+   }
+
+   impl std::error::Error for ParseError {}
+
+   #[derive(Debug)]
+   enum LoadError {
+       Io(io::Error),
+       Parse(ParseError),
+   }
+
+   impl fmt::Display for LoadError {
+       fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+           match self {
+               LoadError::Io(e) => write!(f, "I/O error: {e}"),
+               LoadError::Parse(e) => write!(f, "parse error: {e}"),
+           }
+       }
+   }
+
+   impl std::error::Error for LoadError {}
+
+   // These two impl From let `?` convert the errors for us
+   impl From<io::Error> for LoadError {
+       fn from(e: io::Error) -> Self {
+           LoadError::Io(e)
+       }
+   }
+
+   impl From<ParseError> for LoadError {
+       fn from(e: ParseError) -> Self {
+           LoadError::Parse(e)
+       }
+   }
+
+   fn get_data(path: &str) -> Result<String, io::Error> {
+       std::fs::read_to_string(path)
+   }
+
+   fn parse_data(data: &str) -> Result<Data, ParseError> {
+       let mut values = Vec::new();
+       for (i, line) in data.lines().enumerate() {
+           let n = line.trim().parse::<i32>().map_err(|_| ParseError { line: i + 1 })?;
+           values.push(n);
+       }
+       Ok(Data { values })
+   }
+
+   fn load_data(path: &str) -> Result<Data, LoadError> {
+       let text = get_data(path)?; // io::Error -> LoadError::Io
+       let data = parse_data(&text)?; // ParseError -> LoadError::Parse
+       Ok(data)
+   }
+
+   fn main() -> Result<(), Box<dyn std::error::Error>> {
+       std::fs::write("good_data.txt", "1\n2\n3\n")?;
+       std::fs::write("bad_data.txt", "1\ntwo\n3\n")?;
+
+       for path in ["good_data.txt", "bad_data.txt", "missing_data.txt"] {
+           match load_data(path) {
+               Ok(data) => println!("{path}: {:?}", data.values),
+               Err(LoadError::Io(e)) => println!("{path}: could not read the file ({e})"),
+               Err(LoadError::Parse(e)) => println!("{path}: the file is corrupted ({e})"),
+           }
+       }
+       Ok(())
+   }
+   ```
+
+   The code is in [ep06_ex02_load_data.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep06_ex02_load_data.rs){:target="_blank"}.
+
+   </details>
+
 3. **Error Propagation in Modules:** Organize a small package with two modules: `network` and `database`. In `network`, create a function `fetch_data()` that might return a network-related error (we can simulate by just returning an `Err` variant like `NetworkError::Offline`). In `database`, create a function `save_data()` that might return a DB-related error (e.g., `DbError::ConnectionLost`). Then in `main`, write a function `run()` that calls `fetch_data` then `save_data`, propagating errors using `?`. Define a combined error type (enum with `Network(NetworkError), Database(DbError)`) to unify them for `run()`. Have `main` call `run()` and handle the unified error. This exercise will give we practice in designing error types and propagating across module boundaries.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   To keep a single file, the two modules are inline (`mod network {...}`). In a real package they would live in `network.rs` and `database.rs`.
+
+   ```rust
+   // ep06_ex03_modules.rs
+   // cargo run -p u_are_errors --example ep06_ex03_modules
+
+   mod network {
+       use std::fmt;
+
+       #[derive(Debug)]
+       pub enum NetworkError {
+           Offline,
+       }
+
+       impl fmt::Display for NetworkError {
+           fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+               match self {
+                   NetworkError::Offline => write!(f, "the network is offline"),
+               }
+           }
+       }
+
+       impl std::error::Error for NetworkError {}
+
+       pub fn fetch_data(online: bool) -> Result<String, NetworkError> {
+           if online { Ok("some data".to_string()) } else { Err(NetworkError::Offline) }
+       }
+   }
+
+   mod database {
+       use std::fmt;
+
+       #[derive(Debug)]
+       pub enum DbError {
+           ConnectionLost,
+       }
+
+       impl fmt::Display for DbError {
+           fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+               match self {
+                   DbError::ConnectionLost => write!(f, "the connection to the database was lost"),
+               }
+           }
+       }
+
+       impl std::error::Error for DbError {}
+
+       pub fn save_data(data: &str, connected: bool) -> Result<(), DbError> {
+           if connected {
+               println!("Saved: {data}");
+               Ok(())
+           } else {
+               Err(DbError::ConnectionLost)
+           }
+       }
+   }
+
+   use database::DbError;
+   use network::NetworkError;
+   use std::fmt;
+
+   // The combined error type, at the level of the application
+   #[derive(Debug)]
+   enum AppError {
+       Network(NetworkError),
+       Database(DbError),
+   }
+
+   impl fmt::Display for AppError {
+       fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+           match self {
+               AppError::Network(e) => write!(f, "network error: {e}"),
+               AppError::Database(e) => write!(f, "database error: {e}"),
+           }
+       }
+   }
+
+   impl std::error::Error for AppError {}
+
+   impl From<NetworkError> for AppError {
+       fn from(e: NetworkError) -> Self {
+           AppError::Network(e)
+       }
+   }
+
+   impl From<DbError> for AppError {
+       fn from(e: DbError) -> Self {
+           AppError::Database(e)
+       }
+   }
+
+   fn run(online: bool, connected: bool) -> Result<(), AppError> {
+       let data = network::fetch_data(online)?; // NetworkError -> AppError
+       database::save_data(&data, connected)?; // DbError -> AppError
+       Ok(())
+   }
+
+   fn main() {
+       for (online, connected) in [(true, true), (false, true), (true, false)] {
+           match run(online, connected) {
+               Ok(()) => println!("run() succeeded"),
+               Err(AppError::Network(e)) => println!("Check your Wi-Fi: {e}"),
+               Err(AppError::Database(e)) => println!("Try again later: {e}"),
+           }
+       }
+   }
+   ```
+
+   Each module knows only its own errors. Only `run()`, at the top, knows `AppError`. The code is in [ep06_ex03_modules.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep06_ex03_modules.rs){:target="_blank"}.
+
+   </details>
 
 
 

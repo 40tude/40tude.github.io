@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 330
 date               : 2025-09-20 18:10:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -211,6 +211,9 @@ fn main() -> Result<()> {
     Ok(())
 }
 ```
+
+{: .note }
+> As explained in [Episode 09]({%link docs/06_programmation/rust/016_errors/errors_09.md%}), Git does not track empty folders. After a clone, create the folder by hand: `New-Item -ItemType Directory ./02_production/00_project/empty`. The same goes for the `empty` folder of each of the following projects.
 * The type alias declarations for `Result` and `Error` remain unchanged.
 * The line `mod files;` declares the existence and loads a module named `files` in the binary crate. It includes the content of the module found in the external file `files.rs`. A module is a namespace. The line brings its content to the local scope (crate root).
 * It is **important** to understand that the module tree that we start building with the `mod files;` declaration is the only thing that matters for the build system. At the top of the tree is the crate root (binary crate here). Then, underneath there is a tree where on each branch and each leaf we have modules (not files). Modules are namespaces which organize code inside the crate. Files do not matter and this is why we can have multiple modules in one file (check what we did in `ex19.rs` with the `math_utils` module). Files are just containers of modules. Here, the module tree will look like this:

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 323
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -415,21 +415,118 @@ fn main() -> Result<()> {
 {: .no_toc }
 
 1. **Refactor with `?`:**
-* Take one of our functions from the previous exercises (for instance, a file-reading function or the number-parsing function) that handled errors with `match`.
-* Change it to return a `Result<T, E>` instead of, say, defaulting to a value, and use the `?` operator to propagate errors to the caller. For example, change a `parse_number` that returned 0 on error to instead return `Result<i32, std::num::ParseIntError>` and use `?` inside.
-* Then handle the error at the top level (maybe in `main()`) by printing an error.
+   * Take one of our functions from the previous exercises (for instance, a file-reading function or the number-parsing function) that handled errors with `match`.
+   * Change it to return a `Result<T, E>` instead of, say, defaulting to a value, and use the `?` operator to propagate errors to the caller. For example, change a `parse_number` that returned 0 on error to instead return `Result<i32, std::num::ParseIntError>` and use `?` inside.
+   * Then handle the error at the top level (maybe in `main()`) by printing an error.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   We take `parse_number()` from [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}). It no longer decides what to do with a bad input (print and return `0`): it returns the error, and `main()` decides.
+
+   ```rust
+   // ep03_ex01_refactor_with_question_mark.rs
+   // cargo run -p u_are_errors --example ep03_ex01_refactor_with_question_mark
+
+   use std::num::ParseIntError;
+
+   // Before: fn parse_number(text: &str) -> i32, which printed an error and returned 0
+   fn parse_number(text: &str) -> Result<i32, ParseIntError> {
+       let n = text.parse::<i32>()?; // on error, return it to the caller
+       Ok(n)
+   }
+
+   fn main() {
+       for text in ["42", "forty-two"] {
+           // The caller decides what to do with the error
+           match parse_number(text) {
+               Ok(n) => println!("'{text}' -> {n}"),
+               Err(e) => println!("'{text}' -> error: {e}"),
+           }
+       }
+   }
+   ```
+
+   Here the `?` is a bit artificial (`text.parse::<i32>()` alone would do), but it shows the mechanics. The code is in [ep03_ex01_refactor_with_question_mark.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep03_ex01_refactor_with_question_mark.rs){:target="_blank"}.
+
+   </details>
 
 
 2. **Chain calls with `?`:**
-* Write two short functions: `fn get_file_contents(path: &str) -> Result<String, std::io::Error>` that opens and reads a file (using `?`), and `fn count_lines(path: &str) -> Result<usize, std::io::Error>` that calls `get_file_contents` (using `?`) and then returns the number of lines in the file.
-* In `main()`, call `count_lines(somefile.txt)` and handle the error with a `match` or by returning a `Result<T, E>` from `main()` using `?`.
-* This will give us practice in propagating errors through multiple levels.
+   * Write two short functions: `fn get_file_contents(path: &str) -> Result<String, std::io::Error>` that opens and reads a file (using `?`), and `fn count_lines(path: &str) -> Result<usize, std::io::Error>` that calls `get_file_contents` (using `?`) and then returns the number of lines in the file.
+   * In `main()`, call `count_lines(somefile.txt)` and handle the error with a `match` or by returning a `Result<T, E>` from `main()` using `?`.
+   * This will give us practice in propagating errors through multiple levels.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep03_ex02_count_lines.rs
+   // cargo run -p u_are_errors --example ep03_ex02_count_lines
+
+   use std::fs::File;
+   use std::io::{self, Read};
+
+   fn get_file_contents(path: &str) -> Result<String, io::Error> {
+       let mut file = File::open(path)?;
+       let mut contents = String::new();
+       file.read_to_string(&mut contents)?;
+       Ok(contents)
+   }
+
+   fn count_lines(path: &str) -> Result<usize, io::Error> {
+       let contents = get_file_contents(path)?; // level 2: the error bubbles up from get_file_contents()
+       Ok(contents.lines().count())
+   }
+
+   fn main() -> Result<(), io::Error> {
+       let n = count_lines("Cargo.toml")?;
+       println!("Cargo.toml has {n} lines");
+
+       let n = count_lines("somefile.txt")?; // level 3: main() returns the error
+       println!("somefile.txt has {n} lines"); // never printed
+       Ok(())
+   }
+   ```
+
+   The first call succeeds. The second one fails: the `io::Error` goes up from `File::open()` to `get_file_contents()`, then to `count_lines()`, then to `main()`, and the runtime prints it with `Debug`:
+
+   ```text
+   Error: Os { code: 2, kind: NotFound, message: "The system cannot find the file specified." }
+   ```
+
+   The code is in [ep03_ex02_count_lines.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep03_ex02_count_lines.rs){:target="_blank"}.
+
+   </details>
 
 3. **Using ? with Option:**
-* Write a function `last_char_of_first_line(text: &str) -> Option<char>` that returns the last character of the first line of a string, or `None` if the string is empty or has no lines.
-* Hint: We can use `text.lines().next()?` to get the first line, and then `chars().last()` on that line.
-* The `?` will return early with `None` if there is no first line
-* Test it with an empty string, a single-line string, and a multi-line string.
+   * Write a function `last_char_of_first_line(text: &str) -> Option<char>` that returns the last character of the first line of a string, or `None` if the string is empty or has no lines.
+   * Hint: We can use `text.lines().next()?` to get the first line, and then `chars().last()` on that line.
+   * The `?` will return early with `None` if there is no first line
+   * Test it with an empty string, a single-line string, and a multi-line string.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep03_ex03_last_char.rs
+   // cargo run -p u_are_errors --example ep03_ex03_last_char
+
+   fn last_char_of_first_line(text: &str) -> Option<char> {
+       let first_line = text.lines().next()?; // no first line: return None now
+       first_line.chars().last() // already an Option<char>
+   }
+
+   fn main() {
+       println!("{:?}", last_char_of_first_line("")); // None
+       println!("{:?}", last_char_of_first_line("hello")); // Some('o')
+       println!("{:?}", last_char_of_first_line("first\nsecond")); // Some('t')
+   }
+   ```
+
+   On an empty string, `lines().next()` returns `None` and `?` returns `None` at once. The code is in [ep03_ex03_last_char.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep03_ex03_last_char.rs){:target="_blank"}.
+
+   </details>
 
 
 

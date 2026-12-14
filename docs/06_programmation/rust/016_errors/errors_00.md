@@ -9,13 +9,8 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
-
-<!--
-TODO:
-* Fournir tous les codes de toutes les solutions
--->
 
 
 # {{ page.title }}
@@ -275,7 +270,24 @@ The default is `unwind`. With `abort` opted in:
 
     For each scenario, explain whether we would use Rust’s `Result<T, E>` or a `panic!()`, and why.
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   Many answers are possible. For example:
+
+   * **Recoverable:** the user types `abc` where the program expects a number, or a configuration file is missing. The program can ask again or use a default value. The function returns a `Result<T, E>` and lets the caller decide what to do.
+   * **Unrecoverable:** an index computed by our own code falls outside a vector, or an invariant of a data structure no longer holds. This is a bug: going on would produce wrong results. A `panic!()` stops the program and points to the faulty line.
+
+   </details>
+
 2. **Compile-time Check:** Write a Rust code that attempts to open a non-existent file with `std::fs::File::open(foo.txt)` without handling the returned `Result<T, E>`. Observe the compiler error or warning. Then, fix it by handling the `Result<T, E>` (for now, we can just use a simple `panic!()` or print an error message in case of `Err`). One can read [this page](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html){:target="_blank"}
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   The solution is detailed in [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}#solution-to-exercise-2).
+
+   </details>
 
 
 

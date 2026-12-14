@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 327
 date               : 2025-09-20 18:07:00
-last_modified_date : 2026-12-14 18:29:27
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -650,11 +650,211 @@ fn main() -> Result<(), ConfigError> {
 
 1. Can you explain why in the API of `ex24.rs` we found `type Result<T> = std::result::Result<T, ConfigError>;` while in the client's code we have `type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;`
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   `ex24.rs` holds two worlds:
+
+   * The API (`my_api`) is a library. Its callers want to `match` on precise errors (missing file? invalid JSON?), so its `Result` uses the dedicated `ConfigError` enum.
+   * The client (`main()`) is the end of the chain. It does not match on anything, it only wants `?` to accept any error and print it. `Box<dyn std::error::Error>` accepts them all: the `ConfigError` of `load_or_init()` (it implements `Error` thanks to `thiserror`) as well as the `io::Error` of `write()`.
+
+   </details>
+
 1. **Refactor to `thiserror`:** Take our custom error enum from the previous exercise and replace the manual `Display`/`Error` implementations with a `#[derive(Error)]` and `#[error(...)]` attributes from `thiserror`. If we had conversions from `io::Error` or `serde_json::Error`, add `#[from]` to those variants and remove our manual `From` impls.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   We take `LoadError` from the second exercise of [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}). The manual `Display`, `Error` and `From` implementations disappear.
+
+   ```rust
+   // ep07_ex02_thiserror.rs
+   // cargo run -p u_are_errors --example ep07_ex02_thiserror
+   // ep06_ex02_load_data.rs refactored with thiserror
+
+   use std::io;
+   use thiserror::Error;
+
+   #[derive(Debug)]
+   struct Data {
+       values: Vec<i32>,
+   }
+
+   #[derive(Debug, Error)]
+   #[error("invalid number on line {line}")]
+   struct ParseError {
+       line: usize,
+   }
+
+   // No more manual Display, Error and From impls
+   #[derive(Debug, Error)]
+   enum LoadError {
+       #[error("I/O error: {0}")]
+       Io(#[from] io::Error),
+
+       #[error("parse error: {0}")]
+       Parse(#[from] ParseError),
+   }
+
+   fn get_data(path: &str) -> Result<String, io::Error> {
+       std::fs::read_to_string(path)
+   }
+
+   fn parse_data(data: &str) -> Result<Data, ParseError> {
+       let mut values = Vec::new();
+       for (i, line) in data.lines().enumerate() {
+           let n = line.trim().parse::<i32>().map_err(|_| ParseError { line: i + 1 })?;
+           values.push(n);
+       }
+       Ok(Data { values })
+   }
+
+   fn load_data(path: &str) -> Result<Data, LoadError> {
+       let text = get_data(path)?;
+       let data = parse_data(&text)?;
+       Ok(data)
+   }
+
+   fn main() -> Result<(), Box<dyn std::error::Error>> {
+       std::fs::write("good_data.txt", "1\n2\n3\n")?;
+       std::fs::write("bad_data.txt", "1\ntwo\n3\n")?;
+
+       for path in ["good_data.txt", "bad_data.txt", "missing_data.txt"] {
+           match load_data(path) {
+               Ok(data) => println!("{path}: {:?}", data.values),
+               Err(e) => println!("{path}: {e}"),
+           }
+       }
+       Ok(())
+   }
+   ```
+
+   The code is in [ep07_ex02_thiserror.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep07_ex02_thiserror.rs){:target="_blank"}.
+
+   </details>
 
 1. **Add Context with `anyhow`:** Write a small binary that reads a file and parses JSON, returning `anyhow::Result<()>`. Add `.context(reading file)` and `.context(parsing JSON)` to the respective fallible operations. Run it with a missing file and with invalid JSON to see the difference in error messages with the added context.
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep07_ex03_anyhow_context.rs
+   // cargo run -p u_are_errors --example ep07_ex03_anyhow_context
+   // cargo run -p u_are_errors --example ep07_ex03_anyhow_context -- missing.json
+   // cargo run -p u_are_errors --example ep07_ex03_anyhow_context -- bad_config.json
+
+   use anyhow::{Context, Result};
+   use serde::Deserialize;
+
+   #[derive(Debug, Deserialize)]
+   struct Config {
+       app_name: String,
+       port: u16,
+   }
+
+   fn main() -> Result<()> {
+       std::fs::write("good_config.json", r#"{ "app_name": "Demo", "port": 8080 }"#)?;
+       std::fs::write("bad_config.json", r#"{ "app_name": "Oops", "port": "not a number" }"#)?;
+
+       let path = std::env::args().nth(1).unwrap_or("good_config.json".to_string());
+
+       let data = std::fs::read_to_string(&path).context("reading file")?;
+       let cfg: Config = serde_json::from_str(&data).context("parsing JSON")?;
+       println!("Loaded: {} on port {}", cfg.app_name, cfg.port);
+       Ok(())
+   }
+   ```
+
+   With a missing file:
+
+   ```text
+   Error: reading file
+
+   Caused by:
+       The system cannot find the file specified. (os error 2)
+   ```
+
+   With invalid JSON:
+
+   ```text
+   Error: parsing JSON
+
+   Caused by:
+       invalid type: string "not a number", expected u16 at line 1 column 44
+   ```
+
+   The context tells *what* we were doing, the cause tells *why* it failed. The code is in [ep07_ex03_anyhow_context.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep07_ex03_anyhow_context.rs){:target="_blank"}.
+
+   </details>
+
 1. **Design Choice:** Given a package that has both a library crate (`my_lib`) and a binary crate (`my_cli`) in a Cargo workspace, decide how we would structure error handling across both. Hint: `my_lib` exposes typed errors with `thiserror`, while `my_cli` depends on `my_lib` and uses `anyhow` in `main` to convert `my_lib::Error` into `anyhow::Error` using `?` and print user-friendly messages.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   * `my_lib` exposes a typed error built with `thiserror` (`my_lib::Error`) and its own `Result<T>` alias. Its callers can `match` on the variants.
+   * `my_cli` depends on `my_lib`. Its functions return `anyhow::Result<T>`: `?` converts `my_lib::Error` into `anyhow::Error`, and `.context()` adds what the CLI was doing. `main()` prints the whole chain.
+
+   To keep a single file, the two crates are two modules here:
+
+   ```rust
+   // ep07_ex04_lib_and_cli.rs
+   // cargo run -p u_are_errors --example ep07_ex04_lib_and_cli
+   // In a real workspace, my_lib and my_cli would be two packages. Here they are two modules.
+
+   mod my_lib {
+       use thiserror::Error;
+
+       // The library exposes typed errors: callers can match on them
+       #[derive(Debug, Error)]
+       pub enum Error {
+           #[error("cannot read {path}")]
+           Io {
+               path: String,
+               #[source]
+               source: std::io::Error,
+           },
+
+           #[error("the file is empty")]
+           Empty,
+       }
+
+       pub type Result<T> = std::result::Result<T, Error>;
+
+       pub fn word_count(path: &str) -> Result<usize> {
+           let text = std::fs::read_to_string(path).map_err(|source| Error::Io { path: path.to_string(), source })?;
+           if text.trim().is_empty() {
+               return Err(Error::Empty);
+           }
+           Ok(text.split_whitespace().count())
+       }
+   }
+
+   mod my_cli {
+       use anyhow::{Context, Result};
+
+       // The binary uses anyhow: `?` turns my_lib::Error into anyhow::Error
+       pub fn run(path: &str) -> Result<()> {
+           let n = crate::my_lib::word_count(path).with_context(|| format!("counting the words of {path}"))?;
+           println!("{path}: {n} words");
+           Ok(())
+       }
+   }
+
+   fn main() {
+       for path in ["Cargo.toml", "missing.txt"] {
+           if let Err(e) = my_cli::run(path) {
+               // {:#} prints the whole chain of causes on one line
+               eprintln!("Error: {e:#}");
+           }
+       }
+   }
+   ```
+
+   The code is in [ep07_ex04_lib_and_cli.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep07_ex04_lib_and_cli.rs){:target="_blank"}.
+
+   </details>
 
 
 

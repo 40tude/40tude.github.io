@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 329
 date               : 2025-09-20 18:09:00
-last_modified_date : 2026-12-14 18:31:10
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -284,6 +284,9 @@ fn list_files(path: &str) -> Result<Vec<String>> {
 * If it is I return an ad hoc message.
 * Otherwise, as before, we reach the end of the body of `list_files()`, the `files` vector is Ok and I return `Ok(files)`
 
+{: .warning }
+> Git does not track empty folders. If you cloned the [GitHub repo](https://github.com/40tude/err_for_blog_post){:target="_blank"}, the `empty` folders used from now on (`01_experimentation/empty`, `02_production/00_project/empty`...) do not exist. Create them by hand before running the code, for example with `New-Item -ItemType Directory ./01_experimentation/empty`. Otherwise `read_dir()` fails and we get an I/O error (`The system cannot find the path specified`) instead of our message.
+
 
 **Bob:** We are still in the experimentation phase where we can take the time to learn, discover, crash and repair things. Can you tell me, *in detail*, why and how the `.into()` works? Take your time, read the documentation before you answer.
 
@@ -366,20 +369,96 @@ In Rust if the trait `From<A> for B` exists, then we get the trait `Into<B> for 
 {: .no_toc }
 
 1. You have this code
-    ```rust
-    use std::fs;
+   ```rust
+   use std::fs;
 
-    fn main()  {
-        let content = fs::read_to_string("config.txt");
-        println!("{:?}", content);
-    }
-    ```
-    Apply what we discussed in the section Experimentation and use the "template" of our toolbox.
+   fn main()  {
+       let content = fs::read_to_string("config.txt");
+       println!("{:?}", content);
+   }
+   ```
+   Apply what we discussed in the section Experimentation and use the "template" of our toolbox.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep09_ex01_config_txt.rs
+   // cargo run -p experimentation --example ep09_ex01_config_txt
+
+   pub type Error = Box<dyn std::error::Error>;
+   pub type Result<T> = std::result::Result<T, Error>;
+
+   fn main() -> Result<()> {
+       let content = std::fs::read_to_string("config.txt")?;
+       println!("{content}");
+       Ok(())
+   }
+   ```
+
+   The two type aliases, `main()` returns `Result<()>`, and `?` replaces the `println!("{:?}", content)` of a `Result`. With a missing file:
+
+   ```text
+   Error: Os { code: 2, kind: NotFound, message: "The system cannot find the file specified." }
+   ```
+
+   The code is in [ep09_ex01_config_txt.rs](https://github.com/40tude/err_for_blog_post/blob/main/01_experimentation/examples/ep09_ex01_config_txt.rs){:target="_blank"}.
+
+   </details>
 
 1. **Custom messages:** Start from `ex303.rs`.
-    * In `list_files()`, return an error with a custom message when the path is an empty string (`""`). Use `.into()`.
-    * Then, on the `read_dir()` line, replace the bare `?` with `.map_err()` so that the message also tells which path failed (use `format!()`).
-    * Run it with an empty path, an empty folder and a non-existent folder. Compare the 3 messages.
+   * In `list_files()`, return an error with a custom message when the path is an empty string (`""`). Use `.into()`.
+   * Then, on the `read_dir()` line, replace the bare `?` with `.map_err()` so that the message also tells which path failed (use `format!()`).
+   * Run it with an empty path, an empty folder and a non-existent folder. Compare the 3 messages.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep09_ex02_custom_messages.rs
+   // cargo run -p experimentation --example ep09_ex02_custom_messages
+
+   pub type Error = Box<dyn std::error::Error>;
+   pub type Result<T> = std::result::Result<T, Error>;
+
+   fn main() -> Result<()> {
+       for path in ["", "./01_experimentation/empty", "./non_existent_folder"] {
+           match list_files(path) {
+               Ok(files) => println!("{files:#?}"),
+               Err(e) => println!("Error: {e}"),
+           }
+       }
+       Ok(())
+   }
+
+   fn list_files(path: &str) -> Result<Vec<String>> {
+       if path.is_empty() {
+           return Err("The path is empty.".into());
+       }
+
+       let files: Vec<String> = std::fs::read_dir(path)
+           .map_err(|e| format!("Cannot read '{path}': {e}"))? // String -> Box<dyn Error> thanks to `?`
+           .filter_map(|re| re.ok())
+           .filter(|e| e.file_type().map(|ft| ft.is_file()).unwrap_or(false))
+           .filter_map(|e| e.file_name().into_string().ok())
+           .collect();
+
+       if files.is_empty() {
+           return Err("Cannot list empty folder.".into());
+       }
+       Ok(files)
+   }
+   ```
+
+   ```text
+   Error: The path is empty.
+   Error: Cannot list empty folder.
+   Error: Cannot read './non_existent_folder': The system cannot find the path specified. (os error 3)
+   ```
+
+   `.map_err()` returns a `String`, and `?` turns it into a `Box<dyn Error>`. The code is in [ep09_ex02_custom_messages.rs](https://github.com/40tude/err_for_blog_post/blob/main/01_experimentation/examples/ep09_ex02_custom_messages.rs){:target="_blank"}.
+
+   </details>
 
 
 

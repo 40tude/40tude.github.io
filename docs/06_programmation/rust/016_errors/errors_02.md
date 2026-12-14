@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 322
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:55:11
 ---
 
 
@@ -340,11 +340,120 @@ This way, we handle the "file not found" case by recovering (creating a new file
 
 1. Can you find `Result<T, E>` in std documentation?
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   `Result<T, E>` is an enum of the `std::result` module: [std::result::Result](https://doc.rust-lang.org/std/result/enum.Result.html){:target="_blank"}. It has two variants, `Ok(T)` and `Err(E)`. The page also lists the methods we meet in this series: `is_ok()`, `unwrap()`, `expect()`, `map_err()`, `ok()`...
+
+   </details>
+
 1. **Match Practice:** Write a function `parse_number(text: &str) -> i32` that tries to convert a string to an integer. Use `match` on `text.parse::<i32>()` (which gives a `Result<i32,std::num::ParseIntError>`) and return the number if successful, or print an error and return `0` if not. Test it with both a numeric string and a non-numeric string.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep02_ex02_parse_number.rs
+   // cargo run -p u_are_errors --example ep02_ex02_parse_number
+
+   fn parse_number(text: &str) -> i32 {
+       match text.parse::<i32>() {
+           Ok(n) => n,
+           Err(e) => {
+               println!("Could not parse '{text}': {e}");
+               0
+           }
+       }
+   }
+
+   fn main() {
+       println!("{}", parse_number("42")); // 42
+       println!("{}", parse_number("forty-two")); // message, then 0
+   }
+   ```
+
+   With `forty-two`, `parse()` returns an `Err(ParseIntError)`: we print the error and return `0`. The code is in [ep02_ex02_parse_number.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep02_ex02_parse_number.rs){:target="_blank"}.
+
+   </details>
 
 1. **.unwrap() vs .expect():** Using the same `parse_number` logic, create another function `parse_number_expect(text: &str) -> i32` that does the parsing but uses `.expect()` instead of `match` to crash on error (with a custom message like `Failed to parse number`). Call this function with a bad input to see the panic message. Then replace `.expect()` with `.unwrap()` to see the default panic message. Note the difference in the panic outputs.
 
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep02_ex03_parse_number_expect.rs
+   // cargo run -p u_are_errors --example ep02_ex03_parse_number_expect
+
+   fn parse_number_expect(text: &str) -> i32 {
+       text.parse::<i32>().expect("Failed to parse number")
+       // text.parse::<i32>().unwrap() // try this line instead and compare the messages
+   }
+
+   fn main() {
+       println!("{}", parse_number_expect("42")); // 42
+       println!("{}", parse_number_expect("forty-two")); // panics
+   }
+   ```
+
+   With `.expect()`, the panic message starts with our text:
+
+   ```text
+   Failed to parse number: ParseIntError { kind: InvalidDigit }
+   ```
+
+   With `.unwrap()`, we get the default message:
+
+   ```text
+   called `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }
+   ```
+
+   Same crash, but `.expect()` tells *why* we thought the call could not fail. The code is in [ep02_ex03_parse_number_expect.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep02_ex03_parse_number_expect.rs){:target="_blank"}.
+
+   </details>
+
 1. **File Open Challenge:** Write a small program that attempts to open a file (e.g., `config.txt` ). If it fails because the file is missing, have the program create the file and write a default configuration to it (we can just write a simple string). If it fails for any other reason, have it print a graceful error message (instead of panicking). Use pattern matching on the `Err(e)` and `e.kind()` as shown above to distinguish the cases.
+
+   <details markdown="1">
+   <summary>Solution</summary>
+
+   ```rust
+   // ep02_ex04_config_file.rs
+   // cargo run -p u_are_errors --example ep02_ex04_config_file
+   // Run it twice: the first run creates the file, the second one opens it.
+
+   use std::fs::File;
+   use std::io::{ErrorKind, Write};
+
+   fn main() {
+       let path = "00_u_are_errors/config.txt";
+
+       match File::open(path) {
+           Ok(file) => println!("Config file opened: {file:?}"),
+           Err(error) => {
+               if error.kind() == ErrorKind::NotFound {
+                   // Missing file: we recover by creating it with a default configuration
+                   println!("{path} not found, creating it with a default configuration");
+                   match File::create(path) {
+                       Ok(mut file) => {
+                           if let Err(e) = file.write_all(b"port = 8080\n") {
+                               println!("Could not write the default configuration: {e}");
+                           }
+                       }
+                       Err(e) => println!("Could not create {path}: {e}"),
+                   }
+               } else {
+                   // Any other reason (permission denied...): a graceful message, no panic
+                   println!("Could not open {path}: {error}");
+               }
+           }
+       }
+   }
+   ```
+
+   The path is relative to the root of the workspace. The first run creates the file, the second one opens it. The code is in [ep02_ex04_config_file.rs](https://github.com/40tude/err_for_blog_post/blob/main/00_u_are_errors/examples/ep02_ex04_config_file.rs){:target="_blank"}.
+
+   </details>
 
 
 
