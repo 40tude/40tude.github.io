@@ -9,6 +9,10 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 gradient-descent-nd: a matrix product in a worked example was wrong (21.5 shown
+  as 18), and the commented-out "by hand" check beside it repeated the same error. Recompute
+  every matrix/vector product of a worked example with numpy (`uv run --with numpy`), and
+  propagate the fix to every later step that uses the value.
 * 2026-12-14 ollama: a recent article had escaped the alt text backfill (alts under 60
   characters, identical to their captions). Such alts mean the article is not covered:
   view every image and rewrite alt and caption.

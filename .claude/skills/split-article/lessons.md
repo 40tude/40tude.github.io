@@ -10,6 +10,10 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 gradient-descent-nd: the body already called the other articles of its series
+  "Episode 1" and "Episode 2" (1D, 2D), which collides with the split's "Episode 00/01".
+  While planning, grep the body for `Episode|Épisode|Part ` and flag such a collision in
+  the plan and the report.
 * 2026-12-14 ollama: 5 forward references ("below", "later", "at the end of the article")
   pointed across the cut. Before building, grep the article for `below|later|above|end of
   the article|plus loin|ci-dessous|à la fin` to apply checklist section 5 systematically.
