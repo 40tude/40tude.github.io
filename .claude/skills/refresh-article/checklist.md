@@ -150,6 +150,9 @@ Canonical block (VS Code snippet `vid`):
   (snippet `lnk`, `_notes/edition.md`). Exceptions: same-page anchors `(#...)` and footnotes.
   Exception too: links to `computer_science_vocabulary.md` (issue #82) carry no target, like
   the ~640 others on the site. Leave them as they are.
+  Exception too: navigation between the parts of a split post (split-article: callout at
+  the top, opening paragraph, "À suivre", navigation table at the bottom) stays in the
+  same tab. Any other link between articles, series lists included, gets the target.
 * Internal links between articles: `{%link docs/...md%}`, never a raw relative `.md` link.
 * `http://` URLs: switch to `https://` when the site supports it.
 * Dead link or URL shortener: replace with the obvious canonical page (Wikipedia, official

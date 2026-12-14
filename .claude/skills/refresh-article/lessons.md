@@ -10,10 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 ## Lessons
 
 * 2026-12-14 sos-2-ep1 (author): every link opens in a new tab, with two exceptions only:
-  CS vocabulary links (#82), and navigation between the episodes of a series (callout at
+  CS vocabulary links (#82), and navigation between the parts of a split post (callout at
   the top, opening paragraph, "À suivre", navigation table at the bottom), which stays in
-  the same tab. premier-contact (snowboard series list, previous/next line) falls under the
-  second exception and stays as it is.
+  the same tab. Now in checklist section 6.
 * 2026-12-14 power-laws: two numeric errors in the Kleiber example (a power miscomputed in a
   table, regression values contradicting the figure legend). Recompute every number of a
   table or derivation (`uv run`) and compare it with the values shown in figure legends.
