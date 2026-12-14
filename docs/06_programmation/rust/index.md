@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-14 18:06:31
+last_modified_date: 2026-12-14 19:46:28
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -70,7 +70,7 @@ As soon as a project grows beyond a single file, we need modules, crates, and an
 
 * [Option in Rust: 15 Examples from Beginner to Advanced]({%link docs/06_programmation/rust/020_some/some_00.md%}) (3 episodes): from `if let` to combinators.
 * [Rust Error Handling, Demystified]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) (13 episodes): `Result`, the `?` operator, custom errors with `anyhow` and `thiserror`, then from experiments to production code. Read Episodes 00 to 05 (Part 1) now, and come back to Episodes [06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}) to [12]({%link docs/06_programmation/rust/016_errors/errors_12.md%}) (Parts 2 and 3) when your own projects grow.
-* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (5 episodes): from basic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) to plugins.
+* [Rust Traits: Defining Character]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) (10 episodes): from basic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) to plugins.
 
 ## Step 4: Projects
 {: .no_toc }
