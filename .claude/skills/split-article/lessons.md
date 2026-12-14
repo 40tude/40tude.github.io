@@ -10,6 +10,12 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 ms-rust: the refresh follow-up issue was drafted, then its OK asked together
+  with the split report instead of pausing mid-run. Author agreed: one pause per run is
+  enough, the issue does not block the split.
+* 2026-12-14 ms-rust: from Git Bash, `wsl -d Ubuntu-26.04 -- grep /home/...` turns the
+  Linux path into `C:/Program Files/Git/home/...`. Prefix the command with
+  `MSYS_NO_PATHCONV=1` to check anchor ids in the built HTML.
 * 2026-12-14 power-laws: a Bash heredoc writing the split script tripped the `rm` safety
   check (false positive). Write throwaway scripts with the Write tool, then run them.
 * 2026-12-14 50-percent-dev: the article held two `## 07 - Conclusion` sections (an old
