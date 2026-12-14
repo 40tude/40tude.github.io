@@ -1,5 +1,6 @@
 ---
 published: true
+author: 40tude
 lang: en-US
 layout: default
 title: "Claude Code Rust Skill: Microsoft Rust Guidelines Plugin"
@@ -11,7 +12,7 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-14 01:18:58
+last_modified_date : 2026-12-14 09:47:27
 ---
 
 
@@ -36,16 +37,20 @@ last_modified_date : 2026-12-14 01:18:58
 * It also brings `/ms-rust:setup-lints` (the Microsoft lint set in `Cargo.toml`) and `rust-reviewer` (a read-only code reviewer)
 * The plugin version is the date of the guidelines (`2026.11.30`). One command updates it, two commands remove it.
 * A daily GitHub Action watches Microsoft's `all.txt` and opens a pull request when the guidelines change
-* Source on [GitHub](https://github.com/40tude/ms_rust_skill){:target="_blank"}. How it all started in 2025: [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})
+* Source on [GitHub](https://github.com/40tude/ms_rust_skill){:target="_blank"}. How it all started in 2025: [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}){:target="_blank"}
 * Win11 + VS Code. Should work elsewhere but not tested.
 
-<div align="center">
-<img src="./assets/img00.webp" alt="Judge Dredd in his helmet above the words Follow the Rules" width="600"/><br/>
-<span>Claude, meet the rules.</span>
-</div>
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Judge Dredd in his black armor and red and gold helmet, with the words FOLLOW THE RULES across the bottom"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Claude, meet the rules.</figcaption>
+</figure>
 
 {: .note }
 > In a hurry? Jump to the [checklist](#3-checklist-install-and-test-the-plugin). Everything else explains what happens behind it.
+
 
 
 
@@ -54,9 +59,9 @@ last_modified_date : 2026-12-14 01:18:58
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
-
 
 
 
@@ -82,7 +87,6 @@ This is exactly what Claude Code **skills** are made for. And a **plugin** is th
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -97,7 +101,7 @@ The plugin is named `ms-rust`. It lives in a marketplace named `40tude`, which i
 | Subagent | `ms-rust:rust-reviewer` | You, on request | Reviews Rust code, reports findings with guideline ids. Never edits files |
 
 
-
+<!-- ###################################################################### -->
 ### How a skill works
 {: .no_toc }
 
@@ -120,7 +124,7 @@ This is called *progressive disclosure*: the 34k tokens are there, but Claude pa
 The skill is a **reference** skill: it gives knowledge to the agent that writes the code. So it runs *inline*, in the main conversation. I insist on this point because my first version ran it in a separate subagent (`context: fork`), and that was a mistake: the subagent read the rules, and the agent writing the code never saw them. More on this in [section 7](#7-what-i-learned).
 
 
-
+<!-- ###################################################################### -->
 ### The version is a date
 {: .no_toc }
 
@@ -140,7 +144,6 @@ Six months from now, one look at a source file tells us which edition of the rul
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -154,7 +157,7 @@ This is the part to follow line by line. I assume:
 Every command goes in a PowerShell terminal: WIN+X, then I. You can also use the terminal inside VS Code (CTRL+ù on a French keyboard, CTRL+` on a US one).
 
 
-
+<!-- ###################################################################### -->
 ### 3.1 Check the prerequisites
 {: .no_toc }
 
@@ -182,7 +185,7 @@ irm https://claude.ai/install.ps1 | iex
 - [ ] Run `claude --version` again. If `claude` asks you to log in at some point, follow the prompt: it is the same account as in VS Code.
 
 
-
+<!-- ###################################################################### -->
 ### 3.2 Remove an old version of the skill (only if you followed the 2025 version of this article)
 {: .no_toc }
 
@@ -192,14 +195,14 @@ irm https://claude.ai/install.ps1 | iex
 Test-Path "$env:USERPROFILE\.claude\skills\ms-rust"
 ```
 
-- [ ] If the answer is `True`, delete it. Otherwise Claude would have two Rust skills, and the old one has known bugs (see the [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%})):
+- [ ] If the answer is `True`, delete it. Otherwise Claude would have two Rust skills, and the old one has known bugs (see the [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}){:target="_blank"}):
 
 ```powershell
 Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\skills\ms-rust"
 ```
 
 
-
+<!-- ###################################################################### -->
 ### 3.3 Install the plugin
 {: .no_toc }
 
@@ -222,7 +225,7 @@ In one go, this command declares the marketplace `40tude` (my GitHub repo), down
 > With a Claude Code older than 2.1.275, the one-step form does not exist. Use two commands instead: `claude plugin marketplace add 40tude/ms_rust_skill`, then `claude plugin install ms-rust@40tude`.
 
 
-
+<!-- ###################################################################### -->
 ### 3.4 Check the installation
 {: .no_toc }
 
@@ -253,7 +256,7 @@ The version may be more recent than `2026.11.30`: it is the date of the latest g
 </figure>
 
 
-
+<!-- ###################################################################### -->
 ### 3.5 Create a test project
 {: .no_toc }
 
@@ -268,7 +271,7 @@ code test_ms_rust
 - [ ] VS Code opens on the project. If it was already open, the extension must start a **new** Claude session to see the plugin: close the Claude panel and open a new one.
 
 
-
+<!-- ###################################################################### -->
 ### 3.6 Ask Claude for some Rust code
 {: .no_toc }
 
@@ -329,7 +332,7 @@ cargo run
 </figure>
 
 
-
+<!-- ###################################################################### -->
 ### 3.7 Add the Microsoft lints
 {: .no_toc }
 
@@ -353,9 +356,7 @@ cargo run
 </figure>
 
 
-
-
-
+<!-- ###################################################################### -->
 ### 3.8 Ask for a review
 {: .no_toc }
 
@@ -377,7 +378,7 @@ Review this crate with rust-reviewer.
 </figure>
 
 
-
+<!-- ###################################################################### -->
 ### If something does not work
 {: .no_toc }
 
@@ -391,7 +392,6 @@ That's it. From now on, every Rust task in every project goes through the guidel
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -400,7 +400,7 @@ That's it. From now on, every Rust task in every project goes through the guidel
 Microsoft keeps working on the guidelines. Between February and November 2026, `all.txt` grew from 90 to 136 KB and gained three sections (Correctness, Macros, Project). When a new version comes out, I rebuild the plugin ([section 6](#6-behind-the-scenes-how-i-maintain-the-plugin)). On your side, here is what to do.
 
 
-
+<!-- ###################################################################### -->
 ### Which version do I have?
 {: .no_toc }
 
@@ -411,7 +411,7 @@ Two ways:
 The latest date is the one written on Microsoft's [Agents & LLMs page](https://microsoft.github.io/rust-guidelines/agents/index.html){:target="_blank"}, in `all.txt`, and in the [README](https://github.com/40tude/ms_rust_skill){:target="_blank"} of the repo.
 
 
-
+<!-- ###################################################################### -->
 ### Update by hand
 {: .no_toc }
 
@@ -430,7 +430,7 @@ claude plugin update ms-rust@40tude
 - [ ] Check with `claude plugin list`, then open a new Claude session.
 
 
-
+<!-- ###################################################################### -->
 ### Or let Claude Code do it
 {: .no_toc }
 
@@ -441,12 +441,11 @@ Auto-update is on by default for Anthropic's marketplaces, but **off** for third
 Claude Code then checks for a new version at startup.
 
 
-
+<!-- ###################################################################### -->
 ### What about my existing files?
 {: .no_toc }
 
 Nothing breaks. Files stamped `2026-11-30` stay as they are. The next time Claude modifies one of them, it applies the new rules and updates the date of the stamp. No need to rewrite a whole project.
-
 
 
 
@@ -459,7 +458,7 @@ Nothing breaks. Files stamped `2026-11-30` stay as they are. The next time Claud
 Maybe the rules do not fit your projects. Maybe you found something better. Either way, you are not locked in: the plugin leaves in two commands, and it leaves nothing behind in your code.
 
 
-
+<!-- ###################################################################### -->
 ### Just a pause?
 {: .no_toc }
 
@@ -472,7 +471,7 @@ claude plugin disable ms-rust@40tude
 Then open a new Claude session. To come back, run `claude plugin enable ms-rust@40tude` and open a new session again.
 
 
-
+<!-- ###################################################################### -->
 ### Remove it for good
 {: .no_toc }
 
@@ -508,7 +507,7 @@ Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\plugins\cache\40tude"
 ```
 
 
-
+<!-- ###################################################################### -->
 ### What stays in my projects?
 {: .no_toc }
 
@@ -517,7 +516,6 @@ Only what you accepted along the way, and all of it is plain Rust:
 - the `[lints.rust]` and `[lints.clippy]` sections added by `/ms-rust:setup-lints`. They do not depend on the plugin: `cargo clippy` keeps using them. If you don't want them anymore, delete the two sections from `Cargo.toml`.
 
 Changed your mind? The install command of [step 3.3](#33-install-the-plugin) brings everything back.
-
 
 
 
@@ -553,7 +551,7 @@ ms_rust_skill/
 The tree above omits one folder: `.github/workflows/`. It holds the robot that watches Microsoft for me. It gets its own subsection below, right after the update loop.
 
 
-
+<!-- ###################################################################### -->
 ### The update loop
 {: .no_toc }
 
@@ -583,7 +581,7 @@ Done: 13 guideline files, 90 ids, ~32189 tokens in total.
 - [ ] Test (see below), then commit and push. Users get the new version with the commands of [section 4](#4-six-months-later-update-the-plugin).
 
 
-
+<!-- ###################################################################### -->
 ### Watching all.txt with a GitHub Action
 {: .no_toc }
 
@@ -712,7 +710,7 @@ Then the tests of the next subsections, and I merge the pull request on GitHub. 
 > **The 60-day rule.** On a public repo, GitHub pauses scheduled workflows after 60 days without activity (no commit, no merged pull request). It sends a warning email first. A quiet repo that waits for Microsoft is exactly that case. To resume: **Actions** tab, "Check upstream all.txt", **Enable workflow**. It is written in the README, because I will forget.
 
 
-
+<!-- ###################################################################### -->
 ### What the script does
 {: .no_toc }
 
@@ -751,7 +749,7 @@ function Update-Prose([string[]]$Lines, [scriptblock]$Transform) {
 ```
 
 
-
+<!-- ###################################################################### -->
 ### When the script complains
 {: .no_toc }
 
@@ -761,7 +759,7 @@ The script warns instead of guessing:
 - **`... is ~N tokens (limit 20000): split it`**: a section became too big for Claude's `Read` tool. Not the case today (the largest is about 6.4k tokens).
 
 
-
+<!-- ###################################################################### -->
 ### A fix without a new all.txt
 {: .no_toc }
 
@@ -772,7 +770,7 @@ If I improve the plugin itself (a better hint, a fix in `rust-reviewer`) while M
 ```
 
 
-
+<!-- ###################################################################### -->
 ### Testing before a push
 {: .no_toc }
 
@@ -788,7 +786,6 @@ claude plugin enable ms-rust@40tude
 ```
 
 Then I check the same things as in the checklist: the skill is called, `universal.md` is read, the stamp has the new date. Before the first release I ran four scenarios: an edit in an existing project, a new project from an empty folder, `/ms-rust:setup-lints`, and a review with `rust-reviewer`. They cost about 1.70 USD in total.
-
 
 
 
@@ -813,7 +810,6 @@ Then I check the same things as in the checklist: the skill is called, `universa
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -821,7 +817,7 @@ Then I check the same things as in the checklist: the skill is called, `universa
 
 The plugin
 * [40tude/ms_rust_skill](https://github.com/40tude/ms_rust_skill){:target="_blank"}: the plugin, the build script, the legacy version
-* [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}): how it started, and the bugs of the first version
+* [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}){:target="_blank"}: how it started, and the bugs of the first version
 
 Microsoft
 * [Pragmatic Rust Guidelines](https://microsoft.github.io/rust-guidelines/guidelines/index.html){:target="_blank"}: the book online
@@ -849,7 +845,7 @@ The talk where the Pragmatic Rust Guidelines are presented (the end of the video
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/uDtMuS7BExE"
-        title="Talk presenting the Microsoft Pragmatic Rust Guidelines"
+        title="Mark Russinovich: From Blue Screens to Orange Crabs, Microsoft's Rusty Revolution (RustConf 2025)"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
