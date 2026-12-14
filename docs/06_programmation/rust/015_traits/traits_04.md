@@ -3,21 +3,21 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 04"
-description: "Rust traits, part 4: building a plugin system with once_cell, from first use to different types of sensors and actuators."
+description: "Build a plugin system in Rust: sensors and actuators register themselves in global registries built with once_cell and a Mutex."
 image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 354
 date               : 2025-09-14 14:00:00
-last_modified_date : 2026-12-12 22:24:27
+last_modified_date : 2026-12-14 19:05:56
 ---
 
 
 
-# Rust Traits: Defining Character
+# {{ page.title }}
 {: .no_toc }
 
-From basic syntax to building plugins with once_cell and organizing your Rust projects.
+{{ page.description }}
 {: .lead }
 
 
@@ -27,6 +27,21 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 ## This is Episode 04
 {: .no_toc .fs-5 }
+
+{: .note }
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}): Static and dynamic dispatch, default implementations, multiple traits and `where` clauses.
+>
+> **🔵 Part 2: Trait Patterns**
+> * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}): Implementing `Display`, blanket implementations, orphan rules and the newtype pattern.
+> * [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}): Trait bounds inheritance, extension traits, `Display` for trait objects, associated types, functions and constants.
+>
+> **🔴 Part 3: From Traits to Plugins**
+> * [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}): Modules and crates, creating sensors dynamically.
+> * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}) **(you are here)**: Self-registering sensors and actuators with `once_cell`.
+
 
 ## TL;DR
 {: .no_toc }
@@ -42,24 +57,28 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
-
-### Posts
-{: .no_toc .text-delta }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
 
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
 {:toc}
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## 🔴 Part 3 (continued): From Traits to Plugins
+
+
+
 
 
 
@@ -113,7 +132,7 @@ pub fn make_sensor(kind: usize) -> Box<dyn TempSensor> {
 
 Pretty young thing, no? No! What will happen with 250 different kind of sensors. We will need a huge match [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions). On the other hand, we need to make sure to not overload the application with many sensors while only a dozen is in use... But again, the most critical point is that the match expression above is not scalable and ideally the available sensors should register by themselves.
 
-And this is where the Rust crate [once_cell](https://crates.io/crates/once_cell) comes to the rescue. In this first version we will keep the file organization as close as possible from the previous one (see the section [Dynamic Sensor Creation]({%link docs/06_programmation/rust/015_traits/traits_03.md%})). One thing however. Instead of `temperature_sensor1` and `temperature_sensor2` we now use the names `thermocouple` and `rtd` which are 2 different kinds of technologies for temperature sensors. Other than that the hub files are still present and the hierarchy is exactly the same. See below :
+And this is where the Rust crate [once_cell](https://crates.io/crates/once_cell) comes to the rescue. In this first version we will keep the file organization as close as possible from the previous one (see the section [Dynamic Sensor Creation]({%link docs/06_programmation/rust/015_traits/traits_03.md%}#dynamic-sensor-creation)). One thing however. Instead of `temperature_sensor1` and `temperature_sensor2` we now use the names `thermocouple` and `rtd` which are 2 different kinds of technologies for temperature sensors. Other than that the hub files are still present and the hierarchy is exactly the same. See below :
 
 
 ### Show me the code!
@@ -1014,23 +1033,3 @@ pub fn register() {
 * A global **actuator registry** (`ELEC_ACTUATOR_REGISTRY`) is defined with `once_cell::Lazy`, similar to the sensor registries.
 * Each actuator type (e.g., **servo motor**, **solenoid**) registers itself with a name and a constructor.
 * In `main()`, sensors and actuators are both registered and then instantiated dynamically via `make_sensor()` / `make_actuator()`.
-
-
-
-
-
-
-
-
-
-
-#### Posts
-{: .no_toc }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
-

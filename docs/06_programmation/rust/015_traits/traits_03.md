@@ -3,21 +3,21 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 03"
-description: "Rust traits, part 3: organizing a project with traits, modules and crates, and creating sensors dynamically at runtime."
+description: "Organize a Rust project with traits, modules and crates: a library crate, a binary crate, hub files, and sensors created at runtime."
 image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 353
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 19:05:56
 ---
 
 
 
-# Rust Traits: Defining Character
+# {{ page.title }}
 {: .no_toc }
 
-From basic syntax to building plugins with once_cell and organizing your Rust projects.
+{{ page.description }}
 {: .lead }
 
 
@@ -27,6 +27,21 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 ## This is Episode 03
 {: .no_toc .fs-5 }
+
+{: .note }
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}): Static and dynamic dispatch, default implementations, multiple traits and `where` clauses.
+>
+> **🔵 Part 2: Trait Patterns**
+> * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}): Implementing `Display`, blanket implementations, orphan rules and the newtype pattern.
+> * [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}): Trait bounds inheritance, extension traits, `Display` for trait objects, associated types, functions and constants.
+>
+> **🔴 Part 3: From Traits to Plugins**
+> * [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}) **(you are here)**: Modules and crates, creating sensors dynamically.
+> * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}): Self-registering sensors and actuators with `once_cell`.
+
 
 ## TL;DR
 {: .no_toc }
@@ -41,24 +56,34 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
 
-### Posts
-{: .no_toc .text-delta }
+{: .fortytude-title }
+> A word for true beginners
+>
+> Part 3 is a red run 🔴. There are no orange runs on ski slopes (yet), but every skier knows that some red runs are easier than others. This one brings few new concepts: it puts together what we saw in Parts 1 and 2 (traits, `Box<dyn Trait>`, factories) with modules, crates, `once_cell` and a `Mutex`, to build a plugin-like architecture. Read Parts 1 and 2 first, in Episodes [00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) to [02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}).
 
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
 
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
 {:toc}
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## 🔴 Part 3: From Traits to Plugins
+
 
 
 
@@ -448,7 +473,7 @@ Note that from now on, I combine the two lines in one using `::{self, TempSensor
 
 If you agree (but don't take it bad, I'm the writer of this post so you have no choice, you have to agree...) I will focus on what makes the dynamic sensors creation possible. In fact, the file and directory hierarchy is very similar to that of the previous project and does not require any special comments.
 
-Take few minutes to read the `main()` function we wrote in [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) in the section "Dynamic Dispatch". The code was similar to :
+Take few minutes to read the `main()` function we wrote in [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) in the section "Dynamic Dispatch". The code was similar to :
 
 ```rust
 fn main() {
@@ -527,7 +552,7 @@ The latest version of `make_sensor()` is almost a copy/paste of the previous one
 * The caller owns the sensor via the `Box`, and it can call `my_sensor.get_temp()`. The dynamic dispatch picks the right method at runtime.
 
 
-That's all for the modifications. What has been done is a *mix* between the previous version (the one with the source code reorganized within subdirectories) and the code from the Dynamic Dispatch section of [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}). A quick win...
+That's all for the modifications. What has been done is a *mix* between the previous version (the one with the source code reorganized within subdirectories) and the code from the Dynamic Dispatch section of [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}). A quick win...
 
 <div align="center">
 <img src="./assets/img31.webp" alt="Sony CHF60 audio cassette labeled 1983 in the mix" width="450" loading="lazy"/><br/>
@@ -548,7 +573,7 @@ This is a 1 million dollars question.
 <!-- <span>Comment about the picture above</span> -->
 </div>
 
-Before answering this question it would be wise to read "The evil is in the details" section in [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
+Before answering this question it would be wise to read "The evil is in the details" section in [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
 
 Ok, first let's read again the `main()` function:
 
@@ -569,8 +594,8 @@ fn main() {
 * `s.get_temp()` desugars to `TempSensor::get_temp(&*s)` and here’s what happens to produce that `&*s`:
     * Auto-deref: `*s` [dereferences]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) the `Box` to get the inner `dyn TempSensor`.
     * Borrow to match the receiver: the method’s receiver is `&self`, so Rust borrows that inner object: `&(*my_sensor)` → `&dyn TempSensor`
-* As in the first "The evil is in the details" of [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) it is important to understand why `&self` matters in the trait signature (`fn get_temp(&self) -> f64`)
-* All we know on how the actual `.get_temp()` method is chosen still apply here. Read again the Dynamic Dispatch section from [Episode 0]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
+* As in the first "The evil is in the details" of [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) it is important to understand why `&self` matters in the trait signature (`fn get_temp(&self) -> f64`)
+* All we know on how the actual `.get_temp()` method is chosen still apply here. Read again the Dynamic Dispatch section from [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
 
 
 Summary of the summary: `s.get_temp()` works with `fn get_temp(&self)` because the dot call autodereferences the `Box` and borrows it, producing an `&dyn TempSensor`. The vtable then dynamically dispatches to the correct concrete `.get_temp()` implementation, without transferring ownership of the `Box`.
@@ -608,18 +633,12 @@ Summary of the summary: `s.get_temp()` works with `fn get_temp(&self)` because t
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 
+## To Be Continued
 
-
-#### Posts
-{: .no_toc }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
-
-
-
+Our sensors now live in their own modules and a factory creates them at runtime. But what happens to the `match` in `make_sensor()` with 250 kinds of sensors? In [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}) the sensors register themselves in a global registry built with `once_cell`, and actuators join the party.

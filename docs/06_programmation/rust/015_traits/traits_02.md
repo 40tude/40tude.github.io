@@ -3,20 +3,20 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 02"
-description: "Rust traits, part 2: trait bounds inheritance, extension traits, dynamic dispatch, associated types, functions and constants."
+description: "Rust trait patterns: trait bounds inheritance, extension traits, Display for trait objects, associated types, functions and constants."
 image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 352
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 19:05:56
 ---
 
 
-# Rust Traits: Defining Character
+# {{ page.title }}
 {: .no_toc }
 
-From basic syntax to building plugins with once_cell and organizing your Rust projects.
+{{ page.description }}
 {: .lead }
 
 
@@ -27,6 +27,21 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 ## This is Episode 02
 {: .no_toc .fs-5 }
+
+{: .note }
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}): Static and dynamic dispatch, default implementations, multiple traits and `where` clauses.
+>
+> **🔵 Part 2: Trait Patterns**
+> * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}): Implementing `Display`, blanket implementations, orphan rules and the newtype pattern.
+> * [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}) **(you are here)**: Trait bounds inheritance, extension traits, `Display` for trait objects, associated types, functions and constants.
+>
+> **🔴 Part 3: From Traits to Plugins**
+> * [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}): Modules and crates, creating sensors dynamically.
+> * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}): Self-registering sensors and actuators with `once_cell`.
+
 
 ## TL;DR
 {: .no_toc }
@@ -42,26 +57,28 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
-
-
-### Posts
-{: .no_toc .text-delta }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
 
 
 ## Table of Contents
 {: .no_toc .text-delta}
 - TOC
 {:toc}
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## 🔵 Part 2 (continued): Trait Patterns
+
+
+
 
 
 
@@ -1302,31 +1319,20 @@ Good to keep in mind :
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 
+## To Be Continued
 
+In this episode we went further with traits:
+* A trait can require another one (`trait TempSensor: Display`), and an extension trait adds methods to every type that implements a trait.
+* `Display` can be implemented for a trait object (`Box<dyn TempSensor>`), so `println!("{}", sensor)` works in a loop.
+* Associated types, constants and functions belong to the trait and the type, not to the instance.
 
+{: .important }
+> This is the end of 🔵 Part 2. We now know the main trait patterns of Rust, enough to write our own traits and to read most trait-heavy signatures in `std`.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#### Posts
-{: .no_toc }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
-
+In [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}) we start 🔴 Part 3. The sales team wants a demo that scales: we reorganize the project with modules and crates, then create the sensors at runtime.

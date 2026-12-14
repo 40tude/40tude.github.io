@@ -3,21 +3,21 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 01"
-description: "Rust traits, part 1: implementing multiple traits on a type, and blanket implementations that apply a trait to many types at once."
+description: "Rust blanket implementations: implement Display on our own types, hit the orphan rules, then get around them with the newtype pattern."
 image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 351
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 19:05:56
 ---
 
 
 
-# Rust Traits: Defining Character
+# {{ page.title }}
 {: .no_toc }
 
-From basic syntax to building plugins with once_cell and organizing your Rust projects.
+{{ page.description }}
 {: .lead }
 
 
@@ -29,35 +29,48 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 ## This is Episode 01
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}): Static and dynamic dispatch, default implementations, multiple traits and `where` clauses.
+>
+> **🔵 Part 2: Trait Patterns**
+> * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}) **(you are here)**: Implementing `Display`, blanket implementations, orphan rules and the newtype pattern.
+> * [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}): Trait bounds inheritance, extension traits, `Display` for trait objects, associated types, functions and constants.
+>
+> **🔴 Part 3: From Traits to Plugins**
+> * [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}): Modules and crates, creating sensors dynamically.
+> * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}): Self-registering sensors and actuators with `once_cell`.
+
+
 
 ## TL;DR
 {: .no_toc }
 
-* [Functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can require **multiple traits** using generic bounds (`T: Measurable + Identifiable`)
-* `where` clauses make complex bounds easier to read
+* Implement a foreign trait (`std::fmt::Display`) on our own type → `println!("{}", sensor1)`
 * **Blanket implementation**: define a trait once for *all* types that meet certain bounds → compiler generates concrete implementations
 * Everything happens at compile time → zero runtime cost
 * Rust’s **orphan/coherence rules**: you cannot implement a foreign trait for a foreign type
 * **Newtype pattern**: wrap a type in a local tuple struct to regain ownership and implement foreign traits safely
 * Helper functions (`as_display`) can hide boilerplate when using newtypes
-* Choosing between `println!("{}", wrapper.pretty())` vs. `wrapper.print()` is mostly a matter of taste
+* `sensor1.print()` vs `println!("{}", sensor1.pretty())`: a matter of taste
 
 
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
 
 
-### Posts
-{: .no_toc .text-delta }
+{: .fortytude-title }
+> A word for true beginners
+>
+> Part 1 was a green run 🟢. Part 2 is a blue run 🔵. Blanket implementations, orphan rules, the newtype pattern or associated types really make sense once we write our own traits and meet the traits of `std` every day. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1, in [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
+>
+> And if you read Part 2 and get lost along the way, don't panic. This is normal: Rust is a big language, and nobody learns it in one go. Close the tab, write programs, hit your first walls, then come back. The same lines will make much more sense.
 
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
 
 ## Table of Contents
 {: .no_toc .text-delta}
@@ -75,224 +88,7 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 
-
-## Multiple Traits
-Where using the generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) allow to add more than one trait bounds to the [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of a function
-
-### Running the demo code
-{: .no_toc }
-
-* Right click on `assets/03_multiple_traits`
-* Select the option "Open in Integrated Terminal"
-* `cargo run`
-
-
-<div align="center">
-<img src="./assets/img08.webp" alt="Terminal in 03_multiple_traits: cargo run prints Sensor : NA (100 °C) and Sensor : thermo-8086 (-273.15 °C)" width="450" loading="lazy"/><br/>
-<!-- <span>Running code in Rust Playground</span> -->
-</div>
-
-
-
-### Explanations 1/2
-{: .no_toc }
-
-You have played with the last sample code in Rust Playground. Don't you? It is simple, easy to understand and everything looks like we are running a kind of inventory. However, the point was to demonstrate the default implementation and so, in the `main()` function we have a line similar to : `println!("{}°C, label: {}", sensor100.get_temp(), sensor100.get_label());`
-
-Now let's say we want to write a kind of `inventory()` function. One of the constraints *we want to have* is to make sure that the parameters of the function implement the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) we need. Here we needed to be able to [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.get_temp()` and `.get_label()`.
-
-This is where multiple traits and bounds come into the game since they do exactly that. In the function signature, using the generic syntax, we can specify which trait must be available (no matter if it is via a default implementation or not)
-
-Let's read some code.
-
-
-### Show me the code!
-{: .no_toc }
-
-```rust
-// ----------------------------
-pub trait Measurable {
-    fn get_temp(&self) -> f64 {
-        -273.15
-    }
-}
-
-pub trait Identifiable {
-    fn get_id(&self) -> String {
-        "NA".into()
-    }
-}
-
-// ----------------------------
-struct TempSensor01 {
-    temp: f64,
-}
-impl Identifiable for TempSensor01 {}
-impl Measurable for TempSensor01 {
-    fn get_temp(&self) -> f64 {
-        self.temp
-    }
-}
-
-// ----------------------------
-struct TempSensor02 {
-    label: String,
-    temp: f64,
-}
-impl Measurable for TempSensor02 {}
-impl Identifiable for TempSensor02 {
-    fn get_id(&self) -> String {
-        self.label.clone()
-    }
-}
-
-// ----------------------------
-struct TempSensor03 {
-    temp: f64,
-}
-impl Measurable for TempSensor03 {}
-
-// Static dispatch, generic syntax
-fn inventory<T: Measurable + Identifiable>(sensor: &T) {
-    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
-}
-
-fn main() {
-    let sensor1 = TempSensor01 { temp: 100.0 };
-
-    let sensor2 = TempSensor02 {
-        label: "thermo-8086".into(),
-        temp: 200.0,
-    };
-
-    inventory(&sensor1);
-    inventory(&sensor2);
-
-    // let sensor3 = TempSensor03 { temp: 300.0 };
-    // inventory(&sensor3); // ! Does not compile : Identifiable is required by this bound in `inventory`
-}
-```
-
-
-### Explanations 2/2
-{: .no_toc }
-
-At the top of the code we define 2 traits : `Measurable` and `Identifiable`. They both have a unique method and they both propose a default implementation of their respective method : `get_temp()` that we know by heart and `get_id()` which returns the `id` of the temperature sensor.
-
-```rust
-pub trait Measurable {
-    fn get_temp(&self) -> f64 {
-        -273.15
-    }
-}
-
-pub trait Identifiable {
-    fn get_id(&self) -> String {
-        "NA".into()
-    }
-}
-```
-
-Then we define our two friends `TempSensor01` and `TempSensor02`. Their respective implementation is not yet complete and they use the default implementations of the trait when needed. For example here is what is written for `TempSensor01`:
-
-```rust
-struct TempSensor01 {
-    temp: f64,
-}
-impl Measurable for TempSensor01 {
-    fn get_temp(&self) -> f64 {
-        self.temp
-    }
-}
-impl Identifiable for TempSensor01 {}
-```
-
-There is a last data type, named `TempSensor03`. It has the `Measurable` trait (and it leverages the default implementation) but it does not have the `Identifiable` trait.
-
-```rust
-struct TempSensor03 {
-    temp: f64,
-}
-impl Measurable for TempSensor03 {}
-```
-
-In the `main()` function we create two sensors and we pass them as [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to the `inventory()` function.
-
-Sorry, nothing exciting here. What did you expect? In fact, the most interesting part of the code is the definition of the `inventory()` function.
-
-```rust
-fn inventory<T: Measurable + Identifiable>(sensor: &T) {
-    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
-}
-```
-
-In plain French it says: My name is `inventory`. I use the generic syntax <T: Measurable + Identifiable> to declare that I work with any type `T` that implements both the `Measurable` and `Identifiable` traits.
-
-When someone [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) me, they must pass me a `sensor`, which is a reference to such data type. Because of the trait bounds, I know that this parameter will always provide the methods `get_id()` and `get_temp()`, so I can safely print its identifier and temperature.
-
-**Note:** Between you and me I would prefer to write `fn inventory<T: Measurable x Identifiable>(sensor: &T) {...}` because, for me, `x` is associated with `AND` while `+` is associated with `OR`.
-
-**Note:** The syntax may become hard to read if we have many trait bounds. This is where the `where` clause can help. In our case it does not make a big difference however :
-
-```rust
-fn inventory<T>(sensor: &T)
-where
-    T: Measurable + Identifiable,
-{
-    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
-}
-```
-But it helps with the code below :
-
-```rust
-fn combine<A, B, C>(a: &A, b: &B) -> C
-where
-    A: Measurable + Identifiable,
-    B: Identifiable,
-    C: From<(String, f64)>,
-{
-    C::from((a.get_id(), b.get_id().len() as f64))
-}
-```
-
-
-
-
-
-
-### Exercise
-{: .no_toc }
-
-1. Uncomment the lines at the end of `main()`
-1. Build and make sure the code does not compile
-1. Make the code working with `sensor3`
-
-
-
-
-
-
-
-### Summary
-{: .no_toc }
-
-* Using the generic syntax
-* We can express the fact that a function requires
-    * A type implementing more than one trait
-    * Multiple types implementing various traits
-* The `where` helps to keep function definition clean and lean
-
-
-
-
-
-
-
-
-
-
-
-
+## 🔵 Part 2: Trait Patterns
 
 
 
@@ -1418,47 +1214,17 @@ fn main() {
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 
+## To Be Continued
 
+In this episode we let the compiler write implementations for us:
+* A blanket implementation (`impl<T: Measurable + Identifiable> Printable for T`) gives a trait to every type that meets its bounds.
+* The orphan rules forbid implementing a foreign trait for a foreign type.
+* The newtype pattern, a local tuple struct around our type, gets us around them.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Summary
-{: .no_toc }
-
-
-
-
-
-
-#### Posts
-{: .no_toc }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
-
-
-
-
-
-
-
-
+In [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}) we make a trait require another one, extend traits without touching them, and discover associated types, functions and constants.

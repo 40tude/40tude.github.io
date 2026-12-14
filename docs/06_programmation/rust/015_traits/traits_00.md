@@ -3,13 +3,13 @@ published: true
 lang: en-US
 layout: default
 title: "Rust Traits: Defining Character - 00"
-description: "Rust traits, part 0: a gentle start with static dispatch, then dynamic dispatch and default implementations."
+description: "Rust traits explained with temperature sensors: static and dynamic dispatch, default implementations, multiple traits and where clauses."
 image: docs/06_programmation/rust/015_traits/assets/img00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 350
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 19:05:56
 ---
 
 <!--
@@ -30,10 +30,10 @@ TODO :
 -->
 
 
-# Rust Traits: Defining Character
+# {{ page.title }}
 {: .no_toc }
 
-From basic syntax to building plugins with once_cell and organizing your Rust projects.
+{{ page.description }}
 {: .lead }
 
 
@@ -44,35 +44,39 @@ From basic syntax to building plugins with once_cell and organizing your Rust pr
 ## This is Episode 00
 {: .no_toc .fs-5 }
 
+{: .note }
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+>
+> **🟢 Part 1: The Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) **(you are here)**: Static and dynamic dispatch, default implementations, multiple traits and `where` clauses.
+>
+> **🔵 Part 2: Trait Patterns**
+> * [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}): Implementing `Display`, blanket implementations, orphan rules and the newtype pattern.
+> * [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}): Trait bounds inheritance, extension traits, `Display` for trait objects, associated types, functions and constants.
+>
+> **🔴 Part 3: From Traits to Plugins**
+> * [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}): Modules and crates, creating sensors dynamically.
+> * [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}): Self-registering sensors and actuators with `once_cell`.
+
+
 
 ## TL;DR
 {: .no_toc }
 
+* 3 parts, colored like ski slopes: 🟢 easy, 🔵 intermediate, 🔴 difficult. New to Rust? Part 1 (Episode 00) is enough
 * **Traits** define shared behavior across different data types
 * **Static dispatch**: compiler knows all concrete types at compile time (fast, zero runtime cost)
 * [Functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can accept any type implementing a trait (impl Trait or generics with bounds)
 * **Dynamic dispatch**: use `Box<dyn Trait>` to handle different concrete types at runtime
 * Requires [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) via fat pointers + [vtable]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#fat-pointer-and-vtable) lookup (slower, but more flexible)
 * Useful for collections of heterogeneous objects (`Vec<Box<dyn Trait>>`)
-* **Default implementations**: traits can provide fallback behavior
-* A type can override only what it needs, and rely on defaults for the rest
-* This flexibility allows quick prototyping and gradual refinement
+* **Default implementations**: traits can provide fallback behavior, a type overrides only what it needs
+* **Multiple traits**: `T: Measurable + Identifiable` requires both, `where` clauses keep long bounds readable
 
 <div align="center">
-<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450" loading="lazy"/><br/>
+<img src="./assets/img00.webp" alt="Star Wars style poster May the Trait Be With You, Episode 1 and a half, The Trait Awakens, with a Death Star and a star destroyer" width="450"/><br/>
 <!-- <span>In space, no one can hear you scream.</span> -->
 </div>
-
-
-### Posts
-{: .no_toc .text-delta }
-
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
-
 
 
 ## Table of Contents
@@ -99,16 +103,7 @@ For example, imagine a trait called `Loggable`. If I have a type `Dog`, I can ma
 
 That may sound a bit abstract, so I started experimenting with a very simple project: measuring temperature with sensors that all share a `Measurable` trait. From there, I wondered whether traits could be used to structure an application around the idea of plugins. Think of an app that needs to support different file formats for reading and writing. Or one that can read data from Ethernet, serial, or Bluetooth connections. In every case, you discover at runtime which protocols/files format/sensor you need to support but they all have commonalities that can be expressed as traits.
 
-Step by step, I experimented and discovered more and more aspects of traits. The result is this series of five posts, each taking about 30 minutes to read. By the end, my hope is not just that you’ll understand how traits work and what they can do, but that you’ll have built the reflex to actually use them. I’m convinced that sometimes all it takes is hearing the same concept explained slightly differently for the “click” to happen—that *aha moment*.
-
-### What’s inside the series?
-{: .no_toc }
-
-* **Post 0:** A gentle start with static vs. dynamic dispatch, and default implementations.
-* **Post 1:** Multiple traits, blanket implementations, orphan rules, and the newtype pattern.
-* **Post 2:** Trait bound [inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance), extension traits, associated types, constants, and functions.
-* **Post 3:** Organizing with modules and crates, and creating sensors dynamically.
-* **Post 4:** Using `once_cell` to manage dynamic sensor and actuator registries.
+Step by step, I experimented and discovered more and more aspects of traits. The result is this series, organized in 3 parts (see below). By the end, my hope is not just that you’ll understand how traits work and what they can do, but that you’ll have built the reflex to actually use them. I’m convinced that sometimes all it takes is hearing the same concept explained slightly differently for the “click” to happen—that *aha moment*.
 
 ### How to read
 {: .no_toc }
@@ -118,6 +113,53 @@ On the technical side, I assume you’re a beginner. I don’t take anything for
 Each post is self-contained but meant to be read in order. They’re long—sorry!—but I wanted to take the time to explain things thoroughly. Each episode has its own table of contents and links to the others. At the beginning of every section, I show a working example along with its output. When I comment on code, I always include the full listing for clarity. And of course, everything is available in a single [GitHub repo](https://github.com/40tude/traits_as_plugins).
 
 So here we go. Imagine you’re chatting with a friend or a colleague. I don’t claim to know everything—I’m still learning Rust myself. There will probably be mistakes or things that could be improved. But hey, two heads are better than one, and I’m confident we’ll figure things out together.
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## How This Series Is Organized
+
+Like on ski slopes, colors tell the difficulty. The series has **3 parts**, spread over **5 episodes**:
+
+| Part | Level | Episodes | What we learn | For whom |
+|------|-------|----------|---------------|----------|
+| 🟢 Part 1: The Basics | Easy | [00]({%link docs/06_programmation/rust/015_traits/traits_00.md%}) | Define and implement a trait, static vs dynamic dispatch, default implementations, multiple traits and `where` clauses | Everyone |
+| 🔵 Part 2: Trait Patterns | Intermediate | [01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}), [02]({%link docs/06_programmation/rust/015_traits/traits_02.md%}) | Blanket implementations, orphan rules, the newtype pattern, trait bounds [inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance), extension traits, associated types, functions and constants | Those who write their own traits and want to understand the ones of `std` |
+| 🔴 Part 3: From Traits to Plugins | Difficult | [03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}), [04]({%link docs/06_programmation/rust/015_traits/traits_04.md%}) | Modules and crates, factories, sensors and actuators that register themselves with `once_cell` | Those who want to structure an application around plugins |
+
+A word about the red. There are no orange runs on ski slopes (yet), but every skier knows that some red runs are easier than others. Part 3 is one of them: it brings few new concepts, it mostly puts together what we learnt in Parts 1 and 2 to build a real architecture. It is red because it combines everything, not because it is abstract.
+
+{: .important }
+> Just starting with Rust? Read Part 1 (Episode [00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})), then stop. Write code, create your own traits, hit your first walls, and come back for Parts 2 and 3 a few weeks later: the same lines will make much more sense. No shame in that, Rust is a big language and nobody learns it in one go.
+
+Every section ends with an **exercise** and a **summary**. Try the exercise first, then read the summary.
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## 🟢 Part 1: The Basics
 
 
 
@@ -958,12 +1000,249 @@ Now, when your tears of joy have dried, step back and take the time to realize h
 
 
 
-#### Posts
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+
+## Multiple Traits
+Where using the generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) allow to add more than one trait bounds to the [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of a function
+
+### Running the demo code
 {: .no_toc }
 
-* [Episode 00]({%link docs/06_programmation/rust/015_traits/traits_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/015_traits/traits_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/015_traits/traits_04.md%})
+* Right click on `assets/03_multiple_traits`
+* Select the option "Open in Integrated Terminal"
+* `cargo run`
 
+
+<div align="center">
+<img src="./assets/img08.webp" alt="Terminal in 03_multiple_traits: cargo run prints Sensor : NA (100 °C) and Sensor : thermo-8086 (-273.15 °C)" width="450" loading="lazy"/><br/>
+<!-- <span>Running code in Rust Playground</span> -->
+</div>
+
+
+
+### Explanations 1/2
+{: .no_toc }
+
+You have played with the last sample code in Rust Playground. Don't you? It is simple, easy to understand and everything looks like we are running a kind of inventory. However, the point was to demonstrate the default implementation and so, in the `main()` function we have a line similar to : `println!("{}°C, label: {}", sensor100.get_temp(), sensor100.get_label());`
+
+Now let's say we want to write a kind of `inventory()` function. One of the constraints *we want to have* is to make sure that the parameters of the function implement the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) we need. Here we needed to be able to [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.get_temp()` and `.get_label()`.
+
+This is where multiple traits and bounds come into the game since they do exactly that. In the function signature, using the generic syntax, we can specify which trait must be available (no matter if it is via a default implementation or not)
+
+Let's read some code.
+
+
+### Show me the code!
+{: .no_toc }
+
+```rust
+// ----------------------------
+pub trait Measurable {
+    fn get_temp(&self) -> f64 {
+        -273.15
+    }
+}
+
+pub trait Identifiable {
+    fn get_id(&self) -> String {
+        "NA".into()
+    }
+}
+
+// ----------------------------
+struct TempSensor01 {
+    temp: f64,
+}
+impl Identifiable for TempSensor01 {}
+impl Measurable for TempSensor01 {
+    fn get_temp(&self) -> f64 {
+        self.temp
+    }
+}
+
+// ----------------------------
+struct TempSensor02 {
+    label: String,
+    temp: f64,
+}
+impl Measurable for TempSensor02 {}
+impl Identifiable for TempSensor02 {
+    fn get_id(&self) -> String {
+        self.label.clone()
+    }
+}
+
+// ----------------------------
+struct TempSensor03 {
+    temp: f64,
+}
+impl Measurable for TempSensor03 {}
+
+// Static dispatch, generic syntax
+fn inventory<T: Measurable + Identifiable>(sensor: &T) {
+    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
+}
+
+fn main() {
+    let sensor1 = TempSensor01 { temp: 100.0 };
+
+    let sensor2 = TempSensor02 {
+        label: "thermo-8086".into(),
+        temp: 200.0,
+    };
+
+    inventory(&sensor1);
+    inventory(&sensor2);
+
+    // let sensor3 = TempSensor03 { temp: 300.0 };
+    // inventory(&sensor3); // ! Does not compile : Identifiable is required by this bound in `inventory`
+}
+```
+
+
+### Explanations 2/2
+{: .no_toc }
+
+At the top of the code we define 2 traits : `Measurable` and `Identifiable`. They both have a unique method and they both propose a default implementation of their respective method : `get_temp()` that we know by heart and `get_id()` which returns the `id` of the temperature sensor.
+
+```rust
+pub trait Measurable {
+    fn get_temp(&self) -> f64 {
+        -273.15
+    }
+}
+
+pub trait Identifiable {
+    fn get_id(&self) -> String {
+        "NA".into()
+    }
+}
+```
+
+Then we define our two friends `TempSensor01` and `TempSensor02`. Their respective implementation is not yet complete and they use the default implementations of the trait when needed. For example here is what is written for `TempSensor01`:
+
+```rust
+struct TempSensor01 {
+    temp: f64,
+}
+impl Measurable for TempSensor01 {
+    fn get_temp(&self) -> f64 {
+        self.temp
+    }
+}
+impl Identifiable for TempSensor01 {}
+```
+
+There is a last data type, named `TempSensor03`. It has the `Measurable` trait (and it leverages the default implementation) but it does not have the `Identifiable` trait.
+
+```rust
+struct TempSensor03 {
+    temp: f64,
+}
+impl Measurable for TempSensor03 {}
+```
+
+In the `main()` function we create two sensors and we pass them as [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) to the `inventory()` function.
+
+Sorry, nothing exciting here. What did you expect? In fact, the most interesting part of the code is the definition of the `inventory()` function.
+
+```rust
+fn inventory<T: Measurable + Identifiable>(sensor: &T) {
+    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
+}
+```
+
+In plain French it says: My name is `inventory`. I use the generic syntax <T: Measurable + Identifiable> to declare that I work with any type `T` that implements both the `Measurable` and `Identifiable` traits.
+
+When someone [calls]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) me, they must pass me a `sensor`, which is a reference to such data type. Because of the trait bounds, I know that this parameter will always provide the methods `get_id()` and `get_temp()`, so I can safely print its identifier and temperature.
+
+**Note:** Between you and me I would prefer to write `fn inventory<T: Measurable x Identifiable>(sensor: &T) {...}` because, for me, `x` is associated with `AND` while `+` is associated with `OR`.
+
+**Note:** The syntax may become hard to read if we have many trait bounds. This is where the `where` clause can help. In our case it does not make a big difference however :
+
+```rust
+fn inventory<T>(sensor: &T)
+where
+    T: Measurable + Identifiable,
+{
+    println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
+}
+```
+But it helps with the code below :
+
+```rust
+fn combine<A, B, C>(a: &A, b: &B) -> C
+where
+    A: Measurable + Identifiable,
+    B: Identifiable,
+    C: From<(String, f64)>,
+{
+    C::from((a.get_id(), b.get_id().len() as f64))
+}
+```
+
+
+
+
+
+
+### Exercise
+{: .no_toc }
+
+1. Uncomment the lines at the end of `main()`
+1. Build and make sure the code does not compile
+1. Make the code working with `sensor3`
+
+
+
+
+
+
+
+### Summary
+{: .no_toc }
+
+* Using the generic syntax
+* We can express the fact that a function requires
+    * A type implementing more than one trait
+    * Multiple types implementing various traits
+* The `where` helps to keep function definition clean and lean
+
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+
+## To Be Continued
+
+In this episode we built our first reflexes with traits:
+* A trait is a contract: we define it once, then implement it for each data type.
+* Static dispatch (`impl Trait`, `<T: Trait>`) when the types are known at compile time, dynamic dispatch (`Box<dyn Trait>`) when they are discovered at runtime.
+* Default implementations and multiple trait bounds give us flexibility for free.
+
+{: .important }
+> This is the end of 🟢 Part 1. We now have what we need to define and use traits in our everyday Rust code. Just starting with Rust? Stop here, practice, and come back later for Parts 2 and 3.
+
+In [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}) we start 🔵 Part 2. We want to write `println!("{}", sensor1)`, and the road goes through blanket implementations, the orphan rules and the newtype pattern.
