@@ -1,22 +1,27 @@
 ---
 published: true
+author: 40tude
 lang: en-US
 layout: default
-title: Understanding Gradient Descent in N Dimensions
+title: "Understanding Gradient Descent in N Dimensions"
 description: "Gradient descent in N dimensions: what a gradient really is, N independent dials, the scale problem, feature normalization and vector notation."
 image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
+twitter:
+  card: summary_large_image
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-24 16:00:00 +0000
-last_modified_date: 2026-12-01 12:11:35
+last_modified_date: 2026-12-14 12:45:25
 # nav_order: 9
 ---
 
-# Understanding Gradient Descent in N Dimensions
+# {{ page.title }}
 {: .no_toc }
 
-Generalizing to real-world machine learning problems
+{{ page.description }}
 {: .lead }
+
+Generalizing to real-world machine learning problems.
 
 
 <!-- <h2 align="center">
@@ -24,6 +29,11 @@ Generalizing to real-world machine learning problems
 </h2> -->
 
 
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## TL;DR
 {: .no_toc }
 
@@ -34,64 +44,71 @@ Generalizing to real-world machine learning problems
 * The math generalizes beautifully: same principle, just more dimensions
 
 
-<div align="center">
-<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
-<span>Gradient Descent in ND.</span>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Gradient Descent in ND.</figcaption>
+</figure>
+
+
 
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
 
 
 
 
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Introduction
 
 You know what is cool with maths? Sometimes, when you don't understand something in high dimensions, let's say 3 or 4... Just go back to 2 or even 1D. Then, when you feel OK, when you truly understand what is going on, be convinced that you've understood everything. Going from 2D to 42D is just... more of the same.
 
 Have you ever wondered what life would be like in 2D? Watch this:
 
-<div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/avMX-Zft7K4?si=v2l0VbpP00yiE0zl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure style="max-width: 560px; margin: auto;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+    <iframe
+    src="https://www.youtube.com/embed/avMX-Zft7K4?start=0"
+    loading="lazy"
+    title="Flatland The Film: Official HD Version"
+    style="position: absolute; inset: 0; width: 100%; height: 100%;"
+    allowfullscreen>
+    </iframe>
 </div>
+<figcaption style="text-align: center;">
+    Life in a 2D world: a good warm-up before going to N dimensions.
+</figcaption>
+</figure>
 
 Let's see if we can generalize to N dimensions in this post but first, let's take a step back and look at what we've accomplished so far.
 
 
 <!-- ###################################################################### -->
-
 ### What We've Been Doing Until Now
 {: .no_toc }
 
-In [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}), we pointed a laser at a target. We had **one parameter** to adjust: the vertical position $$y\_laser$$. Our goal? Make the error $$error = y\_laser - y\_target$$ equal to zero.
+In [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}, we pointed a laser at a target. We had **one parameter** to adjust: the vertical position $$y\_laser$$. Our goal? Make the error $$error = y\_laser - y\_target$$ equal to zero.
 
 
 
 
-In [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}), we controlled the laser in **two dimensions**: both $$x\_laser$$ and $$y\_laser$$. Same principle, just more parameters to adjust.
+In [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}){:target="_blank"}, we controlled the laser in **two dimensions**: both $$x\_laser$$ and $$y\_laser$$. Same principle, just more parameters to adjust.
 
 In both cases, we were **directly adjusting what we wanted to fix**. The laser position was wrong, so we adjusted... the laser position. Simple.
 
 
-
-
-
 <!-- ###################################################################### -->
-
 ### The Shift: From Adjusting Positions to Building Models
 {: .no_toc }
 
@@ -118,24 +135,18 @@ Now, for a student who studied 10 hours, slept 7 hours, missed 2 classes, and sc
 **Here's the magic**: We don't adjust the student's sleep or study hours—those are fixed, observed facts. Instead, we adjust the **weights** of our model to make better predictions next time.
 
 This is what machine learning is: **finding the right weights** so your model makes accurate predictions. More precisely:
-* Fix your target in term of model's performance first
+* Fix your target in terms of model's performance first
 * Get a set of observations (this may involve cleaning, deduplicating, features engineering...)
 * Select the number of features. You may keep all the features (large number of dimensions) or keep only the most relevant (study_hours, sleep_hours, etc.)
 * Train the model = adjust the weights of each feature to make accurate predictions on 80% of the observations
 * Check the behavior of the model on unseen observations (the remaining 20%)
 
 
-
-
-
-
-
 <!-- ###################################################################### -->
-
 ### Same Math, Different Interpretation
 {: .no_toc }
 
-The beautiful thing? The mathematics we learned in Episodes [1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}) and [2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}) **apply exactly the same way**:
+The beautiful thing? The mathematics we learned in Episodes [1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"} and [2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}){:target="_blank"} **apply exactly the same way**:
 
 - In the laser game, we adjusted $$y\_laser$$ to minimize $$(y\_laser - y\_target)^2$$
 - In machine learning, we adjust $$w_1, w_2, ..., w_N$$ to minimize $$(prediction - actual)^2$$
@@ -145,12 +156,8 @@ Same gradient descent algorithm. Same update rule: $$param\_new = param\_old - \
 The only difference? Now we have **many parameters** (weights) instead of just one or two positions. And that's exactly what this episode is about: scaling gradient descent to N dimensions.
 
 
-
-
-
 <!-- ###################################################################### -->
-
-### What we'll Learn
+### What We'll Learn
 {: .no_toc }
 
 In this third, and last, Episode, we'll cover:
@@ -170,45 +177,9 @@ Ready? Let's go.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## The Pattern We've Learnt
 
 Let's recap the previous Episodes:
@@ -229,7 +200,7 @@ Let's recap the previous Episodes:
 
 Do you see the pattern? **Each dimension is independent.** We calculate the gradient for each variable separately, and we update each one using the exact same formula.
 
-In N dimensions? Same thing. Just... more of them but again, trust in you and don't try to draw a 42D spaces on a 2D sheet of paper.
+In N dimensions? Same thing. Just... more of them but again, trust yourself and don't try to draw a 42D space on a 2D sheet of paper.
 
 
 
@@ -237,7 +208,6 @@ In N dimensions? Same thing. Just... more of them but again, trust in you and do
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## What Really Is a Gradient?
 
 Before we jump to N dimensions, let's clarify this key concept.
@@ -248,12 +218,16 @@ In 2D, the gradient became a **vector** with two components:
 
 $$\nabla C = \begin{bmatrix} \frac{\partial C}{\partial x} \\ \frac{\partial C}{\partial y} \end{bmatrix}$$
 
-Don't start to grumble. You already know the word gradient. So now, when you read $$\nabla C$$ you say "gradient of C" or "grad C". And yes, vectors are written vertically. Each line correspond to one dimension. This vector points in the direction of **steepest ascent**. It's like a compass that always points "uphill". Do you remember the 1D Tilt-O-Meter? Here is an example of a 2D version:
+Don't start to grumble. You already know the word gradient. So now, when you read $$\nabla C$$ you say "gradient of C" or "grad C". And yes, vectors are written vertically. Each line corresponds to one dimension. This vector points in the direction of **steepest ascent**. It's like a compass that always points "uphill". Do you remember the 1D Tilt-O-Meter? Here is an example of a 2D version:
 
-<div align="center">
-<img src="./assets/img34.webp" alt="Wyler BlueLEVEL-2D electronic inclinometer measuring tilt along the X and Y axes" width="450" loading="lazy"/><br/>
-<span>A 2D version of the Tilt-O_Meter.</span>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img34.webp"
+    alt="Wyler BlueLEVEL-2D electronic inclinometer measuring tilt along the X and Y axes"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>A 2D version of the Tilt-O-Meter.</figcaption>
+</figure>
 
 Since we want to go **downhill** (to minimize the cost function), we move in the **opposite direction**: $$-\nabla C$$.
 
@@ -268,27 +242,36 @@ Where $$w_1, w_2, ..., w_N$$ are our N parameters (weights).
 
 Imagine... Imagine you're in the Alps, in Serre Chevalier. The name of the resort is important—otherwise this example doesn't work. You and your snowboard are at the top of the "Cucumelle" slope (a red run). Don't ask me why, but you're looking for the path with the steepest descent. Believe it or not, you're mentally computing the gradient at the spot where you're sitting. You won't traverse the slope from left to right because in that case you'd be almost perpendicular to the fall line and your speed would be limited. No—instead, you plan to point the nose of your board straight downhill, go like that for 200 meters, then carve to the right... You get the idea.
 
-Have you ever watched a drop of water in a sink? It always follows the path where the gradient is strongest. Your are doing exactly the same thing but on the snow. Additionally you may visit the local hospital later today but this is a bonus.
+Have you ever watched a drop of water in a sink? It always follows the path where the gradient is strongest. You are doing exactly the same thing but on the snow. Additionally you may visit the local hospital later today but this is a bonus.
 
-<div align="center">
-<img src="./assets/img35.webp" alt="Les Vallons chairlift arrival at Serre Chevalier, skiers and snowboarders at the foot of a snowy summit" width="450" loading="lazy"/><br/>
-<span>The start of Cucumelle (on the right) at Serre Chevalier ski resort.</span>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img35.webp"
+    alt="Les Vallons chairlift arrival at Serre Chevalier, skiers and snowboarders at the foot of a snowy summit"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The start of Cucumelle (on the right) at Serre Chevalier ski resort.</figcaption>
+</figure>
+
+
 
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## N Dimensions = N Independent Dials
 
 Now, imagine you're standing in front of a complex control panel with N dials. Each dial controls one aspect of a machine's output. Your job? Adjust all N dials until the machine produces the perfect output.
 
 
-<div align="center">
-<img src="./assets/img31.webp" alt="Airliner cockpit instrument panel covered with dials and gauges, like N dials to adjust" width="450" loading="lazy"/><br/>
-<span>N independent parameters to optimize.</span>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img31.webp"
+    alt="Airliner cockpit instrument panel covered with dials and gauges, like N dials to adjust"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>N independent parameters to optimize.</figcaption>
+</figure>
 
 Here's the beautiful part: **each dial is independent**. Turning dial #3 doesn't magically change what dial #7 does. They all contribute to the final output independently.
 
@@ -296,13 +279,13 @@ Mathematically, if we have N parameters $$w_1, w_2, ..., w_N$$, our prediction i
 
 $$\hat{y} = w_1 \cdot x_1 + w_2 \cdot x_2 + ... + w_N \cdot x_N$$
 
-There is a "hat" and you read "y-hat" to distinguish the prediction ($$\hat{y}$$) from the observation ($$y$$)
+There is a "hat" and you read "y-hat" to distinguish the prediction ($$\hat{y}$$) from the observation ($$y$$).
 
 In a more compact notation we write:
 
 $$\hat{y} = \sum_{i=1}^{N} w_i \cdot x_i$$
 
-**STOP!**. Did you *look at* the previous formula or did you *read it*? Nothing personal but I don't trust you. Could you please, give ma a favor? Say it loud : "$$y$$ hat, the value predicted by our model, is the sum for $$i$$ equal 1 to $$N$$ of each feature's value $$x_i$$ multiplied by the value of the ith knob $$w_i$$".
+**STOP!** Did you *look at* the previous formula or did you *read it*? Nothing personal but I don't trust you. Could you please do me a favor? Say it loud: "$$y$$ hat, the value predicted by our model, is the sum for $$i$$ equal 1 to $$N$$ of each feature's value $$x_i$$ multiplied by the value of the ith knob $$w_i$$".
 
 The error is now:
 
@@ -314,16 +297,20 @@ $$C = \frac{1}{2} \cdot error^2 = \frac{1}{2} \left( \sum_{i=1}^{N} w_i \cdot x_
 
 Again... Do not start to grumble. Remember the Alamo and remember what we had in 2D. It looked like that:
 
-<div align="center">
-<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
-<!-- <span>N independent parameters to optimize.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img21.webp"
+    alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>In 2D, the cost C was built from two errors, err_x and err_y.</figcaption>
+</figure>
 
-Then we said that expression of $$C$$ with the square root was too complicated and we wrote : $$C = \frac{1}{2} \cdot ({error\_x}^2 + {error\_y}^2)$$. What you see above is nothing more than the same expression but in N rather than 2 dimensions.
+Then we said that expression of $$C$$ with the square root was too complicated and we wrote: $$C = \frac{1}{2} \cdot ({error\_x}^2 + {error\_y}^2)$$. What you see above is nothing more than the same expression but in N rather than 2 dimensions.
 
-Again, don't look at, read the math formula and said it loud as if you were explaining it to your invisible friend (good luck if your mother or wife rush into the room and ask you "what's going on here!")
+Again, don't look at, read the math formula and say it loud as if you were explaining it to your invisible friend (good luck if your mother or wife rushes into the room and ask you "what's going on here!")
 
-To minimize this cost in N dimensions, we need to compute the gradient with respect to **each** parameter $$w_i$$ :
+To minimize this cost in N dimensions, we need to compute the gradient with respect to **each** parameter $$w_i$$:
 
 $$\frac{\partial C}{\partial w_i} = error \cdot x_i$$
 
@@ -339,7 +326,6 @@ See? It's exactly what we did in 1D and 2D. Just... repeated N times.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## The Scale Problem
 
 Now, here's where things get tricky. And this is **crucial** for real-world applications.
@@ -360,7 +346,7 @@ If all weights start at 1.0, the prediction is:
 
 $$\hat{y} = 1 \cdot 10 + 1 \cdot 7 + 1 \cdot 2 + 1 \cdot 75 = 94$$
 
-**Do you see the problem?** The "previous exam score" contributes $$\frac{75}{94}$$ to the prediction, while "study hours" only contributes for $$\frac{10}{94}$$. The gradient will be dominated by $$w_4$$ because $$x_4$$ is so much larger!
+**Do you see the problem?** The "previous exam score" contributes $$\frac{75}{94}$$ to the prediction, while "study hours" only contributes $$\frac{10}{94}$$. The gradient will be dominated by $$w_4$$ because $$x_4$$ is so much larger!
 
 Let's see what happens to the gradients:
 
@@ -370,7 +356,7 @@ $$\frac{\partial C}{\partial w_4} = error \cdot 75$$
 
 The gradient for $$w_4$$ is **7.5 times larger** than for $$w_1$$, not because $$w_4$$ is more important, but simply because the feature values are on **different scales**.
 
-This causes a nasty problem: gradient descent will spend most of its effort adjusting $$w\_4$$ and will barely touch $$w\_1$$, $$w\_2$$, and $$w\_3$$.
+This causes a nasty problem: gradient descent will spend most of its effort adjusting $$w_4$$ and will barely touch $$w_1$$, $$w_2$$, and $$w_3$$.
 
 <!-- <div align="center">
 <img src="./assets/img32.webp" alt="Two plots of cost convergence over 1000 iterations: with normalization the cost drops almost instantly, without it slowly" width="600" loading="lazy"/><br/>
@@ -380,14 +366,7 @@ This causes a nasty problem: gradient descent will spend most of its effort adju
 Visually, imagine trying to navigate down a long, narrow valley. If the scales are different, gradient descent will "**zigzag**" down the valley instead of taking the direct path. It's inefficient and slow.
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
-
 ### Let's Play with Python
 {: .no_toc }
 
@@ -631,10 +610,14 @@ print(f"  Final distance to minimum: {dist_norm[-1]:.6f}")
 print(f"  Iterations to converge: {len(x_norm)}")
 ```
 
-<div align="center">
-<img src="./assets/img33.webp" alt="Contour plots comparing descent paths without normalization (elongated valley) and with it (direct path), and convergence speed" width="800" loading="lazy"/><br/>
-<span>Without normalization: zigzag descent. With normalization: straight path.</span>
-</div>
+<figure style="max-width: 800px; margin: auto; text-align: center;">
+<img src="./assets/img33.webp"
+    alt="Contour plots comparing descent paths without normalization (elongated valley) and with it (direct path), and convergence speed"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Without normalization: zigzag descent. With normalization: straight path.</figcaption>
+</figure>
 
 
 **Without normalization**, gradient descent takes tiny steps along the narrow dimension and huge steps along the wide dimension. It zigzags down the valley, wasting time and iterations.
@@ -656,7 +639,6 @@ Feature normalization.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Feature Normalization
 
 The idea is simple: **put all features on the same scale** before training.
@@ -673,7 +655,7 @@ After standardization, each feature has:
 - Mean = 0
 - Standard deviation = 1
 
-This puts all features on equal footing. Now the gradients reflect the **true importance** of each feature, not just their relatives scales.
+This puts all features on equal footing. Now the gradients reflect the **true importance** of each feature, not just their relative scales.
 
 **Side Note:** Another popular method is min-max scaling where we write
 
@@ -685,14 +667,11 @@ Sorry to insist. Do **NOT** look at the formula. Read it, explain it to yourself
 Standardization is generally preferred because it handles outliers. Outliers are the guys that are very far from average. Think of Victor Wembanyama, 2.24m, in a bus of supporters. Anyway, standardization is better because it is less sensitive to the exact min/max values in our dataset.
 
 
-
-
 <!-- ###################################################################### -->
-
 ### Let's play with Python
 {: .no_toc }
 
-Let's build a complete example with real code to predicting student exam scores. We'll predict final exam scores based on four features, and we'll compare gradient descent **with** and **without** feature normalization.
+Let's build a complete example with real code to predict student exam scores. We'll predict final exam scores based on four features, and we'll compare gradient descent **with** and **without** feature normalization.
 
 ```python
 import numpy as np
@@ -842,18 +821,17 @@ print(f"Cost reduction with normalization: {cost_norm[0]:.2f} → {cost_norm[-1]
 print("\nConclusion: Normalization allows faster convergence and larger learning rates!")
 ```
 
-<div align="center">
-<img src="./assets/img32.webp" alt="Two plots of cost convergence over 1000 iterations: with normalization the cost drops almost instantly, without it slowly" width="900" loading="lazy"/><br/>
-<span>Gradient descent with and without normalization.</span>
-</div>
-
-
-
-
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img32.webp"
+    alt="Two plots of cost convergence over 1000 iterations: with normalization the cost drops almost instantly, without it slowly"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Gradient descent with and without normalization.</figcaption>
+</figure>
 
 
 <!-- ###################################################################### -->
-
 ### What This Code Shows
 {: .no_toc }
 
@@ -870,22 +848,9 @@ Notice how in the log-scale plot, the green line (normalized) drops like a stone
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Few Words About the Vector Notation
 
 The elegant way. Now that we understand the concept, let's write it in clean vector notation. This is how you'll see gradient descent written in textbooks and papers.
@@ -937,16 +902,13 @@ That's it. One line. Beautiful.
 This vectorized form is not only elegant—it's also **much faster** to compute because modern libraries (NumPy, PyTorch, TensorFlow) are optimized for matrix operations.
 
 
-
-
-
-
-
-
+<!-- ###################################################################### -->
 ### Numerical Application
-Let's make one update by hand. Just to make sure we understand how the previous formulas are translated with values. Let's take a case where we have :
+{: .no_toc }
+
+Let's make one update by hand. Just to make sure we understand how the previous formulas are translated with values. Let's take a case where we have:
 * 3 observations. $$M = 3$$.
-* 4 features (including bias = 1). $$N = 4$$
+* 4 features (including bias = 1). $$N + 1 = 4$$
 
 
 ***Excuse me... Including bias blah blah blah? Never heard about this guy... Can you tell me more?***
@@ -1090,7 +1052,7 @@ Let's first compute $$\mathbf{X}^T \mathbf{e}$$:
 
 $$\begin{aligned}
 \mathbf{X}^T \mathbf{e} & = \begin{bmatrix}1 & 1 & 1 \\ 2 & 0 & -1 \\ 1 & 3 & 2 \\ 0 & 1 & 2 \end{bmatrix} \cdot \begin{bmatrix} -3.5\\ 6\\ 3.5 \end{bmatrix} \\
-\mathbf{X}^T \mathbf{e} & = \begin{bmatrix} 6 \\ -10.5 \\ 18 \\ 13 \end{bmatrix}
+\mathbf{X}^T \mathbf{e} & = \begin{bmatrix} 6 \\ -10.5 \\ 21.5 \\ 13 \end{bmatrix}
 \end{aligned}$$
 
 
@@ -1113,7 +1075,7 @@ $$
 *Third component*
 
 $$
-1(-3.5) + 3(6) + 2(3.5) = 18
+1(-3.5) + 3(6) + 2(3.5) = 21.5
 $$
 
 *Fourth component*
@@ -1130,7 +1092,7 @@ $$
 \begin{bmatrix}
 2 \\
 -3.5 \\
-6 \\
+7.167 \\
 4.333
 \end{bmatrix}
 $$
@@ -1149,29 +1111,17 @@ If we choose a learning rate $$\alpha=0.1$$ we can write:
 
 
 $$\begin{aligned}
-\mathbf{w}_{\text{new}} & = \begin{bmatrix} 0.5 \\ -1.0 \\ 2.0 \\ 0.5 \end{bmatrix} - 0.1 \cdot \begin{bmatrix} 2 \\ -3.5 \\ 6 \\ 4.333 \end{bmatrix} \\
-\mathbf{w}_{\text{new}} & = \begin{bmatrix} 0.5 - 0.2 \\ -1.0 + 0.35 \\ 2.0 - 0.6 \\ 0.5 - 0.4333 \end{bmatrix} \\
-\mathbf{w}_{\text{new}} & = \begin{bmatrix}0.3 \\ -0.65 \\ 1.4 \\ 0.0667 \end{bmatrix}
+\mathbf{w}_{\text{new}} & = \begin{bmatrix} 0.5 \\ -1.0 \\ 2.0 \\ 0.5 \end{bmatrix} - 0.1 \cdot \begin{bmatrix} 2 \\ -3.5 \\ 7.167 \\ 4.333 \end{bmatrix} \\
+\mathbf{w}_{\text{new}} & = \begin{bmatrix} 0.5 - 0.2 \\ -1.0 + 0.35 \\ 2.0 - 0.7167 \\ 0.5 - 0.4333 \end{bmatrix} \\
+\mathbf{w}_{\text{new}} & = \begin{bmatrix}0.3 \\ -0.65 \\ 1.2833 \\ 0.0667 \end{bmatrix}
 \end{aligned}$$
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## A Word About High Dimensions
 
 ***Does this really work in 1_000 dimensions? Or 10_000?***
@@ -1180,7 +1130,7 @@ Yes, with a caveat however... The principle is exactly the same. But a few thing
 
 1. **It gets slower**: More dimensions mean more computations per iteration. But the algorithm still converges.
 
-2. **You need more data**: The "[curse of dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality)" means that high-dimensional spaces are sparse. You need more training examples to learn reliable patterns.
+2. **You need more data**: The "[curse of dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality){:target="_blank"}" means that high-dimensional spaces are sparse. You need more training examples to learn reliable patterns.
 
 3. **Local minima become common**: In high dimensions, especially with non-linear models (neural networks), there are many valleys. Gradient descent might get stuck in a **local minimum** instead of finding the global one. But modern techniques (momentum, adaptive learning rates) help a lot.
 
@@ -1188,8 +1138,7 @@ Yes, with a caveat however... The principle is exactly the same. But a few thing
 
 But the core idea—compute the gradient, take a step downhill—remains unchanged.
 
-**Side Note:** More dimentions (more features) is not means better model. Here like in many other places "Perfect is the enemy of good". Next rainy Saturday morning look for **PCA**. Basically the idea is that most of the time Paretto is right and 20% of the dimensions explains 80% of the model and it is most of the time better to work with smaller number of dimmensions. Then, if it is still raining Sunday morning look for **features engineering**. Here the idea is that, quite often, it is smart to compose a new dimension with 3 dimensions and to get rid of the latters.
-
+**Side Note:** More dimensions (more features) does not mean a better model. Here like in many other places "Perfect is the enemy of good". Next rainy Saturday morning look for **PCA**. Basically the idea is that most of the time Pareto is right and 20% of the dimensions explains 80% of the model and it is most of the time better to work with smaller number of dimensions. Then, if it is still raining Sunday morning look for **features engineering**. Here the idea is that, quite often, it is smart to compose a new dimension with 3 dimensions and to get rid of the latter.
 
 
 
@@ -1197,7 +1146,6 @@ But the core idea—compute the gradient, take a step downhill—remains unchang
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Summary
 
 * **Gradient descent generalizes beautifully**: The same principle from 1D and 2D extends to N dimensions. Compute partial derivatives for each parameter, update each one independently.
@@ -1208,7 +1156,7 @@ But the core idea—compute the gradient, take a step downhill—remains unchang
 
 * **Normalization fixes the scale problem**: Standardization (z-score) or min-max scaling puts all features on equal footing. This allows faster convergence and larger learning rates.
 
-* **Vectorized notation is elegant and fast**: Writing gradient descent in matrix form ($$\mathbf{w} := \mathbf{w} - \alpha \cdot \nabla C(\mathbf{w})$$ is not only cleaner but also much faster to compute.
+* **Vectorized notation is elegant and fast**: Writing gradient descent in matrix form ($$\mathbf{w} := \mathbf{w} - \alpha \cdot \nabla C(\mathbf{w})$$) is not only cleaner but also much faster to compute.
 
 * **The zigzag problem**: Without normalization, gradient descent zigzags through long, narrow valleys. With normalization, it takes the direct path.
 
@@ -1220,7 +1168,6 @@ But the core idea—compute the gradient, take a step downhill—remains unchang
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Q&A - Checking for Understanding
 
 * Why is feature normalization so important in N-dimensional gradient descent? What happens if you forget to normalize your features?
@@ -1245,12 +1192,11 @@ But the core idea—compute the gradient, take a step downhill—remains unchang
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## What Is Next?
 
-* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}): where we discuss the gradient descent in 1D
-* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}): where we discuss the gradient descent in 2D
-* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}): where we generalize the gradient descent to N dimensions
+* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}: where we discuss the gradient descent in 1D
+* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}){:target="_blank"}: where we discuss the gradient descent in 2D
+* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}){:target="_blank"}: where we generalize the gradient descent to N dimensions
 
 
 Now that you understand the fundamentals of gradient descent, you're ready to explore more advanced topics:
@@ -1260,12 +1206,16 @@ Now that you understand the fundamentals of gradient descent, you're ready to ex
 - Regularization techniques (L1, L2)
 - Gradient descent in neural networks (backpropagation)
 
-I recommend [this book](https://www.amazon.fr/dp/2100847686) (39€, Nov 2025) for your next steps.
+I recommend [this book](https://www.amazon.fr/dp/2100847686){:target="_blank"} (39€, Nov 2025) for your next steps.
 
-<div align="center">
-<img src="./assets/img38.webp" alt="Cover of Machine Learning avec Scikit-Learn, 3e édition, by Aurélien Géron, O'Reilly and Dunod, with a salamander" width="225" loading="lazy"/><br/>
-<span>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</span>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img38.webp"
+    alt="Cover of Machine Learning avec Scikit-Learn, 3e édition, by Aurélien Géron, O'Reilly and Dunod, with a salamander"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, the next step after this series.</figcaption>
+</figure>
 
 It covers all the topics above (and much more) with clear explanations and practical code examples. You now have the foundations to understand everything in that book. Pay attention to the Edition number. Personally I prefer the English version because you read the words used by the ML community. There are other books but then the cost is clearly a problem (72€, 60€... They are crazy...).
 
@@ -1275,10 +1225,9 @@ It covers all the topics above (and much more) with clear explanations and pract
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Webliography
 
-* [JupyterLab](https://jupyter.org/try-jupyter/lab/). Where you can paste the scripts above.
-* [Machine Learning avec Scikit-Learn](https://www.amazon.fr/dp/2100847686)
-* [Flatland: A Romance of Many Dimensions by Edwin A. Abbott](https://www.amazon.fr/Flatland-Romance-Dimensions-Edwin-Abbott/dp/B0875SRH84)
-* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+* [JupyterLab](https://jupyter.org/try-jupyter/lab/){:target="_blank"}. Where you can paste the scripts above.
+* [Machine Learning avec Scikit-Learn](https://www.amazon.fr/dp/2100847686){:target="_blank"}
+* [Flatland: A Romance of Many Dimensions by Edwin A. Abbott](https://www.amazon.fr/Flatland-Romance-Dimensions-Edwin-Abbott/dp/B0875SRH84){:target="_blank"}
+* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
