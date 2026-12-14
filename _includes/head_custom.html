@@ -19,6 +19,39 @@
   Edit _sass/custom/custom.scss to change them; do not add a separate <link> again.
 {% endcomment %}
 
+{% comment %}
+  "/" focuses the search box, like rustdoc (issue #106). The placeholder comes from
+  _includes/search_placeholder_custom.html. Ignored while typing in a field or with a
+  modifier key. Escape clears the box, leaves it and hides the results overlay. On touch screens (no keyboard),
+  the placeholder drops the shortcut hint.
+{% endcomment %}
+<script>
+  document.addEventListener('keydown', function (e) {
+    var input = document.getElementById('search-input');
+    if (!input) return;
+    var t = e.target;
+    var typing = t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
+    if (e.key === '/' && !typing && !e.ctrlKey && !e.altKey && !e.metaKey) {
+      e.preventDefault();
+      document.getElementById('main-header').classList.add('nav-open');
+      input.focus();
+    } else if (e.key === 'Escape' && t === input) {
+      /* The theme's focusout handler throws when focus goes nowhere (relatedTarget null),
+         so its search overlay stays: remove it here. No // comments: the HTML is compressed
+         onto one line. */
+      input.value = '';
+      input.blur();
+      document.documentElement.classList.remove('search-active');
+    }
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var input = document.getElementById('search-input');
+    if (input && window.matchMedia('(hover: none)').matches) {
+      input.placeholder = 'Rechercher sur 40tude.fr';
+    }
+  });
+</script>
+
 {% assign math = page.math | default: layout.math | default: site.math %}
 
 {% case math %}
