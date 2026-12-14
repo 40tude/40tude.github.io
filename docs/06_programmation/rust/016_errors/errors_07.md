@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 327
 date               : 2025-09-20 18:07:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:10:39
 ---
 
 
@@ -530,8 +530,8 @@ mod my_api {
     }
 
     fn load_config(path: &str) -> Result<Config> {
-        let data = read_to_string(path).map_err(ConfigError::Io)?;
-        let cfg = serde_json::from_str::<Config>(&data).map_err(ConfigError::Parse)?;
+        let data = read_to_string(path)?;
+        let cfg = serde_json::from_str::<Config>(&data)?;
         Ok(cfg)
     }
 

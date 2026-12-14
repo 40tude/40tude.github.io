@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 330
 date               : 2025-09-20 18:10:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:10:39
 ---
 
 
@@ -292,7 +292,7 @@ Here is what I can see in VSCode:
 <!-- <span>Optional comment</span> -->
 </div>
 
-* In `main()`, `my_lib::list_files()` is called with an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) which is a path to an empty directory. No surprise, we print a message and the application exit.
+* In `main()`, `listing::list_files()` is called with an [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) which is a path to an empty directory. No surprise, we print a message and the application exit.
 
 
 

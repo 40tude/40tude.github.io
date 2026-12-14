@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:10:39
 ---
 
 
@@ -384,7 +384,7 @@ mod math_utils {
 
     // Functions that return Result<_, MathError>
     pub fn divide(a: f64, b: f64) -> Result<f64, MathError> {
-        if b == f64::EPSILON { Err(MathError::DivisionByZero { numerator: a }) } else { Ok(a / b) }
+        if b.abs() < f64::EPSILON { Err(MathError::DivisionByZero { numerator: a }) } else { Ok(a / b) }
     }
 
     pub fn log10(x: f64) -> Result<f64, MathError> {
@@ -432,7 +432,7 @@ If we run this:
 * There is no problem with the first `divide()`
 * The second `divide()` returns an `Err(MathError::DivisionByZero)` and the `?` bubbles up the error to the caller
 * The `println!()` with `bad_ratio` is never executed
-* Back in `main()`, "Ooops, division by zero" is printed, thanks to `Display` implementation for `MathError`
+* Back in `main()`, "Error: Cannot divide 5 by zero" is printed, thanks to `Display` implementation for `MathError`
 * Just for the fun, at this point, we return 42 and exit.
 
 
