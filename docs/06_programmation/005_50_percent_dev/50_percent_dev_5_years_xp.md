@@ -3,15 +3,15 @@ published: true
 author: 40tude
 lang: en-US
 layout: default
-title: "Half of All Developers Have Less Than 5 Years of Experience: Myth, Reality, and Why It Matters - 00"
-description: "Half of all developers have less than five years of experience? Where the claim comes from and what the 2017 to 2025 survey data really says."
+title: "Developer Experience 2025: SlashData, Surveys - 00"
+description: "Do half of all developers have under 5 years of experience? SlashData 2025 (47.2M devs) and Stack Overflow survey data from 2017 to 2025."
 image: docs/06_programmation/005_50_percent_dev/assets/img03.webp
 twitter:
   card: summary_large_image
 parent: "Programmation"
 # nav_order: 35
 date:               2026-02-15 22:00:00
-last_modified_date: 2026-12-14 00:04:55
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 

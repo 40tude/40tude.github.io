@@ -1,13 +1,13 @@
 ---
 lang: fr
 layout: default
-title: "Corps cétoniques : définition, production et cétose"
-description: "C'est quoi, les corps cétoniques ? Comment le foie les fabrique à partir des graisses, les trois molécules, et combien de jours de jeûne avant la cétose."
+title: "Corps cétoniques : c'est quoi ? Définition simple"
+description: "Corps cétoniques : définition simple, les 3 molécules (acétone, acétoacétate, bêta-hydroxybutyrate), leur production par le foie et la cétose."
 image: docs/99_divers/007_corps_cetoniques/assets/corps_cetoniques.webp
 parent : "Divers"
 #math: mathjax
 date:               2024-11-15 18:00:00
-last_modified_date: 2026-11-30 22:44:34
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 # Corps cétoniques

@@ -2,13 +2,13 @@
 published: true
 lang: en-US
 layout: default
-title: "Hexagonal Architecture in Rust: A Beginner’s Guide - 00"
-description: "Learn how to structure your Rust code with ports, adapters, and clean separation of concerns using practical examples."
+title: "Hexagonal Architecture in Rust: Ports and Adapters - 00"
+description: "Hexagonal architecture in Rust for beginners: ports, adapters and a domain you can test, built step by step from a practical example."
 image: docs/06_programmation/rust/024_hexagonal/assets/img00.webp
 parent: "Rust"
 nav_order: 520
 date:               2026-01-24 15:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 

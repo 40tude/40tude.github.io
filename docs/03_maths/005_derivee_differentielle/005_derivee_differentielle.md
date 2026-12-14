@@ -1,14 +1,14 @@
 ---
 lang: fr
 layout: default
-title: "Dérivée et différentielle"
-description: "Dérivée et différentielle avec les mains : l'équation de la tangente, les règles de calcul et quelques exemples pour enfin sentir la différence."
+title: "Dérivée et différentielle : la différence expliquée"
+description: "Quelle différence entre dérivée et différentielle ? Une explication avec les mains : tangente, règles de calcul et exemples pour enfin la sentir."
 image: docs/03_maths/005_derivee_differentielle/assets/Capture-d’écran-2014-05-08-à-16.53.51.webp
 parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2014-05-08 19:06:36
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 # Dérivée et différentielle

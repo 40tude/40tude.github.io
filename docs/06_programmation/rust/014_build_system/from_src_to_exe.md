@@ -2,14 +2,14 @@
 published: true
 lang: en-US
 layout: default
-title: "Rust Build System: From Source File to Executable - 00"
-description: "Rust build system, episode 00: how Cargo, rustc and the linker turn one or more source files into an .exe, with external crates, features, and build tips."
+title: "Rust to .exe: How Cargo, rustc and the Linker Build It - 00"
+description: "How a Rust executable gets built: what cargo build does, how rustc and the MSVC linker turn .rs files into an .exe, plus crates and features."
 image: docs/06_programmation/rust/014_build_system/assets/img_00.webp
 parent: "Rust"
 #math: mathjax
 nav_order: 220
 date               : 2025-08-25 14:45:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 01:51:58
 ---
 
 # From Source File to Executable: A Gentle Walk Through the Rust Build System

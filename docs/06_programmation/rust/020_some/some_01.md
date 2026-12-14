@@ -2,13 +2,13 @@
 published: true
 lang: en-US
 layout: default
-title: "Option in Rust: 15 Examples from Beginner to Advanced - 01"
-description: "Rust Option with runnable Playground examples, part 1: the ? operator, unwrap_or defaults, map, and_then chaining and match guards."
+title: "Rust Option and Some(): 15 Examples - 01"
+description: "What is Some() in Rust? Option<T> with runnable Playground examples: the ? operator, unwrap_or, map, and_then chaining and match guards."
 image: docs/06_programmation/rust/020_some/assets/img00.webp
 parent: "Rust"
 nav_order: 301
 date:               2025-12-05 10:00:00
-last_modified_date: 2026-12-12 22:24:27
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 # `Option<T>` in Rust: 15 Examples from Beginner to Advanced

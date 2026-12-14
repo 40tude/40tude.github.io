@@ -2,14 +2,14 @@
 published: true
 lang: en-US
 layout: default
-title: "Rust, Winit & Pixels: Understanding GPU Selection and Performance - 00"
-description: A beginner-friendly guide to exploring GPU backends in Rust using Pixels, Winit, and wgpu.
+title: "Rust wgpu, Winit & Pixels: Pick the iGPU or dGPU - 00"
+description: "Which GPU and backend does wgpu pick? With winit and pixels in Rust, choose the iGPU or dGPU, DX12 or Vulkan, and the VSync present mode."
 image: docs/06_programmation/rust/017_game_of_life/assets/img00_gpu.webp
 parent: Rust
 #math: mathjax
 nav_order: 425
 date               : 2025-11-02 07:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 01:51:58
 ---
 
 

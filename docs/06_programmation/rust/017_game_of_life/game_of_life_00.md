@@ -2,14 +2,14 @@
 published: true
 lang: en-US
 layout: default
-title: "Building Conway’s Game of Life in Rust with Pixels and Winit - 00"
-description: A beginner-friendly guide to using the Pixels and Winit crates to create a graphical version of Conway’s Game of Life in Rust.
+title: "Rust Pixels Crate Tutorial: Game of Life with Winit - 00"
+description: "Learn the Rust pixels crate with winit by building Conway's Game of Life: open a window, draw into the frame buffer and run the game loop."
 image: docs/06_programmation/rust/017_game_of_life/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 420
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 01:51:58
 ---
 
 

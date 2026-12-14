@@ -2,13 +2,13 @@
 published: true
 lang: en-US
 layout: default
-title: "How to Read the Rust std Documentation - 00"
-description: "Rust std docs feel cryptic? Learn to read them step by step: page anatomy, generic signatures, where clauses, Fn traits, with exercises."
+title: "Rust std Docs: How to Read the Standard Library - 00"
+description: "Rust std docs feel cryptic? Learn to read doc.rust-lang.org/std: page anatomy, generic signatures, where clauses and Fn traits, with exercises."
 image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-14 01:51:58
 ---
 
 
