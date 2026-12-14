@@ -10,6 +10,16 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 doc (author): re-split of a series already in episodes (5 -> 7). Treat the
+  whole series as one long article: renumber the files (`doc_00` to `doc_06`), keep the
+  existing `date` values (new files only get +N min), renumber the side files that carry
+  the episode number (Cargo examples `epNN_*`, their header comments and the mentions in
+  the text), and fix the series index page ("5 episodes").
+* 2026-12-14 doc (author): code-heavy series. `words2read` ignores code, so the rule gave
+  4-5 episodes while the displayed reading time (`_includes/reading-time.html`, all words
+  at 225/min, folded solutions included) reached 34 min. The author set the target on the
+  displayed time instead. For such articles, estimate both in the plan, and record the
+  choice as a deliberate gap in the plan and the #93 comment.
 * 2026-12-14 gradient-descent-nd: the body already called the other articles of its series
   "Episode 1" and "Episode 2" (1D, 2D), which collides with the split's "Episode 00/01".
   While planning, grep the body for `Episode|Épisode|Part ` and flag such a collision in
