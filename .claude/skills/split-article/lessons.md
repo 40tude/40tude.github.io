@@ -10,6 +10,19 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 traits (author): re-split where one `##` section ("Blanket Implementation",
+  ~31 min displayed) held six `###` sub-sections, each a complete demo (running, code,
+  explanations, exercise, summary). Instead of an oversized episode, propose promoting the
+  `###` to `##` (and their `####` to `###`), then cut between them. It is a cut inside a
+  section: ask the author first. Anchors do not change, kramdown derives the ids from the
+  heading text. Result: 19 and 16 min instead of one ~34-min episode.
+* 2026-12-14 traits: re-split of an existing series by script. Take each episode's body
+  after `{:toc}`, drop the part-marker H2s and the old `## To Be Continued`, split on `## `,
+  and regenerate all the glue (front matter, callout, TL;DR, previous paragraph, part H2,
+  "To be continued", table). Then compare the non-empty lines before and after (multiset
+  difference): only replaced glue and repaired links may be missing. That check was enough
+  for 10 episodes.
+
 * 2026-12-14 errors: displayed reading time of a code-heavy series. Jekyll's
   `number_of_words` counts the rendered HTML, highlighted code included (its `<span class>`
   attributes too): 1.4 to 1.7 times the Markdown words. To plan on the displayed time,
