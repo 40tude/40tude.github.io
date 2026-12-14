@@ -1,6 +1,6 @@
-// cargo run --example ep02_ex01_sum
+// cargo run --example ep03_ex01_sum
 
-// Episode 02, Exercise 01: Following Deref Chains and Traits
+// Episode 03, Exercise 01: Following Deref Chains and Traits
 //
 // numbers           : Vec<i32>
 // .iter()           : slice method, reached through deref coercion (Vec<T>: Deref<Target = [T]>)

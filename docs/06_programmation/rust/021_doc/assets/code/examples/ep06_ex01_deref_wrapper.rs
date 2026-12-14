@@ -1,6 +1,6 @@
-// cargo run --example ep04_ex01_deref_wrapper
+// cargo run --example ep06_ex01_deref_wrapper
 
-// Episode 04, Exercise 01: Analyzing a Deref Implementation
+// Episode 06, Exercise 01: Analyzing a Deref Implementation
 //
 // Deref with Target = T: a Wrapper<T> behaves like a T when we READ it.
 // w.len(): Wrapper has no len(), the compiler follows Deref to String and finds String::len.

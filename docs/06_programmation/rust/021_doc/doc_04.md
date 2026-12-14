@@ -3,12 +3,12 @@ published: true
 lang: en-US
 layout: default
 title: "How to Read the Rust std Documentation - 04"
-description: "How to read the Rust std documentation, episode 04: associated types, lifetimes, the ?Sized bound, marker traits, and a doc-reading cheat sheet."
+description: "How to read the Rust std documentation, episode 04: generic signatures, where clauses and the Fn, FnMut and FnOnce traits, with exercises."
 image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 16:35:25
+last_modified_date: 2026-12-14 16:39:14
 ---
 
 
@@ -24,18 +24,20 @@ last_modified_date: 2026-12-14 16:35:25
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
 >
 > **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
 > * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
 > * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code.
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Fixing a compilation error with the docs, a quick reference, and the Part 1 exercises.
 >
 > **🔵 Part 2: Generics and Trait Bounds**
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Generic signatures, `where` clauses and the `Fn` traits.
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) **(you are here)**: Generic signatures, `where` clauses, the `Fn` traits, and the Part 2 exercises.
 >
 > **🔴 Part 3: Advanced Patterns**
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) **(you are here)**: Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> * [Episode 05]({%link docs/06_programmation/rust/021_doc/doc_05.md%}): Associated types, lifetimes, `?Sized`, deref coercion, multiple trait bounds and marker traits.
+> * [Episode 06]({%link docs/06_programmation/rust/021_doc/doc_06.md%}): The Part 3 exercises, a complete analysis of our code, a cheat sheet, and the conclusion.
 
 
 <!-- ###################################################################### -->
@@ -43,22 +45,26 @@ last_modified_date: 2026-12-14 16:35:25
 ## TL;DR
 {: .no_toc }
 
-- **Associated types** (`type Item`) vs **generics** (`<T>`):
-  - associated = one impl per type
-  - generics = multiple impls possible
-- **Lifetimes** (`'a`, `'_`): "references have scopes".
-  - `'_` = "compiler tracks it"
-  - `'static` = "lives forever"
-- **`?Sized`**: removes the default `Sized` bound, allows DSTs like `str` or `[T]`
-- **Deref coercion** in depth: the `Deref` trait and its `type Target`
-- **Multiple trait bounds**: the `+` means "and" (`Iterator + Clone + Send`)
-- **Marker traits** (`Send`, `Sync`, `Copy`, `Unpin`): no methods, just compile-time guarantees
-- A complete analysis of our code, line by line, and a doc-reading cheat sheet
+- `<B, F>` between angle brackets declare type parameters (placeholders). Usual letters: `T` type, `F` function, `B` the type we map to, `E` error, `K`/`V` key/value
+- `fn map<B, F>(self, f: F) -> Map<Self, F>`: `self` means `.map()` consumes the iterator and returns a new one
+- The `where` clause is the contract: what the type parameters must be able to do (`F: FnMut(Self::Item) -> B`)
+- `Self::Item` is the type the iterator yields (`&Option<i32>` for our `Iter`)
+- `Fn` / `FnMut` / `FnOnce`, closure traits (can [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) multiple times? can mutate? can consume?)
+- `Option::filter` asks for `P: FnOnce(&T) -> bool`. Bounds like `Destruct` and `Sized` can often be ignored for everyday code
+- `|&n| n > 10` and `|n| *n > 10`: same closure, pattern matching vs manual dereference
+- The signature tells you everything
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
 <span>Great Scott!</span>
 </div>
+
+{: .fortytude-title }
+> A word for true beginners
+>
+> Part 1 was a green run 🟢. Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1, in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}).
+>
+> And if you read Part 2 and get lost along the way, don't panic. This is normal: Rust is a big language, and nobody learns it in one go. Close the tab, have fun, write programs, hit your first walls, then come back. The same lines will make much more sense.
 
 
 <!-- ###################################################################### -->
@@ -71,118 +77,210 @@ last_modified_date: 2026-12-14 16:35:25
 
 
 
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 🔴 Part 3: Advanced Patterns
+In the [previous episode]({%link docs/06_programmation/rust/021_doc/doc_03.md%}), we fixed a compilation error with the docs and closed 🟢 Part 1 with exercises. We now start 🔵 Part 2: generic signatures.
 
 
 
 <!-- ###################################################################### -->
-## Associated Types vs. Generic Type Parameters
+<!-- ###################################################################### -->
+## 🔵 Part 2: Generics and Trait Bounds
 
-**Marty:** You mentioned `Self::Item` earlier (see "Understanding `where` Clauses" in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#understanding-where-clauses)). How is that different from just using a generic [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) `<T>`?
 
-**Emmett:** Great question. Compare these two approaches:
 
-**Generic type parameter:**
+
+<!-- ###################################################################### -->
+## The Map Method: Our First Generic Signature
+
+**Marty:** Okay, next up is `.map()`.
+
 ```rust
-trait Container<T> {
-    fn get(&self) -> T;
+fn main() {
+    let numbers = vec![Some(1), Some(15), Some(25), None, Some(5)];
+
+    // Filter keeps only Some(v) where the predicate is true
+    let filtered: Vec<Option<i32>> = numbers
+        .iter()
+        .map(|&opt| opt.filter(|&n| n > 10))
+        .collect();
+
+    println!("Raw numbers: {:?}", numbers);
+    println!("Filtered   : {:?}", filtered);
 }
 ```
 
-**Associated type:**
-```rust
-trait Container {
-    type Item;
-    fn get(&self) -> Self::Item;
-}
-```
-
-The key difference: with generics, you can implement the same trait multiple times for different `T`:
-
-```rust
-impl Container<i32> for MyStruct { ... }
-impl Container<String> for MyStruct { ... }  // Both valid!
-```
-
-With associated types, there's exactly ONE implementation per type:
-
-```rust
-impl Container for MyStruct {
-    type Item = i32;
-    fn get(&self) -> i32 { ... }
-}
-// Can't also impl Container for MyStruct with Item = String
-```
-
-**Marty:** So `Iterator` uses an associated type because each iterator type yields exactly one kind of item?
-
-**Emmett:** Precisely. A `std::slice::Iter<'_, i32>` (what `.iter()` returns on a `Vec<i32>`) always yields `&i32`. It wouldn't make sense to have it also yield `&String`. The associated type locks it in.
-
-There is a practical benefit for us, readers and users. Since there is only one possible `Item`, the compiler always knows it: we never have to say which one we want. With a generic trait implemented several times, we would have to write a type annotation to pick the right implementation. Exercise 00 shows both cases.
 
 
+Let me hover over it...
 
+<div align="center">
+<img src="./assets/img43.webp" alt="VS Code hover on map(): pub trait Iterator, pub fn map, Self = Iter of Option of i32, takes a closure and creates an iterator" width="600" loading="lazy"/><br/>
+<!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
+</div>
 
-
-
-
-
-<!-- ###################################################################### -->
-## Reading Associated Types in Docs
-
-**Marty:** How do I find out what the associated types are for a given type?
-
-**Emmett:** In the docs, when you look at a type's "Trait implementations", you'll see lines like:
 
 ```text
-impl<T, A> IntoIterator for Vec<T, A>
+core::iter::traits::iterator::Iterator
+pub trait Iterator
+pub fn map<B, F>(self, f: F) -> Map<Self, F>
 where
-    A: Allocator,
-    type Item = T
-    type IntoIter = IntoIter<T, A>
+    Self: Sized,
+    F: FnMut(Self::Item) -> B,
+Self = Iter<'_, Option<i32>>, B = Option<i32>, F = impl FnMut(&Option<i32>) -> ...
 ```
 
-We met this `impl` block in [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}#step-1-hover-over-into_iter), when Marty looked for `.into_iter()`.
 
-See those `type Item = T` and `type IntoIter = ...` lines? Those are the associated types being specified.
-
-You can also find them in VS Code. Hover over or go to definition of the trait, and you'll see the associated types declared.
-
-<div align="center">
-<img src="./assets/img10.webp" alt="VS Code hover on iter() with the Go to links at the bottom, Iterator framed in yellow" width="600" loading="lazy"/><br/>
-<span>Click on the <code>Iterator</code> link</span>
-</div>
+Hmm, Emmett... What is all this?
 
 
-Let's look at the [`Iterator` trait](https://doc.rust-lang.org/std/iter/trait.Iterator.html){:target="_blank"}:
-
-<div align="center">
-<img src="./assets/img11.webp" alt="Rust documentation search for Iterator: std::iter::Iterator, a trait for dealing with iterators, at the top" width="600" loading="lazy"/><br/>
-<span>Search for "Iterator" in the Rust Standard Library documentation</span>
-</div>
-
-Then
-
-<div align="center">
-<img src="./assets/img12.webp" alt="Documentation page of the trait std::iter::Iterator: pub trait Iterator with type Item and the required method next" width="600" loading="lazy"/><br/>
-<span>The page of the <code>Iterator</code> trait</span>
-</div>
-
-We see
+**Emmett:** Now we're getting somewhere! You already commented the first 2 lines in [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}). I will not repeat what you said. Let's break down the signature piece by piece.
 
 ```rust
-pub trait Iterator {
-    type Item;
+pub fn map<B, F>(self, f: F) -> Map<Self, F>
+```
 
-    fn next(&mut self) -> Option<Self::Item>;
+This declares a method called `map` with:
+- **Two type parameters**: `B` and `F` (in the angle brackets)
+- **Takes ownership of self**: that's the `self` (not `&self`). Here `self` is the iterator returned by `.iter()`: `.map()` consumes it
+- **Takes a parameter `f`** of type `F`: our closure
+- **Returns** `Map<Self, F>` — a new iterator type that stores the old iterator and the closure
 
-    // ... many other methods
+Note that `.map()` computes nothing yet. It only builds a new iterator. The closure runs later, one item at a time, when someone asks for the items. Here, that someone is `.collect()`. Iterators are **lazy**.
+
+
+
+
+**Marty:** What are `B` and `F`? Like, what do those letters mean?
+
+**Emmett:** They're **generic type parameters**, placeholders for actual types. The letters are conventional:
+- `T` = "Type" (the main/default generic)
+- `B` = often "B" as in "the type we're mapping *to*" (think: A → B)
+- `F` = "Function" (for closures/function parameters)
+- `E` = "Error"
+- `K`, `V` = "Key", "Value" (for maps)
+
+
+**Marty:** And why are `B` and `F` between angle brackets? What do they do there?
+
+**Emmett:** In your own code, before using a variable you need to declare it with `let`. Type parameters are the same: before using them, we need to declare them. The angle brackets right after the name of the method are the place where we do it:
+
+```text
+pub fn map<B, F>(self, f: F) -> Map<Self, F>
+          ------  ----------   -----------
+          declare    use F       use F
+          B and F
+```
+
+The parentheses `(self, f: F)` declare the **values** the method receives. The angle brackets `<B, F>` declare the **types** it works with. Without `<B, F>`, the compiler would look for real types named `B` and `F`, and complain that they don't exist.
+
+This is important but you know what? What really matters is the **constraints** that the `where` clause puts on the type parameters.
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+## Understanding `where` Clauses
+
+**Emmett:** Now look at the `where` clause:
+
+```rust
+where
+    F: FnMut(Self::Item) -> B,
+```
+
+We skip `Self: Sized` for now. It says that the iterator must have a size known at compile time, which is the case of every iterator we will meet. We will come back to `Sized` in [Episode 05]({%link docs/06_programmation/rust/021_doc/doc_05.md%}).
+
+This says: "`F` must implement `FnMut(Self::Item) -> B`."
+
+In plain English: "The function `f` must be something callable that:
+- Takes one [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) of type `Self::Item` (whatever the iterator yields)
+- Returns something of type `B`
+- Can be called multiple times (and might mutate its environment — that's what `Mut` means)"
+
+
+
+
+**Marty:** What's `Self::Item`?
+
+**Emmett:** `Self` refers to the type implementing this trait (in our case, `Iter<'_, Option<i32>>`). And `Item` is an **associated type** of the `Iterator` trait — it's the type of elements the iterator produces.
+
+For our `Iter<'_, Option<i32>>`, the `Item` type is `&Option<i32>` — a reference to each element. You found it yourself in [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): in the "Trait Implementations" section of `Iter`, we read `type Item = &'a T`.
+
+
+
+
+**Marty:** Wait, a **reference**? Not the actual `Option<i32>`?
+
+**Emmett:** Right! Because `.iter()` **borrows** the collection. It gives you references (`&Option<i32>`) not owned values (`Option<i32>`). Now, let's look at that line:
+
+```rust
+.map(|&opt| opt.filter(|&n| n > 10))
+```
+
+The `|&opt|` uses **pattern matching** in the closure parameter. It says "take the reference, dereference it, and bind the result to `opt`." So `opt` is `Option<i32>`, not `&Option<i32>`.
+
+This only works because `Option<i32>` is `Copy`: the value is copied out of the vector. With a `Vec<Option<String>>`, `|&opt|` would not compile ("cannot move out of a shared reference"): a `String` is not `Copy`, and we cannot take ownership of a value that only has been lent to us.
+
+**Marty:** Could I also write `|opt| (*opt).filter(...)`?
+
+**Emmett:** Absolutely! Or even `|opt| opt.filter(...)` because of auto-deref. But for `Copy` types like `Option<i32>`, the `|&opt|` pattern is common and clean.
+
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+## The Three Fn Traits: `Fn`, `FnMut`, `FnOnce`
+
+**Marty:** You mentioned `FnMut`. On the other hand I also **read** about `Fn` and `FnOnce`. What's the difference between `Fn`, `FnMut`, and `FnOnce`?
+
+**Emmett:** Great question. First, a word about **captured variables**. A closure can use variables from the code around it, without receiving them as parameters. We say the closure **captures** them. What the closure does with what it captures decides which trait it implements:
+
+```rust
+fn main() {
+    let name = String::from("Marty");
+
+    // Fn: only reads what it captures. Can be called many times
+    let greet = || println!("Hello {name}");
+    greet();
+    greet();
+
+    // FnMut: modifies what it captures. Can be called many times
+    let mut count = 0;
+    let mut increment = || count += 1;
+    increment();
+    increment();
+    println!("count = {count}");
+
+    // FnOnce: gives away what it captures. Can be called only once
+    let consume = move || name; // returns name, so name leaves the closure
+    let owned = consume();
+    // consume(); // error: the closure has already given name away
+    println!("{owned}");
 }
 ```
 
-That `type Item;` line declares the associated type. Every iterator **must** specify what `Item` is. Note the only required [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure), `next()`: it returns an `Option<Self::Item>`, `Some(item)` as long as there are items, then `None`. All the other methods of the trait (`map`, `filter`, `sum`, `collect`...) are built on top of `next()`.
+These are the three closure traits:
+
+| Trait | Can call... | Can mutate captured vars? | Can consume captured vars? |
+|-------|-------------|---------------------------|----------------------------|
+| [`Fn`](https://doc.rust-lang.org/std/ops/trait.Fn.html) | Multiple times | No | No |
+| [`FnMut`](https://doc.rust-lang.org/std/ops/trait.FnMut.html) | Multiple times | Yes | No |
+| [`FnOnce`](https://doc.rust-lang.org/std/ops/trait.FnOnce.html) | Once | Yes | Yes |
+
+There's a hierarchy: `Fn` implies `FnMut`, which implies `FnOnce`. So if something requires `FnOnce`, you can pass any closure. If it requires `Fn`, you need a closure that doesn't mutate nor give away anything.
+
+Read the hierarchy from the point of view of the method that receives the closure. `FnOnce` is the least demanding: "I will call you at most once", so any closure fits. `Fn` is the most demanding: "I may call you many times, maybe at the same time from several places", so only closures that just read fit.
+
+**Marty:** So `.map()` uses `FnMut` because it calls the closure multiple times (once per element I suspect), and the closure *might* need to mutate some state?
+
+**Emmett:** Exactly! Even if your specific closure doesn't mutate anything, `.map()` is *designed* to accept closures that could. It's being flexible.
 
 
 
@@ -193,234 +291,190 @@ That `type Item;` line declares the associated type. Every iterator **must** spe
 
 
 <!-- ###################################################################### -->
-## Lifetimes in Signatures
+## Reading the `Option::filter` Signature
 
-**Marty:** I've been avoiding this, but... what about those `'a` things I see everywhere?
-
-**Emmett:** Lifetimes! They're not as scary as they look. Let's see them in context:
+**Marty:** Now let's tackle the scary one. The `filter` method on `Option`.
 
 ```rust
-pub fn iter(&self) -> Iter<'_, T>
-```
-
-The `'_` is a **lifetime**. It says "the returned `Iter` cannot outlive `self`." It's the compiler ensuring you don't have **dangling references**: references to data that no longer exists.
-
-Why `'_` and not a name? Because there is only one reference among the inputs (`&self`), so there is no ambiguity: the output borrows from it. The compiler fills in the lifetime itself. This is called **lifetime elision**, and `'_` means "the lifetime the compiler figured out".
-
-Here's a more explicit version:
-
-```rust
-pub fn iter<'a>(&'a self) -> Iter<'a, T>
-```
-
-This says:
-- `'a`: a lifetime parameter
-- `&'a self`: we borrow self for lifetime `'a`
-- `Iter<'a, T>`: the iterator is valid for lifetime `'a`
-
-In other words: "the iterator lives as long as the borrow of self."
-
-**Marty:** What about when I see multiple lifetimes?
-
-**Emmett:** Then you're dealing with relationships between them:
-
-```rust
-fn longest<'a>(x: &'a str, y: &'a str) -> &'a str
-```
-
-This says "both inputs and the output all share the same lifetime `'a`." The [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) may return `x` or `y`, so the returned reference is only valid as long as **BOTH** inputs are valid. In practice, `'a` becomes the shorter of the two lifetimes. Here, elision is impossible: with two references in input, the compiler cannot guess which one the output borrows from, so we must write `'a` ourselves.
-
-You'll also see lifetime bounds:
-
-```rust
-fn foo<'a, 'b: 'a>(x: &'a str, y: &'b str) -> &'a str
-```
-
-The `'b: 'a` means "`'b` outlives `'a`": `y`'s data lives at least as long as `x`'s. Thanks to this bound, the function is allowed to return `y` as a `&'a str`. Without it, returning `y` would not compile (Exercise 02).
-
-
-
-
-**Marty:** Honestly, this is where my eyes start to glaze over.
-
-**Emmett:** Here's my practical advice: when you're **reading** docs, you can often simplify mentally:
-
-1. If you see `'_`, think "this borrows from something, and the compiler tracks it"
-2. If you see `'static`, think "this data lives forever (like string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals))"
-3. If you see multiple lifetimes, think "these references have a relationship the compiler enforces"
-
-You need to really understand lifetimes when **writing** complex data structures. For **reading** docs? The key insight is just "references have scopes, and lifetimes express that."
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-## The Mysterious `?Sized` Bound
-
-**Marty:** I sometimes see `T: ?Sized`. What's that question mark about?
-
-**Emmett:** Great catch! This is one of those "bounds that relax restrictions."
-
-By default, all generic type parameters have an implicit `T: Sized` bound, meaning `T` must have a known size at compile time. But sometimes you want to accept **dynamically sized types** (DSTs) like `str` or `[u8]`.
-
-Why is `str` not `Sized`? Because a `str` is "some UTF-8 bytes", and how many is not part of the type: `"hi"` and `"hello"` are both `str`. The compiler cannot reserve a fixed amount of memory for a `str`. That's why we always handle it behind a reference: a `&str` is a pointer **plus a length**, and that pair has a known size.
-
-The `?Sized` says "T might not be `Sized`." It **removes** the default `Sized` requirement.
-
-Look at [`From` for `PathBuf`](https://doc.rust-lang.org/std/path/struct.PathBuf.html#impl-From%3C%26T%3E-for-PathBuf){:target="_blank"}. To find it by yourself:
-
-Go back to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, press `/`, search for `pathbuf` and click on the first item in the list: `struct std::path::PathBuf`
-
-<div align="center">
-<img src="./assets/img13.webp" alt="Rust documentation search for pathbuf: std::path::PathBuf, to_path_buf and into_path_buf" width="600" loading="lazy"/><br/>
-<span>Search for "pathbuf" in the Rust Standard Library documentation</span>
-</div>
-
-
-Then, on the left hand side of the page, scroll down, find the "Trait Implementations" section and click on `From<&T>`
-
-<div align="center">
-<img src="./assets/img14.webp" alt="Trait Implementations of PathBuf: several From implementations converting from an OsStr reference, Box of Path or Cow of Path" width="600" loading="lazy"/><br/>
-<span>Trait Implementations</span>
-</div>
-
-Finally you **read**
-
-```text
-impl<T> From<&T> for PathBuf
-where
-    T: ?Sized + AsRef<OsStr>,
-```
-
-The `T: ?Sized` allows `T` to be `str` (unsized). So you can do:
-
-```rust
-use std::path::PathBuf;
-
-let path = PathBuf::from("hello");  // "hello" is a &str, so T = str (unsized!)
-```
-
-Without `?Sized`, you couldn't pass `&str` because `str` doesn't have a known size.
-
-**Marty:** So `?Sized` makes functions more flexible?
-
-**Emmett:** Exactly. It's the trait bound that says "I don't need to know the size." Notice the price to pay: since the size of `T` may be unknown, the function can only handle `T` **behind a reference**. Here it is `From<&T>`, not `From<T>`. When you see `T: ?Sized`, look for the `&T` (or `Box<T>`) nearby.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-## Deref Coercion Deep Dive
-
-**Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}{:target="_blank"})). Can you explain more?
-
-**Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html){:target="_blank"} is a trait that enables *implicit [dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing)*. Here's how `Vec` implements it:
-
-```text
-impl<T, A: Allocator> Deref for Vec<T, A> {
-    type Target = [T];
-
-    fn deref(&self) -> &[T] { ... }
+fn main() {
+    let numbers = vec![Some(1), Some(15), Some(25), None, Some(5)];
+
+    // Filter keeps only Some(v) where the predicate is true
+    let filtered: Vec<Option<i32>> = numbers
+        .iter()
+        .map(|&opt| opt.filter(|&n| n > 10))
+        .collect();
+
+    println!("Raw numbers: {:?}", numbers);
+    println!("Filtered   : {:?}", filtered);
 }
 ```
 
-This says "a `&Vec<T>` can be turned into a `&[T]` automatically." `Target` is an associated type, like `Item` in `Iterator`: a `Vec<T>` derefs to exactly one type.
+Here's what the tooltip shows:
 
-When you write `vec.iter()`, here's what Rust does:
-1. Look for `iter()` on `Vec<T>` — not found
-2. Check if `Vec<T>` implements `Deref` — yes, to `[T]`
-3. Look for `iter()` on `[T]` — found!
-4. Automatically [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) it as `(*vec).iter()` (conceptually)
-
-This cascades! `String` derefs to `str`, `Box<T>` derefs to `T`, `Rc<T>` derefs to `T`, etc. Remember the `Box<String>` → `String` → `str` chain of [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): the recipe given there works for any type.
-
-**Marty:** How do I see what a type derefs to?
-
-**Emmett:** In the docs, look for the "Methods from `Deref<Target = X>`" section. Or look for `impl Deref for ...` in the "Trait Implementations".
-
-In VS Code, if you can't find a method, try going to definition on the type and looking for `Deref`.
+<div align="center">
+<img src="./assets/img42.webp" alt="VS Code hover on filter(): core::option::Option, pub const fn filter, returns None if the option is None" width="600" loading="lazy"/><br/>
+<!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
+</div>
 
 
+```text
+core::option::Option
+impl<T> Option<T>
 
-
-
-
-
-
-<!-- ###################################################################### -->
-## Reading Complex Trait Hierarchies
-
-**Marty:** Sometimes I see things like `Iterator + Clone + Send`. What's going on there?
-
-**Emmett:** Those are *multiple trait bounds*. The `+` means "and":
-
-```rust
-fn process<I>(iter: I)
+pub const fn filter<P>(self, predicate: P) -> Self
 where
-    I: Iterator<Item = u32> + Clone + Send,
+    P: FnOnce(&T) -> bool + Destruct,
+    T: Destruct,
 ```
 
-This says `I` must:
-1. Be an `Iterator` yielding `u32`. The [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) `Iterator<Item = u32>` fixes the associated type we met at the beginning of this episode
-2. Be `Clone`able
-3. Be `Send` (safe to send across [threads]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#threads))
+<!-- ###################################################################### -->
+### Docs vs Source Code
+{: .no_toc }
 
-You'll also see trait *[inheritance]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#composition-vs-inheritance)* (called "supertraits"):
+On the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} web page I search for `filter`. There are many of them, so I restrict the results to the crate `core`, since the tooltip starts with `core::option::Option`. (`std` re-exports `Option`, so `std::option::Option::filter` would land on the same page.)
+
+<div align="center">
+<img src="./assets/img44.webp" alt="Rust core library search for filter, search scope set to core and framed in green, Option::filter highlighted" width="600" loading="lazy"/><br/>
+<!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
+</div>
+
+If I click, I realize that the documentation slightly differs from what I can see in the tooltip. For example `const` has disappeared, and so has `Destruct`.
+
+<div align="center">
+<img src="./assets/img45.webp" alt="Documentation of Option::filter: returns None if None, otherwise calls predicate and keeps Some(t) if it returns true" width="600" loading="lazy"/><br/>
+<!-- <span>Click the link <code>Iter</code> at the bottom of the tooltip</span> -->
+</div>
+
+Hey doc, do you know why?
+
+**Emmett:** You are right and this is OK. In fact, Rust’s standard documentation often displays simplified function signatures, which is why `Option::filter` in the docs appears as a regular `fn` even though the source code defines it as a `const fn`.
+
+When browsing Rust’s source code (for example through an IDE with “Go to Definition”), you see the full internal version, including `pub const fn`, compiler attributes like `rustc_const_unstable`, and `[const]` trait bounds such as `[const] FnOnce`. These details are intentionally hidden in the public documentation because they are implementation-specific, may still be unstable, and would make the API harder to read. In short: the web documentation shows the stable, user-facing API, while the source reveals the full compiler-level definition.
+
+<!-- ###################################################################### -->
+### Line by Line
+{: .no_toc }
+
+Now, let's go line by line.
+
+```text
+core::option::Option
+impl<T> Option<T>
+
+pub const fn filter<P>(self, predicate: P) -> Self
+where
+    P: FnOnce(&T) -> bool + Destruct,
+    T: Destruct,
+```
+
+**Line 0: `core::option::Option`**
+Easy. You already know. This is **where** the item lives: the crate `core`, the module `option`, the type `Option`.
+
+
+**Line 1: `impl<T> Option<T>`**
+
+This tells you **where** this method is **defined**. It's in an `impl` block for `Option<T>`. As you know, now, the `<T>` means this works for any type `T` inside the `Option`.
+
+**Line 2: `pub const fn filter<P>(self, predicate: P) -> Self`**
+
+- `pub`: This method is public
+- `const fn`: Can be called in **const contexts** (compile-time evaluation) — you can usually ignore this
+- `filter<P>`: Method named `filter` with one type parameter `P`
+- `(self, predicate: P)`: Takes ownership of `self` and a  [`predicate`]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates) of type `P`
+- `-> Self`: Returns the same type (`Option<T>`)
+
+**Marty:** Wait, it takes `self` not `&self`? So it **consumes** the `Option`?
+
+**Emmett:** Yes! Check the signature. When a method takes `self`, it takes ownership. In our code:
 
 ```rust
-pub trait Copy: Clone { }
+opt.filter(|&n| n > 10)  // opt is moved into filter
 ```
 
-This means "anything implementing `Copy` must also implement `Clone`." You can't have `Copy` without `Clone`. In the docs, you see it right at the top of the page of the [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html){:target="_blank"} trait: `pub trait Copy: Clone { }`. That's also why we write `#[derive(Clone, Copy)]`, never `#[derive(Copy)]` alone.
+Thanks to `|&opt|`, `opt` is an `Option<i32>` that belongs to the closure, so it can be given to `filter`. Now, imagine `opt` were a `&Option<String>`. Calling `filter` directly would not compile: `filter` wants ownership, and we cannot move a value out of a reference. We would need a `.clone()` first (that's exactly what Exercise 03 does). With a `&Option<i32>`, it works, because `Option<i32>` is `Copy` (since `i32` is `Copy`): the compiler silently copies the value.
 
-**Marty:** So if something requires `Copy`, I know it's automatically `Clone` too?
+<!-- ###################################################################### -->
+### The `where` Clause and `Destruct`
+{: .no_toc }
 
-**Emmett:** Exactly!
+**Lines 3-4: The `where` clause**
 
+```text
+where
+    P: FnOnce(&T) -> bool + Destruct,
+    T: Destruct,
+```
 
+Let's parse `P: FnOnce(&T) -> bool + Destruct`:
 
+- `P` must implement `FnOnce(&T) -> bool` — a function taking `&T` and returning `bool`
+- `+ Destruct` — AND it must implement `Destruct`
+
+**Marty:** What the heck is `Destruct`? I've never seen that.
+
+**Emmett:** `Destruct` is a trait used for **const evaluation**. It basically means "this type can be dropped in a const context." For normal runtime code, **you can completely ignore it**. It's automatically implemented for pretty much everything.
+
+When you see bounds like `Destruct`, `Sized`, or `Unpin`, and you're not doing advanced stuff (`const generics`, `custom DSTs`, `async`...), you can usually skip over them.
+
+**Marty:** So practically speaking, the signature just says "give me a function that takes a reference to the inner value and returns bool"?
+
+<!-- ###################################################################### -->
+### What `filter` Does
+{: .no_toc }
+
+**Emmett:** Exactly and this is one way to describe a predicate. Now, the `filter` method:
+1. If `self` is `None`, returns `None`
+2. If `self` is `Some(v)`, calls `predicate(&v)`
+   - If true, returns `Some(v)`
+   - If false, returns `None`
+
+**Marty:** Oh! So in our code, `Some(1).filter(|&n| n > 10)` returns `None` because 1 is not greater than 10. And `Some(15).filter(|&n| n > 10)` returns `Some(15)`.
+
+**Emmett:** You've got it! Now look again at the bound `P: FnOnce(&T) -> bool`. It also explains the `|&n|` of our code. `T` is `i32`, so the predicate receives a `&i32`. The pattern `|&n|` dereferences it, and `n` is an `i32` we can compare with `10`. The signature told us how to write the closure.
+
+**Marty:** One more thing. `.map()` wanted an `FnMut`, but `filter` only asks for an `FnOnce`. Why?
+
+**Emmett:** Look at what `filter` does: it calls the predicate **at most once** (never if `self` is `None`). So it asks for the least demanding trait. `.map()`, on the other hand, calls its closure once per item: it needs a closure it can call again and again. Again, the signature tells the story.
 
 
 
 
 
 <!-- ###################################################################### -->
-## Marker Traits and Auto Traits
+## The Three Versions Explained
 
-**Marty:** What about `Send`, `Sync`, `Sized`, `Unpin`? I see these but they seem... empty?
+**Marty:** I played with the original code and found three versions that all compile and give the same result:
 
-**Emmett:** These are *marker traits* — they have no methods! They just "mark" types with certain properties:
+```rust
+// V1
+.map(|&opt| opt.filter(|&n| n > 10))
 
-| Trait | Meaning |
-|-------|---------|
-| [`Send`](https://doc.rust-lang.org/std/marker/trait.Send.html){:target="_blank"} | Safe to transfer to another thread |
-| [`Sync`](https://doc.rust-lang.org/std/marker/trait.Sync.html){:target="_blank"} | Safe to share between threads (`&T` is `Send`) |
-| [`Sized`](https://doc.rust-lang.org/std/marker/trait.Sized.html){:target="_blank"} | Has a known size at compile time |
-| [`Unpin`](https://doc.rust-lang.org/std/marker/trait.Unpin.html){:target="_blank"} | Can be moved after being pinned (for async) |
-| [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html){:target="_blank"} | Can be duplicated via simple bit-copy |
+// V2
+.map(|opt| opt.filter(|&n| n > 10))
 
-`Send`, `Sync` and `Unpin` are *auto traits*: the compiler implements them automatically for a type when all its fields implement them. `Sized` is also handled by the compiler. `Copy` is different: it is never automatic, we opt in with `#[derive(Clone, Copy)]`. In any case, you rarely implement them manually.
+// V3
+.map(|opt| opt.filter(|n| *n > 10))
+```
 
-When you see them in bounds, they're usually ensuring thread safety or other guarantees. For example, [`std::thread::spawn`](https://doc.rust-lang.org/std/thread/fn.spawn.html){:target="_blank"} requires `F: Send + 'static` because the closure must be safe to send to another thread, and must not borrow anything that could disappear while the thread runs.
+What's the difference?
 
-**Marty:** So when I'm **reading** docs and I see these, I can often think "this is for thread safety or compiler guarantees" and move on?
+**Emmett:** They're all equivalent! Let me explain:
 
-**Emmett:** Exactly! Unless you're doing unsafe code, advanced async, or FFI, you can usually trust that if your code compiles, these bounds are satisfied.
+**V1:** `|&opt|`. We already talked about it. Destructure the reference immediately. `opt` is `Option<i32>`.
+
+**V2:** `|opt|`. Here `opt` is `&Option<i32>`. When you call `opt.filter(...)`, Rust sees that `filter` takes `self` (ownership), but you have a reference. So it dereferences the receiver automatically (`*opt`), and since `Option<i32>` is `Copy`, it copies the value. This is called **auto-deref** combined with **implicit copying**. Note: this is not deref coercion, which uses the `Deref` trait to turn a `&String` into a `&str`. Here a plain reference is followed by the method call.
+
+**V3:** `|opt|` same as V2, but inside the inner closure: `|n|` where `n` is `&i32` (remember `P: FnOnce(&T) -> bool`), and you manually dereference with `*n > 10`.
+
+The Rust compiler is incredibly helpful here. All three work because of:
+- Auto-deref: automatically dereferencing when needed
+- Copy [semantics]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic): `i32` and `Option<i32>` are `Copy`, so they get copied instead of moved
+- Pattern matching: `|&x|` destructures references in closures
+
+These three versions, and more, are in `ep04_three_versions.rs` in the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"} of the series.
+
+
 
 
 
@@ -439,472 +493,256 @@ When you see them in bounds, they're usually ensuring thread safety or other gua
 <!-- ###################################################################### -->
 ## Exercises
 
-For each exercise, use only VS Code and the Standard Library documentation, the way Marty did. The Rust Playground is there to check your answers, not to find them.
+For each exercise, use only VS Code and the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}, the way Marty did. The Rust Playground is there to check your answers, not to find them.
 
 The solutions are below each exercise, and also in the `ep04_ex*.rs` files of the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"} of the series.
 
 <!-- ###################################################################### -->
-### Exercise 00: Associated Types vs Generic Parameters
+### Exercise 00: Reading and Understanding a Generic Function Signature
+{: .no_toc }
+
+Consider the code below:
+
+```rust
+fn apply_twice<T, F>(value: T, func: F) -> T
+where
+    F: Fn(T) -> T,
+{
+    // Apply the function twice
+    func(func(value))
+}
+
+fn main() {
+    // Example 1: Double a number twice (x4)
+    let result = apply_twice(5, |x| x * 2);
+    println!("5 doubled twice: {}", result); // 20
+
+    // Example 2: Add 10 twice
+    let result = apply_twice(100, |x| x + 10);
+    println!("100 + 10 + 10: {}", result); // 120
+
+    // Example 3: With a String
+    let result = apply_twice(String::from("Hello"), |s| s + "!");
+    println!("String result: {}", result); // Hello!!
+}
+```
+
+1. **Read the signature** (use hover in VS Code or the std docs) and explain:
+   * The role of `T`
+   * The role of `F`
+   * Why the constraint `F: Fn(T) -> T` is required
+2. Why is the function `func` allowed to be called twice?
+3. The code already calls `apply_twice` with an `i32` and a `String` (note: `String` does not implement `Copy`). Add a third call with a `Vec<i32>`: the closure pushes a `0` at the end of the vector.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. The signature `fn apply_twice<T, F>(value: T, func: F) -> T where F: Fn(T) -> T`:
+   * `T` is the type of the value. It is declared in `<T, F>` and can be any type: `i32`, `String`...
+   * `F` is the type of the function (in practice, a closure).
+   * `F: Fn(T) -> T` is required because the body calls `func(value)` with a `T` and gives the result back to `func`: `func(func(value))`. So `func` must accept a `T` and return a `T`. Without this bound, the compiler would not know that `func` can be called at all.
+2. `Fn` means the closure can be called many times. Note that `func` takes `T` by value: the first call consumes `value` and returns a new `T`, which the second call consumes. That's why it also works with a `String`, which is not `Copy`: nothing is used twice, each value is moved from one call to the next.
+3. `let v = apply_twice(vec![1, 2], |mut v| { v.push(0); v });` gives `[1, 2, 0, 0]`. The closure receives the vector by value, so it can declare its parameter `mut` and modify it before returning it.
+
+</details>
+
+
+
+
+<!-- ###################################################################### -->
+### Exercise 01: Understanding the Predicate in `Option::filter`
 {: .no_toc }
 
 
 ```rust
-trait WithGeneric<T> {
-    fn get(&self) -> T;
+fn keep_even(opt: Option<i32>) -> Option<i32> {
+    opt.filter(|n| n % 2 == 0)
 }
 
-trait WithAssoc {
-    type Item;
+fn main() {
+    // Test with an even number
+    let even = Some(42);
+    println!("keep_even(Some(42)): {:?}", keep_even(even)); // Some(42)
 
-    fn get(&self) -> Self::Item;
+    // Test with an odd number
+    let odd = Some(7);
+    println!("keep_even(Some(7)): {:?}", keep_even(odd)); // None
+
+    // Test with None
+    let none: Option<i32> = None;
+    println!("keep_even(None): {:?}", keep_even(none)); // None
+
+    // Test with zero (even)
+    let zero = Some(0);
+    println!("keep_even(Some(0)): {:?}", keep_even(zero)); // Some(0)
+
+    // Test with negative even
+    let neg_even = Some(-4);
+    println!("keep_even(Some(-4)): {:?}", keep_even(neg_even)); // Some(-4)
 }
+```
 
-// Implementation using generic trait
-struct ContainerGeneric<T> {
-    value: T,
+1. **Read and explain the `Option::filter` signature**:
+   * Why does it take **self** (not `&self`)?
+   * What does `P: FnOnce(&T) -> bool` mean?
+2. Why does the closure `|n| n % 2 == 0` match the required type (`&i32 → bool`)?
+3. Predict the result of each call:
+   * `keep_even(Some(4))`
+   * `keep_even(Some(5))`
+   * `keep_even(None)`
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. The signature:
+   * `filter` takes `self`: it consumes the `Option` and returns either the same `Option` or `None`. Here it costs nothing: `Option<i32>` is `Copy`, and `opt` belongs to `keep_even` anyway.
+   * `P: FnOnce(&T) -> bool`: the predicate receives a **reference** to the inner value and returns a `bool`. `FnOnce` because `filter` calls it at most once.
+2. `T` is `i32`, so `n` is a `&i32`. `n % 2` compiles because the arithmetic operators are also implemented for references: in the "Trait Implementations" section of `i32` we find `impl Rem<i32> for &i32` (`Rem` is the trait behind `%`). The result is an `i32`, and `== 0` turns it into a `bool`. We could also write `|&n| n % 2 == 0` or `|n| *n % 2 == 0`.
+3. `Some(4)`, `None` (5 is odd), `None` (nothing to test).
+
+</details>
+
+
+
+<!-- ###################################################################### -->
+### Exercise 02: Tracking Type Transformations in an Iterator Chain
+{: .no_toc }
+
+
+```rust
+fn main() {
+    let data = vec!["rust", "rocks", "hard"];
+    let result = data
+        .iter()
+        .map(|w| w.len())
+        .filter(|l| *l > 3)
+        .collect::<Vec<_>>();
+
+    println!("{:?}", result);
 }
+```
 
-impl<T: Clone> WithGeneric<T> for ContainerGeneric<T> {
-    fn get(&self) -> T {
-        self.value.clone()
-    }
-}
+1. For each step (`iter` → `map` → `filter` → `collect`), write down the **exact type** produced:
+   * Type returned by `.iter()`
+   * Type of `Self::Item`
+   * Type returned by `.map()`
+   * Type expected by `.filter()`
+   * Final type after `.collect()`
+2. Both `.map()` and `.filter()` take an `FnMut`. But `.map()` gives the closure a `Self::Item`, while `.filter()` gives it a `&Self::Item`. Why does `.filter()` only lend the item?
+3. Explain whether this version compiles, and why:
 
-// Implementation using associated type
-struct ContainerAssoc {
+```rust
+.map(|mut w| { w = "test"; w.len() })
+```
+
+<details markdown="1">
+<summary>Solution</summary>
+
+1. The types:
+   * `.iter()` returns `std::slice::Iter<'_, &str>` (`data` is a `Vec<&str>`)
+   * `Self::Item` is `&&str`
+   * `.map()` returns `Map<Iter<'_, &str>, {closure}>`, which yields `usize` (the return type of `str::len()`)
+   * `.filter()` expects `P: FnMut(&Self::Item) -> bool`, so its closure receives a `&usize`: that's why we write `*l > 3`. It returns `Filter<Map<...>, {closure}>`, which still yields `usize`
+   * `.collect::<Vec<_>>()` gives a `Vec<usize>`: `[4, 5, 4]`
+2. `.filter()` only looks at the item to decide whether to keep it. If it kept it, it must hand it over, intact, to the next step. If the closure took ownership of the item, there would be nothing left to hand over. `.map()`, on the contrary, transforms the item into something else: it gives it to the closure for good.
+3. It does not compile: "mismatched types, expected `&&str`, found `&str`". `w` is a `&&str` and `"test"` is a `&str`. The `mut` in `|mut w|` only makes the local variable `w` mutable. It has nothing to do with `FnMut`, which is about what the closure does with the variables it **captures**. `w = &"test"` would compile.
+
+</details>
+
+
+
+
+
+
+
+<!-- ###################################################################### -->
+### Exercise 03: Clone or Borrow? Filtering Heavy Data
+{: .no_toc }
+
+`Option<i32>` is `Copy`, so copying it costs nothing. What if the items are big structures that are not `Copy`? Here are three ways to filter them:
+
+```rust
+
+#[derive(Debug, Clone)]
+struct HeavyData {
+    name: String,
     value: i32,
 }
 
-impl WithAssoc for ContainerAssoc {
-    type Item = i32;
-
-    fn get(&self) -> Self::Item {
-        self.value
-    }
-}
-
 fn main() {
-    // Using the generic trait
-    let gen_container = ContainerGeneric { value: 42 };
-    let val: i32 = WithGeneric::get(&gen_container);
-    println!("WithGeneric: {}", val);
-
-    // ContainerGeneric<String> is another type, with its own WithGeneric<String> implementation
-    let str_container = ContainerGeneric { value: String::from("Hello") };
-    let val: String = WithGeneric::get(&str_container);
-    println!("WithGeneric (String): {}", val);
-
-    // Using the associated type trait
-    let assoc_container = ContainerAssoc { value: 100 };
-    let val = assoc_container.get(); // Type is inferred from associated type
-    println!("WithAssoc: {}", val);
-}
-```
-
-
-1. Why can a type implement `WithGeneric<T>` multiple times, but only implement `WithAssoc` once?
-2. Which model does the `Iterator` trait use? Why is it the best choice here?
-3. Implement `WithAssoc` for the following type:
-
-```rust
-struct Boxed<T>(T);
-```
-
-Specify the associated type, and write a function that uses `Boxed` and retrieves the item using `get`.
-
-<details markdown="1">
-<summary>Solution</summary>
-
-1. `WithGeneric<i32>` and `WithGeneric<String>` are two **different** traits for the compiler. A type can implement both: `impl WithGeneric<i32> for Both` and `impl WithGeneric<String> for Both`. `WithAssoc` is one single trait: one implementation per type, so one `Item` per type. The price of the generic version: `let x = Both.get();` does not compile, the compiler doesn't know which `get` we want. We must write `let x: i32 = Both.get();`. With `WithAssoc`, `assoc_container.get()` needs no annotation: there is only one possible `Item`.
-2. `Iterator` uses an associated type (`type Item;`). A given iterator yields one kind of item, and thanks to that the compiler always knows what `.next()`, `.map()`, `.sum()`... receive, without any annotation from us.
-3. One possible implementation:
-
-   ```rust
-   struct Boxed<T>(T);
-
-   impl<T: Clone> WithAssoc for Boxed<T> {
-       type Item = T;
-
-       fn get(&self) -> Self::Item {
-           self.0.clone()
-       }
-   }
-
-   fn unbox<T: Clone>(b: &Boxed<T>) -> T {
-       b.get()
-   }
-   ```
-
-   `type Item = T`: the item is whatever the box contains. `T: Clone` because `get` takes `&self` and must return a `T` without taking it out of the box.
-
-</details>
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-### Exercise 01: Analyzing a Deref Implementation
-{: .no_toc }
-
-
-```rust
-use std::ops::Deref;
-
-struct Wrapper<T>(T);
-
-impl<T> Deref for Wrapper<T> {
-    type Target = T;
-
-    fn deref(&self) -> &Self::Target {
-        &self.0
-    }
-}
-
-fn main() {
-    // Wrapper around an i32
-    let wrapped_int = Wrapper(42);
-    println!("Wrapped int: {}", *wrapped_int); // Explicit deref
-
-    // Deref coercion in action: calling a method on the inner type
-    let wrapped_string = Wrapper(String::from("Hello, Rust!"));
-    println!("Length: {}", wrapped_string.len()); // Method call goes through Deref: String::len
-
-    // Deref coercion: &Wrapper<String> -> &String -> &str
-    fn print_str(s: &str) {
-        println!("print_str: {}", s);
-    }
-    print_str(&wrapped_string); // Automatic coercion chain
-
-    // Wrapper around a Vec
-    let wrapped_vec = Wrapper(vec![1, 2, 3, 4, 5]);
-    println!("First element: {:?}", wrapped_vec.first()); // Wrapper<Vec<i32>> -> Vec<i32> -> [i32]: first() is a slice method
-    println!("Vec length: {}", wrapped_vec.len());
-
-    // Nested wrapper (double deref)
-    let nested = Wrapper(Wrapper(100));
-    println!("Nested value: {}", **nested);
-}
-```
-
-
-1. What does `Deref` allow in this implementation?
-2. Explain why this code works:
-
-```rust
-let w = Wrapper(String::from("Hello"));
-println!("{}", w.len()); // uses Deref
-```
-
-3. Identify **which method** is actually being called (`String::len`) and why Rust is able to resolve it.
-4. Give an example where `Deref` alone is **not enough**, and `DerefMut` would be required.
-
-<details markdown="1">
-<summary>Solution</summary>
-
-1. `Deref` with `type Target = T` lets a `Wrapper<T>` behave like a `T` when we read it: `*w` gives the inner value, method calls reach the methods of `T`, and a `&Wrapper<T>` can be passed where a `&T` is expected (deref coercion).
-2. `Wrapper<String>` has no `len()` method. The compiler then follows `Deref`: `Target = String`, and `String` has a `len()`. The call becomes `String::len(&*w)`, or `String::len(w.deref())` written in full.
-3. The recipe of [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): look for `len` on `Wrapper` (not found), follow `Deref` to `String` (found: `String::len`, in the "Methods" section of `String`). Rust stops at the first type that has the method.
-4. `Deref::deref` takes `&self` and returns a `&Target`: read-only access. Any method that takes `&mut self` fails. For example `let mut w = Wrapper(vec![1]); w.push(2);` gives "cannot borrow data in dereference of `Wrapper<Vec<i32>>` as mutable". We need to implement `DerefMut`, whose `deref_mut(&mut self) -> &mut Self::Target` gives write access. Note that `DerefMut` has `Deref` as a supertrait: `pub trait DerefMut: Deref`.
-
-</details>
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-### Exercise 02: Understanding a Function with Multiple Lifetimes
-{: .no_toc }
-
-
-Given the following code:
-
-```rust
-fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
-    if x.len() > y.len() {
-        x
-    } else {
-        y
-    }
-}
-
-fn main() {
-    // Basic usage with string literals (static lifetime)
-    let result = longest("short", "much longer string");
-    println!("Longest: {}", result);
-
-    // With String references of same scope
-    let s1 = String::from("hello");
-    let s2 = String::from("hi");
-    let result = longest(&s1, &s2);
-    println!("Longest: {}", result);
-
-    // Demonstrating lifetime constraint
-    let s3 = String::from("long string");
-    {
-        let s4 = String::from("tiny");
-        let result = longest(&s3, &s4);
-        println!("Longest (nested scope): {}", result);
-        // result is valid here because both s3 and s4 are still alive
-    }
-
-    // Equal length case (returns second one)
-    let equal1 = "abc";
-    let equal2 = "xyz";
-    let result = longest(equal1, equal2);
-    println!("Longest (equal length): {}", result);
-
-    // Empty string comparison
-    let empty = "";
-    let non_empty = "something";
-    let result = longest(empty, non_empty);
-    println!("Longest (with empty): {}", result);
-}
-```
-
-1. Why must both parameters and the return type use the **same lifetime** `'a`?
-2. Provide:
-   * one example that compiles,
-   * one example that does not compile, and explain why.
-3. Write a version where each parameter has its own lifetime: `fn longest<'a, 'b>(x: &'a str, y: &'b str) -> &'a str`. Does it compile? What must you add to make it compile?
-4. Explain how Rust prevents **dangling references** in this situation.
-
-<details markdown="1">
-<summary>Solution</summary>
-
-1. The function may return `x` or `y`, and the compiler cannot know which one at compile time. With the same `'a` everywhere, the signature promises: "the result is valid as long as both inputs are valid". The compiler can then check every call without looking inside the function: reading the signature is enough, for us and for it.
-2. The first calls of `main` compile. This one does not:
-
-   ```rust
-   let s1 = String::from("long string");
-   let result;
-   {
-       let s2 = String::from("xyz");
-       result = longest(&s1, &s2);
-   }
-   println!("{result}"); // error[E0597]: `s2` does not live long enough
-   ```
-
-   `result` may be a reference to `s2`, and `s2` is dropped at the end of the inner block, before the `println!`.
-3. It does not compile: "lifetime may not live long enough". The function returns a `&'a str`, and in one branch it returns `y`, which only lives for `'b`. Nothing says that `'b` lasts as long as `'a`. The fix is the bound we saw above: `fn longest<'a, 'b: 'a>(x: &'a str, y: &'b str) -> &'a str`. Now `'b` outlives `'a`, and `y` can be returned as a `&'a str`.
-4. Thanks to the lifetimes in the signature, the compiler knows that `result` borrows from `s1` and `s2`. It then checks that neither `s1` nor `s2` is dropped while `result` is still used. If one is, it refuses to compile (question 2). The check is done at compile time: no dangling reference can exist at runtime.
-
-</details>
-
-
-
-
-<!-- ###################################################################### -->
-### Exercise 03: Reading a Signature Using `?Sized`
-{: .no_toc }
-
-Consider:
-
-```rust
-fn print_any<T: ?Sized + ToString>(val: &T) {
-    println!("{}", val.to_string());
-}
-
-fn main() {
-    // With a sized type: i32
-    let num = 42;
-    print_any(&num);
-
-    // With a sized type: String
-    let s = String::from("Hello, world!");
-    print_any(&s);
-
-    // With an unsized type: str (thanks to ?Sized)
-    let slice: &str = "I'm a string slice!";
-    print_any(slice);
-
-    // With a sized type: f64
-    let pi = 3.14159;
-    print_any(&pi);
-
-    // With a sized type: bool
-    let flag = true;
-    print_any(&flag);
-
-    // Demonstrating why ?Sized matters:
-    // Without ?Sized, this wouldn't compile because str is unsized
-    fn print_str(s: &str) {
-        print_any(s); // Works because of ?Sized bound
-    }
-    print_str("Direct str slice");
-
-    // With a custom type implementing ToString (via Display)
-    use std::fmt;
-
-    struct Point {
-        x: i32,
-        y: i32,
-    }
-
-    impl fmt::Display for Point {
-        fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-            write!(f, "({}, {})", self.x, self.y)
-        }
-    }
-
-    let point = Point { x: 10, y: 20 };
-    print_any(&point);
-}
-```
-
-1. Why is `?Sized` necessary to support types like `str`?
-2. Why must `val` be passed by reference?
-3. Provide three valid calls (e.g., `&str`, `&String`, `&char`). Why does `print_any(&[1u8, 2, 3][..])`, with a `&[u8]`, not compile?
-4. Find another example in the Standard Library that uses `?Sized`, other than `From<&T>` for `PathBuf` (hint: look at the declaration at the top of the page of `Box`).
-
-<details markdown="1">
-<summary>Solution</summary>
-
-1. Without `?Sized`, `T` has the implicit bound `T: Sized`. In `print_any(slice)`, `slice` is a `&str`, so `T` is `str`, which is not `Sized`: the call would be refused. `?Sized` removes the implicit bound.
-2. A value whose size is unknown at compile time cannot be passed by value: the compiler would not know how much memory to reserve for the parameter. Behind a reference, no problem: a `&str` is a pointer plus a length, its size is known.
-3. `print_any("hello")` (`T = str`), `print_any(&String::from("hello"))` (`T = String`), `print_any(&'c')` (`T = char`). With a `&[u8]`, `T` is `[u8]`, and the compiler says "the trait bound `[u8]: ToString` is not satisfied". `ToString` is implemented for every type that implements `Display` (on the page of `ToString`: `impl<T> ToString for T where T: Display + ?Sized`), and a slice does not implement `Display`: there is no single obvious way to print it for a user. `{:?}` works because slices implement `Debug`.
-4. `Box`: `pub struct Box<T, A = Global>(/* private fields */) where A: Allocator, T: ?Sized;`. That's why `Box<str>` or `Box<dyn Error>` exist. Other examples: `Rc<T>`, `Arc<T>`, the traits `AsRef<T>` and `Borrow<T>`... and `ToString` itself, as we just saw.
-
-</details>
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## Putting It All Together: Complete Analysis of Our Code
-
-Let's trace through our code one more time, now with full understanding:
-
-```rust
-fn main() {
-    let numbers = vec![Some(1), Some(15), Some(25), None, Some(5)];
-    //  ^^^^^^^ Vec<Option<i32>> — inferred from the elements
-
-    let filtered: Vec<Option<i32>> = numbers
+    let heavy_data = [
+        Some(HeavyData {
+            name: "Alice".to_string(),
+            value: 10,
+        }),
+        Some(HeavyData {
+            name: "Bob".to_string(),
+            value: 50,
+        }),
+        None,
+        Some(HeavyData {
+            name: "Charlie".to_string(),
+            value: 100,
+        }),
+        Some(HeavyData {
+            name: "Diana".to_string(),
+            value: 30,
+        }),
+    ];
+
+    // INEFFICIENT: clones all structures just to filter
+    // .iter(): yields &Option<HeavyData>
+    // .map():  opt.clone() creates Option<HeavyData> (clones EVERY structure!)
+    // .filter: checks data.value > 42, but already cloned everything
+    let filtered_cloned: Vec<Option<HeavyData>> = heavy_data
         .iter()
-        //^^^^ Slice method, reached through Deref (Vec<T>: Deref<Target = [T]>)
-        //     Returns std::slice::Iter<'_, Option<i32>>
-        //     Item = &Option<i32>
-
-        .map(|&opt| opt.filter(|&n| n > 10))
-        //   ^^^^^^ Pattern matches &Option<i32>, giving us Option<i32>
-        //          opt: Option<i32>, Copy, so it can be moved into filter(self, ...)
-        //                     ^^^^ Option::filter's predicate receives &T = &i32
-        //                          Pattern matches &i32, giving us n: i32
-        //          Returns Option<i32> (Some if n > 10, else None)
-        //
-        // map's F is FnMut(&Option<i32>) -> Option<i32>
-        // Returns std::iter::Map<Iter<'_, Option<i32>>, ...>
-
+        .map(|opt| opt.clone().filter(|data| data.value > 42))
         .collect();
-        // Collects into Vec<Option<i32>> (the type annotation on filtered chooses B)
-        // Requires Vec<Option<i32>>: FromIterator<Option<i32>>
+    println!();
+    println!("Inefficient (clone all): {:?}", filtered_cloned);
 
-    println!("Raw numbers: {:?}", numbers);
-    //                     ^^^^ Uses the Debug trait. Vec and Option implement it, i32 too
-    println!("Filtered   : {:?}", filtered);
+    // EFFICIENT: filter first with references, clone only what passes
+    // .iter():    yields &Option<HeavyData>
+    // .filter():  checks condition on reference, no cloning yet
+    // .map():     only clones items that passed the filter
+    let filtered_smart: Vec<Option<HeavyData>> = heavy_data
+        .iter()
+        .filter(|opt| opt.as_ref().map_or(false, |data| data.value > 42))
+        .map(|opt| opt.clone())
+        .collect();
+    println!("Efficient (filter first): {:?}", filtered_smart);
+
+    // ALTERNATIVE: work with references only (no cloning at all)
+    // Returns Vec<Option<&HeavyData>> instead of owned data
+    let filtered_refs: Vec<Option<&HeavyData>> = heavy_data
+        .iter()
+        .map(|opt| opt.as_ref().filter(|data| data.value > 42))
+        .collect();
+    println!("Zero-clone (references): {:?}", filtered_refs);
 }
 ```
+**Tasks:**
+1. Copy, paste and run the code in Rust Playground.
+2. **Read** the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} of `Option::as_ref()` and `Option::map_or()`.
+3. For each of the 3 ways, name the type of the data at each step of the pipeline.
+4. Why is the first one less efficient than the other two?
+5. Look carefully at the output. Do the 3 ways really give the same result?
 
-Every type, every trait, every method — we can trace it all through the documentation!
+<details markdown="1">
+<summary>Solution</summary>
 
+1. Nothing to explain here, but keep the output in mind for question 5.
+2. The two methods:
+   * `pub fn as_ref(&self) -> Option<&T>`: turns a `&Option<T>` into an `Option<&T>`. We get access to the inner value without taking ownership of it.
+   * `pub fn map_or<U, F>(self, default: U, f: F) -> U where F: FnOnce(T) -> U`: returns `default` if `None`, otherwise applies `f` to the inner value. Here: `false` for `None`, `data.value > 42` for `Some(data)`. Recent versions of Rust offer the more readable `opt.as_ref().is_some_and(|data| data.value > 42)`.
+3. The types:
+   * Inefficient: `.iter()` yields `&Option<HeavyData>`, `opt.clone()` gives an `Option<HeavyData>`, `.filter()` returns an `Option<HeavyData>`. Result: `Vec<Option<HeavyData>>`.
+   * Efficient: `.iter()` yields `&Option<HeavyData>`. The closure of `.filter()` receives a `&&Option<HeavyData>` and `.as_ref()` gives an `Option<&HeavyData>`. `.filter()` still yields `&Option<HeavyData>`, then `.map(|opt| opt.clone())` gives an `Option<HeavyData>`. Result: `Vec<Option<HeavyData>>`.
+   * Zero-clone: `.iter()` yields `&Option<HeavyData>`, `.as_ref()` gives an `Option<&HeavyData>`, `Option::filter()` returns an `Option<&HeavyData>`. Result: `Vec<Option<&HeavyData>>`.
+4. The first one clones every structure (including its `String`, which means a heap allocation), then throws most of the clones away. The second one only clones the structures that pass the test. The third one clones nothing: it only stores references into `heavy_data`.
+5. No! The first and the third ones keep 5 items, with `None` where the test fails. The second one uses the **iterator** `.filter()`, which removes the items: we get only 2 items. Same name, two different methods: `Option::filter()` replaces by `None`, `Iterator::filter()` removes. Always check **which** `filter` you are reading in the documentation.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## Quick Reference: Doc-Reading Cheat Sheet
-
-
-
-
-
-<!-- ###################################################################### -->
-### Navigation Shortcuts (VS Code + rust-analyzer)
-{: .no_toc }
-
-| Action | Shortcut |
-|--------|----------|
-| Hover for type info | Mouse hover |
-| Go to definition | `F12` or `CTRL+Click` |
-| Peek definition | `ALT+F12` |
-| Find all references | `SHIFT+F12` |
-| Show hover from the keyboard | `CTRL+K`, `CTRL+I` |
-
-
-
-<!-- ###################################################################### -->
-### Common Generic Names
-{: .no_toc }
-
-| Letter | Usually Means |
-|--------|---------------|
-| `T`, `U` | Any type |
-| `B` | The type we map *to* (`map`, `fold`...) |
-| `P` | [Predicate]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#predicates) (`filter`, `find`...) |
-| `E` | Error type |
-| `F` | Function/closure |
-| `I` | Iterator |
-| `K`, `V` | Key, Value |
-| `R` | Return type / Reader |
-| `W` | Writer |
-| `S` | State / String-like |
-| `A` | Allocator |
-
-
-
-<!-- ###################################################################### -->
-### Trait Bound Patterns
-{: .no_toc }
-
-| Pattern | Meaning |
-|---------|---------|
-| `T: Clone` | T must implement Clone |
-| `T: Clone + Send` | T must implement both |
-| `T: Iterator<Item = u32>` | Iterator yielding u32s |
-| `F: FnMut(T) -> B` | Closure taking a `T`, returning a `B`, callable many times |
-| `T: ?Sized` | T doesn't need to be Sized |
-| `T: 'static` | T contains no non-static refs |
-| `T: 'a` | T is valid for lifetime 'a |
-| `'b: 'a` | Lifetime 'b outlives 'a |
-
-
-
-<!-- ###################################################################### -->
-### Bounds You Can Often Ignore
-{: .no_toc }
-
-- `Destruct` — const evaluation detail
-- `Self: Sized` on iterator methods — every iterator we use is `Sized`
-- `Allocator` parameters — use default
-- Complex lifetime bounds — trust the compiler
-- `Unpin` — unless doing advanced async
-
-
-
-
+</details>
 
 
 
@@ -912,69 +750,19 @@ Every type, every trait, every method — we can trace it all through the docume
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## Conclusion
+## To Be Continued
 
-**Marty:** I feel like I can actually **read** these docs now. The signatures that terrified me before are just... information.
+In this episode we learned to:
+* Spot the type parameters declared between angle brackets, then **read** the `where` clause to learn what they must do.
+* Tell `Fn`, `FnMut` and `FnOnce` apart, and understand why a method asks for one rather than another.
 
-**Emmett:** That's the key insight. Every piece of a type signature is telling you something useful:
-- **Type parameters** tell you what's generic
-- **Trait bounds** tell you what capabilities are required
-- **Lifetimes** tell you how long references are valid
-- **`self`, `&self`, `&mut self`** tell you how the method accesses the value
-
-**Marty:** And when in doubt?
-
-**Emmett:** Use the tools:
-1. Hover in VS Code for quick info
-2. F12 to dive deeper
-3. Search docs.rust-lang.org for the full story
-4. Look at the examples in the docs — every page has them
-5. When you see scary bounds like `Destruct`, check if you can ignore them for your use case
-6. When a method seems missing, check "Methods from Deref" and "Trait Implementations"
-
-All the code of the series, with the solutions of the exercises, is in the [Cargo project](https://github.com/40tude/40tude.github.io/tree/master/docs/06_programmation/rust/021_doc/assets/code){:target="_blank"}.
-
-The Standard Library docs are incredibly thorough. Once you know how to **read** them, they become your most valuable resource. And the best part? Every crate follows the same patterns. Learn to **read** `std`, and you can **read** `tokio`, `axum`, `serde`, or anything else on [docs.rs](https://docs.rs){:target="_blank"}, which hosts the documentation of every published crate with the very same layout.
+Generic signatures no longer scare us. In [Episode 05]({%link docs/06_programmation/rust/021_doc/doc_05.md%}) we start 🔴 Part 3 and tackle advanced patterns: associated types, lifetimes, `?Sized` and marker traits.
 
 
 
 
-<!-- *Found this helpful? Have questions? The Rust community is famously welcoming — don't hesitate to ask on [users.rust-lang.org](https://users.rust-lang.org/) or the [Rust Discord](https://discord.gg/rust-lang).* -->
+----
 
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## Webliography
-
-- [Standard Library documentation home](https://doc.rust-lang.org/std/){:target="_blank"}
-- [The Rust Reference](https://doc.rust-lang.org/stable/reference/){:target="_blank"}
-- [The Rust Book — Chapter 10: Generic Types, Traits, and Lifetimes](https://doc.rust-lang.org/book/ch10-00-generics.html){:target="_blank"}
-- [The Rustonomicon — Advanced Topics](https://doc.rust-lang.org/nomicon/){:target="_blank"} (when you're ready for deep dives)
-- [Rust by Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} — Learn through code
-- [Rust on Windows 11, My Complete Setup Guide]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}){:target="_blank"}
-<!-- - (beginners) Would you like to check your knowledge with some [flashcards](https://rust-deck-befcc06ba7fa.herokuapp.com/practice)? Works fine on cell phones. It is hosted for free on Heroku and may be slow to startup. -->
-- Read [Pragmatic programmer](https://amzn.eu/d/05VM572a){:target="_blank"}. It cannot hurt.
-- You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
-
-Watch "The Rust Standard Library is SO Confusing...Until Now!" by Travis Media, another take on the same topic:
-
-<!-- <div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ODk38qJ1A3U?si=SAss1APdTHPIcvNK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div> -->
-
-<figure style="max-width: 560px; margin: auto;">
-    <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe loading="lazy"
-        src="https://www.youtube.com/embed/ODk38qJ1A3U"
-        title="The Rust Standard Library is SO Confusing...Until Now! (Travis Media)"
-        style="position: absolute; inset: 0; width: 100%; height: 100%;"
-        allowfullscreen>
-        </iframe>
-    </div>
-    <figcaption style="text-align: center;">The Rust Standard Library is SO Confusing...Until Now! (Travis Media)</figcaption>
-</figure>
+| Previous episode | Next episode |
+|:---|---:|
+| [← Episode 03: Fixing a compilation error]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) | [Episode 05: Advanced patterns →]({%link docs/06_programmation/rust/021_doc/doc_05.md%}) |

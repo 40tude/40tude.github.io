@@ -1,6 +1,6 @@
-// cargo run --example ep02_fix_compile_error
+// cargo run --example ep03_fix_compile_error
 
-// Episode 02, Part 1 (continued): fixing a compilation error using the documentation
+// Episode 03, Part 1 (continued): fixing a compilation error using the documentation
 //
 // With .into_iter() (fn into_iter(self)), words is consumed and the for loop fails:
 // error[E0382]: use of moved value: `words`

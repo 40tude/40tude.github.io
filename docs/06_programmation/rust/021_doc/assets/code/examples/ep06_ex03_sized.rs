@@ -1,6 +1,6 @@
-// cargo run --example ep04_ex03_sized
+// cargo run --example ep06_ex03_sized
 
-// Episode 04, Exercise 03: Reading a Signature Using ?Sized
+// Episode 06, Exercise 03: Reading a Signature Using ?Sized
 //
 // ?Sized removes the implicit T: Sized bound, so T can be str (unsized).
 // An unsized value cannot be passed by value: it must be behind a reference (&T).

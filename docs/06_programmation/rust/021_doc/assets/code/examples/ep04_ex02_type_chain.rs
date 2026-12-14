@@ -1,6 +1,6 @@
-// cargo run --example ep03_ex02_type_chain
+// cargo run --example ep04_ex02_type_chain
 
-// Episode 03, Exercise 02: Tracking Type Transformations in an Iterator Chain
+// Episode 04, Exercise 02: Tracking Type Transformations in an Iterator Chain
 //
 // data       : Vec<&str>
 // .iter()    : std::slice::Iter<'_, &str>, Self::Item = &&str

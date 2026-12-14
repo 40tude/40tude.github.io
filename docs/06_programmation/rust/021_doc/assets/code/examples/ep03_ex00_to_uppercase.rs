@@ -1,6 +1,6 @@
-// cargo run --example ep02_ex00_to_uppercase
+// cargo run --example ep03_ex00_to_uppercase
 
-// Episode 02, Exercise 00: Basic Navigation
+// Episode 03, Exercise 00: Basic Navigation
 //
 // 1. to_uppercase() is not in the "Methods" section of String.
 //    It appears in "Methods from Deref<Target = str>": it is defined on str.

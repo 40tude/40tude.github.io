@@ -1,6 +1,6 @@
-// cargo run --example ep04_ex00_assoc_vs_generic
+// cargo run --example ep06_ex00_assoc_vs_generic
 
-// Episode 04, Exercise 00: Associated Types vs Generic Parameters
+// Episode 06, Exercise 00: Associated Types vs Generic Parameters
 //
 // WithGeneric<i32> and WithGeneric<String> are two different traits: a type can implement both.
 // WithAssoc is one trait: one implementation per type, so one Item per type.

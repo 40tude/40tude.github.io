@@ -1,6 +1,6 @@
-// cargo run --example ep04_ex02_lifetimes
+// cargo run --example ep06_ex02_lifetimes
 
-// Episode 04, Exercise 02: Understanding a Function with Multiple Lifetimes
+// Episode 06, Exercise 02: Understanding a Function with Multiple Lifetimes
 //
 // longest may return x or y: the result is valid as long as BOTH inputs are valid.
 // The compiler checks each call by reading the signature only.

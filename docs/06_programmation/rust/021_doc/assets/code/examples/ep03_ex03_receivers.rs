@@ -1,6 +1,6 @@
-// cargo run --example ep02_ex03_receivers
+// cargo run --example ep03_ex03_receivers
 
-// Episode 02, Exercise 03: Who Takes What?
+// Episode 03, Exercise 03: Who Takes What?
 //
 // .push()      fn push(&mut self, value: T)          on Vec<T>         mutable borrow, hence `let mut`
 // .len()       fn len(&self) -> usize                 on Vec<T>         borrow

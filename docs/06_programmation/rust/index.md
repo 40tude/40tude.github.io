@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-14 01:25:42
+last_modified_date: 2026-12-14 16:39:14
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -49,7 +49,7 @@ Install the tools and get a working environment.
 The core ideas that make Rust different: bindings, ownership, references, and [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure).
 
 * [Bindings in Rust: Much More Than Just Variables]({%link docs/06_programmation/rust/004_mutability/mutability_us.md%}) (4 episodes): mutability, ownership, references, and lifetimes. A French version is also [available]({%link docs/06_programmation/rust/004_mutability/mutability.md%}).
-* [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) (5 episodes): the documentation is our best friend, provided we know how to read it. Read Episodes 00 to 02 (Part 1) now, and come back to [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) and [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) (Parts 2 and 3) once traits and generics feel familiar (Step 3).
+* [How to Actually Read Rust's Standard Library Documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) (7 episodes): the documentation is our best friend, provided we know how to read it. Read Episodes 00 to 03 (Part 1) now, and come back to Episodes [04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) to [06]({%link docs/06_programmation/rust/021_doc/doc_06.md%}) (Parts 2 and 3) once traits and generics feel familiar (Step 3).
 * [Who Owns What in Rust Loops?]({%link docs/06_programmation/rust/008_for_loops/for_loops.md%}) (2 episodes): ownership and borrowing applied to `for` loops.
 * [Rust Dereferencing vs Destructuring]({%link docs/06_programmation/rust/009_dereferencing_destructuring/dereferencing_destructuring_01.md%}) (4 episodes): `*`, `&`, and patterns, explained step by step.
 * [Rust and Functional Programming: A Beginner's Top 10 Functions]({%link docs/06_programmation/rust/006_rust_fp_top_10_functions/rust_fp_top_10_functions.md%}): `map`, `filter`, `fold`, and friends.

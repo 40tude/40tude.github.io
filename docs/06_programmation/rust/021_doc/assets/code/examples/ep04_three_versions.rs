@@ -1,6 +1,6 @@
-// cargo run --example ep03_three_versions
+// cargo run --example ep04_three_versions
 
-// Episode 03: three equivalent ways to write the closures of our main example,
+// Episode 04: three equivalent ways to write the closures of our main example,
 // then the same pattern with Option<String>, which is not Copy.
 
 fn main() {

@@ -1,6 +1,6 @@
-// cargo run --example ep03_ex00_apply_twice
+// cargo run --example ep04_ex00_apply_twice
 
-// Episode 03, Exercise 00: Reading and Understanding a Generic Function Signature
+// Episode 04, Exercise 00: Reading and Understanding a Generic Function Signature
 //
 // T            : the type of the value, declared in <T, F>, can be any type
 // F            : the type of the function (in practice a closure)

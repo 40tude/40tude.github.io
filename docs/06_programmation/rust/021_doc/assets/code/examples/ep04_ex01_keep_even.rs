@@ -1,6 +1,6 @@
-// cargo run --example ep03_ex01_keep_even
+// cargo run --example ep04_ex01_keep_even
 
-// Episode 03, Exercise 01: Understanding the Predicate in Option::filter
+// Episode 04, Exercise 01: Understanding the Predicate in Option::filter
 //
 // pub fn filter<P>(self, predicate: P) -> Option<T> where P: FnOnce(&T) -> bool
 //

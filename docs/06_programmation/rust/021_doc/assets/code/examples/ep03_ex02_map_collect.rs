@@ -1,6 +1,6 @@
-// cargo run --example ep02_ex02_map_collect
+// cargo run --example ep03_ex02_map_collect
 
-// Episode 02, Exercise 02: Complex Signatures with Where Clauses
+// Episode 03, Exercise 02: Complex Signatures with Where Clauses
 //
 // fn map<B, F>(self, f: F) -> Map<Self, F>
 // where

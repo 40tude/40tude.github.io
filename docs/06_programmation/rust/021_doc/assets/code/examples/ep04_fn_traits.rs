@@ -1,6 +1,6 @@
-// cargo run --example ep03_fn_traits
+// cargo run --example ep04_fn_traits
 
-// Episode 03: what a closure does with what it captures decides its trait.
+// Episode 04: what a closure does with what it captures decides its trait.
 fn main() {
     let name = String::from("Marty");
 

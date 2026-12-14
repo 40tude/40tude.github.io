@@ -1,6 +1,6 @@
-// cargo run --example ep03_ex03_heavy_data
+// cargo run --example ep04_ex03_heavy_data
 
-// Episode 03, Exercise 03: Clone or Borrow? Filtering Heavy Data
+// Episode 04, Exercise 03: Clone or Borrow? Filtering Heavy Data
 //
 // Option::as_ref(&self) -> Option<&T>            : &Option<T> -> Option<&T>, no ownership taken
 // Option::map_or(self, default, f) -> U          : default if None, f(value) otherwise

@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 16:35:25
+last_modified_date: 2026-12-14 16:39:14
 ---
 
 
@@ -27,18 +27,20 @@ last_modified_date: 2026-12-14 16:35:25
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
+> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
 >
 > **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
 > * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
 > * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}) **(you are here)**: The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code.
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Fixing a compilation error with the docs, a quick reference, and the Part 1 exercises.
 >
 > **🔵 Part 2: Generics and Trait Bounds**
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Generic signatures, `where` clauses and the `Fn` traits.
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Generic signatures, `where` clauses, the `Fn` traits, and the Part 2 exercises.
 >
 > **🔴 Part 3: Advanced Patterns**
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> * [Episode 05]({%link docs/06_programmation/rust/021_doc/doc_05.md%}): Associated types, lifetimes, `?Sized`, deref coercion, multiple trait bounds and marker traits.
+> * [Episode 06]({%link docs/06_programmation/rust/021_doc/doc_06.md%}): The Part 3 exercises, a complete analysis of our code, a cheat sheet, and the conclusion.
 
 
 <!-- ###################################################################### -->
@@ -70,6 +72,10 @@ last_modified_date: 2026-12-14 16:35:25
 - TOC
 {:toc}
 
+
+
+
+In the [previous episode]({%link docs/06_programmation/rust/021_doc/doc_00.md%}), we set up the project, used VS Code hover and F12, searched the docs and listed the sections of a documentation page. Now Emmett walks Marty through each section in detail.
 
 
 
@@ -549,23 +555,18 @@ These sections really help to understand how the type interacts with Rust’s tr
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## To Be Continued
 
 We can now find our way around any documentation page. In [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) we use it for real: what does `.iter()` return, and how does the compiler read our code?
+
+
+
+
+----
+
+| Previous episode | Next episode |
+|:---|---:|
+| [← Episode 00: Introduction and first steps]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) | [Episode 02: What does iter() return? →]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) |
