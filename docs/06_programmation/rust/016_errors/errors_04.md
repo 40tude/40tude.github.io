@@ -3,14 +3,16 @@ published: true
 lang: en-US
 layout: default
 title: Rust Error Handling, Demystified - 04
-description: "Rust error handling, episode 04: when and why to use the anyhow and thiserror crates, and refactoring a binary into a library."
+description: "Rust error handling, episode 04: Option vs Result, how to choose the right type, and how to convert one into the other."
 image: docs/06_programmation/rust/016_errors/assets/img00.webp
 parent: Rust
 #math: mathjax
 nav_order: 324
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 17:26:15
+last_modified_date : 2026-12-14 18:05:18
 ---
+
+
 
 # {{ page.title }}
 {: .no_toc }
@@ -32,20 +34,26 @@ last_modified_date : 2026-12-14 17:26:15
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **3 parts** and **7 episodes**. Like on ski slopes, colors tell the difficulty.
+> This post is a series in **3 parts** and **13 episodes**. Like on ski slopes, colors tell the difficulty.
 >
 > **🟢 Part 1: The Fundamentals.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
-> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, setting up VS Code to debug, opening a file and reading the docs.
-> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): The `Result<T, E>` type, `.unwrap()` vs `.expect()`, propagating errors with `?`.
-> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): `Option<T>` vs `Result<T, E>`, when to `panic!()` and when not to, and the Part 1 exercises.
+> * [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}): Why Rust cares about errors, Bob and Alice, and setting up VS Code to debug.
+> * [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%}): First tests with `File::open()`: `match` is an expression, and how to read the docs.
+> * [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%}): The `Result<T, E>` type: `match`, `.unwrap()` vs `.expect()`, and fallback values.
+> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Propagating errors with `?`, and `main()` returning a `Result<T, E>`.
+> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}) **(you are here)**: `Option<T>` vs `Result<T, E>`: choosing the right type.
+> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): When to `panic!()` and when not to, and the end of Part 1.
 >
 > **🔵 Part 2: Custom Error Types**
-> * [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
-> * [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%}) **(you are here)**: `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step, and the Part 2 exercises.
+> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Custom error enums, `Display` and `Error`, `.map_err()`, errors across modules.
+> * [Episode 07]({%link docs/06_programmation/rust/016_errors/errors_07.md%}): `anyhow` for binaries, `thiserror` for libraries, a binary refactored step by step.
 >
 > **🔴 Part 3: From Experimentation to Production**
-> * [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}): A code template for experiments, six experiments, custom error messages, and the Experimentation exercises.
-> * [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}): Seven steps to production (modules, `lib.rs`, re-exports, a `thiserror` enum, tests), the Part 3 exercises, and the conclusion.
+> * [Episode 08]({%link docs/06_programmation/rust/016_errors/errors_08.md%}): Our wish list, a code template for experiments, and the first experiments.
+> * [Episode 09]({%link docs/06_programmation/rust/016_errors/errors_09.md%}): Listing files with custom error messages, and the Experimentation exercises.
+> * [Episode 10]({%link docs/06_programmation/rust/016_errors/errors_10.md%}): Path to production, steps 00 and 01: modules and a standalone `error.rs`.
+> * [Episode 11]({%link docs/06_programmation/rust/016_errors/errors_11.md%}): Steps 02 and 03: `lib.rs`, re-exports, and a `thiserror` error enum.
+> * [Episode 12]({%link docs/06_programmation/rust/016_errors/errors_12.md%}): Steps 04 to 06: strict error codes and tests, the Part 3 exercises, and the conclusion.
 
 
 
@@ -53,15 +61,11 @@ last_modified_date : 2026-12-14 17:26:15
 ## TL;DR
 {: .no_toc }
 
-* `anyhow` for binaries (mnemonic: **A**nyhow, **A**pplication), `thiserror` for libraries
-* `anyhow::Result<T>` = `Result<T, anyhow::Error>`: any error converts with `?`
-* `.context("...")` and `.with_context(|| format!(...))` make error messages actionable
-* With `anyhow`, finding the kind of error requires `.downcast_ref::<io::Error>()`
-* `thiserror`: `#[derive(Error)]`, `#[error("...")]` writes `Display`, `#[from]` writes `From`
-* Refactor one step at a time: single-file binary -> `mod my_api` + consumer -> `thiserror`
-* Typed errors in the public API, `anyhow` in the application code: don't mix them blindly
-* 🔵 Part 2 ends here, with its exercises
-
+* `Option<T>`: absence of a value, a normal case, no reason given
+* `Result<T, E>`: a failure, with its reason in `E`
+* Key question: is the absence of a value an error or an expected case?
+* The return type is a message to the other developers
+* `.ok()` turns a `Result<T, E>` into an `Option<T>` and drops the error. `.map_err()` lets us log it first
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Three people looking at a huge dark wall on which You Are Errors is written in white pixel letters" width="450"/><br/>
@@ -79,13 +83,7 @@ last_modified_date : 2026-12-14 17:26:15
 
 
 
-
-
-
-
-
-
-
+In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_03.md%}) we propagated errors with `?`, even from `main()`. We also saw that `?` works with `Option<T>`. So when should a function return an `Option<T>` rather than a `Result<T, E>`?
 
 
 
@@ -96,292 +94,220 @@ last_modified_date : 2026-12-14 17:26:15
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 
-
-## When and Why to Use `anyhow` and `thiserror` crates
-
-
-
-**Alice:** You mentioned external crates like `anyhow` and `thiserror`. When should I reach for them?
-
-**Bob:** Short version:
-- **`anyhow`** in **binaries** when we don’t need a public, fine-grained error type and just want easy error propagation with context.
-- **`thiserror`** in **libraries** when we need ergonomic custom error types without writing all `impl` for `Display`, `Error`, and conversions.
+## `Option<T>` vs. `Result<T, E>`: Choosing the Right Type
 
 
 
+**Alice:** OK... I think I get `Result<T, E>`. But what about [`Option<T>`](https://doc.rust-lang.org/std/option/enum.Option.html)? I’ve seen that too. Is `Option<T>` also for error handling?
+
+**Bob:** [`Option<T>`](https://doc.rust-lang.org/std/option/enum.Option.html) is a sibling to `Result<T, E>` in a way. It’s an `enum` that can be `Some(T)` or `None`. It doesn’t carry an error value like `Result<T, E>` does. `None` just means **absence of a value**. We usually use `Option<T>` when an outcome isn’t an error, but just "no value found" or "not applicable". For example, a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that searches for a substring in a string might return an `Option<usize>` – `Some(index)` if found, or `None` if not found. Not finding the substring isn’t really an "error", it’s an expected possibility.
 
 
 
-### anyhow - for binaries (mnemonic: **A**nyhow, **A**pplication)
+**Alice:** So the difference is that
+* `Result<T, E>` provides the reason for the error (`E`)
+* `Option<T>` gives us nothing on failure
+
+**Bob:** In the case on `Option<T>` I would not say "on failure" because "we don't know". Again, if we need to know **why** something went wrong, we must use `Result<T, E>` because `Option::None` carries no data. If we [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a function and get a `None`, we only know that there was no result, not why. With `Result::Err`, we usually get an error type or message explaining the issue.
+
+
+Also, there’s a **[semantic]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#semantic) difference**. Other developers reading our code will usually interpret a return type of `Option<T>` as "`None` means not found or not present, which might be normal", whereas `Result<T, E>` means "`Err` means an error occurred during the operation". It’s about expectation. So, using the right return type is a form of communication.
+
+
+Sometimes we even see combinations, like `Result<Option<T>, E>`. This means the operation itself can fail with an error `E`, or it can succeed and return either `Some(T)` (a value was found) or `None` (no value was found). But that’s an advanced usage.
+
+
+
+
+
+
+**Alice:** Can you show me a simple comparison?
+
+**Bob:** Sure. Let’s take a trivial scenario: safe division. Suppose we want to divide two numbers, but if the divisor is zero, that’s not a valid operation. We have two design choices: return an `Option<f64>` (where `None` means division by zero was not possible), or return a `Result<f64, String>` to explicitly signify an error. Here’s what both might look like:
+
+
+
+
+```rust
+// ex14.rs
+
+// Using Option: No error message, just None if invalid
+fn safe_divide_option(a: f64, b: f64) -> Option<f64> {
+    if b == 0.0 {
+        None // indicate failure without detail
+    } else {
+        Some(a / b)
+    }
+}
+
+// Using Result: Provide an error message on failure
+fn safe_divide_result(a: f64, b: f64) -> Result<f64, &'static str> {
+    if b == 0.0 {
+        Err("Division by zero") // error string explaining the issue
+    } else {
+        Ok(a / b)
+    }
+}
+
+fn main() {
+    let x = safe_divide_option(10.0, 0.0);
+    let y = safe_divide_result(10.0, 0.0);
+    println!("Option version: {:?}", x); // None
+    println!("Result version: {:?}", y); // Err("Division by zero")
+}
+```
+
+
+* In `safe_divide_option`, if `b` is zero we return `None`. The caller must check for `None` but doesn’t get an automatic reason. They just know it didn’t produce a result.
+* In `safe_divide_result`, if `b` is zero we return an `Err` with a message (here a static `&str` slice, but it could be a more complex error type). The caller on receiving an `Err` knows it was an exceptional case and has a message to work with.
+
+Neither approach is wrong here. It depends on how we view division by zero. If we consider it an error (I would vote for), `Result<T, E>` is suitable. If we treat it like "just no valid answer" and move on without an error context, `Option<T>` could suffice.
+
+The key question to ask: **Is the absence of a value an error condition, or is it an expected case?** If it’s normal/expected (like searching in a map for a key that might not be there), use `Option<T>`. If it’s an error (like couldn’t parse config file), use `Result<T, E>` so we can report what went wrong.
+
+
+
+**Alice:** Crystal clear, thanks. And I assume we can use the `?` operator with `Option<T>` similarly, as long as our function returns an `Option<T>`?
+
+**Bob:** Yes, and we already touched on that (see `ex11.rs`). If we use `?` on an `Option<T>` and it’s `None`, it will return `None` from our function early. It’s handy when chaining multiple things that might produce no value.
+
+But remember, we can’t mix `Result<T, E>` and `Option<T>` with `?` without converting. For example, if we have a `Result<T, E>` and we want to use `?` in a function returning `Option<T>`, we would need to convert that `Result<T, E>` into an `Option<T>` (perhaps by ignoring the error or converting error to `None`). Usually, though, we keep to one or the other in a given function.
+
+
+You can review `ex13.rs` in [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%}) where we converted `Option<char>` into `Result<char, String>` but here is an additional sample code where the function returns an `Option<T>` to `main()`:
+
+```rust
+// ex15.rs
+
+use std::fs::File;
+use std::io::Read;
+
+fn read_file_to_string_as_option(path: &str) -> Option<String> {
+    let mut file = File::open(path).ok()?;
+    let mut buf = String::new();
+    file.read_to_string(&mut buf).ok()?;
+    Some(buf)
+}
+
+fn main() {
+    let existing = "Cargo.toml";
+    let missing = "_definitely_missing_.txt";
+
+    println!("--- read_file_to_string_as_option ---");
+    match read_file_to_string_as_option(existing) {
+        Some(s) => println!("OK: read {} bytes from {existing}", s.len()),
+        None => println!("None: could not read {existing}"),
+    }
+    match read_file_to_string_as_option(missing) {
+        Some(s) => println!("OK: read {} bytes from {missing}", s.len()),
+        None => println!("None: could not read {missing}"),
+    }
+}
+```
+
+
+Here is what you should see in the terminal
+
+```
+OK: read 167 bytes from Cargo.toml
+None: could not read _definitely_missing_.txt
+```
+
+* `read_file_to_string_as_option()` read the whole file if possible, otherwise it returns `None`.
+* We decided (don't ask me why) to "intentionally" ignore the error details by converting `Result<T, E>` to `Option<T>` with `.ok()`, so that the `?` operator can be used in the function. Double check:
+    * `open()` returns `Result<File, io::Error>`. We convert it to `Option<File>` with `.ok()`, then `?` works with `Option`
+    * Same strategy with `read_to_string()` which returns `Result<usize, io::Error>`
+
+
+
+**Alice:** I don't get the point, we're losing sight of why the failure is happening!
+
+**Bob:** You are right. We may be asked to design an API acting that way (drop the error and return `None` on failure). It is a choice. Now, if it is really a concern we can add some **observability**. We keep the `Option<T>` API for the caller (so failures collapse to `None`), but we emit/log diagnostics so that the failures are not invisible. See below an example:
+
+```rust
+// ex16.rs
+use std::fs::File;
+use std::io::Read;
+
+fn read_with_logging(path: &str) -> Option<String> {
+    let mut file = File::open(path)
+        .map_err(|e| {
+            eprintln!("[read_with_logging] open error: {e}");
+            e
+        })
+        .ok()?; // Result<File, io::Error> -> Option<File>
+
+    let mut buf = String::new();
+    file.read_to_string(&mut buf)
+        .map_err(|e| {
+            eprintln!("[read_with_logging] read error: {e}");
+            e
+        })
+        .ok()?; // Result<usize, io::Error> -> Option<usize>
+
+    Some(buf)
+}
+
+fn main() {
+    let existing = "Cargo.toml";
+    let missing = "_definitely_missing_.txt";
+
+    match read_with_logging(existing) {
+        Some(s) => println!("OK: read {} bytes from {existing}", s.len()),
+        None => println!("None: could not read {existing}"),
+    }
+    match read_with_logging(missing) {
+        Some(s) => println!("OK: read {} bytes from {missing}", s.len()),
+        None => println!("None: could not read {missing}"),
+    }
+}
+```
+
+You should read the following in the terminal:
+
+```
+OK: read 167 bytes from Cargo.toml
+[read_with_logging] open error: Le fichier spécifié est introuvable. (os error 2)
+None: could not read _definitely_missing_.txt
+```
+
+* With `existing` file, everything works smoothly. At the end, in `main()` we print the number of bytes in the file. Nothing is logged because there is no error.
+* With `missing`, `read_with_logging()` log a message then returns immediately. Note how [`.map_err()`](https://doc.rust-lang.org/std/result/enum.Result.html#method.map_err) is used on a `Result<T, E>` and how the calls `read_to_string().map_err().ok()` are daisy chained.
+
+{: .note-title }
+> Side Note
+>
+> Do not start grumbling... We will discuss `.map_err()` in detail in the Custom Error Types section, in [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%}). For now keep in mind that on error, `.map_err()` we log an explanation and propagate (not early return) the error (`e`) to `.ok()?`.
+
+
+
+### Summary – `Option<T>` vs `Result<T, E>`
 {: .no_toc }
 
-[`anyhow`](https://docs.rs/anyhow/latest/anyhow/) provides a type called `anyhow::Error` which is a dynamic error type (like `Box<dyn Error>` but with some extras such as easy context via `.context(...)`). It’s great for applications where we just want to bubble errors up to `main()`, print a nice message with context, and exit. Here is an example:
+{: .new-title }
+> Summary – `Option<T>` vs `Result<T, E>`
+>
+* **Use `Option<T>` for expected no value scenarios:** If not finding or not having a value is a normal possibility (not an error), `Option<T>` **communicates** that clearly. `None` carries no error info – it just means no result.
+* **Use `Result<T, E>` for error scenarios:** If an operation can fail in a way that is considered an error (and especially if we need to know *why* it failed), use `Result<T, E>` so we can provide an error message or error type. `Err(E)` can hold information about what went wrong.
+* **Semantic clarity:** Other developers will interpret `Option<T>` and `Result<T, E>` in our APIs as triggers.
+    * `Option<T>` implies the caller should expect the nothing case and it’s not an exceptional error
+    * `Result<T, E>` implies the caller should expect the possibility of an error condition that should be handled or propagated.
+Examples:
+* A lookup in a map (key might be missing) -> return `Option<T>` (absence is normal if key not present)
+* Parsing input (could fail due to external conditions or bad format) -> return `Result<T, E>` with an error explaining the failure
+* **Failure is not an option:** It's must be clear in your mind when choosing between `Option<T>` vs `Result<T, E>`
 
-```rust
-// ex20.rs
-use anyhow::{Context, Result};
-use std::fs;
 
-// Result alias = Result<T, anyhow::Error>
-fn run() -> Result<()> {
-    let data = fs::read_to_string("config.json").context("While reading config.json")?; // adds context if it fails
-    let cfg: serde_json::Value = serde_json::from_str(&data).context("While parsing JSON")?;
-    println!("Config loaded: {cfg}");
-    Ok(())
-}
 
-fn main() -> Result<()> {
-    run()
-}
-```
-
-Expected output:
-
-```
-Error: While reading config.json
-
-Caused by:
-    Le fichier spécifié est introuvable. (os error 2)
-```
-
-* Notice how adding `.context(...)` makes error messages much more actionable if something fails.
-* Otherwise, the key point to understand the previous code is to realize that `Result` is a type alias for `Result<T, anyhow::Error>`.
-
-
-
-
-**Alice:** OK... But could you show me how we should modify one of the previous code, you know, the one where we were reading JSON config file.
-
-**Bob:** Ah, yes, you're right. Let's rework `ex17.rs` to see the impact and benefices. Tadaa!:
-
-```rust
-// ex21.rs
-use anyhow::{Context, Result};
-use serde::Deserialize;
-use std::fs::{read_to_string, write};
-use std::io::{self, ErrorKind};
-
-#[derive(Debug, Deserialize)]
-struct Config {
-    app_name: String,
-    port: u16,
-}
-
-fn load_config(path: &str) -> Result<Config> {
-    let data = read_to_string(path).with_context(|| format!("failed to read config file: {path}"))?;
-    let cfg = serde_json::from_str::<Config>(&data).with_context(|| format!("failed to parse JSON in: {path}"))?;
-    Ok(cfg)
-}
-
-fn load_or_init(path: &str) -> Result<Config> {
-    match load_config(path) {
-        Ok(cfg) => Ok(cfg),
-        Err(err) => {
-            if let Some(ioe) = err.downcast_ref::<io::Error>() {
-                if ioe.kind() == ErrorKind::NotFound {
-                    let default = Config { app_name: "Demo".into(), port: 8086 };
-                    let default_json = r#"{ "app_name": "Demo", "port": 8086 }"#;
-                    write(path, default_json).with_context(|| format!("failed to write default config to {path}"))?;
-                    eprintln!("{path} not found, created with default config");
-                    return Ok(default);
-                } else {
-                    eprintln!("I/O error accessing {path}: {ioe}");
-                    return Err(err);
-                }
-            }
-            if let Some(parsee) = err.downcast_ref::<serde_json::Error>() {
-                eprintln!("Invalid JSON in {path}: {parsee}");
-                return Err(err);
-            }
-            Err(err)
-        }
-    }
-}
-
-fn main() -> Result<()> {
-    write("good_config.json", r#"{ "app_name": "Demo", "port": 8080 }"#).context("writing good_config.json")?;
-    write("bad_config.json", r#"{ "app_name": "Oops", "port": "not a number" }"#).context("writing bad_config.json")?;
-
-    let cfg = load_or_init("bad_config.json")?;
-    println!("Loaded: {} on port {}", cfg.app_name, cfg.port);
-    Ok(())
-}
-```
-
-Expected output of the `ex21.rs` with ``bad_config.json``:
-
-```
-Invalid JSON in bad_config.json: invalid type: string "not a number", expected u16 at line 1 column 44
-Error: failed to parse JSON in: bad_config.json
-
-Caused by:
-    invalid type: string "not a number", expected u16 at line 1 column 44
-error: process didn't exit successfully: `target\debug\examples\ex21.exe` (exit code: 1)
-```
-
-
-
-In VSCode, open `ex21.rs` and `ex17.rs` side by side and compare both contents. If you do so and rearrange the source code layout, here is what you should see:
-
-<div align="center">
-<img src="./assets/img22.webp" alt="ex17.rs and ex21.rs side by side: the custom ConfigError enum with map_err on the left, the shorter anyhow version with with_context on the right" width="900" loading="lazy"/><br/>
-<span>ex17.rs on lhs, ex21.rs on rhs</span>
-</div>
-
-* `ex21.rs` is shorter but this is not the point.
-* `ConfigError` and its implementations has disappear because it is no longer needed.
-* Pay attention to `.with_context()` in `load_or_init()`.
-    * It is similar to `.context()` and the string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals).
-    * It takes a closure that returns a String.
-    * It is used here to dynamically `format!()` string with the value of a variable (`path`).
-* Also note how the `.context(...)` in `main()` makes error messages much more actionable.
-
-This is typically what we need in binaries. Ok, let's read the code:
-
-* In the initial version `ex17.rs` we had `fn load_config(path: &str) -> Result<Config, ConfigError> {...}`
-* Now we have `fn load_or_init(path: &str) -> Result<Config> {...}` where `Result` is a type alias so that the signature should be read as `fn load_config(path: &str) -> std::result::Result<Config, anyhow::Error>`
-* `anyhow` implement `From<E>` for all `E` that implement `std::error::Error + Send + Sync + 'static`
-* If any error happen during `read_to_string()` then the `?` operator converts the error from `std::io::Error` to `anyhow::Error` (idem for `serde_json::Error` from `serde_json::from_str`)
-
-
-
-
-Now the tricky part is in `load_or_init()`:
-
-* Its signature should be read as `fn load_or_init(path: &str) -> Result<Config, , anyhow::Error>`
-* On error, we must downcast the `anyhow::Error` and check if it is an `io::Error`. If it is the case we check if it is an `ErrorKind::NotFound`...
-* This is not really fun, I agree.
-* In fact I wanted to keep the logic of `load_or_init()` the same. Since it now receives  `Result<Config, , anyhow::Error>` and not a `Result<Config, ConfigError>` we have some work to do to retrieve the 3 kinds of error (not found, access, invalid json).
-* Concerning `main()` except the signature there is no change.
-
-
-
-
-For libraries, we should avoid `anyhow::Error` in our public API and prefer a concrete error type (possibly made with `thiserror`) so that downstream users can `match` on variants. Let's talk about it now.
-
-
-
-
-
-
-### thiserror - for libraries
-{: .no_toc }
-
-[`thiserror`](https://docs.rs/thiserror/latest/thiserror/) is a derive macro crate. Instead of manually implementing by hand `Display` and `Error` and writing `From` conversions (remember `Debug` comes with the directive `#[derive(Debug)]`), we can do something concise like:
-
-
-```rust
-use thiserror::Error;
-
-#[derive(Debug, Error)]
-pub enum ConfigError {
-    #[error("IO error: {0}")]
-    Io(#[from] std::io::Error),   // #[from] automatically implements From
-
-    #[error("JSON parse error: {0}")]
-    Json(#[from] serde_json::Error),
-}
-```
-
-Now our `load_config()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) can just use the `?` operator and the `#[from]` converts sub-errors automatically. This is excellent for libraries, where we want to expose a stable and descriptive error type to users.
-
-
-**Alice:** I really don't like code snippet. I like to see all the code. `ex17.rs` is a standalone binary. Could you show me, step by step, how you would split it as a library serving a binary?
-
-**Bob:** Great idea. It is a good opportunity to see code refactoring in practice. Since you want to see all the code each time, I'll need some space but this should not be a problem here.
-
-First, let's review `ex17.rs` once again:
-
-```rust
-// ex17.rs
-use serde::Deserialize;
-use std::fmt;
-use std::fs::{read_to_string, write};
-use std::io::ErrorKind;
-
-#[derive(Debug, Deserialize)]
-struct Config {
-    app_name: String,
-    port: u16,
-}
-
-#[derive(Debug)]
-enum ConfigError {
-    Io(std::io::Error),
-    Parse(serde_json::Error),
-}
-
-impl fmt::Display for ConfigError {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        match self {
-            ConfigError::Io(e) => write!(f, "I/O error: {e}"),
-            ConfigError::Parse(e) => write!(f, "Parse error: {e}"),
-        }
-    }
-}
-
-impl std::error::Error for ConfigError {}
-
-fn load_config(path: &str) -> Result<Config, ConfigError> {
-    let data = read_to_string(path).map_err(ConfigError::Io)?;
-    let cfg = serde_json::from_str::<Config>(&data).map_err(ConfigError::Parse)?;
-    Ok(cfg)
-}
-
-fn load_or_init(path: &str) -> Result<Config, ConfigError> {
-    match load_config(path) {
-        Ok(cfg) => Ok(cfg),
-
-        Err(ConfigError::Io(ref e)) if e.kind() == ErrorKind::NotFound => {
-            let default = Config { app_name: "Demo".into(), port: 8086 };
-            write(path, r#"{ "app_name": "Demo", "port": 8086 }"#).map_err(ConfigError::Io)?;
-            eprintln!("{path} not found, created with default config");
-            Ok(default)
-        }
-
-        Err(ConfigError::Io(e)) => {
-            eprintln!("I/O error accessing {path}: {e}");
-            Err(ConfigError::Io(e))
-        }
-
-        Err(ConfigError::Parse(e)) => {
-            eprintln!("Invalid JSON in {path}: {e}");
-            Err(ConfigError::Parse(e))
-        }
-    }
-}
-
-fn main() -> Result<(), Box<dyn std::error::Error>> {
-    write("good_config.json", r#"{ "app_name": "Demo", "port": 8080 }"#)?;
-    write("bad_config.json", r#"{ "app_name": "Oops", "port": "not a number" }"#)?;
-
-    let cfg = load_or_init("bad_config.json")?;
-    println!("Loaded: {} on port {}", cfg.app_name, cfg.port);
-    Ok(())
-}
-```
-
-Here is the content of the terminal
-
-```
-Invalid JSON in bad_config.json: invalid type: string "not a number", expected u16 at line 1 column 44
-Error: Parse(Error("invalid type: string \"not a number\", expected u16", line: 1, column: 44))
-error: process didn't exit successfully: `target\debug\examples\ex17.exe` (exit code: 1)
-```
-
-
-
-
-As you say, it is a standalone, all-included, kind of binary. So, as a first step, let's split it into a library and a binary. For demo purpose, we can do this with a single file. In `ex22.rs` (see below) we just define a module inside the source code. If needed, review what we did in `ex19.rs` (the code with `log10()`, do you remember?, September?).
 
 <!-- <div align="center">
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/D5XmUnYW5Ks?si=pqdrPrKvEFD3phoV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Tid44iy6Rjs?si=eJfnsc8fjGXTqwhq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div> -->
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
-    src="https://www.youtube.com/embed/D5XmUnYW5Ks"
+    src="https://www.youtube.com/embed/Tid44iy6Rjs"
     title=""
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
@@ -390,271 +316,30 @@ As you say, it is a standalone, all-included, kind of binary. So, as a first ste
 <figcaption style="text-align: center;"></figcaption>
 </figure>
 
-
-Here is the code after the first step of refactorization:
-
-```rust
-// ex22.rs
-mod my_api {
-    use serde::Deserialize;
-    use std::fmt;
-    use std::fs::{read_to_string, write};
-    use std::io::ErrorKind;
-
-    #[derive(Debug, Deserialize)]
-    pub struct Config {
-        pub app_name: String,
-        pub port: u16,
-    }
-
-    #[derive(Debug)]
-    pub enum ConfigError {
-        Io(std::io::Error),
-        Parse(serde_json::Error),
-    }
-
-    impl fmt::Display for ConfigError {
-        fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-            match self {
-                ConfigError::Io(e) => write!(f, "I/O error: {e}"),
-                ConfigError::Parse(e) => write!(f, "Parse error: {e}"),
-            }
-        }
-    }
-
-    impl std::error::Error for ConfigError {}
-
-    fn load_config(path: &str) -> Result<Config, ConfigError> {
-        let data = read_to_string(path).map_err(ConfigError::Io)?;
-        let cfg = serde_json::from_str::<Config>(&data).map_err(ConfigError::Parse)?;
-        Ok(cfg)
-    }
-
-    pub fn load_or_init(path: &str) -> Result<Config, ConfigError> {
-        match load_config(path) {
-            Ok(cfg) => Ok(cfg),
-
-            Err(ConfigError::Io(ref e)) if e.kind() == ErrorKind::NotFound => {
-                let default = Config { app_name: "Demo".into(), port: 8086 };
-                write(path, r#"{ "app_name": "Demo", "port": 8086 }"#).map_err(ConfigError::Io)?;
-                eprintln!("{path} not found, created with default config");
-                Ok(default)
-            }
-
-            Err(ConfigError::Io(e)) => {
-                eprintln!("I/O error accessing {path}: {e}");
-                Err(ConfigError::Io(e))
-            }
-
-            Err(ConfigError::Parse(e)) => {
-                eprintln!("Invalid JSON in {path}: {e}");
-                Err(ConfigError::Parse(e))
-            }
-        }
-    }
-}
-
-use my_api::load_or_init;
-use std::fs::write;
-
-fn main() -> Result<(), Box<dyn std::error::Error>> {
-    write("good_config.json", r#"{ "app_name": "Demo", "port": 8080 }"#)?;
-    write("bad_config.json", r#"{ "app_name": "Oops", "port": "not a number" }"#)?;
-
-    let cfg = load_or_init("bad_config.json")?;
-    println!("Loaded: {} on port {}", cfg.app_name, cfg.port);
-    Ok(())
-}
-```
-
-Hopefully the output is exactly the same:
-
-```
-Invalid JSON in bad_config.json: invalid type: string "not a number", expected u16 at line 1 column 44
-Error: Parse(Error("invalid type: string \"not a number\", expected u16", line: 1, column: 44))
-error: process didn't exit successfully: `target\debug\examples\ex22.exe` (exit code: 1)
-```
+* **`?` works with both:** We can propagate `None` early from a function returning `Option<T>` using `?` just like we can propagate errors from `Result<T, E>` with `?`. Just ensure the function’s return type matches (`Option<T>` with `Option<T>`, `Result<T, E>` with `Result<T, E>`).
 
 
 
 
-
-Now, concerning the refactoring we can observe:
-
-* We now have a `mod my_api` at the top of the code
-* This line declares and brings the content of the namespace `my_api` into the current crate.
-* Since the content of the module `my_api` is in the crate root, the module `my_api` is its child and its symbols can be accessed with the `my_api::blah_blah_blah` [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic).
-* The `use my_api::load_or_init;` statement is a "shortcut" that helps to write `load_or_init("bad_config.json")` rather than the namespace syntax `my_api::load_or_init("bad_config.json")`.
-
-
-
-{: .note-title }
-> Side Note
->
-> If you don't feel 100% confident with modules, crates, files... You can [read this post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%})
-
-
-* `ConfigError` is now public because it is part of `load_or_init()` which is public
-
-
-In this first step of the refactoring the main idea was to split the code in 2:
-* `my_api` module on one end
-* and a consumer of the API on the other.
-
-Now that we have our library crate set up, let's explore how to make use of the `thiserror` crate.  So now, we refactor `ex22.rs` into `ex24.rs`. Here it is:
-
-```rust
-// ex24.rs
-mod my_api {
-    use serde::Deserialize;
-    use std::fs::{read_to_string, write};
-    use std::io::ErrorKind;
-    use thiserror::Error;
-
-    type Result<T> = std::result::Result<T, ConfigError>;
-
-    #[derive(Debug, Deserialize)]
-    pub struct Config {
-        pub app_name: String,
-        pub port: u16,
-    }
-
-    #[derive(Debug, Error)]
-    pub enum ConfigError {
-        #[error("I/O error: {0}")]
-        Io(#[from] std::io::Error),
-
-        #[error("JSON parse error: {0}")]
-        Parse(#[from] serde_json::Error),
-    }
-
-    fn load_config(path: &str) -> Result<Config> {
-        let data = read_to_string(path).map_err(ConfigError::Io)?;
-        let cfg = serde_json::from_str::<Config>(&data).map_err(ConfigError::Parse)?;
-        Ok(cfg)
-    }
-
-    pub fn load_or_init(path: &str) -> Result<Config> {
-        match load_config(path) {
-            Ok(cfg) => Ok(cfg),
-
-            Err(ConfigError::Io(ref e)) if e.kind() == ErrorKind::NotFound => {
-                let default = Config { app_name: "Demo".into(), port: 8086 };
-                write(path, r#"{ "app_name": "Demo", "port": 8086 }"#)?;
-                eprintln!("{path} not found, created with default config");
-                Ok(default)
-            }
-
-            Err(ConfigError::Io(e)) => {
-                eprintln!("I/O error accessing {path}: {e}");
-                Err(ConfigError::Io(e))
-            }
-
-            Err(ConfigError::Parse(e)) => {
-                eprintln!("Invalid JSON in {path}: {e}");
-                Err(ConfigError::Parse(e))
-            }
-        }
-    }
-}
-
-use my_api::load_or_init;
-use std::fs::write;
-type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
-
-fn main() -> Result<()> {
-    write("good_config.json", r#"{ "app_name": "Demo", "port": 8080 }"#)?;
-    write("bad_config.json", r#"{ "app_name": "Oops", "port": "not a number" }"#)?;
-
-    let cfg = load_or_init("bad_config.json")?;
-    println!("Loaded: {} on port {}", cfg.app_name, cfg.port);
-    Ok(())
-}
-```
-
-* The code of the client (`main()`) remains unchanged.
-* Changes occurs in the API and the biggest one is in `ConfigError` `enum` definition.
-
-```rust
-    #[derive(Debug, Error)]
-    pub enum ConfigError {
-        #[error("I/O error: {0}")]
-        Io(#[from] std::io::Error),
-
-        #[error("JSON parse error: {0}")]
-        Parse(#[from] serde_json::Error),
-    }
-```
-
-* The directive `#[error...` and `#[from...` make the macro generates concrete implementations at compile time, and then the `?` in `load_config()` uses those implementations via static conversions.
-* This is why we no longer need the `impl fmt::Display for ConfigError{...}` nor the `impl Error for ConfigError {}`.
-* The signature of `load_config()` can be simplified
-* Idem for the signature of `load_or_init()`. In addition the `map_err()` can be removed.
-
-At the end we have an API and a consumer. In the API, we delegate to `thiserror` the writing of the implementations. I hope your understand the refactoring process that bring us from `ex17.rs` to `ex24.rs` one step after the other. I hope you enjoyed to read complete code at each step.
-
-
-
-
-
-
-
-### Summary – `anyhow` & `thiserror`
+### Exercises – Option<T> vs `Result<T, E>`
 {: .no_toc }
 
-{: .new-title }
-> Summary – `anyhow` & `thiserror`
->
-* **`anyhow`**: Binaries. Dynamic error type with great ergonomics and `.context(...)` for adding messages. Best for applications where we just want to bubble errors up and print them, not pattern-`match` on them.
-```rust
-use anyhow::{Context, Result};
-use std::fs;
-fn run() -> Result<String> {
-    let data = fs::read_to_string("Cargo.toml").context("while reading Cargo.toml")?;
-    Ok(data)
-}
-fn main() -> Result<()> {
-    let data = run()?;
-    println!("Config loaded: {}", data);
-    Ok(())
-}
-```
-* **`thiserror`**: Libraries. Derive-based crate to build clear, typed error enums with minimal boilerplate. Best for libraries and public APIs where the caller needs to inspect error kinds.
-```rust
-use thiserror::Error;
-#[derive(Debug, Error)]
-enum ConfigError {
-    #[error("I/O error: {0}")]
-    Io(#[from] std::io::Error),
-}
-fn load(path: &str) -> Result<String, ConfigError> {
-    Ok(std::fs::read_to_string(path)?) // auto-converts into ConfigError::Io
-}
-fn main() -> Result<(), ConfigError> {
-    let content = load("Cargo.toml")?;
-    println!("Loaded: {}", content);
-    Ok(())
-}
-```
-* **Don’t mix them blindly**: We can use both in the same package (e.g., library crates with `thiserror` exposed, binary crate using `anyhow` internally), but try to keep public APIs typed and internal app code ergonomic.
+1. Can you find `Option<T>` in the std lib documentation?
 
+1. **Design Decisions:** For each of the following scenarios, decide whether `Option<T>` or `Result<T, E>` is more appropriate as a return type and briefly explain why:
+* A function `find_user(username: &str) -> ???` that searches a database for a user and either returns a User object or indicates the user was not found.
+* A function `read_config(path: &str) -> ???` that reads a configuration file and returns a configuration object. (What if the file is missing or has invalid contents?)
+* A function `index_of(text: &str, ch: char) -> ???` that returns the index of a character in a string, or something if the char isn’t present.
 
+1. **Converting `Option<T>` to `Result<T,E>`:** Write a function `get_env_var(name: &str) -> Result<String, String>` that tries to read an environment variable and returns an error message if it’s not set.
+* `std::env::var(name)` actually returns a `Result`, but pretend it gave us an `Option<String>`
+* How would we convert that `Option<T>` to a `Result<T, E>`?
+* We can use `.ok_or(error message)` on the `Option<T>` to turn a `None` into an `Err`
 
-
-
-
-
-### Exercises – `anyhow` & `thiserror`
-{: .no_toc }
-
-1. Can you explain why in the API of `ex24.rs` we found `type Result<T> = std::result::Result<T, ConfigError>;` while in the client's code we have `type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;`
-
-1. **Refactor to `thiserror`:** Take our custom error enum from the previous exercise and replace the manual `Display`/`Error` implementations with a `#[derive(Error)]` and `#[error(...)]` attributes from `thiserror`. If we had conversions from `io::Error` or `serde_json::Error`, add `#[from]` to those variants and remove our manual `From` impls.
-
-1. **Add Context with `anyhow`:** Write a small binary that reads a file and parses JSON, returning `anyhow::Result<()>`. Add `.context(reading file)` and `.context(parsing JSON)` to the respective fallible operations. Run it with a missing file and with invalid JSON to see the difference in error messages with the added context.
-
-1. **Design Choice:** Given a package that has both a library crate (`my_lib`) and a binary crate (`my_cli`) in a Cargo workspace, decide how we would structure error handling across both. Hint: `my_lib` exposes typed errors with `thiserror`, while `my_cli` depends on `my_lib` and uses `anyhow` in `main` to convert `my_lib::Error` into `anyhow::Error` using `?` and print user-friendly messages.
-
+1. **Mixing `Option<T>` and `Result<T,E>`:** Sometimes we have to deal with both. Imagine a function that tries to get a configuration value from either an environment variable or a config file: `fn get_config_value(key: &str) -> Result<Option<String>, ConfigError>`. This returns `Ok(Some(val))` if found, `Ok(None)` if not found in either place, or `Err(e)` if an error occurred (like file read error).
+* Outline how we would implement this: we might first try env var (which gives `Option`), then file (`Result`), and combine them
+* Don’t worry about full code. Focus on how you’d handle the types
+* This is to think about how to combine `Option<T>` and `Result` logically
 
 
 
@@ -667,42 +352,13 @@ fn main() -> Result<(), ConfigError> {
 
 ## To Be Continued
 
-{: .important }
-> This is the end of 🔵 Part 2. We can now design our own error types, by hand or with `thiserror`, and we know when `anyhow` is the better choice.
-
-In [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}) we start 🔴 Part 3: on a Saturday night, Alice experiments, then takes her code to production.
+So far we talked about situations we can recover from. In [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%}) we talk about the others, and about `panic!()`.
 
 
 
 
+----
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-
-
-
-#### Posts
-{: .no_toc }
-* [Episode 00]({%link docs/06_programmation/rust/016_errors/errors_00.md%})
-* [Episode 01]({%link docs/06_programmation/rust/016_errors/errors_01.md%})
-* [Episode 02]({%link docs/06_programmation/rust/016_errors/errors_02.md%})
-* [Episode 03]({%link docs/06_programmation/rust/016_errors/errors_03.md%})
-* [Episode 04]({%link docs/06_programmation/rust/016_errors/errors_04.md%})
-* [Episode 05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})
-* [Episode 06]({%link docs/06_programmation/rust/016_errors/errors_06.md%})
+| Previous episode | Next episode |
+|:---|---:|
+| [← Episode 03: The ? operator]({%link docs/06_programmation/rust/016_errors/errors_03.md%}) | [Episode 05: To panic or not →]({%link docs/06_programmation/rust/016_errors/errors_05.md%}) |
