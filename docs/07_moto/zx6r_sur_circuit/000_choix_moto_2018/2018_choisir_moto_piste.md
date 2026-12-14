@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 0
 date: 2018-11-01 17:02:55
-last_modified_date: 2026-12-14 23:03:23
+last_modified_date: 2026-12-14 23:06:23
 ---
 
 # {{ page.title }}
@@ -147,7 +147,7 @@ Ce que je remarque c'est qu'à un moment les motos de piste qui sont vieilles, s
 
 Autrement dit, dans nos réflexions il faut regarder le prix de la moto de piste seule puis le prix de la moto avec l'accastillage qui vient avec. Il ne faut pas se leurrer. Généralement les couvertures chauffantes ont bien vécu, les pneus pluie aussi etc. Je ne dis pas que tout est à jeter et qu'il n'y a pas de bonnes affaires à faire avec des vendeurs qui veulent simplement passer à autre chose. Je dis qu'il faut dans le prix, être capable de retrouver le prix de la moto seule et le prix des accessoires. Il ne faudrait pas surpayer une vieille moto sous prétexte qu'elle vient avec 3 couronnes et 2 pignons de sortie de boîte.
 
-Quoi qu'il en soit, à ce stade, ne me croyez surtout pas. Allez vérifier par vous-même. Google est votre ami. Allez voir les différents historiques des motos ci-dessus et/ou les fiches et les tests des années de sortie. Il ne faut sans doute pas oublier que pour une première mise sur piste, que ce soit l'une ou l'autre on ne sera pas capable de la pousser à bout. D'où l'idée de certains de partir sur des CB 500, des SV650 ou des 300 afin de privilégier le pilotage. La démarche se respecte totalement. De toute façon, le reste de la page est indépendant du type de moto.
+Quoi qu'il en soit, à ce stade, ne me crois surtout pas. Va vérifier par toi-même. Google est ton ami. Va voir les différents historiques des motos ci-dessus et/ou les fiches et les tests des années de sortie. Il ne faut sans doute pas oublier que pour une première mise sur piste, que ce soit l'une ou l'autre on ne sera pas capable de la pousser à bout. D'où l'idée de certains de partir sur des CB 500, des SV650 ou des 300 afin de privilégier le pilotage. La démarche se respecte totalement. De toute façon, le reste de la page est indépendant du type de moto.
 
 
 
@@ -245,7 +245,7 @@ Quand l'annonce est imprimée, tu recopies sur la feuille les réponses aux ques
 
 On est entre nous... On ne va pas se raconter d'histoires... Dès qu'on a une annonce qui nous plaît, on devient intenable, on imagine des trucs et des machins... Bref, il nous la faut, là, tout de suite, maintenant ou je fais un malheur...
 
-Moi je dis... Tant que tu n'as pas 5 feuilles imprimées tu ne bouges pas. T'as compris ? Repeat after me : "Tant que je n'ai pas 5 feuilles imprimées je ne bouge pas". J'ai déjà fait la bêtise de m'enthousiasmer en avance de phase. Croyez-moi sur ce coup-là...
+Moi je dis... Tant que tu n'as pas 5 feuilles imprimées tu ne bouges pas. T'as compris ? Repeat after me : "Tant que je n'ai pas 5 feuilles imprimées je ne bouge pas". J'ai déjà fait la bêtise de m'enthousiasmer en avance de phase. Crois-moi sur ce coup-là...
 
 "Oui mais elle va me passer sous le nez !" Pas grave... Dans la vente comme dans l'achat il ne faut pas être pressé... Heu... Oui je sais, je suis passé par là. C'est beaucoup plus facile à écrire après coup qu'à vivre. Cela dit, l'enjeu est trop important et c'est donc là qu'il ne faut pas craquer. Il faut être persuadé que des bonnes occasions y en a eu, y en a et y en aura encore. Pas de panique Monique.
 

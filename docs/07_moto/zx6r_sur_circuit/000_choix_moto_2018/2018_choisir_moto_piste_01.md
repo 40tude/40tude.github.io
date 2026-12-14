@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 0.1
 date: 2018-11-01 17:03:55
-last_modified_date: 2026-12-14 23:03:23
+last_modified_date: 2026-12-14 23:06:23
 ---
 
 # {{ page.title }}
@@ -103,7 +103,7 @@ Prendre le temps de vérifier que le n° sur la carte grise se retrouve bien sur
 
 Ensuite, je mets la moto en marche **moi-même**. Tout doit s'allumer franchement sur le tableau de bord. Si la bécane est froide, un peu de starter ou alors on laisse le calculateur faire son boulot... Coup de pouce sur le démarreur. Un moteur en bon état démarre tout de suite. Le voyant d'huile (pression et/ou niveau) doit s'éteindre tout de suite aussi.
 
-Un coup de gaz léger (on n'est pas des bourrins, la moto est froide) : le moteur ne doit pas hésiter. Je me barre au moindre claquement ou cliquetis pas catholique. Idem si ça fume noir ou brun (à froid, une fumée blanche est acceptable). Je bouche la sortie d'échappement avec un chiffon et je colle mon oreille vers le bas moteur puis le haut moteur. Boucher l'échappement permet de mieux entendre. Ne laissez pas votre main ou un chiffon 3 h non plus.
+Un coup de gaz léger (on n'est pas des bourrins, la moto est froide) : le moteur ne doit pas hésiter. Je me barre au moindre claquement ou cliquetis pas catholique. Idem si ça fume noir ou brun (à froid, une fumée blanche est acceptable). Je bouche la sortie d'échappement avec un chiffon et je colle mon oreille vers le bas moteur puis le haut moteur. Boucher l'échappement permet de mieux entendre. Ne laisse pas ta main ou un chiffon 3 h non plus.
 
 Alors que la moto chauffe gentiment, mettre la main sur les 4 sorties d'échappement et vérifier qu'il n'y en a pas une plus froide que les autres. Si c'est le cas ça pue car y a un cylindre qui ne s'allume pas.
 
@@ -122,7 +122,7 @@ Les calculateurs gèrent l'alimentation électrique par priorité, pour permettr
 
 Demander si y a un chargeur de batterie automatique avec maintien de charge. "Non, il n'y en a pas ? OK... En hiver vous faisiez comment pendant l'intersaison ?"
 
-Attendez-vous à la changer (moins de 100 €) et à acheter un moniteur de charge (50 €).
+Attends-toi à la changer (moins de 100 €) et à acheter un moniteur de charge (50 €).
 
 
 <!-- ###################################################################### -->
@@ -157,7 +157,7 @@ Saisir les fourreaux de fourche et les secouer d'avant en arrière. S'il y a du 
 
 Vérifier les butées sur la colonne de direction et sur le T inférieur. Si elles sont abîmées alors il y a eu chute et moi je pars... Attention aux petits malins qui mettent des plombs d'équilibrage de roue sur les butées pour les "protéger". Faut alors les enlever et voir ce qu'il y a en dessous.
 
-Débéquillez la moto et enfoncez puis lâchez la fourche pour vérifier que les tubes remontent naturellement, sans claquement, ni à-coup, pas trop vite ni trop lentement.
+Débéquille la moto et enfonce puis lâche la fourche pour vérifier que les tubes remontent naturellement, sans claquement, ni à-coup, pas trop vite ni trop lentement.
 
 Aucune trace d'huile ne doit apparaître sur les cache-poussière et/ou les joints spi de fourche. Dans le cas contraire, soit les tubes sont tordus, soit les bagues de guidage sont usées ou les joints sont à changer.
 
@@ -200,7 +200,7 @@ Le pneu arrière est usé plus à droite qu'à gauche ou inversement ? Le bras o
 
 Emmener un crayon à papier, un comparateur avec support aimanté, une longue règle pour l'alignement des roues, un laser pour alignement des roues.
 
-Faites tourner les roues à vide près d'un repère fixe, pour juger de leur faux rond latéral, qui ne doit pas excéder un millimètre. 500 € la jante.
+Fais tourner les roues à vide près d'un repère fixe, pour juger de leur faux rond latéral, qui ne doit pas excéder un millimètre. 500 € la jante.
 
 Ne tolérer aucune trace de choc sur les jantes. Les roues en alliage qui ont été accidentées sont dangereuses.
 
