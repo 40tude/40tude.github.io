@@ -11,15 +11,15 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-14 01:13:54
+last_modified_date : 2026-12-14 01:18:58
 ---
 
 
 
-# Claude Code Rust Skills: Microsoft Pragmatic Rust Guidelines
+# {{ page.title }}
 {: .no_toc }
 
-Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin we install in one command
+{{ page.description }}
 {: .lead }
 
 
