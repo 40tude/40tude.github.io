@@ -3,12 +3,12 @@ published: true
 lang: en-US
 layout: default
 title: "How to Read the Rust std Documentation - 03"
-description: "How to read the Rust std documentation, episode 03: fixing a compilation error with the docs, then generic signatures, where clauses and Fn traits."
+description: "How to read the Rust std documentation, episode 03: reading generic signatures, where clauses and the Fn, FnMut and FnOnce traits."
 image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 113
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 02:16:16
+last_modified_date: 2026-12-14 16:35:25
 ---
 
 
@@ -24,13 +24,18 @@ last_modified_date: 2026-12-14 02:16:16
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **5 episodes**.
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
 >
-> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) **(you are here)**: Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+>
+> **🔵 Part 2: Generics and Trait Bounds**
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) **(you are here)**: Generic signatures, `where` clauses and the `Fn` traits.
+>
+> **🔴 Part 3: Advanced Patterns**
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
 
 
 <!-- ###################################################################### -->
@@ -38,8 +43,13 @@ last_modified_date: 2026-12-14 02:16:16
 ## TL;DR
 {: .no_toc }
 
-- In [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) we investigated `.iter()`, saw how the compiler reads our code, and practiced navigation
-- Now we fix a compilation error using the docs, then we read generic signatures: `<T, F, B>`, `where` clauses, `Fn` / `FnMut` / `FnOnce`
+- `<B, F>` between angle brackets declare type parameters (placeholders). Usual letters: `T` type, `F` function, `B` the type we map to, `E` error, `K`/`V` key/value
+- `fn map<B, F>(self, f: F) -> Map<Self, F>`: `self` means `.map()` consumes the iterator and returns a new one
+- The `where` clause is the contract: what the type parameters must be able to do (`F: FnMut(Self::Item) -> B`)
+- `Self::Item` is the type the iterator yields (`&Option<i32>` for our `Iter`)
+- `Fn` / `FnMut` / `FnOnce`, closure traits (can [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) multiple times? can mutate? can consume?)
+- `Option::filter` asks for `P: FnOnce(&T) -> bool`. Bounds like `Destruct` and `Sized` can often be ignored for everyday code
+- `|&n| n > 10` and `|n| *n > 10`: same closure, pattern matching vs manual dereference
 - The signature tells you everything
 
 <div align="center">
@@ -50,9 +60,7 @@ last_modified_date: 2026-12-14 02:16:16
 {: .fortytude-title }
 > A word for true beginners
 >
-> Like on ski slopes, the colors tell the difficulty. Part 1.5 is still a green run 🟢: it shows how to fix a compilation error with the documentation, and you will need this from day one. Read it.
->
-> Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1.5.
+> Part 1 was a green run 🟢. Part 2 is a blue run 🔵. Generics, `where` clauses and the `Fn` traits really make sense once you meet them every day: when you write your own [functions]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that take closures, when you chain iterators without thinking about it, when you read the documentation of crates like `serde` or `tokio`. If you are just starting with Rust, it is perfectly OK to stop at the end of Part 1, in [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}).
 >
 > And if you read Part 2 and get lost along the way, don't panic. This is normal: Rust is a big language, and nobody learns it in one go. Close the tab, have fun, write programs, hit your first walls, then come back. The same lines will make much more sense.
 
@@ -69,237 +77,7 @@ last_modified_date: 2026-12-14 02:16:16
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 🟢 Part 1.5: Fixing a Compilation Error Using the Documentation
-
-<!-- ###################################################################### -->
-### The Error
-{: .no_toc }
-
-**Marty:** Hey Doc, I was following a tutorial the other day, I wrote this code and it doesn't compile. I'm trying to convert a list of words to uppercase and then print the original list. Sounds simple enough, right?
-
-```rust
-fn main() {
-    let words = vec!["hello", "world", "rust"];
-
-    let result: Vec<String> = words
-        .into_iter()
-        .map(|word| word.to_uppercase())
-        .collect();
-
-    println!("Uppercase: {:?}", result);
-
-    // Now let's try to use the original vector
-    for word in words {
-        println!("Original: {}", word);
-    }
-}
-```
-
-The compiler is yelling at me:
-
-```text
-error[E0382]: use of moved value: `words`
-   --> src/main.rs:12:17
-    |
-  2 |     let words = vec!["hello", "world", "rust"];
-    |         ----- move occurs because `words` has type `Vec<&str>`, which does not implement the `Copy` trait
-...
-  5 |         .into_iter()
-    |          ----------- `words` moved due to this method call
-...
- 12 |     for word in words {
-    |                 ^^^^^ value used here after move
-    |
-note: `std::iter::IntoIterator::into_iter` takes ownership of the receiver `self`, which moves `words`
-```
-
-I don't get it. Why is `words` "moved"? I just wanted to iterate over it!
-
-**Emmett:** This is a perfect opportunity to use the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"} to understand what's happening. Let's be methodical and **read** the error from the top, like a tooltip:
-* Line 2: `words` is a `Vec<&str>`, and a `Vec` is not `Copy`. Keep this in mind: a value that is not `Copy` is **moved**, not copied, when we give it away.
-* Line 5: `words` is "moved due to this [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke)". The culprit is `.into_iter()`.
-* Line 12: we try to use `words` after the move.
-* The `note` even tells us **why**: `into_iter` "takes ownership of the receiver `self`".
-
-The compiler gives the answer, but we want to understand it, and to know where to find this information by ourselves. Let's investigate `.into_iter()`.
-
-<!-- ###################################################################### -->
-### Step 1: Hover Over `.into_iter()`
-{: .no_toc }
-
-**Marty:** Okay, I'll hover over `.into_iter()` in VS Code...
-
-<div align="center">
-<img src="./assets/img47.webp" alt="VS Code hover on .into_iter() of a Vec of str slices: impl IntoIterator for Vec, creates a consuming iterator" width="600" loading="lazy"/><br/>
-<span>Hovering over <code>.into_iter()</code></span>
-</div>
-
-I **read**
-
-```text
-alloc::vec::Vec
-impl<T, A> IntoIterator for Vec<T, A>
-fn into_iter(self) -> Self::IntoIter
-where
-    // Bounds from impl:
-    A: Allocator,
-T = &str, A = Global
-```
-
-
-
-**Emmett:** Stop right there! What do you see in the signature? Look at the [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters).
-
-**Marty:** It says `fn into_iter(self)`. Oh! It takes `self`, not `&self`. That means...
-
-**Emmett:** Exactly! It takes **ownership** of `self`. When you call `words.into_iter()`, you're giving away ownership of `words`. After that line, `words` no longer exists. It has been consumed to create the iterator.
-
-**Marty:** So that's why I can't use `words` in the `for` loop later. It's gone!
-
-**Emmett:** Precisely. By the way you didn't **read** all the tooltip. You forgot the example and the line of text right before it. Can you read it now?
-
-**Marty:** You are right. The line says... "Creates a consuming iterator, that is, one that moves each value out of the vector (from start to end). The vector cannot be used after calling this." Oops, they could not be more specific. I must slow down and take the time to **read** what is written. It reminds me of math exams where I used to skim the instructions, rush into solving the equations, and then realize ten minutes later that I was completely off track because I had missed a key detail that was right there in the text.
-
-<!-- ###################################################################### -->
-### Step 2: Find `.into_iter()` in the Documentation
-{: .no_toc }
-
-**Emmett:** Can you show me how you would find the method `.into_iter()` in the Standard Library documentation?
-
-**Marty:** In the browser, on any tab where a page of the [Standard Library](https://doc.rust-lang.org/std/){:target="_blank"} is displayed, I press `/`, enter `into_iter`. Wow! It’s packed tonight at the club entrance.
-
-<div align="center">
-<img src="./assets/img48.webp" alt="Rust documentation search for into_iter: many IntoIter structs and into_iter methods, std::vec::Vec::into_iter highlighted" width="600" loading="lazy"/><br/>
-<span>Searching for <code>into_iter</code></span>
-</div>
-
-There are many `into_iter` because many types can be turned into an iterator. Which one is mine? `words` is a `Vec`, and the tooltip started with `alloc::vec::Vec`. So I use the down arrow ⬇️, highlight the line `method std::vec::Vec::into_iter`, press `ENTER` and land on the page:
-
-<div align="center">
-<img src="./assets/img49.webp" alt="Documentation of impl IntoIterator for Vec: fn into_iter, its example, type Item = T and type IntoIter" width="600" loading="lazy"/><br/>
-<span><code>into_iter()</code> in the <code>IntoIterator</code> implementation of <code>Vec</code></span>
-</div>
-
-Same story as in the tooltip: `fn into_iter(self)` and "The vector cannot be used after calling this." The method lives in the "Trait Implementations" section, inside `impl IntoIterator for Vec<T, A>`: `into_iter()` is not a method of `Vec` itself, it comes from the `IntoIterator` trait.
-
-
-{: .fortytude-title }
-> `alloc::` vs `std::` — Don't Panic!
->
-> When hovering over types like `Vec` or `String` in VS Code, you might see paths starting with `alloc::` (e.g., `alloc::vec::Vec`), while the online documentation shows `std::vec::Vec`. Don't worry, they're the same type!
->
-> Rust's standard library is organized in layers:
-> - **`core`**: Minimal, no memory allocation (primitives, `Option`, `Result`, `Iterator`...)
-> - **`alloc`**: Adds heap allocation (`Vec`, `String`, `Box`...)
-> - **`std`**: Full standard library, re-exports everything from `core` and `alloc`
->
-> VS Code shows the *source location* (`alloc::`), while the docs show the *public API path* (`std::`). When searching the documentation, always use `std::`. Both refer to exactly the same code.
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-### Step 3: The Fix
-{: .no_toc }
-
-**Emmett:** Now, let's find an alternative. You want to iterate over the vector **without** consuming it. What method did we use earlier in this guide?
-
-**Marty:** We used `.iter()`! Let me check its signature in the documentation. I'll go to [doc.rust-lang.org/std](https://doc.rust-lang.org/std/){:target="_blank"}, search for `Vec`, and look for the `iter` method.
-
-<div align="center">
-<img src="./assets/img50.webp" alt="iter found in the Vec sidebar: pub fn iter(&self), returns an iterator over the slice, with an example" width="600" loading="lazy"/><br/>
-<span>Finding <code>.iter()</code> in the Vec documentation</span>
-</div>
-
-I find it in the "Methods from `Deref<Target = [T]>`" section. The signature is:
-
-```rust
-pub fn iter(&self) -> Iter<'_, T>
-```
-
-It takes `&self`! A **reference**. So it just borrows the vector instead of consuming it.
-
-**Emmett:** Now you're reading the docs like a pro! So what's the fix?
-
-**Marty:** I replace `.into_iter()` with `.iter()`:
-
-```rust
-fn main() {
-    let words = vec!["hello", "world", "rust"];
-
-    let result: Vec<String> = words
-        .iter()
-        .map(|word| word.to_uppercase())
-        .collect();
-
-    println!("Uppercase: {:?}", result);
-
-    // Now this works!
-    for word in words {
-        println!("Original: {}", word);
-    }
-}
-```
-
-One detail. In the closure, `word` was a `&str` with `.into_iter()`. With `.iter()` it becomes a `&&str`, a reference to each `&str` of the vector. `.to_uppercase()` still works because a method call [dereferences]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing) its receiver automatically, as many times as needed.
-
-Let me run it... It compiles! Output:
-
-```text
-Uppercase: ["HELLO", "WORLD", "RUST"]
-Original: hello
-Original: world
-Original: rust
-```
-
-<!-- ###################################################################### -->
-### Recap
-{: .no_toc }
-
-**Emmett:** Perfect. Let's recap what we just learned:
-
-| Method | Signature | What it does |
-|--------|-----------|--------------|
-| `.into_iter()` | `fn into_iter(self)` | **Consumes** the collection, yields owned items |
-| `.iter()` | `fn iter(&self)` | **Borrows** the collection, yields references |
-| `.iter_mut()` | `fn iter_mut(&mut self)` | **Mutably borrows**, yields mutable references |
-
-The key insight is that **the signature tells you everything**. When you see `self`, ownership is transferred. When you see `&self` it's just a borrow. When you see `&mut self` it's a mutable borrow.
-
-**Marty:** So every time I get a "use of moved value" error, I should check whether the method I'm calling takes `self` or `&self`?
-
-**Emmett:** Exactly! And now you know how to find that information in the documentation. This pattern will save you countless hours of confusion. The compiler error told you **what** happened ("`words` moved due to this method call"), and the documentation told you **why** (`.into_iter()` takes `self`).
-
-One last thing. Look at the `for` loop of your fixed code: `for word in words`. Under the hood, a `for` loop calls `.into_iter()` on what we give it. So the loop **also** consumes `words`! Here it's fine because we don't use `words` after the loop. If we needed `words` afterward, we would write `for word in &words`: the loop then borrows the vector instead of consuming it.
-
-**Marty:** This is actually really helpful. The error message suddenly makes much more sense when I understand the method signatures.
-
-**Emmett:** That's the power of **reading** the [Standard Library documentation](https://doc.rust-lang.org/std/){:target="_blank"}. The compiler and the docs work together: the compiler tells you something's wrong, and the docs explain the underlying design that caused it. Once you connect those dots, Rust becomes much less mysterious.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-## 🔵 Part 2: Intermediate — Generics and Trait Bounds
-
-{: .note }
-> Just starting with Rust? It is OK to stop here, write some code and come back later (see the note at the beginning of this episode). Lost in the middle of Part 2? Same advice, no shame.
+## 🔵 Part 2: Generics and Trait Bounds
 
 
 
@@ -977,7 +755,6 @@ fn main() {
 ## To Be Continued
 
 In this episode we learned to:
-* **Read** a compiler error from the top, then check in the documentation whether a method takes `self`, `&self` or `&mut self`.
 * Spot the type parameters declared between angle brackets, then **read** the `where` clause to learn what they must do.
 * Tell `Fn`, `FnMut` and `FnOnce` apart, and understand why a method asks for one rather than another.
 

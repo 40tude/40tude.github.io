@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 111
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 02:16:16
+last_modified_date: 2026-12-14 16:35:25
 ---
 
 
@@ -27,13 +27,18 @@ last_modified_date: 2026-12-14 02:16:16
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **5 episodes**.
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
 >
-> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}) **(you are here)**: Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}) **(you are here)**: The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+>
+> **🔵 Part 2: Generics and Trait Bounds**
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Generic signatures, `where` clauses and the `Fn` traits.
+>
+> **🔴 Part 3: Advanced Patterns**
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
 
 
 <!-- ###################################################################### -->
@@ -42,11 +47,14 @@ last_modified_date: 2026-12-14 02:16:16
 ## TL;DR
 {: .no_toc }
 
-- In [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) Marty and Emmett set up the project, used VS Code hover and F12, and listed the sections of a documentation page
-- Now we go through each section in detail: what it contains and when to use it
-- Understanding [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) signatures is key
+- 4 buttons on every page: Search, Settings, Help, Summary
+- The sidebar (left panel) is the map of the page: jump straight to methods, trait implementations...
+- The main header gives the path, the name, the declaration, the description and the examples
+- **Implementations** lists the methods defined on the type itself. Understanding [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) signatures is key
 - **Methods from `Deref<Target = ???>`** is the section to check when a method seems missing: deref coercion makes `str` methods available on `String`, slice methods on `Vec`
 - Deref coercion is transitive: `Box<String>` → `String` → `str` → `.is_ascii()`
+- Trait, auto-trait and blanket implementations: what the type can do beyond its own methods
+- `A = Global` in `Vec<T, A = Global>` is the allocator, a default type parameter we can ignore
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>

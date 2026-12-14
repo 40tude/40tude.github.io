@@ -1,6 +1,6 @@
-// cargo run --example ep02_ex03_filter_options
+// cargo run --example ep02_ex04_filter_options
 
-// Episode 02, Exercise 03: Autonomous Investigation
+// Episode 02, Exercise 04: Autonomous Investigation (Bonus)
 //
 // The code of the exercise does not compile:
 //

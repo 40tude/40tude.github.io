@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 02:16:16
+last_modified_date: 2026-12-14 16:35:25
 ---
 
 
@@ -27,13 +27,18 @@ last_modified_date: 2026-12-14 02:16:16
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **5 episodes**.
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
 >
-> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) **(you are here)**: Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) **(you are here)**: Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+>
+> **🔵 Part 2: Generics and Trait Bounds**
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Generic signatures, `where` clauses and the `Fn` traits.
+>
+> **🔴 Part 3: Advanced Patterns**
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}): Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
 
 
 
@@ -51,30 +56,15 @@ last_modified_date: 2026-12-14 02:16:16
 ## TL;DR
 {: .no_toc }
 
-- **read != look at**.Learn how to **read** documentation signatures, not just glance at them
+- **read != look at**. Learn how to **read** documentation signatures, not just glance at them
 - Once you learn how to "speak documentation," every crate (`std`, `tokio`, `axum`, `serde`...) follows the same patterns
-- **🟢 Part 1 — Navigation basics:**
-  - Use VS Code hover (mouse) and F12 (Go to Definition)
-  - Every doc page has the same structure: path, declaration, description, implementations, trait impls
-  - **The trick:** hover over the **next** method in the chain to understand what the **previous** one must return
-  - **Methods from `Deref<Target = ???>`** is your best friend, many methods come from deref coercion
-  - Deref coercion is transitive: `Box<String>` → `String` → `str` → `.is_ascii()`
-
-- **🔵 Part 2 — Generics & trait bounds:**
-  - `<T, F, B>` are type [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) (placeholders) and `where` clauses constrain them
-  - `Fn` / `FnMut` / `FnOnce`, closure traits (can [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) multiple times? can mutate? can consume?)
-  - `Self::Item`, associated type. The type an iterator yields
-  - Bounds like `Destruct`, `Sized` can often be ignored for everyday code
-
-- **🔴 Part 3 — Advanced patterns:**
-  - **Associated types** (`type Item`) vs **generics** (`<T>`):
-    - associated = one impl per type
-    - generics = multiple impls possible
-  - **Lifetimes** (`'a`, `'_`): "references have scopes".
-    - `'_` = "compiler tracks it"
-    - `'static` = "lives forever"
-  - **`?Sized`**: removes the default `Sized` bound, allows DSTs like `str` or `[T]`
-  - **Marker traits** (`Send`, `Sync`, `Copy`, `Unpin`): no methods, just compile-time guarantees
+- 3 parts, colored like ski slopes: 🟢 easy, 🔵 intermediate, 🔴 difficult. New to Rust? Part 1 (Episodes 00 to 02) is enough
+- Naming conventions tell what we are looking at: `PascalCase` = types and traits, `snake_case` = functions, methods, modules
+- `self` = the current instance, `Self` = the current type
+- The `!` means macro: `vec!` is not a function
+- VS Code: hover (mouse) for a quick look, F12 (Go to Definition) to dive in
+- On docs.rust-lang.org/std, search for the item and pick the right kind: `macro std::vec` is not `struct std::vec::Vec`
+- Every doc page has the same structure: path, declaration, description, implementations, Methods from Deref, trait impls
 
 
 <div align="center">
@@ -139,9 +129,29 @@ where
 ```
 ...and actually hear the story it tells us.
 
-A word on how the series is organized. Like on ski slopes, colors tell the difficulty: 🟢 Part 1 is easy, 🔵 Part 2 is intermediate, 🔴 Part 3 is difficult.
 
-Starting with [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}), each episode ends with **exercises**. Each exercise comes with its **solution**, folded below it so that we are not tempted to peek too early (you never saw my wife doing a crossword puzzle). Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## How This Series Is Organized
+
+Like on ski slopes, colors tell the difficulty. The series has **3 parts**, spread over **5 episodes**:
+
+| Part | Level | Episodes | What we learn | For whom |
+|------|-------|----------|---------------|----------|
+| 🟢 Part 1: Navigation Basics | Easy | [00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}), [01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}), [02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}) | Navigate the docs, read a documentation page, follow a chain of methods, fix a compilation error with the docs | Everyone |
+| 🔵 Part 2: Generics and Trait Bounds | Intermediate | [03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) | Generic signatures, `where` clauses, the `Fn` traits | Those who write closures and chain iterators every day |
+| 🔴 Part 3: Advanced Patterns | Difficult | [04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) | Associated types, lifetimes, `?Sized`, marker traits | Those who dig into the docs of crates like `serde` or `tokio` |
+
+{: .important }
+> Just starting with Rust? Read Part 1 (Episodes 00 to 02), then stop. Write code, hit your first walls, and come back for Parts 2 and 3 a few weeks later: the same lines will make much more sense. No shame in that, Rust is a big language and nobody learns it in one go.
+
+Starting with [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}), each episode includes **exercises**. Each exercise comes with its **solution**, folded below it so that we are not tempted to peek too early (you never saw my wife doing a crossword puzzle). Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
+
 
 Ok, let's dive in.
 
@@ -264,7 +274,7 @@ Fewer than 10 LOC, but there's *so much* going on here. Let's unpack it all.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 🟢 Part 1: Easy - Finding Our Way Around
+## 🟢 Part 1: Navigation Basics
 
 
 

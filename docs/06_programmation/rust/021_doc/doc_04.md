@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 02:16:16
+last_modified_date: 2026-12-14 16:35:25
 ---
 
 
@@ -24,13 +24,18 @@ last_modified_date: 2026-12-14 02:16:16
 {: .no_toc .fs-5 }
 
 {: .note }
-> This post is a series in **5 episodes**.
+> This post is a series in **3 parts** and **5 episodes**. Like on ski slopes, colors tell the difficulty.
 >
-> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, and first steps in Part 1: hovering in VS Code, searching the docs, the sections of a documentation page.
-> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): Part 1, continued. The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
-> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): Part 1, continued. What does `.iter()` return? How the compiler reads our code, and the Part 1 exercises.
-> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Part 1.5 and Part 2. Fixing a compilation error with the docs, then generics, `where` clauses and the `Fn` traits.
-> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) **(you are here)**: Part 3 and wrap-up. Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
+> **🟢 Part 1: Navigation Basics.** Enough for everyday Rust. Just starting? Stop at the end of Part 1.
+> * [Episode 00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}): Introduction, setup, hovering in VS Code, searching the docs, the sections of a documentation page.
+> * [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}): The anatomy of a documentation page in detail, the Methods from Deref section, and deref coercion in action.
+> * [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}): What does `.iter()` return? How the compiler reads our code, fixing a compilation error with the docs, and the Part 1 exercises.
+>
+> **🔵 Part 2: Generics and Trait Bounds**
+> * [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}): Generic signatures, `where` clauses and the `Fn` traits.
+>
+> **🔴 Part 3: Advanced Patterns**
+> * [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) **(you are here)**: Associated types, lifetimes, `?Sized`, marker traits, a complete analysis of our code, and a cheat sheet.
 
 
 <!-- ###################################################################### -->
@@ -38,8 +43,17 @@ last_modified_date: 2026-12-14 02:16:16
 ## TL;DR
 {: .no_toc }
 
-- In [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}) we fixed a compilation error with the docs and learned to read generic signatures
-- Now we tackle advanced patterns (associated types, lifetimes, `?Sized`, marker traits), then we analyze our code and wrap up with a cheat sheet
+- **Associated types** (`type Item`) vs **generics** (`<T>`):
+  - associated = one impl per type
+  - generics = multiple impls possible
+- **Lifetimes** (`'a`, `'_`): "references have scopes".
+  - `'_` = "compiler tracks it"
+  - `'static` = "lives forever"
+- **`?Sized`**: removes the default `Sized` bound, allows DSTs like `str` or `[T]`
+- **Deref coercion** in depth: the `Deref` trait and its `type Target`
+- **Multiple trait bounds**: the `+` means "and" (`Iterator + Clone + Send`)
+- **Marker traits** (`Send`, `Sync`, `Copy`, `Unpin`): no methods, just compile-time guarantees
+- A complete analysis of our code, line by line, and a doc-reading cheat sheet
 
 <div align="center">
 <img src="./assets/img00.webp" alt="Back to the Future style poster Rust to the Future: a puzzled young developer at a laptop and an older man holding a glowing Rust book" width="600"/><br/>
@@ -59,7 +73,7 @@ last_modified_date: 2026-12-14 02:16:16
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-## 🔴 Part 3: Difficult — Advanced Patterns
+## 🔴 Part 3: Advanced Patterns
 
 
 
@@ -130,7 +144,7 @@ where
     type IntoIter = IntoIter<T, A>
 ```
 
-We met this `impl` block in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}#step-1-hover-over-into_iter), when Marty looked for `.into_iter()`.
+We met this `impl` block in [Episode 02]({%link docs/06_programmation/rust/021_doc/doc_02.md%}#step-1-hover-over-into_iter), when Marty looked for `.into_iter()`.
 
 See those `type Item = T` and `type IntoIter = ...` lines? Those are the associated types being specified.
 
