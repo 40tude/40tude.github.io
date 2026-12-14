@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 352
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -151,7 +151,7 @@ Where we learn to implement an external trait on one of our own data types.
 ### Explanations 1/2
 {: .no_toc }
 
-With the previous sample code, the way we used the `inventory()` function call in the `main()` was OK but not great. What I would like to write is something like : `println!("{}", sensor1);`
+With the previous sample code, the way we used the `inventory()` function call in the `main()` was OK but not great. What I would like to write is something like: `println!("{}", sensor1);`
 
 This is possible if we implement the `Display` trait for `TempSensor01`. Let's see how this can be done.
 
@@ -212,9 +212,9 @@ println!("{}", sensor1);
 
 This is cool because we print `sensor1` the same way we print an integer or a double. To get this result we *only have to* implement the trait `std::fmt::Display`. I say `std::fmt::Display` and not `Display` because, I want to underline that the `std::fmt::Display` trait is external. It belongs to `std::fmt`, we do not own it. Keep this in mind because we will come back to the ownership issue in [Episode 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}#orphancoherence-rules).
 
-***OK... But how do you write the implementation of a trait that you do not own (here, `std::fmt::Display`) for trait that you own `TempSensor01`?***
+***OK... But how do you write the implementation of a trait that you do not own (here, `std::fmt::Display`) for a type that you own (`TempSensor01`)?***
 
-First. This might be obvious but, nowhere in the code above, we define the trait `Display`. We don't own it so we don't write something like :
+First. This might be obvious but, nowhere in the code above, we define the trait `Display`. We don't own it so we don't write something like:
 
 ```rust
 pub trait Display {
@@ -222,7 +222,7 @@ pub trait Display {
 }
 ```
 
-However we can write the implementation `std::fmt::Display` for `TempSensor01`. We write :
+However we can write the implementation `std::fmt::Display` for `TempSensor01`. We write:
 
 ```rust
 impl std::fmt::Display for TempSensor01 {
@@ -234,7 +234,7 @@ impl std::fmt::Display for TempSensor01 {
 
 Compared to what we already know when we deal with our own traits, fundamentally there is nothing new. The trait `std::fmt::Display` have in its interface one function named `fmt` which have a specific signature.
 
-Don't trust me. Double check in your [bedside book](https://doc.rust-lang.org/std/fmt/trait.Display.html) and make sure you can find it again if I don't give you the link (start from [https://doc.rust-lang.org/stable/std/](https://doc.rust-lang.org/stable/std/), Crates `std` on the left hand side, `fmt` module at the bottom of the page, `Display` trait at the bottom of the page...). I know what you think. But we need to invest time in learning how to navigate **and read** the documentation. It worth it.
+Don't trust me. Double check in your [bedside book](https://doc.rust-lang.org/std/fmt/trait.Display.html){:target="_blank"} and make sure you can find it again if I don't give you the link (start from [https://doc.rust-lang.org/stable/std/](https://doc.rust-lang.org/stable/std/){:target="_blank"}, Crates `std` on the left hand side, `fmt` module at the bottom of the page, `Display` trait at the bottom of the page...). I know what you think. But we need to invest time in learning how to navigate **and read** the documentation. It worth it.
 
 <!-- <div align="center">
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ODk38qJ1A3U?si=tQ9bd1UiqDBiWW-c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -244,12 +244,12 @@ Don't trust me. Double check in your [bedside book](https://doc.rust-lang.org/st
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/ODk38qJ1A3U"
-    title=""
+    title="The Rust Standard Library is SO Confusing...Until Now! - Travis Media"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">The Rust Standard Library is SO Confusing...Until Now! - Travis Media</figcaption>
 </figure>
 
 
@@ -279,11 +279,11 @@ From the documentation we copy the signature of `fmt` and we paste it in our cod
 * Copy and paste the signature
 * Write our custom version for a data type that we own
 * Now we can `println!` our data
-* This apply to many other traits available in the std lib : `From`, `Into`...
+* This apply to many other traits available in the std lib: `From`, `Into`...
 
 
 
-***But the compiler did'nt write anything for us! Did it?*** No it did'nt. You are right, this first sample code shows how we can implement `std::fmt::Display`, an external trait, on a local data type that we own.
+***But the compiler didn't write anything for us! Did it?*** No it didn't. You are right, this first sample code shows how we can implement `std::fmt::Display`, an external trait, on a local data type that we own.
 
 But, now, let's see if a blanket implementation can answer our question.
 
@@ -320,7 +320,7 @@ Where the compiler writes the code of the trait implementation for us.
 ### Explanations 1/2
 {: .no_toc }
 
-In the previous sample code we had to write the method. See below :
+In the previous sample code we had to write the method. See below:
 
 ```rust
 impl std::fmt::Display for TempSensor01 {
@@ -421,7 +421,7 @@ fn main() {
 ### Explanations 2/2
 {: .no_toc }
 
-I guess I can save some time here because you know the context : 2 TempSensor data types, 2 traits blah_blah_blah.
+I guess I can save some time here because you know the context: 2 TempSensor data types, 2 traits blah_blah_blah.
 
 In the `main()` function we write
 
@@ -435,7 +435,7 @@ fn main() {
 }
 ```
 
-This is not yet perfect because ideally we would like to write :
+This is not yet perfect because ideally we would like to write:
 
 ```rust
 fn main() {
@@ -483,7 +483,7 @@ where
 * The trait bounds checks are done at compile time → no runtime cost, no surprises since everything is checked at compile time.
 
 
-***In the source code it is written that bob.print() does not compile. Can you explain?*** No. Take it as an exercise. Read again the source code and tell me what you think. Here is a copy of the code fragment :
+***In the source code it is written that bob.print() does not compile. Can you explain?*** No. Take it as an exercise. Read again the source code and tell me what you think. Here is a copy of the code fragment:
 
 ```rust
     struct Nimbus2000 {}
@@ -491,7 +491,7 @@ where
     // bob.print();
 ```
 
-*Ok... On the last line of the bullet list, it is said that the trait bounds checks are done at compile time. Now in the code fragment I understand that `Nimbus200` is a datatype (I thought it was a magic broom). It is empty but, before all, this data type does not implement `Measurable` nor `Identifiable`. When the compiler sees the `bob.print()` call it asks the monomorphization system to generate (expand) the `Printable` trait so that `.print()` can be called. However, this is not possible because `Printable` is monomorphizable if and only if `T` implements the traits `Identifiable` and `Measurable`. This is not the case with `Nimbus2000` data type and the compiler reports errors and suggest options. Did I get it right?*
+*Ok... On the last line of the bullet list, it is said that the trait bounds checks are done at compile time. Now in the code fragment I understand that `Nimbus2000` is a data type (I thought it was a magic broom). It is empty but, before all, this data type does not implement `Measurable` nor `Identifiable`. When the compiler sees the `bob.print()` call it asks the monomorphization system to generate (expand) the `Printable` trait so that `.print()` can be called. However, this is not possible because `Printable` is monomorphizable if and only if `T` implements the traits `Identifiable` and `Measurable`. This is not the case with `Nimbus2000` data type and the compiler reports errors and suggest options. Did I get it right?*
 
 You're a grand master!
 
@@ -503,12 +503,12 @@ You're a grand master!
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/PobrSpMwKk4"
-    title=""
+    title="Grandmaster Flash &amp; The Furious Five - The Message (Official Video)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Grandmaster Flash &amp; The Furious Five - The Message (Official Video)</figcaption>
 </figure>
 
 
@@ -521,7 +521,7 @@ You're a grand master!
 ### Exercise
 {: .no_toc }
 
-1. Make the code work with `Nimbus200`
+1. Make the code work with `Nimbus2000`
 
 
 
@@ -536,7 +536,7 @@ You're a grand master!
 
 
 
-***OK... But I in the `main()` function I would like to read `println!("{}", blah_blah_blah);` rather than `sensor1.print();`. What can we do ?***
+***OK... But I in the `main()` function I would like to read `println!("{}", blah_blah_blah);` rather than `sensor1.print();`. What can we do?***
 
 
 

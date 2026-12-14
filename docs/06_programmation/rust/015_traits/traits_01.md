@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 351
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -124,7 +124,7 @@ Where the data types are discovered at runtime.
 ### Explanations 1/2
 {: .no_toc }
 
-In the previous sample code everything is fine but everything is known at compile time. This means that when we arrive in Munich at the factory, once the sensors are deployed, we open the source code, we list all the sensors, we compile and run the new version of the monitoring system... This is simply not scalable. Among others because this is not maintenable (we will end up with a custom version per plant).
+In the previous sample code everything is fine but everything is known at compile time. This means that when we arrive in Munich at the factory, once the sensors are deployed, we open the source code, we list all the sensors, we compile and run the new version of the monitoring system... This is simply not scalable. Among others because this is not maintainable (we will end up with a custom version per plant).
 
 What we need is a way to dynamically call the right version of `get_temp()`. What we want to write is something like: `println!("Reading: {}", s.get_temp());` no matter if `s` is a sensor of type `TempSensor1` or `TempSensor2`.
 
@@ -213,7 +213,7 @@ impl Measurable for TempSensor02 {
 }
 ```
 
-Now, the changes are in the `main()` function. First we create a vector of `Measurable` stuff. However, since `Measurable` is not a data type, the [statement]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement) looks like this : `let mut sensors: Vec<Box<dyn Measurable>> = Vec::new();`. In plain English this says something like :
+Now, the changes are in the `main()` function. First we create a vector of `Measurable` stuff. However, since `Measurable` is not a data type, the [statement]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#statement) looks like this: `let mut sensors: Vec<Box<dyn Measurable>> = Vec::new();`. In plain English this says something like:
 * Create a mutable vector (`sensors` with an 's') of boxed trait objects implementing `Measurable`.
 * `Box` puts each object on the heap, ensuring a fixed-size pointer is stored in the vector.
 * The `dyn` keyword indicates dynamic dispatch, meaning the specific method to call is determined at runtime based on the actual type inside the box.
@@ -236,7 +236,7 @@ In the first sample code we had direct calls because everything was known at com
 
 
 
-***What is the `make_sensor()` function call I can see above?*** `sensors` is a vector of boxed trait objects implementing `Measurable`. In this context `make_sensor()` is a kind of factory that creates 2 different flavors of sensor based on the argument (`celcius` or the other, the He-Who-Must-Not-Be-Named). Here is the code of `make_sensor()` :
+***What is the `make_sensor()` function call I can see above?*** `sensors` is a vector of boxed trait objects implementing `Measurable`. In this context `make_sensor()` is a kind of factory that creates 2 different flavors of sensor based on the argument (`celsius` or the other, the He-Who-Must-Not-Be-Named). Here is the code of `make_sensor()` :
 
 ```rust
 fn make_sensor(kind: &str) -> Box<dyn Measurable> {
@@ -253,9 +253,9 @@ fn make_sensor(kind: &str) -> Box<dyn Measurable> {
 
 Using a match [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions), based on `kind`, it returns either a box containing a pointer to a `TempSensor01` or to a `TempSensor02`. The code is as simple as possible. All sensors of the same type hold the same temperature but this is not the point here.
 
-In the signature of the function (`fn make_sensor(kind: &str) -> Box<dyn Measurable>`) we use de `dyn` keyword to mark the dynamic dispatch while in the body we "simply" return a `Box::new(TempSensor01 OR TempSensor02)`.
+In the signature of the function (`fn make_sensor(kind: &str) -> Box<dyn Measurable>`) we use the `dyn` keyword to mark the dynamic dispatch while in the body we "simply" return a `Box::new(TempSensor01 OR TempSensor02)`.
 
-Again what really matters is the `for` loop in the `main()` function. Indeed it shows how to invoque the same method on every object of the vector because they implement the `Measurable` trait.
+Again what really matters is the `for` loop in the `main()` function. Indeed it shows how to invoke the same method on every object of the vector because they implement the `Measurable` trait.
 
 ```rust
 for s in &sensors {
@@ -280,8 +280,8 @@ for s in &sensors {
 {: .no_toc }
 
 * As before, 2 types of temperature sensor with a trait `Measurable`
-* Thanks to dynamic dispatch we can invoque `.get_temp()` no matter the kind of sensor
-* The vector definition is : `let mut sensors: Vec<Box<dyn Measurable>> = Vec::new();`
+* Thanks to dynamic dispatch we can invoke `.get_temp()` no matter the kind of sensor
+* The vector definition is: `let mut sensors: Vec<Box<dyn Measurable>> = Vec::new();`
 * The factory returns `Box<dyn Measurable>` (exempli gratia `Box::new(TempSensor01 { temp: 1.0 })`)
 
 
@@ -385,9 +385,9 @@ pub trait Measurable {
     }
 }
 ```
-It says something like : if a data type wants to have the `Measurable` trait but is not yet able to define the `get_temp()` method, don't worry, be happy, I will provide a default version for free.
+It says something like: if a data type wants to have the `Measurable` trait but is not yet able to define the `get_temp()` method, don't worry, be happy, I will provide a default version for free.
 
-And this is exactly what happens with TempSensor02 with the line :
+And this is exactly what happens with TempSensor02 with the line:
 
 ```rust
 impl Measurable for TempSensor02 {}
@@ -398,7 +398,7 @@ Note that the body is empty. Do you see the `{}`? The `get_temp()` is simply not
 * When `println!("{}", sensor100.get_temp());` is executed the value `100` is displayed
 * When the line `println!("{}", sensor200.get_temp());` is executed the value `-273.15` is  displayed while one could have expected `200`.
 
-We should also keep in mind that it's not all or nothing. Read the code below. Try to anticipate the outputs. Copy/paste and run the code below in the [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024) (I can't do it for you honey).
+We should also keep in mind that it's not all or nothing. Read the code below. Try to anticipate the outputs. Copy/paste and run the code below in the [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"} (I can't do it for you honey).
 
 
 ```rust
@@ -501,7 +501,7 @@ Where using the generic [syntax]({%link docs/06_programmation/001_computer_scien
 ### Explanations 1/2
 {: .no_toc }
 
-You have played with the last sample code in Rust Playground. Don't you? It is simple, easy to understand and everything looks like we are running a kind of inventory. However, the point was to demonstrate the default implementation and so, in the `main()` function we have a line similar to : `println!("{}°C, label: {}", sensor100.get_temp(), sensor100.get_label());`
+You have played with the last sample code in Rust Playground. Don't you? It is simple, easy to understand and everything looks like we are running a kind of inventory. However, the point was to demonstrate the default implementation and so, in the `main()` function we have a line similar to: `println!("{}°C, label: {}", sensor100.get_temp(), sensor100.get_label());`
 
 Now let's say we want to write a kind of `inventory()` function. One of the constraints *we want to have* is to make sure that the parameters of the function implement the [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) we need. Here we needed to be able to [invoke]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) `.get_temp()` and `.get_label()`.
 
@@ -581,7 +581,7 @@ fn main() {
 ### Explanations 2/2
 {: .no_toc }
 
-At the top of the code we define 2 traits : `Measurable` and `Identifiable`. They both have a unique method and they both propose a default implementation of their respective method : `get_temp()` that we know by heart and `get_id()` which returns the `id` of the temperature sensor.
+At the top of the code we define 2 traits: `Measurable` and `Identifiable`. They both have a unique method and they both propose a default implementation of their respective method: `get_temp()` that we know by heart and `get_id()` which returns the `id` of the temperature sensor.
 
 ```rust
 pub trait Measurable {
@@ -636,7 +636,7 @@ When someone [calls]({%link docs/06_programmation/001_computer_science_vocabular
 
 **Note:** Between you and me I would prefer to write `fn inventory<T: Measurable x Identifiable>(sensor: &T) {...}` because, for me, `x` is associated with `AND` while `+` is associated with `OR`.
 
-**Note:** The syntax may become hard to read if we have many trait bounds. This is where the `where` clause can help. In our case it does not make a big difference however :
+**Note:** The syntax may become hard to read if we have many trait bounds. This is where the `where` clause can help. In our case it does not make a big difference however:
 
 ```rust
 fn inventory<T>(sensor: &T)
@@ -646,7 +646,7 @@ where
     println!("Sensor : {} ({} °C)", sensor.get_id(), sensor.get_temp());
 }
 ```
-But it helps with the code below :
+But it helps with the code below:
 
 ```rust
 fn combine<A, B, C>(a: &A, b: &B) -> C

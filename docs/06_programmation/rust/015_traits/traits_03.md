@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 353
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -135,7 +135,7 @@ But remember, this code **does not compile**.
 ### Explanations 1/2
 {: .no_toc }
 
-Earlier we learnt how to implement the `Display` trait for `TempSensor01`. It worked like a charm. We just learnt about the generalized trait implementation. Let's mixt both and get the best of both worlds!
+Earlier we learnt how to implement the `Display` trait for `TempSensor01`. It worked like a charm. We just learnt about the generalized trait implementation. Let's mix both and get the best of both worlds!
 
 
 ### Show me the code!
@@ -195,7 +195,7 @@ In the `main()` function we write `println!("{}", sensor1);` hoping that it will
 
 Indeed we use the generic syntax to define the implementation of the trait `std::fmt::Display`. Since we are very smart we do not forget to add some trait bounds because we want to make sure that only the data types having the `Measurable` and `Identifiable` traits will be allowed to use it.
 
-So beautiful, so well written, so smart... Look below :
+So beautiful, so well written, so smart... Look below:
 
 ```rust
 impl<T> std::fmt::Display for T
@@ -332,25 +332,25 @@ fn main() {
 
 You know the song... Two traits (`Measurable` and `Identifiable`). Then we define a `TempSensor01` data type which implements both traits.
 
-We also define an intermediate data type named `AsDisplay`. The line below does'nt compile but this is good enough for now because I want to underline that this defines a **tuple struct** with a single field.
+We also define an intermediate data type named `AsDisplay`. The line below doesn't compile but this is good enough for now because I want to underline that this defines a **tuple struct** with a single field.
 
 ```rust
 struct AsDisplay<T: Measurable + Identifiable>(&T)
 ```
 
 **Note:** Just to make sure, don't take it personally if you already know all this:
-* A tuple struct looks like : `struct Point(i32, i32);`
+* A tuple struct looks like: `struct Point(i32, i32);`
 * It has unnamed fields, accessed by index (`p.0`, `p.1`)
 * It’s syntactically close to a tuple but defines a new distinct type (this is the key of the trick)
-* It can be used to define our new type adding a thin wrapper around an existing type : `struct Temperature(f64); // is a different type from plain f64`
+* It can be used to define our new type adding a thin wrapper around an existing type: `struct Temperature(f64); // is a different type from plain f64`
 
-In addition, the tuple struct, the wrapper, stores a reference (&T). Any struct that contains a reference **must** name the lifetime of that reference. [Lifetime elision](https://doc.rust-lang.org/reference/lifetime-elision.html) works in function signatures but **not** in struct definitions, so the compiler forces us to add one. Finally the working line of code is :
+In addition, the tuple struct, the wrapper, stores a reference (&T). Any struct that contains a reference **must** name the lifetime of that reference. [Lifetime elision](https://doc.rust-lang.org/reference/lifetime-elision.html){:target="_blank"} works in function signatures but **not** in struct definitions, so the compiler forces us to add one. Finally the working line of code is:
 
 ```rust
 struct AsDisplay<'a, T: Measurable + Identifiable>(&'a T);
 ```
 
-Now we have our intermediate data type and we can implement `Display` on it. It looks like this :
+Now we have our intermediate data type and we can implement `Display` on it. It looks like this:
 
 ```rust
 impl<T> Display for AsDisplay<'_, T>
@@ -365,13 +365,13 @@ where
 
 The only point of attention is the weird syntax `self.0.get_id()`. However if we remember that `AsDisplay` is a `tuple struct` with a single, unnamed field then this way of writing should be clearer. `self.0` points to the first and unique field. `.get_id()` or `.get_temp()` call the method.
 
-With this way of expressing things, in the `main()` function we can write :
+With this way of expressing things, in the `main()` function we can write:
 
 ```rust
 println!("{}", AsDisplay(&sensor1));
 ```
 
-Here is what happens : we temporarily wrap a borrow of `sensor1` into `AsDisplay`. `println!` detects that `AsDisplay` data type implements `Display`. It calls our custom `fmt`, which in turn delegates to the `Measurable` and `Identifiable` methods of the underlying sensor, and the resulting string is printed.
+Here is what happens: we temporarily wrap a borrow of `sensor1` into `AsDisplay`. `println!` detects that `AsDisplay` data type implements `Display`. It calls our custom `fmt`, which in turn delegates to the `Measurable` and `Identifiable` methods of the underlying sensor, and the resulting string is printed.
 
 **Long version:**
 1. **Borrowing the sensor**
@@ -412,7 +412,7 @@ Here is what happens : we temporarily wrap a borrow of `sensor1` into `AsDisplay
 {: .no_toc }
 
 1. Why, in the newtype pattern, we use a tuple struct and not a simple tuple?
-1. When you write `let bob = (18, &sensor1);`. What is love? Oops, what is `bob`? Is it a value, a data type, something else ?
+1. When you write `let bob = (18, &sensor1);`. What is love? Oops, what is `bob`? Is it a value, a data type, something else?
 
 <!-- <div align="center">
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/HEXWRTEbj1I?si=BNdfSwzvtKeduEur" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -422,12 +422,12 @@ Here is what happens : we temporarily wrap a borrow of `sensor1` into `AsDisplay
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/HEXWRTEbj1I"
-    title=""
+    title="Haddaway - What Is Love (Official 4K Video)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Haddaway - What Is Love (Official 4K Video)</figcaption>
 </figure>
 
 
@@ -437,10 +437,10 @@ Here is what happens : we temporarily wrap a borrow of `sensor1` into `AsDisplay
 ### Summary
 {: .no_toc }
 
-* The newtype pattern involve an intermediate data type tha we own
+* The newtype pattern involve an intermediate data type that we own
 * This type is a tuple struct with a single field
     * `struct AsDisplay<'a, T: Measurable + Identifiable>(&'a T);`
-* We create a newtype by passing a reference to a varaible of the initial data type
+* We create a newtype by passing a reference to a variable of the initial data type
     * `println!("{}", AsDisplay(&sensor1));`
 
 
@@ -597,8 +597,8 @@ fn main() {
 {: .no_toc }
 
 1. Compare source code of the sections `Newtype pattern I` and `Newtype pattern II`
-1. Which one do *you* prefer ?
-1. Why ?
+1. Which one do *you* prefer?
+1. Why?
 1. Double check the pros and cons with your preferred LLM
 
 

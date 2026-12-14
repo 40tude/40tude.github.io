@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 350
 date               : 2025-09-03 14:00:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 <!--
@@ -114,7 +114,7 @@ Step by step, I experimented and discovered more and more aspects of traits. The
 
 On the technical side, I assume you’re a beginner. I don’t take anything for granted except that you have Rust and VS Code installed. I start from zero—or almost—and take the time to explain everything line by line. I show how to run code examples, encourage you to experiment, break things, and fix them again.
 
-Each post is self-contained but meant to be read in order. They’re long—sorry!—but I wanted to take the time to explain things thoroughly. Each episode has its own table of contents and links to the others. At the beginning of every section, I show a working example along with its output. When I comment on code, I always include the full listing for clarity. And of course, everything is available in a single [GitHub repo](https://github.com/40tude/traits_as_plugins).
+Each post is self-contained but meant to be read in order. They’re long—sorry!—but I wanted to take the time to explain things thoroughly. Each episode has its own table of contents and links to the others. At the beginning of every section, I show a working example along with its output. When I comment on code, I always include the full listing for clarity. And of course, everything is available in a single [GitHub repo](https://github.com/40tude/traits_as_plugins){:target="_blank"}.
 
 So here we go. Imagine you’re chatting with a friend or a colleague. I don’t claim to know everything—I’m still learning Rust myself. There will probably be mistakes or things that could be improved. But hey, two heads are better than one, and I’m confident we’ll figure things out together.
 
@@ -187,9 +187,9 @@ Where data type are known at compile time.
 
 I'm not going to explain how to run the code every time, so stay with me and pay attention.
 
-* Get the projet from [GitHub](https://github.com/40tude/traits_as_plugins)
+* Get the project from [GitHub](https://github.com/40tude/traits_as_plugins){:target="_blank"}
 * Open the folder with VSCode
-* Once in VSCcode, right click on `assets/00_static_dispatch`
+* Once in VS Code, right click on `assets/00_static_dispatch`
 * Select the option "Open in Integrated Terminal"
 
 
@@ -217,10 +217,10 @@ I'm not going to explain how to run the code every time, so stay with me and pay
 
 
 
-* If you don't want to run the code locally, until the section about **Modules & Crates** ([Episode 07]({%link docs/06_programmation/rust/015_traits/traits_07.md%})), you should be able to copy and paste the code in the excellent [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=d2d109f3055e1780562c8e7a97279470).
+* If you don't want to run the code locally, until the section about **Modules & Crates** ([Episode 07]({%link docs/06_programmation/rust/015_traits/traits_07.md%})), you should be able to copy and paste the code in the excellent [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=d2d109f3055e1780562c8e7a97279470){:target="_blank"}.
     * For this time, and for this time only, you can click the previous link. The source code is already in Rust Playground and so you can press CTRL+ENTER once the web page is open
     * Otherwise... Select and copy the code below.
-    * Paste it in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024)
+    * Paste it in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}
     * Press CTRL + ENTER
 
 Make sure the code compiles and runs otherwise this is less fun.
@@ -256,12 +256,12 @@ First thing first, let's focus on the temperature sensors. Depending on the regi
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/LgrXd0NM2y8"
-    title=""
+    title="What the Fahrenheit?! - Veritasium"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">What the Fahrenheit?! - Veritasium</figcaption>
 </figure>
 
 OK... Then what?
@@ -270,9 +270,9 @@ What I just described exists under other forms in many other situations. So ther
 
 For example, I create a `Dog` type with a `struct{}`. Then I create a `Cat` type with another `struct{}`. Next, I describe what the `Deceitful` character trait is. Finally, I can then enrich the `Dog` and `Cat` types with the trait `Deceitful`. If I decide that all the cats are deceitful but not the dogs, I only add the trait `Deceitful` to `Cats`. I guess, you get the idea.
 
-I would like to underline the fact that from the developer point of view you "extend" existing data type with traits. This can be traits that already exist or some traits that you decide to create because you realized this and this features are present in more than one of your data type and so it makes sense to refactor the code and create a trait. Many traits are already available in [Rust std](https://doc.rust-lang.org/std/all.html#traits).
+I would like to underline the fact that from the developer point of view you "extend" existing data type with traits. This can be traits that already exist or some traits that you decide to create because you realized this and this features are present in more than one of your data type and so it makes sense to refactor the code and create a trait. Many traits are already available in [Rust std](https://doc.rust-lang.org/std/all.html#traits){:target="_blank"}.
 
-Before we look at the first source code example, there is one last point to keep in mind. Given that Rust is quite strict (to say the least) when it comes to type-related issues, we can write functions that take, as [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), only data type with certain traits. For example, I can write a function that takes, as a parameter, any animal that has the trait `Deceitful`. It will then be able to deal with `Cats`, `Parrots` and all sorts of animal owning the `Deceitful` trait. Similarly, I can create vectors that only contain animals with the trait `Deceitful`. This is pretty cool, because I can also rely on the compiler's rigor to warn me during compilation if I accidentally call the function with an  [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) whose type does not have the `Deceitful` character trait. You know the story : *Compilers makes sure the good things happen — the logical errors are on you.*
+Before we look at the first source code example, there is one last point to keep in mind. Given that Rust is quite strict (to say the least) when it comes to type-related issues, we can write functions that take, as [parameters]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters), only data type with certain traits. For example, I can write a function that takes, as a parameter, any animal that has the trait `Deceitful`. It will then be able to deal with `Cats`, `Parrots` and all sorts of animal owning the `Deceitful` trait. Similarly, I can create vectors that only contain animals with the trait `Deceitful`. This is pretty cool, because I can also rely on the compiler's rigor to warn me during compilation if I accidentally call the function with an  [argument]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) whose type does not have the `Deceitful` character trait. You know the story: *Compilers makes sure the good things happen — the logical errors are on you.*
 
 Okay, let's move on to studying the first source code and see how all this apply to our thermocouples.
 
@@ -362,7 +362,7 @@ struct TempSensor02 {
 
 At this point we have 2 temperature sensors, which are of 2 different data types. They are 2 different beasts, and we cannot use a `TempSensor01` in place of `TempSensor02`. This is a very good thing most of the time but ideally we would like to be able to read temperature measurements from all of them using the same function.
 
-This is where traits comes into play. First, I create a trait named `Measurable`. Below we are saying something like : If a data type wants to be `Measurable` it must provide a `get_temp()` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) which returns an `f64`. We could be stricter here and define our own data type for the temperatures to be returned (think at `type Temp = f64;` or `struct Temp(f64);`) but this is not the point here.
+This is where traits comes into play. First, I create a trait named `Measurable`. Below we are saying something like: If a data type wants to be `Measurable` it must provide a `get_temp()` [method]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) which returns an `f64`. We could be stricter here and define our own data type for the temperatures to be returned (think at `type Temp = f64;` or `struct Temp(f64);`) but this is not the point here.
 
 ```rust
 pub trait Measurable {
@@ -410,9 +410,9 @@ fn main() {
 }
 ```
 
-Now the question is : how the `get_temp_from_any_sensor_static1()` function is defined? See below.
+Now the question is: how the `get_temp_from_any_sensor_static1()` function is defined? See below.
 
-The most remarkable point is that the parameter `t` is of type `&impl Measurable`. This is not true, but this is good enough for now. The code below says something like : My name is `get_temp_from_any_sensor_static1()` and I take a reference to any parameter which implements the `Measurable` trait (this is true).
+The most remarkable point is that the parameter `t` is of type `&impl Measurable`. This is not true, but this is good enough for now. The code below says something like: My name is `get_temp_from_any_sensor_static1()` and I take a reference to any parameter which implements the `Measurable` trait (this is true).
 
 
 ```rust
@@ -423,11 +423,11 @@ fn get_temp_from_any_sensor_static1(t: &impl Measurable) {
 The good thing is that since I know that `t` has the trait `Measurable`, then I can call the method `get_temp()` on `t` in the body of `get_temp_from_any_sensor_static1()`.
 
 
-***OK, this sounds great but how does it works?*** In fact, at compile time, when `rustc` (our best friend, the compiler) see the `impl` keyword it [monomorphizes](https://en.wikipedia.org/wiki/Monomorphization) (expand) the code for every concrete type that implements the `Measurable` trait.
+***OK, this sounds great but how does it works?*** In fact, at compile time, when `rustc` (our best friend, the compiler) see the `impl` keyword it [monomorphizes](https://en.wikipedia.org/wiki/Monomorphization){:target="_blank"} (expand) the code for every concrete type that implements the `Measurable` trait.
 
 Imagine that the source code is modified so that it has a definition for `fn get_temp_from_any_sensor_static1_1(t: &TempSensor01) {...}` then another for `fn get_temp_from_any_sensor_static1_2(t: &TempSensor02) {...}`. The compiler "copy and paste" source code, it expands the source, it duplicates function calls... Pick the one that click best for you.
 
-Keep in mind that, here, everything is static. I mean once the monomorphization (source code expansion) is done, the compiler compiles the expanded code as usual. The source code is longer, the compilation takes more time but there is no penalty at runtime. More important : from the end user standpoint (you, me, your young sister) everything looks like if the function `get_temp_from_any_sensor_static1()` could accept any type of argument as long as it implements the trait `Measurable`. However, you, me, not your young sister must understand that `fn get_temp_from_any_sensor_static1_1(t: &TempSensor01) {...}` and `fn get_temp_from_any_sensor_static1_2(t: &TempSensor02) {...}` are two different functions that has nothing to do one with the other. Indeed, their signatures are completly different. One has a paramater of type `&TempSensor01` while the other has a parameter of type `&TempSensor02`. Again, 2 totally different signatures and so 2 totally different methods.
+Keep in mind that, here, everything is static. I mean once the monomorphization (source code expansion) is done, the compiler compiles the expanded code as usual. The source code is longer, the compilation takes more time but there is no penalty at runtime. More important: from the end user standpoint (you, me, your young sister) everything looks like if the function `get_temp_from_any_sensor_static1()` could accept any type of argument as long as it implements the trait `Measurable`. However, you, me, not your young sister must understand that `fn get_temp_from_any_sensor_static1_1(t: &TempSensor01) {...}` and `fn get_temp_from_any_sensor_static1_2(t: &TempSensor02) {...}` are two different functions that has nothing to do one with the other. Indeed, their signatures are completely different. One has a parameter of type `&TempSensor01` while the other has a parameter of type `&TempSensor02`. Again, 2 totally different signatures and so 2 totally different methods.
 
 ***I see `get_temp_from_any_sensor_static2()` function calls in `main()`. What is that?*** In fact when I write `fn get_temp_from_any_sensor_static1(t: &impl Measurable) {...}`, the keyword `impl` is a syntactic sugar. We can use the generic way of doing and write `fn get_temp_from_any_sensor_static2<T: Measurable>(t: &T) {...}`
 
@@ -436,7 +436,7 @@ fn get_temp_from_any_sensor_static2<T: Measurable>(t: &T) {
     println!("{}", t.get_temp());
 }
 ```
-Nothing sexy here. Before the list of parameters, we declare the trait `T` as `Measurable` (do you see the `<T: Measurable>`?). At the end of the day the monomorphized code is similar to the previous one. However this [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) allow us to define functions with multiple traits : `fn get_temp_from_any_sensor_static3<T: Measurable + Identifiable>(sensor: &T) {...}`. We will use this syntax in the Multiple Traits section of [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}#multiple-traits).
+Nothing sexy here. Before the list of parameters, we declare the trait `T` as `Measurable` (do you see the `<T: Measurable>`?). At the end of the day the monomorphized code is similar to the previous one. However this [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) allow us to define functions with multiple traits: `fn get_temp_from_any_sensor_static3<T: Measurable + Identifiable>(sensor: &T) {...}`. We will use this syntax in the Multiple Traits section of [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}#multiple-traits).
 
 
 ### Optional - Because the evil is in the details
@@ -494,15 +494,15 @@ println!("{}", my_sensor.get_temp());
 ```
 
 * Because the method’s receiver (see `fn get_temp(&self) -> f64 {...}`) expect `&self` as a first parameter, the call site needs a shared borrow as a first argument.
-* Rust’s method-call sugar applies auto-borrow (and auto-deref when needed), so we don’t have to write the `&` ourself.
-* `my_sensor.get_temp()` is "desugared" to something like :
+* Rust’s method-call sugar applies auto-borrow (and auto-deref when needed), so we don’t have to write the `&` ourselves.
+* `my_sensor.get_temp()` is "desugared" to something like:
 
 ```rust
 println!("{}", <TempSensor01 as TempSensor>::get_temp(&my_sensor));
 ```
 Do you see the `&` in front of `my_sensor` in `::get_temp(&my_sensor)`? `<TempSensor01 as TempSensor>::get_temp(&my_sensor)` is called the **UFCS** (Uniform Function Call Syntax) form.
 
-Again, if the normal method call is :
+Again, if the normal method call is:
 
 ```rust
 let my_sensor = TempSensor01 { temp: 25.0 };
@@ -548,7 +548,7 @@ fn main() {
     println!("{}", (&my_sensor).get_temp());
 }
 ```
-It works, 25 is printed and it corresponds to our intend. Indeed `(&my_sensor)` is an explicit borrow of `my_sensor`. The method `.get_temp(&self)` expects `&self`, so the types match perfectly. However, it’s redundant and unnecessary because the compiler would have inserted the `&` automatically in `my_sensor.get_temp()`.
+It works, 25 is printed and it corresponds to our intent. Indeed `(&my_sensor)` is an explicit borrow of `my_sensor`. The method `.get_temp(&self)` expects `&self`, so the types match perfectly. However, it’s redundant and unnecessary because the compiler would have inserted the `&` automatically in `my_sensor.get_temp()`.
 
 
 

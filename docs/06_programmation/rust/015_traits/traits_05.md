@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 355
 date               : 2025-09-14 14:01:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -182,7 +182,7 @@ trait TempSensor<T> {
     fn get_temp(&self) -> T;
 }
 ```
-This is cool because now we can implement various sensors returning different data type : `f64`, `i8`... The type is now a "parameter" of the trait.
+This is cool because now we can implement various sensors returning different data type: `f64`, `i8`... The type is now a "parameter" of the trait.
 
 Then we define `TempSensor01`. Unlike what we did in the previous examples, the struct is empty (no `temp` field). Indeed in this sample code we simulate temperature readings.
 
@@ -190,7 +190,7 @@ Then we define `TempSensor01`. Unlike what we did in the previous examples, the 
 struct TempSensor01 {}
 ```
 
-And then we implement `TempSensor` for `TempSensor01`. But wait, we must pass the data type of the returned temperature reading as a parameter. To do so we write :
+And then we implement `TempSensor` for `TempSensor01`. But wait, we must pass the data type of the returned temperature reading as a parameter. To do so we write:
 
 ```rust
 impl TempSensor<f64> for TempSensor01 {
@@ -205,9 +205,9 @@ Do you see the `<f64>` in `impl TempSensor<f64> for TempSensor01 {...` ? In the 
 
 We do the same thing for `TempSensor02` which return `°F` encoded as `i16`. Here the temperature in returned as tenth of degree and 752 means 75.2°F.
 
-It is important to see the parameter type (the `<i16>`) in the line `impl TempSensor<i16> for TempSensor02 {...`. This what makes `TempSensor02` a sensore returning `i16` values.
+It is important to see the parameter type (the `<i16>`) in the line `impl TempSensor<i16> for TempSensor02 {...`. This is what makes `TempSensor02` a sensor returning `i16` values.
 
-The `main()` function looks like this :
+The `main()` function looks like this:
 
 ```rust
 fn main() {
@@ -219,7 +219,7 @@ fn main() {
 }
 ```
 
-We create 2 sensors : `sensor1` returns °C as `f64` while sensor2 return tenth of °F as `i16`. Then, using the same function, we log temperatures measurements we get from `sensor1` and `sensor2`. It looks great so far. Let see how `log_temperature()` is written :
+We create 2 sensors: `sensor1` returns °C as `f64` while sensor2 return tenth of °F as `i16`. Then, using the same function, we log temperatures measurements we get from `sensor1` and `sensor2`. It looks great so far. Let see how `log_temperature()` is written:
 
 ```rust
 fn log_temperature<T, S>(sensor: &S)
@@ -242,7 +242,7 @@ The issue is that whenever we use `TempSensor` in a function or struct, we must 
 
 The function signature becomes verbose – we had to introduce a placeholder type `T` and a trait bound `S: TemperatureSensor<T>` to use the sensor. If the trait had multiple type parameters, the complexity would grow even more.
 
-Worst... One could define multiple implementation of the same temperature sensor overs multiples returned type : `impl TempSensor<f64> for TempSensor01 {...` and `impl TempSensor<i32> for TempSensor01 {...`. This could be misleading, confusing... Read this [page](https://doc.rust-lang.org/book/ch20-02-advanced-traits.html#:~:text=The%20difference%20is%20that%20when,we%20want%20to%20use).
+Worst... One could define multiple implementation of the same temperature sensor overs multiples returned type: `impl TempSensor<f64> for TempSensor01 {...` and `impl TempSensor<i32> for TempSensor01 {...`. This could be misleading, confusing... Read this [page](https://doc.rust-lang.org/book/ch20-02-advanced-traits.html#:~:text=The%20difference%20is%20that%20when,we%20want%20to%20use){:target="_blank"}.
 
 Yes it works but there is a better way. Let's see how associated types can make our life easier.
 
@@ -259,7 +259,7 @@ trait TempSensor {
     fn get_temp(&self) -> Self::Output;
 }
 
-struct TemSensor01 {}
+struct TempSensor01 {}
 impl TempSensor for TempSensor01 {
     type Output = f64; // returns f64
     fn get_temp(&self) -> Self::Output {
@@ -284,7 +284,7 @@ fn log_temperature<S: TempSensor>(sensor: &S) {
 }
 
 fn main() {
-    let sensor1 = TemSensor01 {};
+    let sensor1 = TempSensor01 {};
     let sensor2 = TempSensor02 {};
 
     log_temperature(&sensor1);
@@ -300,7 +300,7 @@ Most important point. The main function is the same. Nothing change here and thi
 
 ```rust
 fn main() {
-    let sensor1 = TemSensor01 {};
+    let sensor1 = TempSensor01 {};
     let sensor2 = TempSensor02 {};
 
     log_temperature(&sensor1);
@@ -317,11 +317,11 @@ fn log_temperature<S: TempSensor>(sensor: &S) {
 }
 ```
 
-Let's read the function signature. It uses a generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) and it says : the parameter `sensor` is a reference on a data type `S`. `S` has been introduced before the list of parameters. `S` is a `TempSensor` (see the `<S: TempSensor>`)
+Let's read the function signature. It uses a generic [syntax]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#syntax-difference-between-syntax-and-semantic) and it says: the parameter `sensor` is a reference on a data type `S`. `S` has been introduced before the list of parameters. `S` is a `TempSensor` (see the `<S: TempSensor>`)
 
-***OK, I got it but how the function can log indifferently `f64` and `i16`?*** It does'nt. Don't forget monomorphization will happen at compile time. However you ask a very good question. How do we explain to the monomorphization system that, in this version of the function, the returned value is a float while in this version, it is an integer. One way or another, we need an additional parameter to specify the type of the output.
+***OK, I got it but how the function can log indifferently `f64` and `i16`?*** It doesn't. Don't forget monomorphization will happen at compile time. However you ask a very good question. How do we explain to the monomorphization system that, in this version of the function, the returned value is a float while in this version, it is an integer. One way or another, we need an additional parameter to specify the type of the output.
 
-And this is where the parameter `Output` help us. For now, just replace `Output` by `f64` or `i16` and read the line below :
+And this is where the parameter `Output` help us. For now, just replace `Output` by `f64` or `i16` and read the line below:
 
 ```rust
 let reading: S::Output = sensor.get_temp();
@@ -331,7 +331,7 @@ With this in mind the monomorphization will expand/generalize a version of the f
 
 ***OK... But where the Output parameter comes from?***
 
-Let's look the trait `TempSensor` at the beginning of the code. It looks like :
+Let's look the trait `TempSensor` at the beginning of the code. It looks like:
 
 ```rust
 trait TempSensor {
@@ -340,9 +340,9 @@ trait TempSensor {
 }
 ```
 
-It says something which goes like this : My name is TempSensor, I'm a trait and the syntax of my definition is generic. In this definition, `Output` is an associated type (a `String`, an `i16`...). Any type that implements me must choose what `Output` is and implement `get_temp()` so it returns that `Output`.
+It says something which goes like this: My name is TempSensor, I'm a trait and the syntax of my definition is generic. In this definition, `Output` is an associated type (a `String`, an `i16`...). Any type that implements me must choose what `Output` is and implement `get_temp()` so it returns that `Output`.
 
-However, the code in the example is slightly different :
+However, the code in the example is slightly different:
 
 ```rust
 trait TempSensor {
@@ -350,13 +350,13 @@ trait TempSensor {
     fn get_temp(&self) -> Self::Output;
 }
 ```
-I just add a bound to the associated type so that I'm sure I can print the `Output`. In the same way I could indicate a default value (`type Output = f64;`) but I believe it is unstable. Make a try in Rust Playground.
+I just add a bound to the associated type so that I'm sure I can print the `Output`. In the same way I could indicate a default value (`type Output = f64;`) but I believe it is unstable. Give it a try in Rust Playground.
 
 Now we can read the `TempSensor` implementation for `TempSensor01` (°C as float):
 
 
 ```rust
-struct TemSensor01 {}
+struct TempSensor01 {}
 impl TempSensor for TempSensor01 {
     type Output = f64;
     fn get_temp(&self) -> Self::Output {

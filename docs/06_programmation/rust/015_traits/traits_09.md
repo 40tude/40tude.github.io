@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 359
 date               : 2025-09-14 14:05:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -123,18 +123,18 @@ Where we have 2 registries. One for temperature sensors and another for pH senso
 ### Explanations 1/2
 {: .no_toc }
 
-People were so pleased with the previous POC that they ask us a new version :
-1. with not only temperature sensors but also, other kinds of sensors : they mentioned pH meter, strain gauges, flow meter...
-1. with multiple references under a kind of sensor. The idea is to show that under `sensor/temperature/thermocouple` we can have `termocoupleX`, `termocoupleY`...
+People were so pleased with the previous POC that they ask us a new version:
+1. with not only temperature sensors but also, other kinds of sensors: they mentioned pH meter, strain gauges, flow meter...
+1. with multiple references under a kind of sensor. The idea is to show that under `sensor/temperature/thermocouple` we can have `thermocoupleX`, `thermocoupleY`...
 1. with multiple instances of the same sensor reference because in a plant you can easily have 100 temperature sensors of the same reference.
 
-No worry. This section is short and easy because we already know all we need to know : traits, hub files, once_cell...
+No worry. This section is short and easy because we already know all we need to know: traits, hub files, once_cell...
 
-If you know nothing about sensors, below I added pH sensors in a dedicated directory. pH sensors help to measure the acidity of a solution. I added 2 kinds of pH meters : probe and ISFET. The idea is to answer point 1 above.
+If you know nothing about sensors, below I added pH sensors in a dedicated directory. pH sensors help to measure the acidity of a solution. I added 2 kinds of pH meters: probe and ISFET. The idea is to answer point 1 above.
 
 Below, think about the `ph` directory as a copy/paste/rename of the temperature directory. Nothing more. The hub files, traits and implementation are used exactly the same way.
 
-Note that in the thermocouple directory we now have `thermocouple_128` adn `thermocouple_256`. Two different thermocouple references. This is to answer point 2 above.
+Note that in the thermocouple directory we now have `thermocouple_128` and `thermocouple_256`. Two different thermocouple references. This is to answer point 2 above.
 
 See below the file hierarchy of the project.
 
@@ -189,7 +189,7 @@ See below the file hierarchy of the project.
 
 
 
-In `main.rs` we still have the `sensors::register();` function call followed by the creation of :
+In `main.rs` we still have the `sensors::register();` function call followed by the creation of:
 * `thermo_01` and `thermo_02` to address point 2
 * `thermo_02` and `thermo_03` to address point 3
 * `isfet_01` and `probe_42` to address point 1
@@ -226,7 +226,7 @@ fn main() {
 
 You should be able to navigate within the project as we did before.
 
-One thing however. In `src/sensors/temperature/temperature_sensor.rs` we have :
+One thing however. In `src/sensors/temperature/temperature_sensor.rs` we have:
 
 ```rust
 // temperature_sensor.rs
@@ -257,7 +257,7 @@ pub fn make_sensor(name: &str) -> Option<Box<dyn TemperatureSensor>> {
 }
 
 ```
-While in `src/sensors/ph/ph_sensor.rs` we have :
+While in `src/sensors/ph/ph_sensor.rs` we have:
 
 ```rust
 // ph_sensor.rs
@@ -297,14 +297,14 @@ Other than that, I think we're done.
 ### Exercise
 {: .no_toc }
 
-1. Can you extend the application with weight sensors returning f64 in Newton (mass in kg *9.1)?
+1. Can you extend the application with weight sensors returning f64 in Newton (mass in kg * 9.81)?
     * copy paste pH directory
     * Rename files and hub files
     * Review the trait
     * Don't forget to register
     * Instantiate and make measurements in `main()`
 1. This one is **hard** and it takes time
-    * Code in `src/sensors/temperature/temperature_sensor.rs` and `src/sensors/ph/ph_sensor.rs` identical. It looks like this :
+    * Code in `src/sensors/temperature/temperature_sensor.rs` and `src/sensors/ph/ph_sensor.rs` identical. It looks like this:
 
     ```rust
     // temperature_sensor.rs
@@ -337,8 +337,8 @@ Other than that, I think we're done.
     ```
     * Copy-paste `assets/12_once_cell_1` directory
     * Reorganize the project so that the code of the registries is monomorphized
-    * If you did'nt yet, replace `Mutex` with `RwLock`
-    * **One solution** :
+    * If you didn't yet, replace `Mutex` with `RwLock`
+    * **One solution**:
         * Right click on `assets/12_once_cell_1_bis`
         * Select the option "Open in Integrated Terminal"
         * `cargo run`
@@ -397,9 +397,9 @@ Where the application finally uses sensors and actuators.
 
 As you can imagine, people now want to see a POC of the complete application where sensors and actuators are used.
 
-This section should be even shorter because, again, we already know all we need to know : traits, hub files, once_cell, REGISTRY...
+This section should be even shorter because, again, we already know all we need to know: traits, hub files, once_cell, REGISTRY...
 
-For demo purpose I created an actuators directory (stuffs that act on the real world to lock doors, heat, cool, turn on alarms). I only created electrical category of actuators but add to kind of electrical motors : servo motor and solenoid.
+For demo purpose I created an actuators directory (stuffs that act on the real world to lock doors, heat, cool, turn on alarms). I only created electrical category of actuators but add to kind of electrical motors: servo motor and solenoid.
 
 Again if you don't know or don't care about sensors and actuators this is OK. Imagine that the application must handle different kinds of file format, different kinds of communication protocols... They are organized in directories, subdirectories and files.
 
@@ -469,7 +469,7 @@ See below the files hierarchy of the project.
 ### Explanations 2/2
 {: .no_toc }
 
-In `main.rs` we still have the `sensors::register();` function call followed by `actuators::register();`. Then, as before, we instantiate the sensors. Finally we instantiate actuators (`motor_01` and `solenoid_01`) with `electric_actuator::make_actuator`. We can act on actuators to turn the on and we can also read their status : this is done with the functions `.get_state()` and `.set_state(true)`. This explain why at the bottom of the terminal we see `motor_01   : Stopped` when it is created then `motor_01   : Running` when it is turned on.
+In `main.rs` we still have the `sensors::register();` function call followed by `actuators::register();`. Then, as before, we instantiate the sensors. Finally we instantiate actuators (`motor_01` and `solenoid_01`) with `electric_actuator::make_actuator`. We can act on actuators to turn the on and we can also read their status: this is done with the functions `.get_state()` and `.set_state(true)`. This explain why at the bottom of the terminal we see `motor_01   : Stopped` when it is created then `motor_01   : Running` when it is turned on.
 
 Here is `main.rs` :
 

@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 356
 date               : 2025-09-14 14:02:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -124,7 +124,7 @@ Where we expand traits capabilities with inner constants and static functions de
 
 I got a meeting with the guys from the technical support team. Because of °F (how could it be otherwise) it is a nightmare. One plant was about to explode last week in China while another one, in North Carolina, simply shutdown for 2H. We need to fix this problem, once and for all...
 
-One idea could be to make sure the unit of the sensor (°C, °K and even °F) is part of the interface/trait. We don't really need a method like `.set_unit()`. Too dangerous because one could call it and change the unit... No, instead we need a constant, something that no one will be able to change.
+One idea could be to make sure the unit of the sensor (°C, K and even °F) is part of the interface/trait. We don't really need a method like `.set_unit()`. Too dangerous because one could call it and change the unit... No, instead we need a constant, something that no one will be able to change.
 
 And... And this is where **trait associated constants** come to the rescue. Let's see how.
 
@@ -176,7 +176,7 @@ fn main() {
 ### Explanations 2/3
 {: .no_toc }
 
-First, in the trait definition of `TempSensor` we add an associated constant named `UNIT` (all in upper case to please Rustfmt and Clippy). It is important to realize that `UNIT` is not a good old `String`. No, it is a reference pointing to a `'static str`. It points to a string view which will be available as soon as the executable is loaded in memory and as long as the executable in still in memory. IOW : it is a reference to an immutable slice of UTF-8 bytes baked into the binary.
+First, in the trait definition of `TempSensor` we add an associated constant named `UNIT` (all in upper case to please Rustfmt and Clippy). It is important to realize that `UNIT` is not a good old `String`. No, it is a reference pointing to a `'static str`. It points to a string view which will be available as soon as the executable is loaded in memory and as long as the executable in still in memory. IOW: it is a reference to an immutable slice of UTF-8 bytes baked into the binary.
 
 
 ```rust
@@ -186,7 +186,7 @@ trait TempSensor {
 }
 ```
 
-Think about it this way. After the compilation, the compiler knows the "blocks of of UTF-8 encoded bytes". I don't want to say strings here, but you can think about chars if this help. They are used in the code to describe this `UNIT` of temperatures or this other one. These blocks of chars will be embedded in the final executable. If you open the executable file with a text editor you can find them with others like : "This program cannot be run in DOS mode".
+Think about it this way. After the compilation, the compiler knows the "blocks of UTF-8 encoded bytes". I don't want to say strings here, but you can think about chars if this help. They are used in the code to describe this `UNIT` of temperatures or this other one. These blocks of chars will be embedded in the final executable. If you open the executable file with a text editor you can find them with others like: "This program cannot be run in DOS mode".
 
 <div align="center">
 <img src="./assets/img28.webp" alt="ex00.exe opened as text in VS Code: binary noise with a °F string framed in yellow next to a panic message" width="450" loading="lazy"/><br/>
@@ -212,10 +212,10 @@ Finally in the `main()` function I show how to use the UNIT of each sensor and m
 ```rust
 println!("Temp 1: {} {}", s1.get_temp(), TempSensor01::UNIT);
 ```
-Please not that we do not write `s1::UNIT` but `TempSensor01::UNIT`. The constant is associated to the trait not the instance of the trait. This is a very good thing. Indeed, we can be sure that all sensors of type Sensor01 have the same unit.
+Please note that we do not write `s1::UNIT` but `TempSensor01::UNIT`. The constant is associated to the trait not the instance of the trait. This is a very good thing. Indeed, we can be sure that all sensors of type Sensor01 have the same unit.
 
 
-What I say about the trait associated constants that are tied to the trait rather than to a specific instance is also true for the trait associated functions. Let's see how :
+What I say about the trait associated constants that are tied to the trait rather than to a specific instance is also true for the trait associated functions. Let's see how:
 
 
 
@@ -283,7 +283,7 @@ fn main() {
 ### Explanations 3/3
 {: .no_toc }
 
-In the code above, we can now create sensor instances and whose value is reset to 0. Here is how this is expressed in the `main()` function :
+In the code above, we can now create sensor instances and whose value is reset to 0. Here is how this is expressed in the `main()` function:
 
 ```rust
 fn main() {
@@ -303,11 +303,11 @@ where
 ```
 
 
-What make this function a **trait associated function** is the fact that des not get `&self` as parameter. Instead it returns `Self`.
+What makes this function a **trait associated function** is the fact that it does not get `&self` as parameter. Instead it returns `Self`.
 
 Again, the method `.new_set_to_zero()` is a factory. It returns a ready to use instance of "we don't know what yet", this is why it returns `Self` (with a capital `S`) the type that implements the trait.
 
-Ok... Now it is time to study the `where` clause. To make a long story short, `Sized` a built-in marker trait automatically implemented by all types whose size is known at compile time. So `Self: Sized` is a trait bound saying something like : "this method is only available when the implementing type has a known size at compile time."
+Ok... Now it is time to study the `where` clause. To make a long story short, `Sized` a built-in marker trait automatically implemented by all types whose size is known at compile time. So `Self: Sized` is a trait bound saying something like: "this method is only available when the implementing type has a known size at compile time."
 
 Known at compile time? Yes, you are right, this also means that this method can only be called on concrete types that implement the trait, not on trait objects.
 
@@ -337,7 +337,7 @@ fn main() {
 ```
 Again, associated function apply to concrete type that apply the trait (`Foo::new()`) NOT on traits objects (`y.new()`).
 
-Now, regarding the implementation of `TempSensor` for `TempSensor01` let's focus on `new_set_to_zero()` method definition (`UNIT` and `get_temp()` are known). It comes :
+Now, regarding the implementation of `TempSensor` for `TempSensor01` let's focus on `new_set_to_zero()` method definition (`UNIT` and `get_temp()` are known). It comes:
 
 ```rust
 impl TempSensor for TempSensor01 {
@@ -348,7 +348,7 @@ impl TempSensor for TempSensor01 {
 }
 ```
 
-Simpler than expected. Is'nt it? The method create and return a `TempSensor01`. Period.
+Simpler than expected. Isn't it? The method create and return a `TempSensor01`. Period.
 
 
 
@@ -384,7 +384,7 @@ Simpler than expected. Is'nt it? The method create and return a `TempSensor01`. 
 * Combined, associated constants and functions expand traits beyond methods, enabling safer, cleaner, and more expressive designs.
 
 
-Good to keep in mind :
+Good to keep in mind:
 * Methods → depend on `&self` (behavior of the instance).
 * **Associated constants** → fixed data that belongs to the type (like “this sensor speaks °C”).
 * **Associated functions** → helper/static functions defined at the trait level (like factories, converters, validators).

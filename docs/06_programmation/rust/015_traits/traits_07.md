@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 357
 date               : 2025-09-14 14:03:00
-last_modified_date : 2026-12-14 19:45:52
+last_modified_date : 2026-12-14 19:52:53
 ---
 
 
@@ -123,7 +123,7 @@ Where we organize the project around crates and a new directory hierarchy
 
 <div align="center">
 <img src="./assets/img24.webp" alt="Terminal in 09_modules_crates: cargo run prints 142, cargo run --example ex00 prints 242" width="450" loading="lazy"/><br/>
-<span>Comment about the picture above</span>
+<!-- <span>Comment about the picture above</span> -->
 </div>
 
 
@@ -215,7 +215,7 @@ You may not agree with me but here above is how I see the organization.
 {: .no_toc }
 
 
-Naming things is an Art and we could debate all day long about the filenames I use (see [Wadler's law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#wadlers-law)). This is not the point. My point is : name the files the way *you* want and learn about the build system so that it works with your file hierarchy and naming convention.
+Naming things is an Art and we could debate all day long about the filenames I use (see [Wadler's law]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#wadlers-law)). This is not the point. My point is: name the files the way *you* want and learn about the build system so that it works with your file hierarchy and naming convention.
 
 In case of doubt, create a side project. Break everything, then come back to your main project.
 
@@ -241,14 +241,14 @@ edition = "2024"
 
 I just want to underline that the name is `traits_for_plugins`. Next, we already said that since the directory have a `lib.rs` and a `main.rs` in the root, the compiler will build the lib crate then the binary crate. They will be respectively named `target/debug/libtraits_for_plugins.rlib` (`.rlib` like Rust lib, a static library plus some metadata. Cannot be linked with C/C++) and `target/debug/traits_for_plugins.exe`.
 
-To build the library crate, the build system reads the content of `lib.rs` (the crate root file). Here it is in all its glory :
+To build the library crate, the build system reads the content of `lib.rs` (the crate root file). Here it is in all its glory:
 
 ```rust
 // lib.rs
 pub mod sensors;
 ```
 
-One line and that's all. We declare a top level module named `sensors` and the build systems looks for the `sensors` module code in `src/sensors.rs`. Here it is :
+One line and that's all. We declare a top level module named `sensors` and the build systems looks for the `sensors` module code in `src/sensors.rs`. Here it is:
 
 ```rust
 // sensors.rs
@@ -256,21 +256,21 @@ One line and that's all. We declare a top level module named `sensors` and the b
 pub mod temp;
 ```
 
-We declare a module `/sensors/temp` and the build system looks for the `/sensors/temp` module code in `src/sensors/temp.rs`. Here it is :
+We declare a module `/sensors/temp` and the build system looks for the `/sensors/temp` module code in `src/sensors/temp.rs`. Here it is:
 
 ```rust
-// temps.rs
+// temp.rs
 pub mod temp_sensor; // The trait lives here
 pub mod temp_sensor1; // Concrete sensor #1 (folder-backed)
 pub mod temp_sensor2; // Concrete sensor #2 (folder-backed)
 ```
 
-We declare 3 modules, respectively : `src/sensors/temp/temp_sensor`, `src/sensors/temp/temp_sensor1` and `src/sensors/temp/temp_sensor2`. The build system
-* looks for the `/sensors/temp/temp_sensor` module code in `src/sensors/temp/temps_sensor.rs`
-* looks for the `/sensors/temp/temp_sensor1` module code in `src/sensors/temp/temps_sensor2.rs`
-* looks for the `/sensors/temp/temp_sensor2` module code in `src/sensors/temp/temps_sensor2.rs`
+We declare 3 modules, respectively: `src/sensors/temp/temp_sensor`, `src/sensors/temp/temp_sensor1` and `src/sensors/temp/temp_sensor2`. The build system
+* looks for the `/sensors/temp/temp_sensor` module code in `src/sensors/temp/temp_sensor.rs`
+* looks for the `/sensors/temp/temp_sensor1` module code in `src/sensors/temp/temp_sensor1.rs`
+* looks for the `/sensors/temp/temp_sensor2` module code in `src/sensors/temp/temp_sensor2.rs`
 
-`temp_sensor.rs` contains the definition of the trait :
+`temp_sensor.rs` contains the definition of the trait:
 
 ```rust
 // temp_sensor.rs
@@ -278,7 +278,7 @@ pub trait TempSensor {
     fn get_temp(self) -> f64;
 }
 ```
-Contents of `temps_sensor1.rs` and `temp_sensor2.rs` are similar
+Contents of `temp_sensor1.rs` and `temp_sensor2.rs` are similar
 
 ```rust
 // temp_sensor1.rs
@@ -286,7 +286,7 @@ Contents of `temps_sensor1.rs` and `temp_sensor2.rs` are similar
 pub mod my_sensor1;
 ```
 
-We declare a module `/sensors/temp/temp_sensor1/my_sensor1` and the build system looks for the `/sensors/temp/temps_sensor1/my_sensor1` module code in `src/sensors/temp/temp_sensor1/my_sensor1.rs`. Here it is :
+We declare a module `/sensors/temp/temp_sensor1/my_sensor1` and the build system looks for the `/sensors/temp/temp_sensor1/my_sensor1` module code in `src/sensors/temp/temp_sensor1/my_sensor1.rs`. Here it is:
 
 ```rust
 // my_sensor1.rs
@@ -300,10 +300,10 @@ impl TempSensor for TempSensor01 {
 }
 ```
 
-It is important to understand the meaning of the 2 first lines in the source code above :
+It is important to understand the meaning of the 2 first lines in the source code above:
 1. The first line is nothing more than a **shortcut**.
     * Rather than writing `crate::sensors::temp::temp_sensor::TempSensor` we can write `TempSensor`
-    * **IMPORTANT** : when the build system builds the library crate, the `lib.rs` file is the crate root file. `my_sensor1` is part of the module tree and so, when we need to create a shortcut to point to `TempSensor` we must use `crate::sensors...`. Keep this in mind when we will talk about `main.rs`.
+    * **IMPORTANT**: when the build system builds the library crate, the `lib.rs` file is the crate root file. `my_sensor1` is part of the module tree and so, when we need to create a shortcut to point to `TempSensor` we must use `crate::sensors...`. Keep this in mind when we will talk about `main.rs`.
 1. The second line make sure that the data type `TempSensor01` is visible from outside the module where it is defined.
     * This allow us to declare a variable of type `TempSensor01` in the `main()` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) for example.
 
@@ -321,7 +321,7 @@ crate (lib.rs)
 
 ```
 
-Once the library crate is built then the build system builds the binary crate and it starts by reading `main.rs`. See below :
+Once the library crate is built then the build system builds the binary crate and it starts by reading `main.rs`. See below:
 
 ```rust
 use traits_for_plugins::sensors::temp::temp_sensor1::my_sensor1;
@@ -336,7 +336,7 @@ fn main() {
 
 Again it is important to understand the first 2 lines
 1. Since we create a variable `my_sensor` of type `TempSensor1` we create a **shortcut** in the module tree so that we can write `my_sensor1::TempSensor01` rather than `traits_for_plugins::sensors::temp::temp_sensor1::my_sensor1::TempSensor01`
-    * **IMPORTANT** : when the build system builds the binary crate (the application) the code in `main.rs` does not see the internal modules via `crate::...` directly. Indeed, `crate::` in `main.rs` refers to the binary crate itself, not to the library crate defined in `lib.rs`. So we have to build the path as if it were an external crate, using the crate name (the name defined in [package] name = “...” in `Cargo.toml`). Hence the `use traits_for_plugins::...`
+    * **IMPORTANT**: when the build system builds the binary crate (the application) the code in `main.rs` does not see the internal modules via `crate::...` directly. Indeed, `crate::` in `main.rs` refers to the binary crate itself, not to the library crate defined in `lib.rs`. So we have to build the path as if it were an external crate, using the crate name (the name defined in [package] name = “...” in `Cargo.toml`). Hence the `use traits_for_plugins::...`
 1. The second line is required because items from traits can only be used if the trait is in scope. Don't trust me, comment the line and try to build the project.
 
 Once this is understood the body of `main()` should be a piece of cake for you now.
@@ -351,7 +351,7 @@ I could modify the first shortcut to be able to write `let my_sensor = TempSenso
 ### Exercise
 {: .no_toc }
 
-1. Make sur the code run as it is.
+1. Make sure the code runs as it is.
 1. Once this is checked, rename and reorganize files and directories the way you want. Make sure it no longer build. Fix everything and make it run again.
 1. In `main.rs` comment the line `use traits_for_plugins::sensors::temp::temp_sensor::TempSensor;`, build the project and read the help messages from the build system.
 
@@ -395,7 +395,7 @@ Where we dynamically create and use sensors in the new architecture.
 
 <div align="center">
 <img src="./assets/img26.webp" alt="Terminal in 10_make_sensors: cargo run prints 242, 142, 242 and the ex00 example prints 242 and 142" width="450" loading="lazy"/><br/>
-<span>Comment about the picture above</span>
+<!-- <span>Comment about the picture above</span> -->
 </div>
 
 
@@ -404,7 +404,7 @@ Where we dynamically create and use sensors in the new architecture.
 {: .no_toc }
 
 Morning! The POC went pretty well. Even the marketing guys understood the demo and the explanations. They are all confident about the scalability of the app. I got two feedbacks however:
-1. The first one is known and easy to fix : `temp[_whatever]` is a wrong name. I told them that this was known and that we had planned to use “temperature” instead in order to be very explicit.
+1. The first one is known and easy to fix: `temp[_whatever]` is a wrong name. I told them that this was known and that we had planned to use “temperature” instead in order to be very explicit.
 1. They understood I was focusing on the organization of the sensors directories and files. They were not surprised when I explained how the `main()` function was working in this demo. However they want me to come back to the next meeting with a new version where the sensors are created dynamically. To tell the truth, I believe they are right.
 
 
@@ -414,7 +414,7 @@ Morning! The POC went pretty well. Even the marketing guys understood the demo a
 ### Show me the code!
 {: .no_toc }
 
-Now the hierarchy of directories and files looks like this :
+Now the hierarchy of directories and files looks like this:
 
 ```
 .
@@ -460,7 +460,7 @@ I already changed `temp` to `temperature`. Obviously I updated the `use` stateme
 use traits_for_plugins::sensors::temperature::temperature_sensor::{self, TempSensor};
 ```
 
-While we used to have :
+While we used to have:
 
 ```rust
 use traits_for_plugins::sensors::temp::temp_sensor::TempSensor;
@@ -478,7 +478,7 @@ Note that from now on, I combine the two lines in one using `::{self, TempSensor
 
 If you agree (but don't take it bad, I'm the writer of this post so you have no choice, you have to agree...) I will focus on what makes the dynamic sensors creation possible. In fact, the file and directory hierarchy is very similar to that of the previous project and does not require any special comments.
 
-Take few minutes to read the `main()` function we wrote in [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}#dynamic-dispatch) in the section "Dynamic Dispatch". The code was similar to :
+Take few minutes to read the `main()` function we wrote in [Episode 01]({%link docs/06_programmation/rust/015_traits/traits_01.md%}#dynamic-dispatch) in the section "Dynamic Dispatch". The code was similar to:
 
 ```rust
 fn main() {
@@ -550,7 +550,7 @@ The latest version of `make_sensor()` is almost a copy/paste of the previous one
     * `Box<T>` is a owning smart pointer to a value of type `T` stored on the heap.
     * It is a smart pointer because when the `Box` is dropped, it deallocates the heap memory for us.
     * `dyn TempSensor` is a trait object.
-    * This can be understood as : "some type that implements TempSensor, but we don’t know which one at compile time"
+    * This can be understood as: "some type that implements TempSensor, but we don’t know which one at compile time"
     * A `dyn Trait` value is unsized. We can’t put it directly on the stack by value. We need a pointer (level of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection)) like `&dyn Trait`, `Box<dyn Trait>`...
 * Based on the `kind` [parameter]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#arguments-and-parameters) and with the help of the arms of the `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions)
 * `make_sensor()` either constructs a concrete `TempSensor1` or `TempSensor2` data type and boxes it
