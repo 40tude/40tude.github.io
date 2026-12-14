@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 1
 date:               2021-12-30 22:21:34
-last_modified_date: 2026-12-15 00:04:14
+last_modified_date: 2026-12-15 00:05:09
 ---
 
 # {{ page.title }}
@@ -115,7 +115,7 @@ Si un jour le salon de la moto revient à Paris, j'irai peut-être dire 2 mots s
 
 Bon allez, raconte la suite... Mon interlocutrice me recommande d'être très prudent (pas de frein, pneus neufs, chaussée humide et glissante...) Je mets en route. J'ai la banane. Le son du ralenti est top... Mon chauffeur rentre à la maison avec la selle et les docs. Ma conseillère quitte pudiquement la scène et me laisse seul avec Rosalie. Casque, gants... J'ai la banane... Elle est sur la béquille latérale, je monte facilement dessus, je la passe à la verticale... Oh, oh... Tu es bien grande toi... Ça me donne l'occasion de réaliser que je n'ai pas fait basket première langue (1,69 m).
 
-Prudent, Philippe, prudent... Va pas te gaufrer en descendant du trottoir. Prudent Philippe, prudent... Ne va pas te louper au freinage du premier feu rouge... Prudent Philippe, prudent, vas pas te mettre au tas en faisant le tour du rond-point... Bon, j'abrège, il n'y a que 5 litres d'essence, j'arrive tant bien que mal à une pompe à essence.
+Prudent, Philippe, prudent... Va pas te gaufrer en descendant du trottoir. Prudent Philippe, prudent... Ne va pas te louper au freinage du premier feu rouge... Prudent Philippe, prudent, va pas te mettre au tas en faisant le tour du rond-point... Bon, j'abrège, il n'y a que 5 litres d'essence, j'arrive tant bien que mal à une pompe à essence.
 
 Là, un mot de contexte s'impose car tout le monde n'a pas l'honneur ni le plaisir de vivre en région parisienne... On est au Blanc-Mesnil, en face de la cité des Quatre Tours... Pense au film [Bac Nord](https://www.allocine.fr/film/fichefilm_gen_cfilm=274530.html){:target="_blank"} et/ou à l'image d'Épinal que tu peux avoir des quartiers Nord de Marseille... Moi, de mon côté, j'ai toujours la banane, j'ai 14 ans d'âge mental et je suis aussi heureux que le jour où j'ai mis mes fesses sur mon premier [Yamaha TY 50](https://www.yamahaty.com/ty50/ty50.html){:target="_blank"}.
 
