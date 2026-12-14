@@ -256,7 +256,7 @@ Pour essayer de saisir à quoi correspond la divergence (1re ligne), raisonnons 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/Div.webp"
-    alt="Axe x avec trois vecteurs E1, E2, E3 de plus en plus longs aux points 1, 2 et 3, et leurs divergences 1, 4 et 6"
+    alt="Axe x avec trois vecteurs E1, E2, E3 de plus en plus longs aux points 1, 2 et 3, et leurs divergences 2, 4 et 6"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
