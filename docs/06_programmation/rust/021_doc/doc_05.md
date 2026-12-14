@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 115
 date:               2025-11-05 17:05:00
-last_modified_date: 2026-12-14 16:39:14
+last_modified_date: 2026-12-14 16:53:09
 ---
 
 
@@ -332,7 +332,7 @@ Without `?Sized`, you couldn't pass `&str` because `str` doesn't have a known si
 <!-- ###################################################################### -->
 ## Deref Coercion Deep Dive
 
-**Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%}{:target="_blank"})). Can you explain more?
+**Marty:** Earlier you mentioned `Deref` lets `Vec` use slice methods (see [Episode 01]({%link docs/06_programmation/rust/021_doc/doc_01.md%})). Can you explain more?
 
 **Emmett:** Sure! [`Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html){:target="_blank"} is a trait that enables *implicit [dereferencing]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#pointer-dereferencing)*. Here's how `Vec` implements it:
 
