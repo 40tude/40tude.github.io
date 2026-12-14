@@ -5,14 +5,14 @@ lang: fr
 layout: default
 title: "Nmap sous Windows : auditer son réseau domestique, dedans et dehors - 02"
 description: "Un script PowerShell pour automatiser l'audit Nmap mensuel du réseau domestique, dedans et dehors, avec ndiff et un rappel dans le calendrier."
-image: docs/04_windows/028_nmap_windows/assets/img12.webp
+image: docs/04_windows/028_nmap_windows/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Windows"
 # nav_order: 36
 date:               2026-11-16 12:02:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:24:29
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -60,11 +60,11 @@ last_modified_date: 2026-12-13 18:24:29
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img12.webp"
-    alt="Événement Google Agenda récurrent le deuxième lundi du mois, rappel par e-mail la veille, procédure dans la description"
+<img src="./assets/img00.webp"
+    alt="Une box internet vue comme une forteresse, avec un radar qui balaye le réseau local"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Un rappel mensuel, avec la procédure dans la description</figcaption>
+<figcaption>Ma box est-elle vraiment une forteresse ?</figcaption>
 </figure>
 
 

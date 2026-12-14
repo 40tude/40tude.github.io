@@ -5,14 +5,14 @@ lang: en-US
 layout: default
 title: "From Derivatives to Action: How Physics Describes Change - 03"
 description: "Recovering F = ma from the principle of stationary action, then applying it to a mass-spring system and to a ball in free fall."
-image: docs/03_maths/020_equa_diff_in_physics/assets/img01.webp
+image: docs/03_maths/020_equa_diff_in_physics/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:03:00
-last_modified_date: 2026-12-13 17:43:04
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -56,13 +56,13 @@ last_modified_date: 2026-12-13 17:43:04
 
 
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
+<figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
-    src="./assets/img01.webp"
-    alt="An astronaut on a rocky alien ridge looks at many glowing paths winding through a canyon toward a lit doorway, one of them brighter than the others."
+    src="./assets/img00.webp"
+    alt="A spaceship flies along a glowing golden trajectory through deep space, among many faint curved paths swirling around it."
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Different paths to get back to base, but only one is the most efficient.</figcaption>
+<figcaption>Among infinitely many possible trajectories, nature selects the one that extremizes the action.</figcaption>
 </figure>
 
 

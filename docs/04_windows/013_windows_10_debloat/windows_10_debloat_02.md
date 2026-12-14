@@ -5,13 +5,13 @@ lang: fr
 layout: default
 title: "Nettoyage de Windows 10 - 02"
 description: "Nettoyer Windows 10, épisode 02 : Windows Search, Autoruns, tâches planifiées, O&O AppBuster et ShutUp10++, conclusion et bilan sur deux PC."
-image: docs/04_windows/013_windows_10_debloat/assets/image-129.webp
+image: docs/04_windows/013_windows_10_debloat/assets/image-75_1.webp
 twitter:
   card: summary_large_image
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:18:38
-last_modified_date: 2026-12-13 22:38:58
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 # {{ page.title }}
@@ -36,11 +36,11 @@ last_modified_date: 2026-12-13 22:38:58
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/image-129.webp"
-    alt="Autoruns, onglet Drivers : la ligne dg_ssudbus en jaune, fichier introuvable, au milieu des pilotes"
+<img src="./assets/image-75_1.webp"
+    alt="Boîte de dialogue Exécuter ouverte avec WIN + R, champ Ouvrir vide, au-dessus de la barre des tâches"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>En jaune, un pilote dont le fichier est introuvable</figcaption>
+<figcaption>WIN + R ouvre la boîte Exécuter</figcaption>
 </figure>
 
 

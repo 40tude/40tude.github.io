@@ -5,14 +5,14 @@ lang: fr
 layout: default
 title: "SOS2 Episode 0 - 02"
 description: "SOS2, épisode 0, partie 02 : premier make, boot sous QEMU, infos mémoire via multiboot 2, puis exploration des sections ELF du noyau avec readelf."
-image: docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/assets/image-26.webp
+image: docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/assets/image-2.webp
 twitter:
   card: summary_large_image
 parent: "Simple OS"
 nav_order: 2.2
 #math: mathjax
 date:               2025-02-12 00:24:00
-last_modified_date: 2026-12-13 19:17:47
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 # {{ page.title }}
@@ -36,12 +36,12 @@ last_modified_date: 2026-12-13 19:17:47
 > La série continue ensuite avec l'[Episode 1]({%link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md%}).
 
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/image-26.webp"
-    alt="Fenêtre QEMU lancée avec 512 Mo : SOS2 affiche le magic number, le chargeur GRUB 2.06-13+deb12u1, mem_lower 639 KB et mem_upper 523136 KB"
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/image-2.webp"
+    alt="Logo de SOS Fantômes 2 : le fantôme barré fait un V avec deux doigts, clin d'oeil au 2 de SOS2"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>SOS2 affiche aussi le nom du chargeur de démarrage</figcaption>
+<figcaption>SOS2, clin d'œil au 2 de SOS Fantômes</figcaption>
 </figure>
 
 

@@ -5,14 +5,14 @@ lang: en-US
 layout: default
 title: "From Derivatives to Action: How Physics Describes Change - 01"
 description: "Why the heat, wave and Schrödinger equations share the Laplacian, and how variational principles describe physics globally."
-image: docs/03_maths/020_equa_diff_in_physics/assets/img02.webp
+image: docs/03_maths/020_equa_diff_in_physics/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:01:00
-last_modified_date: 2026-12-13 17:43:04
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -57,13 +57,13 @@ last_modified_date: 2026-12-13 17:43:04
 
 
 
-<figure style="max-width: 600px; margin: auto; text-align: center;">
+<figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
-    src="./assets/img02.webp"
-    alt="A planet circled by an ideal orbit with variation vectors and several perturbed paths, around the formula of the action S and its variation tending to 0."
+    src="./assets/img00.webp"
+    alt="A spaceship flies along a glowing golden trajectory through deep space, among many faint curved paths swirling around it."
     style="max-width: 100%; height: auto;"
 />
-<figcaption>From differential equations to the variational principle.</figcaption>
+<figcaption>Among infinitely many possible trajectories, nature selects the one that extremizes the action.</figcaption>
 </figure>
 
 

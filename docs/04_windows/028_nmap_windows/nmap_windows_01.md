@@ -5,14 +5,14 @@ lang: fr
 layout: default
 title: "Nmap sous Windows : auditer son réseau domestique, dedans et dehors - 01"
 description: "Scanner son IP publique depuis la 4G comme un attaquant : ports ouverts, anti-scan de la box, IPv6 et proxy transparent de l'opérateur mobile."
-image: docs/04_windows/028_nmap_windows/assets/img08a.webp
+image: docs/04_windows/028_nmap_windows/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Windows"
 # nav_order: 36
 date:               2026-11-16 12:01:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:24:29
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -61,11 +61,11 @@ last_modified_date: 2026-12-13 18:24:29
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img08a.webp"
-    alt="nmap -Pn -T4 -p- sur l'IP publique : ports 80 et 443 open, 5 ports closed, tout le reste filtered"
+<img src="./assets/img00.webp"
+    alt="Une box internet vue comme une forteresse, avec un radar qui balaye le réseau local"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Scan complet des 65 535 ports TCP depuis l'extérieur</figcaption>
+<figcaption>Ma box est-elle vraiment une forteresse ?</figcaption>
 </figure>
 
 

@@ -5,14 +5,14 @@ lang: en-US
 layout: default
 title: "Claude Code Rust Skill: Microsoft Rust Guidelines Plugin - 01"
 description: "Behind the ms-rust Claude Code plugin: the PowerShell build script, a daily GitHub Action watching Microsoft's all.txt, and lessons learned."
-image: docs/06_programmation/rust/019_ms_rust/assets/img36_02.webp
+image: docs/06_programmation/rust/019_ms_rust/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: Rust
 #math: mathjax
 nav_order: 600.1
 date               : 2025-11-19 01:01:00
-last_modified_date : 2026-12-14 09:49:54
+last_modified_date : 2026-12-14 10:17:04
 ---
 
 
@@ -54,12 +54,12 @@ last_modified_date : 2026-12-14 09:49:54
 
 
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img36_02.webp"
-    alt="VS Code after the prompt. In the editor, main.rs starts with the comment Rust guideline compliant 2026-11-30, highlighted. In the Claude panel, the steps read: ms-rust:ms-rust skill (highlighted), Read main.rs, Read universal.md, Read Cargo.toml, Write main.rs, then cargo run"
+<figure style="max-width: 600px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Judge Dredd in his black armor and red and gold helmet, with the words FOLLOW THE RULES across the bottom"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>The skill at work, as seen in episode 00. The date of the stamp on line 1 is the version that the build script of this episode writes.</figcaption>
+<figcaption>Claude, meet the rules.</figcaption>
 </figure>
 
 

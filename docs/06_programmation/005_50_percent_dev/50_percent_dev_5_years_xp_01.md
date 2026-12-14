@@ -5,7 +5,7 @@ lang: en-US
 layout: default
 title: "Half of All Developers Have Less Than 5 Years of Experience: Myth, Reality, and Why It Matters - 01"
 description: "Why a young field still needs constant teaching: renewal, tacit knowledge, AI raising the bar, and training engineers to lead the agents that build."
-image: docs/06_programmation/005_50_percent_dev/assets/img05.webp
+image: docs/06_programmation/005_50_percent_dev/assets/img03.webp
 twitter:
   card: summary_large_image
 parent: "Programmation"

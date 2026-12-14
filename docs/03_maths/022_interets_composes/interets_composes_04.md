@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Intérêts composés : montant, taux ou durée, quel levier ? - 04"
 description: "Inflation, euros constants, DCA de 1 % du salaire et retraits de 4 % : la simulation du PEA de Marty de 18 à 100 ans, puis le bilan."
-image: docs/03_maths/022_interets_composes/assets/img21.webp
+image: docs/03_maths/022_interets_composes/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:04:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:02:33
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -56,11 +56,11 @@ last_modified_date: 2026-12-13 18:02:33
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img21.webp"
-    alt="Simulation du PEA de Marty de 18 à 100 ans : capital en euros courants et constants, puis complément de retraite mensuel net"
+<img src="./assets/img00.webp"
+    alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Le PEA de Marty de 18 à 100 ans : capital et complément de retraite</figcaption>
+<figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
 </figure>
 
 

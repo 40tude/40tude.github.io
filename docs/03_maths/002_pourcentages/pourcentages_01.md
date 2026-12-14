@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Pourcentages, croissance, gestion des ressources - 01"
 description: "Des bactéries dans un bocal, l'échiquier de Sissa et une démonstration : pendant une période de doublement, on produit plus que tout ce qui précède."
-image: docs/03_maths/002_pourcentages/assets/image-63_1.webp
+image: docs/03_maths/002_pourcentages/assets/image-50.webp
 twitter:
   card: summary_large_image
 parent: "Maths"

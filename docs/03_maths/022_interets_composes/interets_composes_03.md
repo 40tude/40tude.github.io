@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Intérêts composés : montant, taux ou durée, quel levier ? - 03"
 description: "Frais composés : 2 % de frais annuels peuvent manger 63 % du gain. Puis le PEA Jeune de Marty, les ETF capitalisants et le CAGR."
-image: docs/03_maths/022_interets_composes/assets/img18.webp
+image: docs/03_maths/022_interets_composes/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:03:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:02:33
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -55,11 +55,11 @@ last_modified_date: 2026-12-13 18:02:33
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img18.webp"
-    alt="Gain de 5 500 € placés à 10% sur 52 ans, avec et sans 0.2% de frais annuels"
+<img src="./assets/img00.webp"
+    alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>5 500 € pendant 52 ans à 10 % : environ 700 k€ de gain, frais déduits</figcaption>
+<figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
 </figure>
 
 

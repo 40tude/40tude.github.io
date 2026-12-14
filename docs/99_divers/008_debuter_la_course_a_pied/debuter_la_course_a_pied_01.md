@@ -5,14 +5,14 @@ lang: fr
 layout: default
 title: "Débuter la course à pied - 01"
 description: "Après le 5/5 : passer au 10/10, au 5/15 puis à 30 minutes de course, choisir ses chaussures et courir en aérobie pour brûler du gras."
-image: docs/99_divers/008_debuter_la_course_a_pied/assets/img26.webp
+image: docs/99_divers/008_debuter_la_course_a_pied/assets/img1.webp
 twitter:
   card: summary_large_image
 parent: "Divers"
 nav_order: 2.1
 #math: mathjax
 date: 2019-04-19 19:39:53
-last_modified_date: 2026-12-13 23:45:17
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 # {{ page.title }}
@@ -36,11 +36,11 @@ last_modified_date: 2026-12-13 23:45:17
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/img26.webp"
-    alt="Rocky en survêtement gris qui court, le poing levé, dans le film Rocky"
+<img src="./assets/img1.webp"
+    alt="Coureur athlétique en maillot jaune fluo qui court dans les herbes en montagne"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Le survêtement façon Rocky fera très bien l'affaire le premier mois</figcaption>
+<figcaption>On part de zéro : pas besoin de ressembler à ce coureur pour s'y mettre</figcaption>
 </figure>
 
 

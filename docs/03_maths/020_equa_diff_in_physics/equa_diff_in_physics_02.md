@@ -5,14 +5,14 @@ lang: en-US
 layout: default
 title: "From Derivatives to Action: How Physics Describes Change - 02"
 description: "Stationary action at high school level: a free particle, a particle in gravity, where the word action comes from, and why L = T - V."
-image: docs/03_maths/020_equa_diff_in_physics/assets/img05.webp
+image: docs/03_maths/020_equa_diff_in_physics/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:02:00
-last_modified_date: 2026-12-13 17:43:04
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -57,13 +57,13 @@ last_modified_date: 2026-12-13 17:43:04
 
 
 
-<figure style="max-width: 600px; margin: auto; text-align: center;">
+<figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
-    src="./assets/img05.webp"
-    alt="A glowing particle travels along a straight rail inside a futuristic space observatory labeled stationary action experiment, free particle."
+    src="./assets/img00.webp"
+    alt="A spaceship flies along a glowing golden trajectory through deep space, among many faint curved paths swirling around it."
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Studying a free particle in space with the principle of least action</figcaption>
+<figcaption>Among infinitely many possible trajectories, nature selects the one that extremizes the action.</figcaption>
 </figure>
 
 

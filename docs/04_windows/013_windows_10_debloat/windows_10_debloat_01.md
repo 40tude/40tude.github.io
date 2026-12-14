@@ -5,13 +5,13 @@ lang: fr
 layout: default
 title: "Nettoyage de Windows 10 - 01"
 description: "Nettoyer Windows 10, épisode 01 : nettoyage du disque, Windows10Debloater, confidentialité, indexation, outils de Chris Titus et de Pegasun."
-image: docs/04_windows/013_windows_10_debloat/assets/image-43.webp
+image: docs/04_windows/013_windows_10_debloat/assets/image-75_1.webp
 twitter:
   card: summary_large_image
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:17:38
-last_modified_date: 2026-12-13 22:38:58
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 # {{ page.title }}
@@ -36,11 +36,11 @@ last_modified_date: 2026-12-13 22:38:58
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/image-43.webp"
-    alt="Outil de Chris Titus, onglet Tweaks, avec les sélections recommandées Desktop et Laptop"
+<img src="./assets/image-75_1.webp"
+    alt="Boîte de dialogue Exécuter ouverte avec WIN + R, champ Ouvrir vide, au-dessus de la barre des tâches"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Les sélections recommandées de l'outil de Chris Titus</figcaption>
+<figcaption>WIN + R ouvre la boîte Exécuter</figcaption>
 </figure>
 
 

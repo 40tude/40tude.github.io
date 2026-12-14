@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Intérêts composés : montant, taux ou durée, quel levier ? - 01"
 description: "Dérivées partielles du gain par rapport au montant, au rendement et à la durée : ce que dit chaque pente, tableaux et graphes Python à l'appui."
-image: docs/03_maths/022_interets_composes/assets/img08.webp
+image: docs/03_maths/022_interets_composes/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Maths"
@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:01:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-13 18:02:33
+last_modified_date: 2026-12-14 10:17:04
 ---
 
 
@@ -56,11 +56,11 @@ last_modified_date: 2026-12-13 18:02:33
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img08.webp"
-    alt="Gain de 1 000 € placés sur 35 ans selon le rendement, avec la tangente en r = 5%"
+<img src="./assets/img00.webp"
+    alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Près de 5 % la tangente colle à la courbe, plus loin elle la sous-estime</figcaption>
+<figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
 </figure>
 
 
