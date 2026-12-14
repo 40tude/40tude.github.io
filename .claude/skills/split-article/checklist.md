@@ -13,9 +13,10 @@ label is given in brackets. The article language is its `lang` front matter.
   * The original file keeps its name and becomes sub-episode `.00`; new files are
     `<slug>_01.md`, `_02.md` (so `errors_06.md` -> `errors_06_01.md`).
   * Titles: `<series title> - 06.00`, `- 06.01`...
-  * The callout lists the sub-episodes only, plus one line pointing to the series' first
-    episode (to the next episode when the article is itself the first, e.g. SOS2 Episode 0).
-    The other episodes of the series are not modified.
+  * The callout lists the sub-episodes only. Add one line pointing to the series' first
+    episode (or the next one, as in SOS2 Episode 0) only if the article has no series
+    list of its own: SOS2 Episode 1 keeps its "Les épisodes de la série" list, so the author
+    removed that line. The other episodes of the series are not modified.
 * **Draft** (`published: false`): split it like the others; new episodes are drafts too.
 
 ## 2. Planning the cut
@@ -88,8 +89,11 @@ Order, matching `pourcentages.md`:
 
    English: `## Episode 00`, "This post is a series of **3 episodes**.", `**(you are here)**`.
    French article that says "tu" to the reader: `**(tu es ici)**`, to keep its voice.
-   The callout is identical in every episode except the "you are here" marker. No
-   `{:target="_blank"}` on series links (same tab when moving through the series).
+   The callout is identical in every episode except the "you are here" marker. Links
+   between episodes of the split (callout, opening paragraph, "À suivre", navigation
+   table) carry no `{:target="_blank"}`: moving through the parts stays in the same tab.
+   This is the only exception, with CS vocabulary links (#82), to "every link opens in a
+   new tab" (author, 2026-12-14).
 4. TL;DR: only if the original had one. Each episode gets its own TL;DR (3 to 5 bullets) about
    that episode only. Episode 00 keeps the original bullets that concern its content.
 5. Hero figure, without `loading="lazy"`; all other figures keep `loading="lazy"`.
@@ -133,7 +137,7 @@ Order, matching `pourcentages.md`:
    * Last episode: right cell points back to episode 00:
      `[Retour à l'épisode 00 : <short title> ↺](...)` / `[Back to episode 00: <short title> ↺](...)`.
    * Short title = the one-line subject of the episode, 2 to 6 words.
-   * No `{:target="_blank"}`.
+   * No `{:target="_blank"}` (links between episodes of the split, section 4).
 3. Footnote definitions of that episode, after the table (see section 7).
 
 ## 7. Repairs
