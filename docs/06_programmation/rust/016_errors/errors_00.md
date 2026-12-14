@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 17:26:15
+last_modified_date : 2026-12-14 17:56:36
 ---
 
 <!--
@@ -581,7 +581,7 @@ This is great because on line 11 it uses `std::fs::File::open()` but the code is
 
 
 <!-- ###################################################################### -->
-### Let's make a fist test
+### Let's make a first test
 {: .no_toc }
 
 Copy/paste/save the file as `ex01.rs` or open your eyes: the code is already in `00_u_are_errors/examples/ex01.rs`. To make sure the code works as expected I can press F5 or open a terminal then enter `cargo run -p u_are_errors --example ex01`. Here is what I see in the Debug Console once I pressed F5:
@@ -783,7 +783,7 @@ This said, let's go back to the source code:
     </iframe>
 </div>
 <figcaption style="text-align: center;">
-    Têtes à claques  - Pilote d'avion
+    Don't push the little button on the joystick
 </figcaption>
 </figure>
 
@@ -791,10 +791,10 @@ This said, let's go back to the source code:
 
 
 
-<div align="center">
+<!-- <div align="center">
 <img src="./assets/img13.webp" alt="Two grinning puppet airline pilots in a cockpit, illustrating the advice not to push the little button on the joystick" width="450" loading="lazy"/><br/>
 <span>Don't push the little button on the joystick</span>
-</div>
+</div> -->
 
 Run the code (F5) to see it in `panic!()`
 

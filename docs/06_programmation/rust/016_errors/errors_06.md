@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 17:26:15
+last_modified_date : 2026-12-14 17:56:36
 ---
 
 # {{ page.title }}
@@ -1413,15 +1413,12 @@ Enjoy!
 * You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
 
 * You're probably misusing unwrap in Rust
-    <!-- <div align="center">
-    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/k10xtq02nqY?si=htUcBirLf5X7miuX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div> -->
 
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/k10xtq02nqY"
-        title=""
+        title="You're probably misusing unwrap in Rust"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
@@ -1432,14 +1429,12 @@ Enjoy!
 
 
 * Custom Errors
-    <!-- <div align="center">
-    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/KrZ0nmpNVOw?si=4XTRH4Ek-dDyqDfv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div> -->
+
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/KrZ0nmpNVOw"
-        title=""
+        title="Custom Errors"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
@@ -1449,14 +1444,12 @@ Enjoy!
 
 
 * Error Best Practices
-    <!-- <div align="center">
-    <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/j-VQCYP7wyw?si=GUo1WT26ECX8erGW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div> -->
+
     <figure style="max-width: 560px; margin: auto;">
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/j-VQCYP7wyw"
-        title=""
+        title="Error Best Practices"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
