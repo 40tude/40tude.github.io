@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-15 gauss: a figure with computed values (`Div.webp`) showed a divergence of 1 at
+  x = 1 where the text's 2x gives 2. Recompute the values printed on figures from the
+  formula in the text; a wrong figure is reported in the issue, not edited.
 * 2026-12-14 rsv4-001: in the moto WordPress imports, a `### Note` heading often covers only
   its first paragraph and the story goes on below it. Flag it in the follow-up issue, do not
   restructure.

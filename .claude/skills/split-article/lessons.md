@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-15 gauss: under ~4,500 words (N = 2 forced), two cuts were possible: balanced
+  (1,675 / 2,334) or by subject (2,456 / 1,553). Show both with their word counts in the
+  plan and keep the one that follows the subject.
 * 2026-12-14 rsv4-001 (author): WordPress import with a single `##` holding ~90% of the
   text, so no cut between sections was possible. Propose new `##` headings at the breaks of
   the story (no rewording, author's OK first), then plan the cut on them.
