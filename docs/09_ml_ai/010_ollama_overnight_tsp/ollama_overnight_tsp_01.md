@@ -16,7 +16,7 @@ math: mathjax
 date:               2026-12-10 19:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-11 08:08:05
+last_modified_date: 2026-12-14 12:39:04
 ---
 
 
@@ -717,7 +717,7 @@ Is version 2 better? Here is what we can say, and what we can't.
 <!-- ###################################################################### -->
 ## Cleaning up
 
-Once the experiments are over, the lab of [Part 1]({%link docs/09_ml_ai/005_ollama/ollama.md%}) can go. `Remove-OllamaLab.ps1` removes only what `Install-OllamaLab.ps1` added: the models it downloaded, and Ollama itself if the script installed it. Start with `-WhatIf` to see what would be removed. The run folders of the loop (`runs`, next to `loop.py`) are not touched: delete them by hand if you no longer need them.
+Once the experiments are over, the lab of [Part 1]({%link docs/09_ml_ai/005_ollama/ollama_01.md%}#reproduce-the-benchmark-on-your-pc){:target="_blank"} can go. `Remove-OllamaLab.ps1` removes only what `Install-OllamaLab.ps1` added: the models it downloaded, and Ollama itself if the script installed it. Start with `-WhatIf` to see what would be removed. The run folders of the loop (`runs`, next to `loop.py`) are not touched: delete them by hand if you no longer need them.
 
 ```powershell
 .\Remove-OllamaLab.ps1 -WhatIf
