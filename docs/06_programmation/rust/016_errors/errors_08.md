@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 328
 date               : 2025-09-20 18:08:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -169,7 +169,7 @@ Now, I have a question for you. Without entering in the technical details, what 
 {: .note-title }
 > Side Note
 >
-> In the [workspace](https://github.com/40tude/err_for_blog_post), the source code discussed below are in the `01_experimentation/examples/` directory.
+> In the [workspace](https://github.com/40tude/err_for_blog_post){:target="_blank"}, the source code discussed below are in the `01_experimentation/examples/` directory.
 
 
 **Bob:** It is Saturday night. The house is silent, your young sister is out (you don't want to kow where nor with who). This is the best time to play with Rust. No?
@@ -246,7 +246,7 @@ By the way do you have any idea of what I did?
 
 
 
-**Bob:** I just add what we call a level of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) which, according to [David Wheeler](https://en.wikipedia.org/wiki/David_Wheeler_(computer_scientist)), is THE way to solve most of problems in computer science.
+**Bob:** I just add what we call a level of [indirection]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#indirection) which, according to [David Wheeler](https://en.wikipedia.org/wiki/David_Wheeler_(computer_scientist)){:target="_blank"}, is THE way to solve most of problems in computer science.
 
 So, at this point, we agree to say that `ex001.rs` is by now your official code template. Ok? Ok, let's move on.
 
@@ -367,7 +367,7 @@ The code work, but to tell the truth, I'm not really proud of the `.unwrap()` an
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/W2tWOdzgXHA"
-    title=""
+    title="GoingNative 2013 C++ Seasoning"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>

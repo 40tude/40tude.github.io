@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 331
 date               : 2025-09-20 18:11:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -427,7 +427,7 @@ Now, run the application (`cargo run -p step_03`) and "tell me why" you get this
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/H3LbzjFJdSA"
-    title=""
+    title="Bronski Beat - Why? (Official Video)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>

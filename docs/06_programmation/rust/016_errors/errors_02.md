@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 322
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -100,7 +100,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_01
 
 **Alice:** So, `Result<T, E>`... What exactly is it?
 
-**Bob:**  [`Result<T, E>`](https://doc.rust-lang.org/std/result/enum.Result.html) is an `enum` (like a tagged union) defined roughly like this:
+**Bob:**  [`Result<T, E>`](https://doc.rust-lang.org/std/result/enum.Result.html){:target="_blank"} is an `enum` (like a tagged union) defined roughly like this:
 
 ```rust
 enum Result<T, E> {
@@ -124,7 +124,7 @@ For example, when we try to open a file, the success type `T` is a file handle (
 
 **Alice:** How do I use it? Let’s say I [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) a [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) that returns a `Result`. What do I do with that?
 
-**Bob:** We have to check which variant it is. Typically, we use a `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) or one of many helper [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). Let’s do a simple example. Suppose we try to parse an integer from a string – this can fail if the string isn’t a number. Copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024):
+**Bob:** We have to check which variant it is. Typically, we use a `match` [expression]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#expressions) or one of many helper [methods]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure). Let’s do a simple example. Suppose we try to parse an integer from a string – this can fail if the string isn’t a number. Copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}:
 
 
 ```rust
@@ -154,15 +154,15 @@ This way we’ve handled both outcomes explicitly. Using `match` is the standard
 
 **Bob:** True and this is why Rust provides utility methods on `Result<T, E>` to make life easier. For example, if we just want to crash on error (perhaps in an experimentation), we can use `.unwrap()` or `.expect(...)`. These will check the `Result<T, E>` for us:
 
-* [`.unwrap()`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap) returns the success value if it’s `Ok`, but if it’s an `Err`, it will `panic!()` right there.
-* [`.expect(msg)`](https://doc.rust-lang.org/std/result/enum.Result.html#method.expect) does the same but lets us provide a custom panic error message.
+* [`.unwrap()`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap){:target="_blank"} returns the success value if it’s `Ok`, but if it’s an `Err`, it will `panic!()` right there.
+* [`.expect(msg)`](https://doc.rust-lang.org/std/result/enum.Result.html#method.expect){:target="_blank"} does the same but lets us provide a custom panic error message.
 
 
 
 
 **Alice:** So `.unwrap()` is basically a shortcut for "give me the value or panic"?
 
-**Bob:** Exactly. For example copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024):
+**Bob:** Exactly. For example copy/paste/try this code in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}:
 
 ```rust
 fn main() {
@@ -200,11 +200,11 @@ In fact, developers should prefer `.expect()` over `.unwrap()` so that there's m
 **Bob:** Yes, that’s a good rule of thumb. Even better, where possible, handle the error gracefully instead of panicking. `.unwrap()`/`.expect()` should be used sparingly – basically in scenarios where we are very sure `Err` won’t happen or in code snippet, sample code for brevity.
 
 One more thing: `Result<T, E>` has other handy methods:
-* [`.unwrap_or_default()`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap_or_default) will `.unwrap()` the value or give a default if it's an error (no panic).
-* [`.unwrap_or_else(f)`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap_or_else) where we can run a [closure](https://doc.rust-lang.org/book/ch13-01-closures.html) to generate a fallback value or do some other handling for the error.
+* [`.unwrap_or_default()`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap_or_default){:target="_blank"} will `.unwrap()` the value or give a default if it's an error (no panic).
+* [`.unwrap_or_else(f)`](https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap_or_else){:target="_blank"} where we can run a [closure](https://doc.rust-lang.org/book/ch13-01-closures.html){:target="_blank"} to generate a fallback value or do some other handling for the error.
 
 
-To show how to use `.unwrap_or_default()`, here below is a code you can copy/paste in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024). Note that the default is the default of the current data type (0 for `i32`, "" for a `String`...)
+To show how to use `.unwrap_or_default()`, here below is a code you can copy/paste in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}. Note that the default is the default of the current data type (0 for `i32`, "" for a `String`...)
 
 ```rust
 fn main() {
@@ -268,7 +268,7 @@ With this code it might be a good idea to open `ex06.rs` in the editor, set a br
 
 **Alice:** Earlier, we mentioned opening files... Is that similar with `Result<T, E>` ?
 
-**Bob:** Yes. Opening a file is a classic example of a function returning `Result`. Let’s look the code below in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024):
+**Bob:** Yes. Opening a file is a classic example of a function returning `Result`. Let’s look the code below in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}:
 
 ```rust
 use std::fs::File;
@@ -323,7 +323,7 @@ This way, we handle the "file not found" case by recovering (creating a new file
 * **Handle with `match` or methods:**
     * `match`
         * Using `match` on a `Result<T, E>` forces explicit handling of success and error.
-        * `match` **[destructures](https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html?highlight=destructure#destructuring-to-break-apart-values)** the `Result<T, E>`
+        * `match` **[destructures](https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html?highlight=destructure#destructuring-to-break-apart-values){:target="_blank"}** the `Result<T, E>`
         * Inside an `Ok(file)` match arm, the name `file` is a **pattern variable** that temporarily binds the `File` object contained in the `Ok()` variant of the enum `Result<T, E>`.
     * Methods
         * Use `.unwrap()`/`.expect()` to get the value or `panic!()` on error.

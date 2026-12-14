@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:10:39
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -157,7 +157,7 @@ impl std::error::Error for ConfigError {}
 * It is an enum (a sum type). A value of this type is exactly one of its variants at a time. Here it has two possible variants:
     * `Io(...)` — a variant that carries one payload of type `std::io::Error`
     * `Parse(...)` — a variant that carries one payload of type `serde_json::Error`
-* Keep in mind that [each enum variant is also a constructor of an instance of the enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html#:~:text=each%20enum%20variant%20that%20we%20define%20also%20becomes%20a%20function%20that%20constructs%20an%20instance%20of%20the%20enum).
+* Keep in mind that [each enum variant is also a constructor of an instance of the enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html#:~:text=each%20enum%20variant%20that%20we%20define%20also%20becomes%20a%20function%20that%20constructs%20an%20instance%20of%20the%20enum){:target="_blank"}.
     * Think about: `fn Io(e: std::io::Error) -> ConfigError{...}`
 
 {: .warning-title}
@@ -187,7 +187,7 @@ To implement the `std::error::Error` trait for `ConfigError`, `ConfigError` must
 {: .note-title }
 > Side Note
 >
-> If you don't feel confident with traits you can read this [series of posts]({%link docs/06_programmation/rust/015_traits/traits_00.md%}).
+> If you don't feel confident with traits you can read this [series of posts]({%link docs/06_programmation/rust/015_traits/traits_00.md%}){:target="_blank"}.
 
 
 * Next, when we write the [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) `load_config()` we make sure it returns `Result<Config, ConfigError>`. See below:
@@ -267,7 +267,7 @@ error: process didn't exit successfully: `target\debug\examples\ex17.exe` (exit 
 
 
 Find below `ex17.rs` complete source code because **I hate** partial source code in blog posts that usually never works.
-* Feel free to copy/paste in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024)
+* Feel free to copy/paste in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}
 * In VSCode, set a breakpoint and take the time to go through the code line by line (F10).
 
 <div align="center">

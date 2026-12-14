@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 321
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -97,7 +97,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_00
 
 ## Solution to Exercice #2
 
-Let's take some time and see how one could work on the second exercice. If I search "Rust open txt file" on Google, one of the links drive me to the excellent [Rust By Example](https://doc.rust-lang.org/rust-by-example/std_misc/file/open.html). See below:
+Let's take some time and see how one could work on the second exercice. If I search "Rust open txt file" on Google, one of the links drive me to the excellent [Rust By Example](https://doc.rust-lang.org/rust-by-example/std_misc/file/open.html){:target="_blank"}. See below:
 
 <div align="center">
 <img src="./assets/img09.webp" alt="Rust By Example page on std::fs::File::open with its read-only open and read_to_string example" width="450" loading="lazy"/><br/>
@@ -167,7 +167,7 @@ ex02.exe (30708): Loaded 'C:\Windows\System32\msvcrt.dll'.
 The program '[30708] ex02.exe' has exited with code 0 (0x0).
 ```
 
-In fact, with [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}), if I press `CTRL+ALT` I can reveal the datatype. Click on the screen capture below and look for the data type in gray:
+In fact, with [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}){:target="_blank"}, if I press `CTRL+ALT` I can reveal the datatype. Click on the screen capture below and look for the data type in gray:
 
 <div align="center">
 <img loading="lazy" src="./assets/img11.webp" alt="ex02.rs with inlay hints: f is a Result<File, Error> returned by std::fs::File::open(foo.txt)" width="450" loading="lazy"/><br/>
@@ -279,7 +279,7 @@ fn main() {
 {: .note-title }
 > Side Note
 >
-> I know, `bob` and `alice` are weird variable names in this context. I just want to make clear that `alice` exists only inside the body of `match` while `bob` exists outside the `match`. Remember from the [Rust By Example](https://doc.rust-lang.org/rust-by-example/) we had **variable shadowing** on the `file` variable. We had:
+> I know, `bob` and `alice` are weird variable names in this context. I just want to make clear that `alice` exists only inside the body of `match` while `bob` exists outside the `match`. Remember from the [Rust By Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} we had **variable shadowing** on the `file` variable. We had:
 >
 ```rust
 let mut file = match File::open(&path) {
@@ -290,7 +290,7 @@ let mut file = match File::open(&path) {
 >
 >* The outer `let mut file = …;` declares a new variable `file` in the current scope.
 >* Inside the `Ok(file)` match arm, the name `file` is a **pattern variable** that temporarily binds the `File` object contained in the `Ok()` variant.
->* That inner `file` variable is [shadowing](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html?highlight=shadowing#shadowing) the outer one just for the right-hand side of the [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization).
+>* That inner `file` variable is [shadowing](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html?highlight=shadowing#shadowing){:target="_blank"} the outer one just for the right-hand side of the [initialization]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#assignment-vs-initialization).
 >* Once the match expression finishes evaluating, the *inner* `file` is moved out of the `Ok(file)` pattern and becomes the value assigned to the *outer* `file`.
 >* This is a case of variable shadowing.
 >* The `file` in the match pattern and the `file` bound by the `let` are two distinct variables with the same name, in different scopes.
@@ -304,7 +304,7 @@ This said, let's go back to the source code:
 * Since `match` is an expression, it evaluates to a value, and with the first `match` we assign that value to `bob`.
 * It is **important** to understand that `match` **destructures** the `Result<T, E>`. So that the body of the `match` can be read as:
     * If the `Result<File, io::Error>` in `result_file` matches the pattern `Ok(alice)`, then the inner `File` is bound to the variable `alice`, and that `File` is returned from the `match`. This means `bob` now owns the file handle.
-    * If it matches `Err(why)`, the program calls `panic!`. The `panic!` macro has the special “never” type (`!`) which never resolve to any value at all. So this arm never returns. This allows the entire `match` expression to still have type `File`. This arm prints a short message then... "[Don't press the little button on the joystick](https://www.youtube.com/watch?v=yG0vY5lT9yE), abort! abort! abort!"
+    * If it matches `Err(why)`, the program calls `panic!`. The `panic!` macro has the special “never” type (`!`) which never resolve to any value at all. So this arm never returns. This allows the entire `match` expression to still have type `File`. This arm prints a short message then... "[Don't press the little button on the joystick](https://www.youtube.com/watch?v=yG0vY5lT9yE){:target="_blank"}, abort! abort! abort!"
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -379,7 +379,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 </div>
 
 **North Face:**
-1. Open the [std web page](https://doc.rust-lang.org/std/index.html)
+1. Open the [std web page](https://doc.rust-lang.org/std/index.html){:target="_blank"}
 1. On the left, find the **Crates** section
 1. Click on **std**
 1. Look for and click on **io**
@@ -389,7 +389,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 
 
 **K12**
-1. Open the [std web page](https://doc.rust-lang.org/std/index.html)
+1. Open the [std web page](https://doc.rust-lang.org/std/index.html){:target="_blank"}
 1. On the left, find the **Crates** section
 1. Click on **std**
 1. Look for and click on **io**
@@ -408,9 +408,9 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 9. The page Type Alias Result page explains what is going on: `pub type Result<T> = Result<T, Error>;`
 
 
-I know what you think. But we need to **invest** time in learning [how to navigate and read the documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}). No one can do it for us.
+I know what you think. But we need to **invest** time in learning [how to navigate and read the documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}){:target="_blank"}. No one can do it for us.
 
-For example instead of asking Google or ChatGPT, I may want to spend time and loose myself in the documentation of std looking for functions to read a `.txt` file. Or I can look for a sample code in [Rust By Example](https://doc.rust-lang.org/rust-by-example/) then search for the function signature in the std documentation... Read and navigate the documentation the ROI is high.
+For example instead of asking Google or ChatGPT, I may want to spend time and loose myself in the documentation of std looking for functions to read a `.txt` file. Or I can look for a sample code in [Rust By Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} then search for the function signature in the std documentation... Read and navigate the documentation the ROI is high.
 
 <!-- <div align="center">
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ODk38qJ1A3U?si=tQ9bd1UiqDBiWW-c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -420,7 +420,7 @@ For example instead of asking Google or ChatGPT, I may want to spend time and lo
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/ODk38qJ1A3U"
-    title=""
+    title="The Rust Standard Library is SO Confusing...Until Now!"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -429,7 +429,7 @@ For example instead of asking Google or ChatGPT, I may want to spend time and lo
 </figure>
 
 It took us some time to reach that point but from now on I consider we know:
-* How to play with code of the [repo](https://github.com/40tude/err_for_blog_post)
+* How to play with code of the [repo](https://github.com/40tude/err_for_blog_post){:target="_blank"}
 * How to build (CTRL+SHIFT+B)
 * How to set breakpoint (F9) and how to debug (F5)
 * How to navigate the documentation (good luck!)

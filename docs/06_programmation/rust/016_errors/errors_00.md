@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 <!--
@@ -66,7 +66,7 @@ TODO:
 {: .no_toc }
 
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
-* The code is on [GitHub](https://github.com/40tude/err_for_blog_post).
+* The code is on [GitHub](https://github.com/40tude/err_for_blog_post){:target="_blank"}.
 * 3 parts, colored like ski slopes: 🟢 easy, 🔵 intermediate, 🔴 difficult. New to Rust? Part 1 (Episodes 00 to 05) is enough
 * Rust has no exceptions: **recoverable** errors -> `Result<T, E>`, **unrecoverable** errors -> `panic!()`
 * The compiler won't let us ignore a `Result<T, E>`: we handle it or we deliberately crash
@@ -115,14 +115,14 @@ fn main() -> Result<()> {
 
 
 ## Why Alice and Bob are here?
-A long time ago (2010, may be) I read a `.pdf` about the N-Body Simulations. Too bad, I can't find it on the web anymore, but here's a copy of [volume 1]({%link docs/06_programmation/rust/016_errors/assets/volume1.pdf%}). It was based on Ruby but it was great, easy to follow etc. One thing was that it was written as a conversation between **Bob** and **Alice**. Later the code was re-written in Python and the set of `.pdf` was merged into an expensive printed book (55$ when I bought my copy). Today (sept 2025) you can find it on [AMZN](https://www.amazon.fr/Moving-Planets-Around-Introduction-Exoplanetary/dp/0262539349) for 28€.
+A long time ago (2010, may be) I read a `.pdf` about the N-Body Simulations. Too bad, I can't find it on the web anymore, but here's a copy of [volume 1]({%link docs/06_programmation/rust/016_errors/assets/volume1.pdf%}){:target="_blank"}. It was based on Ruby but it was great, easy to follow etc. One thing was that it was written as a conversation between **Bob** and **Alice**. Later the code was re-written in Python and the set of `.pdf` was merged into an expensive printed book (55$ when I bought my copy). Today (sept 2025) you can find it on [AMZN](https://www.amazon.fr/Moving-Planets-Around-Introduction-Exoplanetary/dp/0262539349){:target="_blank"} for 28€.
 
 <div align="center">
 <img src="./assets/img07.webp" alt="Cover of Moving Planets Around, An Introduction to N-Body Simulations Applied to Exoplanetary Systems" width="225" loading="lazy"/><br/>
 <span>Moving Planets Around</span>
 </div>
 
-Last week I start reading `The Basics of Bitcoins and Blockchains` ([AMZN](https://www.amazon.fr/dp/1642506737?ref=ppx_yo2ov_dt_b_fed_asin_title)).
+Last week I start reading `The Basics of Bitcoins and Blockchains` ([AMZN](https://www.amazon.fr/dp/1642506737?ref=ppx_yo2ov_dt_b_fed_asin_title){:target="_blank"}).
 
 <div align="center">
 <img src="./assets/img08.webp" alt="Cover of The Basics of Bitcoins and Blockchains by Antony Lewis" width="225" loading="lazy"/><br/>
@@ -130,7 +130,7 @@ Last week I start reading `The Basics of Bitcoins and Blockchains` ([AMZN](https
 </div>
 
 
-In the third part of the book, there is a section `Why Alice and Bob`. Believe it or not, I then discovered where [they came from](https://en.wikipedia.org/wiki/Alice_and_Bob).
+In the third part of the book, there is a section `Why Alice and Bob`. Believe it or not, I then discovered where [they came from](https://en.wikipedia.org/wiki/Alice_and_Bob){:target="_blank"}.
 
 I like to write in a conversational tone, so let's imagine a discussion between Bob and Alice and let's see how it goes...
 
@@ -156,7 +156,7 @@ Like on ski slopes, colors tell the difficulty. The series has **3 parts**, spre
 {: .important }
 > Just starting with Rust? Read Part 1 (Episodes [00]({%link docs/06_programmation/rust/016_errors/errors_00.md%}) to [05]({%link docs/06_programmation/rust/016_errors/errors_05.md%})), then stop. Write code, meet your first errors, and come back for Parts 2 and 3 later. One exception: the Experimentation half of Part 3 (Episodes [08]({%link docs/06_programmation/rust/016_errors/errors_08.md%}) and [09]({%link docs/06_programmation/rust/016_errors/errors_09.md%})) only needs Part 1, and it gives us a code template we can use right away in our own experiments.
 
-Each section ends with a **summary** and **exercises**. The code of the examples is in the [GitHub repo](https://github.com/40tude/err_for_blog_post), presented in the setup below.
+Each section ends with a **summary** and **exercises**. The code of the examples is in the [GitHub repo](https://github.com/40tude/err_for_blog_post){:target="_blank"}, presented in the setup below.
 
 
 
@@ -195,7 +195,7 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
 
 **Alice:** Um... This is may be a silly question but, if I know my function can succeed or fail, can it returns `Result<T, E>`.
 
-**Bob:** Yes, absolutely! Returning a `Result<T, E>` is not limited to functions of the std library. Oh, by the way, do you know how to read the [documentation of the std lib?]({%link docs/06_programmation/rust/021_doc/doc_00.md%}). Anyway... All your functions, even `main()` can return `Result<T, E>` and it is a very good practice. Before writing any function code, ask yourselves "can this function fail? Should it return `Result<T, E>` (or `Option<T>`)?". Then work on the rest of the function's signature.
+**Bob:** Yes, absolutely! Returning a `Result<T, E>` is not limited to functions of the std library. Oh, by the way, do you know how to read the [documentation of the std lib?]({%link docs/06_programmation/rust/021_doc/doc_00.md%}){:target="_blank"}. Anyway... All your functions, even `main()` can return `Result<T, E>` and it is a very good practice. Before writing any function code, ask yourselves "can this function fail? Should it return `Result<T, E>` (or `Option<T>`)?". Then work on the rest of the function's signature.
 
 
 
@@ -208,7 +208,7 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/nLSm3Haxz0I"
-    title=""
+    title="Correct by Construction: APIs That Are Easy to Use and Hard to Misuse - Matt Godbolt [ C++ on Sea ]"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -275,7 +275,7 @@ The default is `unwind`. With `abort` opted in:
 
     For each scenario, explain whether we would use Rust’s `Result<T, E>` or a `panic!()`, and why.
 
-2. **Compile-time Check:** Write a Rust code that attempts to open a non-existent file with `std::fs::File::open(foo.txt)` without handling the returned `Result<T, E>`. Observe the compiler error or warning. Then, fix it by handling the `Result<T, E>` (for now, we can just use a simple `panic!()` or print an error message in case of `Err`). One can read [this page](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#:~:text=fn%20main%28%29%20,hello.txt)
+2. **Compile-time Check:** Write a Rust code that attempts to open a non-existent file with `std::fs::File::open(foo.txt)` without handling the returned `Result<T, E>`. Observe the compiler error or warning. Then, fix it by handling the `Result<T, E>` (for now, we can just use a simple `panic!()` or print an error message in case of `Err`). One can read [this page](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#:~:text=fn%20main%28%29%20,hello.txt){:target="_blank"}
 
 
 
@@ -310,11 +310,11 @@ Let's make sure we can Debug our code. If your IDE is already set up and you kno
 * I also expect the `command-variable` extension to be installed. We need it also to debug our code.
     * `code --install-extension rioj7.command-variable`
 
-This said, I use VSCode under Windows 11 and I wrote a post about [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}). Here I use a [workspace](https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html) because I can have more than one package in a single "space". Think of workspaces as meta-package.
+This said, I use VSCode under Windows 11 and I wrote a post about [my setup]({%link docs/06_programmation/rust/005_my_rust_setup_win11/my_rust_setup_win11.md%}){:target="_blank"}. Here I use a [workspace](https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html){:target="_blank"} because I can have more than one package in a single "space". Think of workspaces as meta-package.
 
 Now, having this in mind here is what I do and why.
 
-* Get a copy of the repo from [GitHub](https://github.com/40tude/err_for_blog_post)
+* Get a copy of the repo from [GitHub](https://github.com/40tude/err_for_blog_post){:target="_blank"}
 * Right click  the directory name then select `Open with Code`
 * Once in VSCode, click on `00_u_are_errors/examples/ex00.rs` in the VSCode editor
 

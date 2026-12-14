@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 327
 date               : 2025-09-20 18:07:00
-last_modified_date : 2026-12-14 18:10:39
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -116,7 +116,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_06
 ### anyhow - for binaries (mnemonic: **A**nyhow, **A**pplication)
 {: .no_toc }
 
-[`anyhow`](https://docs.rs/anyhow/latest/anyhow/) provides a type called `anyhow::Error` which is a dynamic error type (like `Box<dyn Error>` but with some extras such as easy context via `.context(...)`). It’s great for applications where we just want to bubble errors up to `main()`, print a nice message with context, and exit. Here is an example:
+[`anyhow`](https://docs.rs/anyhow/latest/anyhow/){:target="_blank"} provides a type called `anyhow::Error` which is a dynamic error type (like `Box<dyn Error>` but with some extras such as easy context via `.context(...)`). It’s great for applications where we just want to bubble errors up to `main()`, print a nice message with context, and exit. Here is an example:
 
 ```rust
 // ex20.rs
@@ -268,7 +268,7 @@ For libraries, we should avoid `anyhow::Error` in our public API and prefer a co
 ### thiserror - for libraries
 {: .no_toc }
 
-[`thiserror`](https://docs.rs/thiserror/latest/thiserror/) is a derive macro crate. Instead of manually implementing by hand `Display` and `Error` and writing `From` conversions (remember `Debug` comes with the directive `#[derive(Debug)]`), we can do something concise like:
+[`thiserror`](https://docs.rs/thiserror/latest/thiserror/){:target="_blank"} is a derive macro crate. Instead of manually implementing by hand `Display` and `Error` and writing `From` conversions (remember `Debug` comes with the directive `#[derive(Debug)]`), we can do something concise like:
 
 
 ```rust
@@ -383,7 +383,7 @@ As you say, it is a standalone, all-included, kind of binary. So, as a first ste
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/D5XmUnYW5Ks"
-    title=""
+    title="September - Leonid &amp; Friends (Earth, Wind &amp; Fire cover)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -492,7 +492,7 @@ Now, concerning the refactoring we can observe:
 {: .note-title }
 > Side Note
 >
-> If you don't feel 100% confident with modules, crates, files... You can [read this post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%})
+> If you don't feel 100% confident with modules, crates, files... You can [read this post]({%link docs/06_programmation/rust/013_no_more_mod_rs/no_more_mod_rs.md%}){:target="_blank"}
 
 
 * `ConfigError` is now public because it is part of `load_or_init()` which is public

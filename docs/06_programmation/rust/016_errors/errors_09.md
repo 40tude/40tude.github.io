@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 329
 date               : 2025-09-20 18:09:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -127,7 +127,7 @@ fn list_files(path: &str) -> Result<Vec<String>> {
 }
 ```
 * I looked around in the documentation and on the web how to list files in a directory with Rust.
-* Then I met [`read_dir()`](https://doc.rust-lang.org/std/fs/fn.read_dir.html) which returns an `io::Result<ReadDir>`
+* Then I met [`read_dir()`](https://doc.rust-lang.org/std/fs/fn.read_dir.html){:target="_blank"} which returns an `io::Result<ReadDir>`
 * When OK it can be used as an iterator over the entries within the directory (there is an `impl Iterator for ReadDir`)
 * If it is an iterator I can daisy chain multiple filters and keep the files of interest
 * `.filter_map()`, `.filter()` and `.collect()` operate on an `Iterator<Item = DirEntry>` once the `Result` has been unwrapped by `?` right after `read_dir()`
@@ -195,7 +195,7 @@ Now, let me repeat the details of the operations. Just to make sure...
 
 * The return type of the `list_files()` function is `Result<Vec<String>, Box<dyn std::error::Error>>`
 * So when the `Err(&str)` need to be bubbled up, Rust needs to find a way to transform the `&str` into a `Box<dyn std::error::Error>`
-* The promotion from `&str` to `Box<dyn std::error::Error>` is possible because std lib includes `impl<'a> From<&str> for Box<dyn Error + 'a>`. I took the time to [read this page](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C%26str%3E-for-Box%3Cdyn+Error%3E:~:text=impl%3C%27a%3E%20From%3C%26str%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E).
+* The promotion from `&str` to `Box<dyn std::error::Error>` is possible because std lib includes `impl<'a> From<&str> for Box<dyn Error + 'a>`. I took the time to [read this page](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C%26str%3E-for-Box%3Cdyn+Error%3E:~:text=impl%3C%27a%3E%20From%3C%26str%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E){:target="_blank"}.
 * This explains why we can return a bare "`Error while reading dir.`" and how it gets "promoted" into a proper `Box<dyn Error>`.
 
 {: .warning-title}
@@ -239,7 +239,7 @@ fn list_files(path: &str) -> Result<Vec<String>> {
 }
 ```
 * Above, `.map_err()` now returns a custom error as formatted `String`.
-* The promotion from `String` to `Box<dyn std::error::Error>` works because std lib includes [`impl<'a> From<String> for Box<dyn Error + 'a>`](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C&str%3E-for-Box%3Cdyn+Error%3E:~:str%3E%20for%20Box%3Cdyn%20Error%20+%20'a%3E&text=impl%3C%27a%3E%20From%3CString%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E).
+* The promotion from `String` to `Box<dyn std::error::Error>` works because std lib includes [`impl<'a> From<String> for Box<dyn Error + 'a>`](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C&str%3E-for-Box%3Cdyn+Error%3E:~:str%3E%20for%20Box%3Cdyn%20Error%20+%20'a%3E&text=impl%3C%27a%3E%20From%3CString%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E){:target="_blank"}.
 
 
 
@@ -301,7 +301,7 @@ I focus on the lines below:
         return Err("Cannot list empty folder.".into());
     }
 ```
-The `.into()` works because std lib includes [`impl<'a> From<&str> for Box<dyn Error + 'a>`](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C%26str%3E-for-Box%3Cdyn+Error%3E:~:text=impl%3C%27a%3E%20From%3C%26str%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E) and here is why:
+The `.into()` works because std lib includes [`impl<'a> From<&str> for Box<dyn Error + 'a>`](https://doc.rust-lang.org/stable/std/boxed/struct.Box.html#impl-From%3C%26str%3E-for-Box%3Cdyn+Error%3E:~:text=impl%3C%27a%3E%20From%3C%26str%3E%20for%20Box%3Cdyn%20Error%20%2B%20%27a%3E){:target="_blank"} and here is why:
 * When I write `"Cannot list empty folder.".into();`
 * It starts as a `&'static str`
 * The compiler knows that the expected type is `Box<dyn Error>`

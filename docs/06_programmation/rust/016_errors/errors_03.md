@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 323
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -118,7 +118,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_02
 
 **Alice:** So it returns early on error? Nice, that’s like exceptions but checked at compile time.
 
-**Bob:** Right, it’s analogous to exception propagation but explicitly done via return values. Let’s refactor a source code that use `match` expressions into one using `?` operator. First copy/paste and execute (CTRL+ENTER) the code below in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024). It works but... Too much `match` everywhere...
+**Bob:** Right, it’s analogous to exception propagation but explicitly done via return values. Let’s refactor a source code that use `match` expressions into one using `?` operator. First copy/paste and execute (CTRL+ENTER) the code below in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"}. It works but... Too much `match` everywhere...
 
 ```rust
 use std::fs::File;
@@ -145,7 +145,7 @@ fn main() {
     }
 }
 ```
-Now, modify the code above in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024) and when it is working paste it, locally in `ex07.rs`.
+Now, modify the code above in [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024){:target="_blank"} and when it is working paste it, locally in `ex07.rs`.
 
 ```rust
 // ex07.rs
@@ -200,7 +200,7 @@ This pattern is so common that using `?` is idiomatic. It makes the code much cl
 
 **Alice:** That’s much shorter! And in `main()` we decided to handle the error with a `match` . Could I propagate the error from `main()` as well?
 
-**Bob:** This is a very good point. In fact, yes we can! In "modern" Rust, the `main()` function itself can return a `Result<T, E>` (or any type that implements the [`Termination` trait](https://doc.rust-lang.org/std/process/trait.Termination.html), like `Result<T, E>` does).
+**Bob:** This is a very good point. In fact, yes we can! In "modern" Rust, the `main()` function itself can return a `Result<T, E>` (or any type that implements the [`Termination` trait](https://doc.rust-lang.org/std/process/trait.Termination.html){:target="_blank"}, like `Result<T, E>` does).
 
 This is a feature that let us use `?` even in `main()` . For example:
 
@@ -348,7 +348,7 @@ error[E0277]: the `?` operator can only be used on `Option`s, not `Result`s, in 
 
 
 
-There are helper methods like [`.ok_or()`](https://doc.rust-lang.org/std/option/enum.Option.html#method.ok_or) to turn an `Option<T>` into a `Result<T, E>` if needed. See below:
+There are helper methods like [`.ok_or()`](https://doc.rust-lang.org/std/option/enum.Option.html#method.ok_or){:target="_blank"} to turn an `Option<T>` into a `Result<T, E>` if needed. See below:
 
 ```rust
 // ex13.rs

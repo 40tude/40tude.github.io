@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 332
 date               : 2025-09-20 18:12:00
-last_modified_date : 2026-12-14 18:05:18
+last_modified_date : 2026-12-14 18:19:40
 ---
 
 
@@ -138,7 +138,7 @@ The `non_existent_folder` is "back in town"
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/hQo1HIcSVtg"
-    title=""
+    title="Boys Are Back In Town Thin Lizzy"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -374,7 +374,7 @@ In the code above, if we want to return `Err(Error::CantListEmptyFolder)` we nee
 If you run the app (`cargo run -p step_05`), here is what you should see:
 
 <div align="center">
-<img src="./assets/img41.webp" alt="cargo run -p step_04 after the change: Error detected: Cannot list an empty folder, then os error 3" width="450" loading="lazy"/><br/>
+<img src="./assets/img41.webp" alt="cargo run -p step_05 after the change: Error detected: Cannot list an empty folder, then os error 3" width="450" loading="lazy"/><br/>
 <!-- <span>Optional comment</span> -->
 </div>
 
@@ -590,7 +590,7 @@ Here is what you should see after: `cargo test -p step_06`
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/v22YbORzDD0"
-    title=""
+    title="Donna Summer - Last Dance (from VH1 Presents Live &amp; More Encore!)"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
@@ -622,8 +622,8 @@ Enjoy!
 
 ## Webliography
 
-* [THE book](https://doc.rust-lang.org/book/ch09-00-error-handling.html)
-* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+* [THE book](https://doc.rust-lang.org/book/ch09-00-error-handling.html){:target="_blank"}
+* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
 
 * You're probably misusing unwrap in Rust
 
