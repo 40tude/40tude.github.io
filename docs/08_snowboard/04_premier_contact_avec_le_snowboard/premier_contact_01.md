@@ -6,7 +6,7 @@ lang: fr
 layout: default
 title: "Premier contact avec le Snowboard - 01"
 description: "Premier après-midi en snowboard, partie 2 : chausser l'autre pied, se relever sans y laisser les poignets, déraper puis faire la feuille morte."
-image: "docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/deraper.webp"
+image: "docs/08_snowboard/04_premier_contact_avec_le_snowboard/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Apprendre le Snowboard"
@@ -16,7 +16,7 @@ nav_order: 4.1
 date:               2015-01-11 23:15:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-14 10:03:42
+last_modified_date: 2026-12-14 10:08:37
 ---
 
 
@@ -39,13 +39,13 @@ last_modified_date: 2026-12-14 10:03:42
 
 
 
-<figure style="max-width: 225px; margin: auto; text-align: center;">
+<figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
-    src="./assets/deraper.webp"
-    alt="Snowboarder de dos face à la montagne, la planche en travers de la pente, qui dérape"
+    src="./assets/img00.webp"
+    alt="Snowboardeuse de profil, la planche en bois sous le bras, sur fond de ciel bleu"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Dérapage face à la montagne, sur la carre côté orteils.</figcaption>
+<figcaption>Premier contact avec la board</figcaption>
 </figure>
 
 
