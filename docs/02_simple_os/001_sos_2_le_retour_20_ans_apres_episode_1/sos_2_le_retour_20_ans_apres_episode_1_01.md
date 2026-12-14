@@ -12,7 +12,7 @@ parent: "Simple OS"
 nav_order: 3.1
 #math: mathjax
 date:               2023-11-30 16:20:19
-last_modified_date: 2026-12-14 11:34:36
+last_modified_date: 2026-12-14 11:53:37
 ---
 
 # {{ page.title }}
@@ -31,8 +31,6 @@ last_modified_date: 2026-12-14 11:34:36
 >
 > * [Partie 00]({%link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md%}) : le choix de la méthode, l'installation de Lenny sous VMware, la compilation de SOS et l'échec au lancement (Error 13 de Grub).
 > * [Partie 01]({%link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1_01.md%}) **(tu es ici)** : la piste des inodes à 128 octets, la réinstallation de Lenny, Grub 1 recompilé, et SOS qui redémarre enfin.
->
-> La série commence avec l'[Episode 0]({%link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md%}) et continue ensuite avec l'[Episode 2]({%link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md%}).
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
