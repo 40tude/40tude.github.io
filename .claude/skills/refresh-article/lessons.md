@@ -9,6 +9,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 rsv4-001: in the moto WordPress imports, a `### Note` heading often covers only
+  its first paragraph and the story goes on below it. Flag it in the follow-up issue, do not
+  restructure.
 * 2026-12-14 architecture-rt-cvi: WordPress left `<b>...</b>` inside two code blocks, where
   they render literally. Grep fenced blocks for HTML tags (`<b>`, `<i>`, `<br>`) and remove
   them.

@@ -10,6 +10,9 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 rsv4-001 (author): WordPress import with a single `##` holding ~90% of the
+  text, so no cut between sections was possible. Propose new `##` headings at the breaks of
+  the story (no rewording, author's OK first), then plan the cut on them.
 * 2026-12-14 zx6r-000: the article had been aligned on the template (12/12) but was missing
   from the refresh-article history; the refresh still found 11 WordPress NBSPs and 8 French
   errors. A template-aligned article not in the history table is still refreshed first.
