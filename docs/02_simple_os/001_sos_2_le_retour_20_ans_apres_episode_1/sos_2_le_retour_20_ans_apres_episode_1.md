@@ -1,56 +1,90 @@
 ---
+published: true
+author: 40tude
 lang: fr
 layout: default
 title: "SOS2 Episode 1"
 description: "Remonter en 2023 une Debian Lenny dans une VM pour compiler le SOS de 2004 tel quel. Ce qu'il ne faut PAS faire, et pourquoi la suite passe par Docker."
 image: docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/assets/image-1.webp
+twitter:
+  card: summary_large_image
 parent: "Simple OS"
 nav_order: 3
 #math: mathjax
-date: 2023-11-30 16:19:20
-last_modified_date: 2026-12-02 22:40:56
+date:               2023-11-30 16:19:20
+last_modified_date: 2026-12-14 11:31:32
 ---
 
-# Simple OS
+# {{ page.title }}
+{: .no_toc }
 
+{{ page.description }}
+{: .lead }
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Les épisodes de la série
 
-* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %})
-* [Episode 1]({% link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md %})
-* [Episode 2]({% link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md %})
-* [Episode 3]({% link docs/02_simple_os/003_sos_2_le_retour_20_ans_apres_episode_3/sos_2_le_retour_20_ans_apres_episode_3.md %})
+* [Episode 0]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}){:target="_blank"}
+* [Episode 1]({% link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md %}){:target="_blank"}
+* [Episode 2]({% link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md %}){:target="_blank"}
+* [Episode 3]({% link docs/02_simple_os/003_sos_2_le_retour_20_ans_apres_episode_3/sos_2_le_retour_20_ans_apres_episode_3.md %}){:target="_blank"}
 
 
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Introduction
 
 J'explique ici la galère que c'est, en 2023, de remonter une machine susceptible de faire tourner le code d'un OS écrit en 2004. C'est un excellent exemple de ce qu'il ne faut **PAS** faire.
 
-La lecture de ce billet est facultative pour comprendre comment on passe de SOS à SOS2. Tu peux donc passer au billet suivant si tu ne souhaite pas faire démarrer le SOS "historique" dans une VM.
+La lecture de ce billet est facultative pour comprendre comment on passe de SOS à SOS2. Tu peux donc passer au billet suivant si tu ne souhaites pas faire démarrer le SOS "historique" dans une VM.
 
-<div align="center">
-<img src="./assets/image-1.webp" alt="Écran bleu de SOS après le boot avec le texte jaune Welcome From GRUB to SOS, RAM is 32MB (upper mem = 0x7c00 kB)" width="900" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/image-1.webp"
+    alt="Écran bleu de SOS après le boot avec le texte jaune Welcome From GRUB to SOS, RAM is 32MB (upper mem = 0x7c00 kB)"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Le but : revoir l'écran d'accueil du SOS de 2004, compilé tel quel</figcaption>
+</figure>
 
-Commence par lire [cet article]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}) avant de revenir ici.
+Commence par lire [cet article]({% link docs/02_simple_os/000_sos_2_le_retour_20_ans_apres_episode_0/sos_2_le_retour_20_ans_apres_episode_0.md %}){:target="_blank"} avant de revenir ici.
 
-Ayé, t'as lu? Donc maintenant tu sais que j'ai décidé de faire du bouche-à-bouche à un code qui a une vingtaine d'année et de le faire tourner dans un setup modernisé à base de Grub2, Docker, NASM etc.
+Ayé, t'as lu ? Donc maintenant tu sais que j'ai décidé de faire du bouche-à-bouche à un code qui a une vingtaine d'années et de le faire tourner dans un setup modernisé à base de Grub2, Docker, NASM etc.
 
-So far so good... À l'issue de mon premier billet, le code de l'épisode 1 historique tourne et c'est le sourire aux lèvres que je m'attaque au code de l'épisode 2 de la [saga SOS](http://sos.enix.org/fr/SOSDownload). Ce dernier concerne les interruptions (exceptions et IRQ). Là aussi, ça se passe plutôt bien et assez rapidement j'ai un code qui "marchotte". Je dis "marchotte" car si les IRQ matérielles du timer sont bien prises en compte, je passe complètement à côté des exceptions (entre autres la division par 0 qui est mise en œuvre dans le code de démonstration de l'article). J'ai beau chercher je ne trouve pas... Je vois bien un ou deux trucs dans mon code mais globalement je suis sec... Finalement j'en arrive à la **très mauvaise idée** qu'il serait judicieux de remonter une machine de l'époque. Le principe serait d'y faire tourner le code "canal historique", sans y toucher du tout et de voir comment ça se passe.
+So far so good... À l'issue de mon premier billet, le code de l'épisode 1 historique tourne et c'est le sourire aux lèvres que je m'attaque au code de l'épisode 2 de la [saga SOS](http://sos.enix.org/fr/SOSDownload){:target="_blank"}. Ce dernier concerne les interruptions (exceptions et IRQ). Là aussi, ça se passe plutôt bien et assez rapidement j'ai un code qui "marchotte". Je dis "marchotte" car si les IRQ matérielles du timer sont bien prises en compte, je passe complètement à côté des exceptions (entre autres la division par 0 qui est mise en œuvre dans le code de démonstration de l'article). J'ai beau chercher je ne trouve pas... Je vois bien un ou deux trucs dans mon code mais globalement je suis sec... Finalement j'en arrive à la **très mauvaise idée** qu'il serait judicieux de remonter une machine de l'époque. Le principe serait d'y faire tourner le code "canal historique", sans y toucher du tout et de voir comment ça se passe.
 
 Je confirme. C'était une **très mauvaise idée** et je m'en vais te raconter ici ce qui m'est arrivé. Je vais tout détailler mais franchement je ne te conseille pas de le refaire de ton côté. De mon point de vue, il est très intéressant et instructif de refaire tourner le code de SOS mais il vaut mieux le faire dans un setup "moderne". À toi de voir. Sur ce, allez, c'est parti...
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## La méthode
 
-<div align="center">
-<img src="./assets/image-38.webp" alt="Un Macintosh Classic II beige, le dernier ordinateur de la maison à accepter encore les disquettes" width="225" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/image-38.webp"
+    alt="Un Macintosh Classic II beige, le dernier ordinateur de la maison à accepter encore les disquettes"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le seul lecteur de disquettes encore en service à la maison</figcaption>
+</figure>
 
 
 Je ne peux pas porter le code de SOS sur une disquette. Je n'ai plus de PC avec disquette. À la maison, le seul qui accepte encore les floppy c'est un Mac Classic II mais bon, c'est une autre histoire. En plus, dans la série SOS, on ne peut utiliser des disquettes que sur les épisodes 1 et 2. Bref, ça ne vaut pas le coup.
 
 Je ne peux pas porter le code sur une machine sur laquelle tourne une distribution moderne. En effet, cette dernière utilise Grub 2 comme bootloader. Or le code original de SOS n'est compatible qu'avec Grub 1 (aussi connu sous le nom Grub Legacy). En plus on est dans un contexte 64 bit, faudrait un cross-compiler... Ça ne sent pas la sérénité...
 
-J'ai essayé, vraiment essayé d'utiliser une image Docker mais je me suis retrouvé rapidement face à des problèmes de version de Grub 2 vs Grub Legacy, des soucis de compilateur trop récent, des problèmes dans le Makefile qui passait plus... En plus, il y a un mixte entre l'image qui peut être de type 386 et le sous-jacent du container qui est "moderne". Là, je ne suis pas sûr de tout comprendre. Bref, j'ai essayé, j'ai passé/perdu beaucoup de temps et finalement je me dis qu'il vaut mieux émuler une configuration matérielle et logicielle "historique".
+J'ai essayé, vraiment essayé d'utiliser une image Docker mais je me suis retrouvé rapidement face à des problèmes de version de Grub 2 vs Grub Legacy, des soucis de compilateur trop récent, des problèmes dans le Makefile qui passait plus... En plus, il y a un mélange entre l'image qui peut être de type 386 et le sous-jacent du container qui est "moderne". Là, je ne suis pas sûr de tout comprendre. Bref, j'ai essayé, j'ai passé/perdu beaucoup de temps et finalement je me dis qu'il vaut mieux émuler une configuration matérielle et logicielle "historique".
 
 <!-- ### Note -->
 
@@ -59,7 +93,7 @@ Compte tenu de ce que j'ai appris avec les tests ci-dessous... Un jour de pluie,
 
 Comme je manque de PC, je vais installer une "vieille" distribution dans une machine virtuelle "vieille" qui sera émulée à l'aide de VMware Workstation 17 Player (sérieux, t'as vu la longueur du nom... Ils ont fumé quoi au marketing ?). Je décide de faire tout ça sur un host Linux sur lequel tourne une Mint 21.2 (cela ne change pas grand-chose à mon avis si on met l'émulateur VMware sur un host WIN11).
 
-Pour me mettre dans les conditions de l'article originel, il me faut donc une distribution Linux de l'époque. En 2004 chez Debian on avait Woody. Je suis parti avec une Lenny, qui est sortie en 2009 car, sauf erreur de ma part c'est la [dernière version de Debian qui avait un Grub 1 comme bootloader](https://wiki.debian.org/Grub) (ensuite ils sont passé sur Grub 2). Je pense que tout ce qui va être expliqué ci-dessous peut s'appliquer à une version Woody mais bon, franchement, je ne souhaite pas réitérer l'expérience.
+Pour me mettre dans les conditions de l'article originel, il me faut donc une distribution Linux de l'époque. En 2004 chez Debian on avait Woody. Je suis parti avec une Lenny, qui est sortie en 2009 car, sauf erreur de ma part c'est la [dernière version de Debian qui avait un Grub 1 comme bootloader](https://wiki.debian.org/Grub){:target="_blank"} (ensuite ils sont passés sur Grub 2). Je pense que tout ce qui va être expliqué ci-dessous peut s'appliquer à une version Woody mais bon, franchement, je ne souhaite pas réitérer l'expérience.
 
 Donc jusque-là c'est simple :
 
@@ -67,54 +101,104 @@ Donc jusque-là c'est simple :
 * Installation d'un player VMware
 * Installation d'une Debian Lenny en tant que VM dans le player
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Installer VMware sur le host Mint
 
 * C'est récent, hyper facile. No problemo
-* Si besoin lire <https://linuxways.net/mint/how-to-install-vmware-workstation-on-linux-mint-20/>
+* Si besoin lire [https://linuxways.net/mint/how-to-install-vmware-workstation-on-linux-mint-20/](https://linuxways.net/mint/how-to-install-vmware-workstation-on-linux-mint-20/){:target="_blank"}
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Récupérer une image ISO de Lenny
 
-* <https://cdimage.debian.org/mirror/cdimage/archive/5.0.10/i386/iso-cd/>
+* [https://cdimage.debian.org/mirror/cdimage/archive/5.0.10/i386/iso-cd/](https://cdimage.debian.org/mirror/cdimage/archive/5.0.10/i386/iso-cd/){:target="_blank"}
 * Choisir `debian-5010-i386-netinst.iso`
 * Copie dans `/home/philippe/Téléchargements` du host Mint
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Créer une machine virtuelle lenny
 
 * Sous VMware Player c'est évident.
 * Tout laisser par défaut sauf le disque qu'on garde en un seul fichier.
 
-<div align="center">
-<img src="./assets/settings2.webp" alt="Assistant de VMware Workstation 17 Player : disque de 20 Go pour Debian 5, option Store virtual disk as a single file cochée" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/settings2.webp"
+    alt="Assistant de VMware Workstation 17 Player : disque de 20 Go pour Debian 5, option Store virtual disk as a single file cochée"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le disque de la VM est gardé en un seul fichier</figcaption>
+</figure>
 
 
 Oui, bien sûr, avant de lancer la VM, il faut faire pointer le CD de la VM vers le fichier ISO qu'on vient de récupérer.
 
-<div align="center">
-<img src="./assets/settings1.webp" alt="Réglages de la VM dans VMware Player : le lecteur CD/DVD pointe vers l'image ISO debian-5010-i386-netinst.iso" width="900" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/settings1.webp"
+    alt="Réglages de la VM dans VMware Player : le lecteur CD/DVD pointe vers l'image ISO debian-5010-i386-netinst.iso"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le CD de la VM pointe sur l'ISO de Lenny avant le premier démarrage</figcaption>
+</figure>
 
 
 Lancer la VM
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Installation de Debian Lenny
 
 * Tout laisser par défaut (`lenny` au lieu de `debian` comme nom de machine)
 * Installer SANS miroir (plus rien n'est dispo depuis l'installeur). Faut appuyer sur **ESC** pour sauter cette étape et finir l'installation en installant le minimum minimorum.
 
-<div align="center">
-<img src="./assets/mirroir.webp" alt="Installeur Debian Lenny dans VMware : message d'erreur Miroir de l'archive Debian corrompu" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/mirroir.webp"
+    alt="Installeur Debian Lenny dans VMware : message d'erreur Miroir de l'archive Debian corrompu"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Plus aucun miroir Debian ne sert Lenny depuis l'installeur</figcaption>
+</figure>
 
-On est gentil on confirme qu'on sait (plus ou moins) ce que l'on fait
+On est gentil, on confirme qu'on sait (plus ou moins) ce que l'on fait
 
-<div align="center">
-<img src="./assets/miroir2.webp" alt="Installeur Debian Lenny : aucun miroir réseau détecté, l'option Oui est cochée pour continuer sans miroir" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/miroir2.webp"
+    alt="Installeur Debian Lenny : aucun miroir réseau détecté, l'option Oui est cochée pour continuer sans miroir"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>On continue sans miroir : l'installation sera minimale</figcaption>
+</figure>
 
 
 Pour finir, on a donc un système minimum dans la VM. Je passe les détails mais à la fin, comme la chenille, c'est la VM qui redémarre 🎵🎶.
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Quand on est logué sur la VM lenny
 
 ```bash
@@ -122,7 +206,7 @@ su                                          # il n'y a pas encore de sudo
 nano /etc/apt/sources.list
 ```
 
-* Lire <https://www.debian.org/distrib/archive>
+* Lire [https://www.debian.org/distrib/archive](https://www.debian.org/distrib/archive){:target="_blank"}
 * Mettre en commentaire ou **supprimer la ligne** `deb cdrom ...`
 * Ajouter la ligne ci-dessous :
 
@@ -133,9 +217,14 @@ deb http://archive.debian.org/debian-archive/debian/ lenny main contrib non-free
 * **CTRL + O** pour écrire
 * **CTRL + X** pour quitter nano
 
-<div align="center">
-<img src="./assets/nano1.webp" alt="Le fichier /etc/apt/sources.list édité dans nano sur Lenny, avec la ligne deb http://archive.debian.org/debian-archive/debian/ lenny main contrib non-free" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/nano1.webp"
+    alt="Le fichier /etc/apt/sources.list édité dans nano sur Lenny, avec la ligne deb http://archive.debian.org/debian-archive/debian/ lenny main contrib non-free"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le fichier sources.list pointe désormais sur les archives Debian</figcaption>
+</figure>
 
 
 On est toujours super user. Si on fait un :
@@ -146,7 +235,7 @@ apt-get update
 
 On a un message qui dit que certaines clés sont expirées
 
-```
+```text
 KEYEXPIRED 1520281423
 KEYEXPIRED 1337087218
 ```
@@ -158,18 +247,30 @@ apt-key list
 apt-key adv --recv-keys --keyserver keyserver.ubuntu.com F42584E6
 ```
 
-* Lire : <https://futurestud.io/tutorials/fix-ubuntu-debian-apt-get-keyexpired-the-following-signatures-were-invalid>
+* Lire : [https://futurestud.io/tutorials/fix-ubuntu-debian-apt-get-keyexpired-the-following-signatures-were-invalid](https://futurestud.io/tutorials/fix-ubuntu-debian-apt-get-keyexpired-the-following-signatures-were-invalid){:target="_blank"}
 * Faire une recherche sur `KEYEXPIRED apt-key`
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Installer les softs sur la VM lenny
 
+
+<!-- ###################################################################### -->
 ### Méthode que j'utilise finalement
+{: .no_toc }
 
 On peut éviter de changer la date de la VM et laisser `apt-get install` râler et nous demander de confirmer qu'on veut faire l'installation sans vérification (authentification).
 
-### Changer la date de la VM
 
-* Lire <https://stackoverflow.com/questions/29070471/gpg-error-http-archive-debian-org-lenny-updates-release-the-following-signat>
+<!-- ###################################################################### -->
+### Changer la date de la VM
+{: .no_toc }
+
+* Lire [https://stackoverflow.com/questions/29070471/gpg-error-http-archive-debian-org-lenny-updates-release-the-following-signat](https://stackoverflow.com/questions/29070471/gpg-error-http-archive-debian-org-lenny-updates-release-the-following-signat){:target="_blank"}
 * Outre le fait que c'est un peu "bourrin" comme méthode il faut, en plus, se rappeler à chaque fois qu'on relance la VM de changer la date. Finalement ce n'est pas tenable.
 * Enfin bref, j'ai essayé, j'ai eu des problèmes... Je ne recommande pas.
 
@@ -179,9 +280,13 @@ date --set "2009-10-10"
 apt-get update
 apt-get upgrade
 ```
-### Les softs à installer
 
-```
+
+<!-- ###################################################################### -->
+### Les softs à installer
+{: .no_toc }
+
+```bash
 apt-get install sudo
 visudo
 ```
@@ -207,6 +312,13 @@ sudo apt-get install mtools
 sudo apt-get install file
 sudo apt-get install qemu
 ```
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Installer les VMTools
 
 * Faut le faire car je veux un répertoire partagé entre le host Mint et la VM lenny
@@ -240,6 +352,13 @@ cd
 rm -rf ./tmp/vmware-tools-distrib/
 sudo shutdown -h now
 ```
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Faire une copie de la VM
 
 
@@ -253,7 +372,7 @@ Copie de la VM
 * En cas de souci :
   + On supprime la VM lenny de VMware Workstation Player
   + On fait une copie de `lenny.bak` qu'on renomme `lenny`
-  + On la fait apparaitre dans VMware Workstation Player
+  + On la fait apparaître dans VMware Workstation Player
   + Le coût par VM n'est pas énorme. 1.3 GB environ.
 
 **Ne pas passer à la suite** sans avoir fait une copie. Aie confiance, crois en moi...🎵🎶
@@ -261,13 +380,25 @@ Copie de la VM
 {: .warning }
 Copie de la VM. Je peux pas mettre beaucoup plus de warnings. Tu es prévenu.
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Installer un répertoire partagé
 
 * Entre le host Mint et la VM lenny
 * Dans VMware Workstation Player, clic droit sur la VM, option Virtual Machine Settings puis onglet Options
-* Lors de la config je nomme le répertoire `shared_lenny` et il pointe sur le répertoire /`home/philippe/Documents/tmp/shared_lenny` du host Mint.
+* Lors de la config je nomme le répertoire `shared_lenny` et il pointe sur le répertoire `/home/philippe/Documents/tmp/shared_lenny` du host Mint.
 * C'est un truc tout bête mais ça permet d'éditer du code avec le VSCode du host Mint plutôt qu'avec le nano de la VM lenny etc.
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Récupérer le code de l'article 1 historique
 
 * Relancer la VM lenny
@@ -279,6 +410,13 @@ wget -P ./ http://sos.enix.org/wiki-fr/upload/SOSDownload/sos-code-art1.tgz
 tar -xvf sos-code-art1.tgz
 cd sos-code-article1
 ```
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Compiler le code de SOS
 
 ```bash
@@ -297,23 +435,23 @@ file fd.img
 
 Alors je vois :
 
-```bash
+```text
 fd.img: DOS floppy 1440k, x86 hard disk boot sector
 ```
 
 Comme la compilation a été faite dans un répertoire partagé entre le host Mint et la VM lenny, on peut relancer la même commande `file fd.img` depuis le host. Voilà ce que l'on voit alors :
 
-```bash
+```text
 fd.img: DOS/MBR boot sector, code offset 0x48+2, OEM-ID "MTOO3911", root entries 224, sectors 2880 (volumes <=32 MB), sectors/FAT 9, sectors/track 18, serial number 0x78a5cd31, unlabeled, FAT (12 bit), followed by FAT
 ```
 
 Que ce soit sur le host Mint ou la VM lenny, la commande `file sos.elf` retourne la même chose :
 
-```bash
-fsos.elf: ELF 32-bit LSB executable, Intel 80386, version 1 (SYSV), statically linked, not stripped
+```text
+sos.elf: ELF 32-bit LSB executable, Intel 80386, version 1 (SYSV), statically linked, not stripped
 ```
 
-Sur le host Mint, on peut monter l'image `fd.img`. Suffit de cliquer sur le nom du fichier dans "l'explorateur de fichiers" (je sais plus comment il s'appelle. Nemo ? Pas sûr...). On retrouve les sous-répertoires `/boot`, /`modules`, /`system`. Dans `/system` il y a `sos.elf`.
+Sur le host Mint, on peut monter l'image `fd.img`. Suffit de cliquer sur le nom du fichier dans "l'explorateur de fichiers" (je sais plus comment il s'appelle. Nemo ? Pas sûr...). On retrouve les sous-répertoires `/boot`, `/modules`, `/system`. Dans `/system` il y a `sos.elf`.
 
 On peut aussi monter `fd.img` depuis la VM lenny
 
@@ -328,6 +466,13 @@ On retrouve bien le contenu du floppy
 ```bash
 sudo umount /media/tmp_dsk
 ```
+
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Lancement
 
 * On est toujours dans le répertoire `/mnt/hgfs/shared_lenny/sos-code-article1`
@@ -338,11 +483,11 @@ qemu -fda fd.img
 
 * On a une erreur du type :
 
-```bash
+```text
 Use fbdev option or set FRAMEBUFFER environment variable
 ```
 
-Il faudrait peut-être que je creuse la question après avoir lu ça par exemple : <https://linux.debian.user.narkive.com/HxaW9M7S/fbdev-requirement-of-qemu>
+Il faudrait peut-être que je creuse la question après avoir lu ça par exemple : [https://linux.debian.user.narkive.com/HxaW9M7S/fbdev-requirement-of-qemu](https://linux.debian.user.narkive.com/HxaW9M7S/fbdev-requirement-of-qemu){:target="_blank"}
 
 Normalement SOS fonctionne avec la mémoire vidéo qui est mappée en mémoire (0xB8000, 80x25x2).
 
@@ -356,7 +501,7 @@ On voit Grub Ver 0.97 tout en haut de l'écran et le menu Simple OS (c'est rassu
 
 Après sélection de SOS dans le menu ça part en vrille
 
-```bash
+```text
 Booting 'Simple OS'
 root (fd0)
 Filesystem type is fat, using whole disk
@@ -378,53 +523,58 @@ top
 * Donner le N° du PID de qemu puis saisir '9' pour le type de signal à envoyer
 * C'est équivalent à la commande : `kill -9 2684 # où 2684 est le PID de qemu`
 
-<div align="center">
-<img src="./assets/image-39.webp" alt="Les inconnus, le sketche de la caissière, Ca passe pas" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/image-39.webp"
+    alt="Les Inconnus sur scène, perruques et blouse blanche, dans le sketch de la caissière où ça passe pas"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Error 13 : comme à la caisse, ça passe pas</figcaption>
+</figure>
 
 
 Bon, ben, "ça passe pas...". Va falloir trouver autre chose.
 
-Je pensais avoir trouvé un truc grâce à ce lien : <https://stackoverflow.com/questions/27939316/bochs-2-4-6-grub-0-97-error-13-invalid-or-unsupported-executable-format-wh>
+Je pensais avoir trouvé un truc grâce à ce lien : [https://stackoverflow.com/questions/27939316/bochs-2-4-6-grub-0-97-error-13-invalid-or-unsupported-executable-format-wh](https://stackoverflow.com/questions/27939316/bochs-2-4-6-grub-0-97-error-13-invalid-or-unsupported-executable-format-wh){:target="_blank"}
 
 Dans `sos.ldS` je déplace `*(.rodata)` dans la section `.text` du code.
 
-```
+```text
 /* Beginning of the text section */
-    .text ALIGN(4096) :
-    {
+    .text ALIGN(4096) :
+    {
         /* This section includes the code */
-        *(.text*)
-        *(.rodata*)
-        /* Defines the 'etext' and '_etext' at the end */
-        PROVIDE(etext = .);
-        PROVIDE(_etext = .);
-    }
-    /* Beginning of the data section */
-    .data . :
-    {   *(.data*)
-        PROVIDE(edata = .);
-        PROVIDE(_edata = .);
-    }
-    /* Beginning of the read-only data section */
-    /*
-    .rodata . :
-    {   *(.rodata*)
-        PROVIDE(erodata = .);
-        PROVIDE(_erodata = .);
-    }
-    */
+        *(.text*)
+        *(.rodata*)
+        /* Defines the 'etext' and '_etext' at the end */
+        PROVIDE(etext = .);
+        PROVIDE(_etext = .);
+    }
+    /* Beginning of the data section */
+    .data . :
+    {   *(.data*)
+        PROVIDE(edata = .);
+        PROVIDE(_edata = .);
+    }
+    /* Beginning of the read-only data section */
+    /*
+    .rodata . :
+    {   *(.rodata*)
+        PROVIDE(erodata = .);
+        PROVIDE(_erodata = .);
+    }
+    */
 ```
 
 Dans le même fichier je modifie ensuite la ligne :
 
-```
+```text
 .bss SIZEOF(.rodata) + ADDR(.rodata) :
 ```
 
 Qui devient :
 
-```
+```text
 .bss SIZEOF(.data) + ADDR(.data) :
 ```
 
@@ -436,7 +586,7 @@ make
 qemu --curses -fda fd.img
 ```
 
-Mais, bon, "ça passe toujours pas...". De toute façon c'était une bêtise. Le code original tournait. De plus, à mon avis, cette histoire de `.rodata` n'est valable **QUE** si le code assembleur est assemblé par NASM. Je pense même que NASM supporte pleinement `.rodata` (depuis la version 0.98.32, pour le format elf, voir [le pdf de NASM 2.16.01 p175](https://www.nasm.us/docs.php)). Bon, on s'en fout, on perd du temps là... En effet, sous SOS, le code assembleur historique est assemblé par GAS qui gère très bien les sections `.rodata`. Et, encore une fois, le code original fonctionnait très bien...
+Mais, bon, "ça passe toujours pas...". De toute façon c'était une bêtise. Le code original tournait. De plus, à mon avis, cette histoire de `.rodata` n'est valable **QUE** si le code assembleur est assemblé par NASM. Je pense même que NASM supporte pleinement `.rodata` (depuis la version 0.98.32, pour le format elf, voir [le pdf de NASM 2.16.01 p175](https://www.nasm.us/docs.php){:target="_blank"}). Bon, on s'en fout, on perd du temps là... En effet, sous SOS, le code assembleur historique est assemblé par GAS qui gère très bien les sections `.rodata`. Et, encore une fois, le code original fonctionnait très bien...
 
 J'enlève les modifications de `sos.ldS` puis je repars carrément de zéro en décompressant l'article 1 à nouveau.
 
@@ -447,11 +597,17 @@ tar -xvf sos-code-art1.tgz
 
 Mouai... Et on fait quoi maintenant qu'on est revenu au point de départ ?
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Follow the white rabbit...
 
-Heu... Je vais te calmer tout de suite. On ne va pas aller aux pays des merveilles mais plutôt à la cave... Et encore, je vais te donner une version édulcorée, un truc bien propre, à la chronologie bien linéaire, genre tuto de YouTube où tout se passe toujours bien.
+Heu... Je vais te calmer tout de suite. On ne va pas aller au pays des merveilles mais plutôt à la cave... Et encore, je vais te donner une version édulcorée, un truc bien propre, à la chronologie bien linéaire, genre tuto de YouTube où tout se passe toujours bien.
 
-En réalité ça ne s'est pas du tout passé comme ça. C'est parti dans tous les sens, j'ai pas mal cherché, j'ai fait les trucs dans le mauvais ordre, j'ai perdu pas mal de VM... Une vraie boucherie, y avait du sang partout. Le genre d'expérience qui te donne envie de tout jeter. Un peu comme ces [p💀t@ins de randos qui n'en finissent pas de monter...](https://www.youtube.com/shorts/d92jbkVY8wY)
+En réalité ça ne s'est pas du tout passé comme ça. C'est parti dans tous les sens, j'ai pas mal cherché, j'ai fait les trucs dans le mauvais ordre, j'ai perdu pas mal de VM... Une vraie boucherie, y avait du sang partout. Le genre d'expérience qui te donne envie de tout jeter. Un peu comme ces [p💀t@ins de randos qui n'en finissent pas de monter...](https://www.youtube.com/shorts/d92jbkVY8wY){:target="_blank"}
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -464,45 +620,53 @@ En réalité ça ne s'est pas du tout passé comme ça. C'est parti dans tous le
     </iframe>
 </div>
 <figcaption style="text-align: center;">
-    T’avais dit que c’était une balade 😱
+    L'état d'esprit de cette partie de l'aventure : une montée qui n'en finit pas
 </figcaption>
 </figure>
 
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Ce que je crois avoir compris
 
 * SOS fonctionne avec Grub 1
 * Dans la configuration actuelle, avec le Grub 1 installé sur la VM lenny, le Makefile retrouve bien ses petits mais ça part en vrille à l'exécution. Message du style "Invalid or unsupported executable format".
-* En cherchant sur le web, je fini par fouiller, à la main, message par message, dans les [archives de la mailing](http://the-doors.enix.org/pipermail/sos/) [l](http://the-doors.enix.org/pipermail/sos/)[ist de SOS](http://the-doors.enix.org/pipermail/sos/) (merci les gars, franchement merci de tout laisser en ligne après autant d'années)
-* Plus précisément, je tombe sur ce message : <http://the-doors.enix.org/pipermail/sos/2011-January/001076.html>. Là, tu te dis qu'il y a des mecs qui ont plus d'idées que toi et qu'il y a peut-être un truc à tenter.
+* En cherchant sur le web, je finis par fouiller, à la main, message par message, dans les [archives de la mailing list de SOS](http://the-doors.enix.org/pipermail/sos/){:target="_blank"} (merci les gars, franchement merci de tout laisser en ligne après autant d'années)
+* Plus précisément, je tombe sur ce message : [http://the-doors.enix.org/pipermail/sos/2011-January/001076.html](http://the-doors.enix.org/pipermail/sos/2011-January/001076.html){:target="_blank"}. Là, tu te dis qu'il y a des mecs qui ont plus d'idées que toi et qu'il y a peut-être un truc à tenter.
 * Du coup je recompile un Grub 1 et je l'installe sur la VM lenny
 * Ensuite je recompile SOS. Ça génère un nouveau fichier fd.img en utilisant, entre autres, le fichier Stage 2 du "nouveau" Grub 1
 * Et là... Ça ne marche toujours pas... P💀t@in fait suer !!!
 * Grand moment de solitude... Pas le moral... Je tombe dans l'alcool, la drogue et la prostitution...
-* Mais bon, en continuant à chercher je trouve ce billet : [https://wiki.archlinux.org/title/Talk:GRUB_Legacy](https://wiki.archlinux.org/title/Talk%3AGRUB_Legacy)
+* Mais bon, en continuant à chercher je trouve ce billet : [https://wiki.archlinux.org/title/Talk:GRUB_Legacy](https://wiki.archlinux.org/title/Talk%3AGRUB_Legacy){:target="_blank"}
 
-<div align="center">
-<img src="./assets/image.webp" alt="Le mot inode en lettres blanches sur un bouton bleu brillant en forme de gélule" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/image.webp"
+    alt="Le mot inode en lettres blanches sur un bouton bleu brillant en forme de gélule"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>La piste qui débloque tout : la taille des inodes</figcaption>
+</figure>
 
 
-* Là, tu comprends que pour Grub 1, il faut que les [inodes du système de fichiers](https://fr.wikipedia.org/wiki/N%C5%93ud_d%27index) aient une taille de 128 octets.
+* Là, tu comprends que pour Grub 1, il faut que les [inodes du système de fichiers](https://fr.wikipedia.org/wiki/N%C5%93ud_d%27index){:target="_blank"} aient une taille de 128 octets.
 * Bien sûr, quand je vérifie la taille des inodes de la VM lenny je découvre qu'ils ont une taille de 256 octets. C'est bizarre et contradictoire avec ce qui est dit dans le billet mais bon... On va quand même essayer de mettre les inodes à 128 octets.
 * Le problème c'est que je ne peux pas changer la taille des inodes sur un disque qui est monté
 * Je récupère une distribution qui possède un mode "live".
 * Je boote la VM lenny sur le CD de la distribution live en question
 * Je vérifie la taille des inodes. Ils sont à 256 bytes.
 * Je demande à les faire passer à 128...
-* Et là on me dit que ce n'est pas possible de réduire la taille des inodes qu'on ne peut que les faire grandir
+* Et là on me dit que ce n'est pas possible de réduire la taille des inodes, qu'on ne peut que les faire grandir
 * P💀t@in, je suis maudit ou quoi ?
 
 Re alcool, re drogue et re prostitution...
 
 * J'essaie de jouer avec l'installeur de la Debian Lenny. J'essaie le mode expert mais là il y a trop de questions auxquelles je n'ai pas les réponses. Je pense cependant qu'un "bon" aurait choisi cette voie.
 * Finalement je fais un entre-deux un peu "cracra". Accroche ta ceinture et reste avec moi deux minutes. Imagine... :
-    * Je boote le live CD sur la VM leny
+    * Je boote le live CD sur la VM lenny
     * Cette dernière a toutes ses partitions, tout va bien. Y a juste la première dont il faut faire passer la taille des inodes de 256 à 128 octets
     * On sacrifie la première partition en claquant dessus un nouveau système de fichiers dont les inodes ont une taille de 128. Ça ne va sans doute pas matcher au niveau de la taille de la partition mais on s'en fout on est plus à ça près.
     * Par contre, c'est sûr, on aura perdu tous les fichiers.
@@ -515,10 +679,16 @@ Re alcool, re drogue et re prostitution...
 * Pour faire bonne mesure, je recompile un Grub 1 et je le réinstalle
 * Je reboote de la VM lenny
 * Je compile et je teste SOS
-* Et si ça ne marche pas... Ben je ne sais pas... J'élève des brebis sur les hauteurs de [Solenzara](https://www.sarisolenzara.fr/) ?
+* Et si ça ne marche pas... Ben je ne sais pas... J'élève des brebis sur les hauteurs de [Solenzara](https://www.sarisolenzara.fr/){:target="_blank"} ?
 
 Mouai... Ça a l'air compliqué ton affaire. Tu peux résumer ?
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## La checklist qu'on va suivre
 
 1. Récupérer une distribution "live" et booter dessus
@@ -528,11 +698,17 @@ Mouai... Ça a l'air compliqué ton affaire. Tu peux résumer ?
 1. Rebooter la VM, compiler et installer Grub 1
 1. Rebooter la VM, compiler et tester SOS
 
-Ca a l'air tellement facile, tellement naturel quand c'est résumé de cette façon...
+Ça a l'air tellement facile, tellement naturel quand c'est résumé de cette façon...
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 1 - Récupérer une distribution live et booter dessus
 
-Après coup je pense que j'aurai pu prendre une BusyBox, une ToyBox où un truc de ce genre. Sur le moment je n'ai pas réfléchis, j'ai fait simple et j'ai récupéré une [Mint XFCE](https://www.linuxmint.com/edition.php?id=307) parce que c'est pas trop lourd, que je sais qu'il y a `gparted` etc.
+Après coup je pense que j'aurais pu prendre une BusyBox, une ToyBox ou un truc de ce genre. Sur le moment je n'ai pas réfléchi, j'ai fait simple et j'ai récupéré une [Mint XFCE](https://www.linuxmint.com/edition.php?id=307){:target="_blank"} parce que c'est pas trop lourd, que je sais qu'il y a `gparted` etc.
 
 Je la dépose dans le répertoire `/home/philippe/Téléchargements` du host Mint
 
@@ -542,14 +718,20 @@ Je fais apparaître cette VM dans VMware Player (un clic sur home puis "Open a V
 
 Dans les settings je fais passer la mémoire à 4GB et je fais pointer le CD sur l'ISO de Mint XFCE.
 
-J'en profite pour créer un répertoire partagé que je nomme `shared-lenny128`. Sur le host Mint il pointe sur /`home/philippe/Documents/tmp/shared_lenny128`
+J'en profite pour créer un répertoire partagé que je nomme `shared-lenny128`. Sur le host Mint il pointe sur `/home/philippe/Documents/tmp/shared_lenny128`
 
 Au démarrage de la VM je confirme que j'ai copié la VM (c'est pour des histoires de duplication d'adresse MAC, je sais plus trop).
 
-Concernant le démarrage sur le CD live il faut, quand la VM boote, appuyer sur la touche `F2` pour accèder à son BIOS. Là, dans l'onglet boot du BIOS, il faut mettre le CD en haut de la liste, quitter le BIOS et reprendre le démarrage de la VM.
+Concernant le démarrage sur le CD live il faut, quand la VM boote, appuyer sur la touche `F2` pour accéder à son BIOS. Là, dans l'onglet boot du BIOS, il faut mettre le CD en haut de la liste, quitter le BIOS et reprendre le démarrage de la VM.
 
 On se retrouve sur une Mint XFCE live
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 2 - Créer un système de fichiers avec des inodes à 128 octets sur le sda1 de la VM
 
 J'utilise l'excellent `gparted` de la Mint live et je vérifie les différentes partitions du disque ainsi que le nom de ce dernier. Ici c'est sda, la partition swap est sur sda5 et le système de fichiers sur sda1
@@ -558,44 +740,65 @@ Dans un terminal, pour vérifier la taille des inodes je tape : `sudo tune2fs -l
 
 Dans tout ce qui est affiché je vois un truc du style : `Inode size 256`
 
-Pour vérifier la taille des inodes on peut aussi faire un `cat /etc/mk2fs.conf | more`
+Pour vérifier la taille des inodes on peut aussi faire un `cat /etc/mke2fs.conf | more`
 
-Ca va pas marcher mais on peut tenter : `sudo tune2fs -I 128 /dev/sda1`
+Ça va pas marcher mais on peut tenter : `sudo tune2fs -I 128 /dev/sda1`
 
 C'est là qu'il répond : `tune2fs 1.46.5 (30 Dec 2020) Shrinking inode size not supported`
 
-Pas de remord, on pas trop d'autre solution. On créé un nouveau système de fichiers sur la partition sda1 avec : `sudo mke2fs -t ext3 -I 128 /dev/sda1`
+Pas de remords, on n'a pas trop d'autre solution. On crée un nouveau système de fichiers sur la partition sda1 avec : `sudo mke2fs -t ext3 -I 128 /dev/sda1`
 
 On éteint gentiment la VM (`sudo shutdown -h now`) et on revient sur le VMware Player
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 3 - Rebooter la VM sur le CD d'installation Debian Lenny
 
 Dans le VMware Player je m'assure que le CD de la VM lenny128 pointe bien sur l'ISO `debian-5010-i386-netinst.iso`
 
 On redémarre la VM
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 4 - Refaire une installation en conservant les systèmes de fichiers en place
 
 On commence à avoir l'habitude
 
-Je laisse tout par defaut sauf que je nomme la machine lenny128
+Je laisse tout par défaut sauf que je nomme la machine lenny128
 
-Le truc le plus important c'est l'étape partition/système de fichiers. Faut lui faire comprendre qu'on garde le partitionnment et le système de fichiers qui est en place
+Le truc le plus important c'est l'étape partition/système de fichiers. Faut lui faire comprendre qu'on garde le partitionnement et le système de fichiers qui est en place
 
 On passe à la suite et il copie les fichiers
 
 L'installation se termine normalement
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 5 - Rebooter la VM, compiler et installer Grub 1
 
 Une fois que la VM lenny128 a démarré, je tape `sudo tune2fs -l /dev/sda1` dans un terminal
 
 Je dois voir un truc du style `Inode size : 128`. Si je n'ai pas cette valeur, c'est pas la peine d'aller plus loin. Il faut revenir en arrière.
 
+
+<!-- ###################################################################### -->
 ### 5.1 - Compiler Grub 1
+{: .no_toc }
 
 ```bash
-sudo nano /etc/apt/sources.lst
+sudo nano /etc/apt/sources.list
 ```
 
 Ajouter la ligne
@@ -615,7 +818,7 @@ apt-get source grub
 cd grub-0.97
 ```
 
-Allez, on compile et on installe. Pas de panique ça va bien se passer. En fait on a déjà téléchargé tout ce dont a besoin (rappelle toi le `sudo apt-get install build-essential` par exemple).
+Allez, on compile et on installe. Pas de panique ça va bien se passer. En fait on a déjà téléchargé tout ce dont on a besoin (rappelle-toi le `sudo apt-get install build-essential` par exemple).
 
 Ensuite le make install ne va rien installer sur l'installation déjà en place. En fait tous les fichiers générés vont se retrouver dans `/usr/local`. Donc, encore une fois, pas de panique.
 
@@ -648,7 +851,7 @@ sudo fdisk -l
 
 Moi je vois `sda1`… `sda5`. Mon disque s'appelle `sda`.
 
-Ensuite j'installe le nouveau Grub1.
+Ensuite j'installe le nouveau Grub 1.
 
 ```bash
 cd /usr/local/sbin
@@ -666,18 +869,31 @@ On reboote
 ```bash
 sudo reboot -h now
 ```
+
+
+<!-- ###################################################################### -->
 ### 5.2 À lire si besoin
+{: .no_toc }
 
-* <https://www.gnu.org/software/grub/manual/grub/html_node/Installing-GRUB-using-grub_002dinstall.html>
-* <https://www.cyberciti.biz/faq/how-to-get-source-code-of-package-using-the-apt-command-on-debian-or-ubuntu/>
-* <https://www.malekal.com/comment-compiler-un-logiciel-depuis-des-sources-sur-linux/>
+* [https://www.gnu.org/software/grub/manual/grub/html_node/Installing-GRUB-using-grub_002dinstall.html](https://www.gnu.org/software/grub/manual/grub/html_node/Installing-GRUB-using-grub_002dinstall.html){:target="_blank"}
+* [https://www.cyberciti.biz/faq/how-to-get-source-code-of-package-using-the-apt-command-on-debian-or-ubuntu/](https://www.cyberciti.biz/faq/how-to-get-source-code-of-package-using-the-apt-command-on-debian-or-ubuntu/){:target="_blank"}
+* [https://www.malekal.com/comment-compiler-un-logiciel-depuis-des-sources-sur-linux/](https://www.malekal.com/comment-compiler-un-logiciel-depuis-des-sources-sur-linux/){:target="_blank"}
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## 6 - Rebooter la VM, compiler et tester SOS
 
-### 6.1 Article 1 de SOS
 
-* Oups... On a déjà rebooté. Tiens, vas-y, fais moi un procès si t'es pas content.
-* On récuprère ensuite le code de l'article 1 de SOS.
+<!-- ###################################################################### -->
+### 6.1 Article 1 de SOS
+{: .no_toc }
+
+* Oups... On a déjà rebooté. Tiens, vas-y, fais-moi un procès si t'es pas content.
+* On récupère ensuite le code de l'article 1 de SOS.
 
 ```bash
 cd /mnt/hgfs/shared_lenny128
@@ -689,7 +905,7 @@ cd sos-code-article1
 
 * Comme on a recompilé Grub 1 je te propose de mettre à jour les variables `grub_dirs_common` et `sbin_grub_path` du fichier `../sos-code-article1/support/build-image.sh` comme suit :
 
-```
+```bash
 # grub_dirs_common= .................
 # sbin_grub_path= .................
 
@@ -712,12 +928,17 @@ make
 ```bash
 qemu -m 256M --curses -fda fd.img
 ```
-<div align="center">
-<img src="./assets/article1.webp" alt="VM lenny128 dans VMware : menu GRUB avec l'entrée Simple OS et le message Welcome From GRUB to SOS, RAM is 255MB" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/article1.webp"
+    alt="VM lenny128 dans VMware : menu GRUB avec l'entrée Simple OS et le message Welcome From GRUB to SOS, RAM is 255MB"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Le code de l'article 1 démarre enfin, avec un affichage un peu mélangé</figcaption>
+</figure>
 
 
-Je pense que les problèmes d'affichage sont liés au fait que QEMU est en mode "curses" (ça ressemble à Rhide et à l'interface graphique qu'avait [Turbo C 2.0](https://winworldpc.com/product/borland-turbo-c/2x)) et que cela ne correspond pas exactement à la représentation que SOS se fait de la mémoire vidéo.
+Je pense que les problèmes d'affichage sont liés au fait que QEMU est en mode "curses" (ça ressemble à Rhide et à l'interface graphique qu'avait [Turbo C 2.0](https://winworldpc.com/product/borland-turbo-c/2x){:target="_blank"}) et que cela ne correspond pas exactement à la représentation que SOS se fait de la mémoire vidéo.
 
 Faut regarder dans le détail. Je ne suis pas sûr de tout comprendre.
 
@@ -731,12 +952,18 @@ Pour sortir proprement, il faut :
 * Appuyer sur '`k`'
 * Donner le N° du PID de qemu puis saisir '9' pour le type de signal à envoyer
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### 6.1.1 À lire si besoin
+{: .no_toc }
 
-* <https://fr.wikipedia.org/wiki/Ncurses#:~:text=ncurses%20(de%20l'anglais%20%C2%AB,'un%20mode%20semi%2Dgraphique.>
-* <https://arnaud-feltz.developpez.com/tutoriels/ncurses/?page=premier_pas>
+* [https://fr.wikipedia.org/wiki/Ncurses](https://fr.wikipedia.org/wiki/Ncurses){:target="_blank"}
+* [https://arnaud-feltz.developpez.com/tutoriels/ncurses/?page=premier_pas](https://arnaud-feltz.developpez.com/tutoriels/ncurses/?page=premier_pas){:target="_blank"}
 
+
+<!-- ###################################################################### -->
 ### 6.2 Article 2 de SOS
+{: .no_toc }
 
 Je te la fais courte
 
@@ -747,9 +974,9 @@ tar -xvf sos-code-art2.tgz
 cd sos-code-article2
 ```
 
-Mise à jour des variables `grub_dirs_common` et `sbin_grub_path` du fichier `../sos-code-article1/support/build-image.sh`.
+Mise à jour des variables `grub_dirs_common` et `sbin_grub_path` du fichier `../sos-code-article2/support/build-image.sh`.
 
-```
+```bash
 # grub_dirs_common= .................
 # sbin_grub_path= .................
 
@@ -767,24 +994,35 @@ qemu -m 256M --curses -fda fd.img
 
 Voilà ce que je vois.
 
-<div align="center">
-<img src="./assets/article2.webp" alt="SOS de l'article 2 dans qemu en mode curses : marques rouges en haut à gauche et message 40tude : Welcome From GRUB to SOS, RAM is 255MB" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/article2.webp"
+    alt="SOS de l'article 2 dans qemu en mode curses : marques rouges en haut à gauche et message 40tude : Welcome From GRUB to SOS, RAM is 255MB"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Article 2 en mode curses : les exceptions s'affichent, pas les IRQ du timer</figcaption>
+</figure>
 
 
 Comme dans l'article 2 on retrouve des marques rouges à gauche pour les exceptions liées aux divisions par 0.
 
 Cependant, je ne retrouve pas à droite les marques vertes qui comptent les IRQ matérielles du timer qui tourne à 100 Hz.
 
-M'en fout. Je suis trop content, je regarderai ça plus tard. Je suis presque sûr que c'est un problème d'affichage, de maping mémoire...
+M'en fout. Je suis trop content, je regarderai ça plus tard. Je suis presque sûr que c'est un problème d'affichage, de mapping mémoire...
 
+
+<!-- ###################################################################### -->
 ### 6.3 Article 2 de SOS, bis
+{: .no_toc }
 
 Je m'en doutais... Lorsque la VM lenny ne comporte qu'une console... Alors, quand on demande à QEMU d'exécuter SOS ça ratatouille un peu côté affichage. En effet, dans ce cas, QEMU met à la disposition de l'OS un affichage ncurses. De son côté SOS manque encore un peu de subtilité et attaque directement l'affichage vidéo via son mapping mémoire. Voir la dernière capture d'écran par exemple.
 
 Afin de lever le doute, voilà ce que j'ai fait.
 
+
+<!-- ---------------------------------------------------------------------- -->
 #### Duplication de la VM lenny128
+{: .no_toc }
 
 * Copie du répertoire `lenny128`
 * Je renomme la copie `lenny128X`
@@ -795,7 +1033,7 @@ Afin de lever le doute, voilà ce que j'ai fait.
     * Lui donner le nom `lenny128X`
     * Mettre en place un répertoire partagé avec le host Mint. J'ai appelé ce répertoire `shared_lenny128X`
 * Je lance la VM `lenny128X`
-* Je confirme que c'est une VM que j'ai copié
+* Je confirme que c'est une VM que j'ai copiée
 * Quand je suis sur le terminal je tape les commandes suivantes
 
 ```bash
@@ -813,9 +1051,9 @@ tar -xvf sos-code-art2.tgz
 cd sos-code-article2
 ```
 
-Mise à jour des variables `grub_dirs_common` et `sbin_grub_path` du fichier `../sos-code-article1/support/build-image.sh`.
+Mise à jour des variables `grub_dirs_common` et `sbin_grub_path` du fichier `../sos-code-article2/support/build-image.sh`.
 
-```
+```bash
 # grub_dirs_common= .................
 # sbin_grub_path= .................
 
@@ -833,9 +1071,14 @@ qemu -fda fd.img
 
 Tadaaa !
 
-<div align="center">
-<img src="./assets/article2_fonctionne.webp" alt="Fenêtre QEMU sous KDE dans la VM lenny128X : SOS de l'article 2 avec les marques rouges à gauche et vertes à droite, RAM is 127MB" width="900" loading="lazy"/>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/article2_fonctionne.webp"
+    alt="Fenêtre QEMU sous KDE dans la VM lenny128X : SOS de l'article 2 avec les marques rouges à gauche et vertes à droite, RAM is 127MB"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Sous X, QEMU affiche enfin les exceptions et les IRQ du timer</figcaption>
+</figure>
 
 
 On retrouve bien tous nos petits. Les exceptions à gauche en rouge et les IRQ du compteur en vert à droite. Ça clignote, c'est beau... En ces temps de préparation de Noyel me voilà tout "émouvé".
@@ -844,15 +1087,21 @@ Sérieux, je suis super content. Je vais pouvoir comparer des pommes avec des po
 
 Ah oui, sinon, pour arrêter SOS... Comme d'habitude maintenant, j'ouvre une nouvelle console, j'invoque la commande `top`. Ensuite je tape "`k`" puis le N° du PID de qemu. Enfin je reviens sur la console où j'avais appelé QEMU.
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Conclusion
 
-1. ~~Il faut que je relise et que je rajoute des captures d'écran. Ca manque.~~
+1. ~~Il faut que je relise et que je rajoute des captures d'écran. Ça manque.~~
 
 1. ~~Il faut que je comprenne mieux ces histoires de mémoire vidéo sur QEMU qui tourne lui même dans une VM...~~
 
 1. Tout ceci me confirme qu'en 2023 c'est de la perte de temps que de s'entêter à faire ce genre de truc. Grub 1 (aka Grub Legacy) n'existe plus, tout le monde est en Grub 2, ma Mint "normale" a des inodes de 256 octets... Bref, il n'y a plus grand chose qui matche.
 
-1. Par contre dans mon cas c'est nécessaire car j'ai besoin de pouvoir comparer SOS à SO2 (la version qui tourne sur Docker, via Grub 2 et dont l'assembleur est en NASM)
+1. Par contre dans mon cas c'est nécessaire car j'ai besoin de pouvoir comparer SOS à SOS2 (la version qui tourne sur Docker, via Grub 2 et dont l'assembleur est en NASM)
 
 *Allez, à plus et la suite au prochain épisode... Ce sera quand le code de l'épisode 2 tournera dans SOS2 aussi bien que celui-là. J'y suis presque, il manque juste (yaka, faukon) les exceptions que je loupe complètement.*
 
