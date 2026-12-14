@@ -8,7 +8,7 @@ parent: "Programmation"
 # nav_order: 4
 math: mathjax
 date: 2015-09-27 21:42:50
-last_modified_date: 2026-12-12 22:41:14
+last_modified_date: 2026-12-14 19:45:52
 ---
 
 # My Computer Science Vocabulary Page
@@ -1007,7 +1007,7 @@ Why add one? Because the intermediary is cheap to copy or to swap:
 
 The price: every level is one more memory access, often a cache miss, and one more thing to understand when reading the code. Hence the usual follow-up to Wheeler's quote: "...except for the problem of too many levels of indirection."
 
-See: [Pointer dereferencing](#pointer-dereferencing), [Rust Traits: Defining Character - 03]({%link docs/06_programmation/rust/015_traits/traits_03.md%}) for `Box<dyn Trait>` in action
+See: [Pointer dereferencing](#pointer-dereferencing), [Rust Traits: Defining Character - 07]({%link docs/06_programmation/rust/015_traits/traits_07.md%}#dynamic-sensor-creation) for `Box<dyn Trait>` in action
 
 
 
