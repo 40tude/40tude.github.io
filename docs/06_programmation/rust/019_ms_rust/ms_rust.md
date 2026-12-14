@@ -2,8 +2,8 @@
 published: true
 lang: en-US
 layout: default
-title: Microsoft Pragmatic Rust Guidelines with Claude
-description: Make Claude Code follow the Microsoft Pragmatic Rust Guidelines. Install the ms-rust plugin, test it, keep it up to date.
+title: "Claude Code Rust Skill: Microsoft Rust Guidelines Plugin"
+description: "Install a Claude Code Rust skill that makes Claude follow the Microsoft Pragmatic Rust Guidelines: one-command plugin, clippy lints, code reviewer, auto updates."
 image: docs/06_programmation/rust/019_ms_rust/assets/img00.webp
 twitter:
   card: summary_large_image
@@ -11,12 +11,12 @@ parent: Rust
 #math: mathjax
 nav_order: 600
 date               : 2025-11-19 01:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 01:13:54
 ---
 
 
 
-# Microsoft Pragmatic Rust Guidelines with Claude
+# Claude Code Rust Skills: Microsoft Pragmatic Rust Guidelines
 {: .no_toc }
 
 Make Claude Code follow the Microsoft Pragmatic Rust Guidelines, with a plugin we install in one command
