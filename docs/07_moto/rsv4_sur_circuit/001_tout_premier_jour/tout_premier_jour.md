@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 1
 date:               2021-12-30 22:21:34
-last_modified_date: 2026-12-12 11:36:26
+last_modified_date: 2026-12-14 23:26:15
 ---
 
 # {{ page.title }}
@@ -61,7 +61,7 @@ Sinon, pour être complet sur le sujet, la veille, après avoir vu cette vidéo 
 
 J'ai commandé un kit chez [Quad Lock](https://www.quadlockcase.eu/collections/shop-motorcycle){:target="_blank"}. En effet, j'avais apprécié celui que j'avais sur mon MT-07. Cette année, compte tenu de la moto et du téléphone (Samsung avec des accéléromètres très fragiles de partout) j'ai pris soin de prendre aussi un amortisseur de vibrations. J'en ai eu pour 98 €.
 
-L'idée, c'est que si je veux rouler l'esprit tranquille pendant le rodage (2 500 km, [voir cette page]({%link docs/07_moto/rsv4_sur_circuit/000_choix_moto_2021/2021_choisir_moto_piste.md%}){:target="_blank"} pour plus d'explications), j'ai besoin d'un GPS et plutôt que le système MIA d'Aprilia qui propose la musique, le téléphone, etc. Je préfère utiliser mon téléphone en mode GPS only.
+L'idée, c'est que si je veux rouler l'esprit tranquille pendant le rodage (2 500 km, [voir cette page]({%link docs/07_moto/rsv4_sur_circuit/000_choix_moto_2021/2021_choisir_moto_piste.md%}){:target="_blank"} pour plus d'explications), j'ai besoin d'un GPS et plutôt que le système MIA d'Aprilia qui propose la musique, le téléphone, etc., je préfère utiliser mon téléphone en mode GPS only.
 
 Bon allez, on s'égare, on s'égare... Après les papiers et la remise de la selle passager (😉) on descend voir la belle... Mon contact chez le concessionnaire m'avait déjà passé le manuel utilisateur (qu'elle en soit encore remerciée ici). J'ai donc eu l'occasion de le lire, de l'annoter etc. On a pu faire relativement court.
 
@@ -73,15 +73,15 @@ Bon allez, on s'égare, on s'égare... Après les papiers et la remise de la sel
 <!-- ###################################################################### -->
 ## À propos de la documentation...
 
-Franchement, je ne comprends pas pourquoi ce type de document (ainsi que le manuel d'atelier) ne sont pas en libre-service, au format pdf sur le site Aprilia. Pour être clair, je trouve cette attitude complètement nulle. C'est du marketing, de l'éducation, de l'évangélisation... C'est du bon sens, bon sang ! La doc est déjà écrite, traduite et imprimée. Qu'elle soit lue une fois, 1 million de fois ou jamais, les dépenses ont été faites et elles font partie du projet de la moto. Bref, à ce stade, la documentation est bien plus utile entre les mains des potentiels futurs clients et des utilisateurs plutôt qu'à traîner dans des cartons ou sur les disques durs d'un serveur... Ah oui, bien sûr, si on veut faire quelques économies je recommande de carrément supprimer la version papier et de ne plus proposer que la version pdf que tout le monde pourra mettre dans son téléphone. Cela va sans dire mais ça va toujours mieux en le disant : la version pdf en question est une version dans laquelle on peut effectuer des recherches, dans laquelle il y a des hyperliens pour aller d'une page à une autre facilement et qui s'imprime facilement au format A4. La base quoi...
+Franchement, je ne comprends pas pourquoi ce type de document (ainsi que le manuel d'atelier) n'est pas en libre-service, au format pdf sur le site Aprilia. Pour être clair, je trouve cette attitude complètement nulle. C'est du marketing, de l'éducation, de l'évangélisation... C'est du bon sens, bon sang ! La doc est déjà écrite, traduite et imprimée. Qu'elle soit lue une fois, 1 million de fois ou jamais, les dépenses ont été faites et elles font partie du projet de la moto. Bref, à ce stade, la documentation est bien plus utile entre les mains des potentiels futurs clients et des utilisateurs plutôt qu'à traîner dans des cartons ou sur les disques durs d'un serveur... Ah oui, bien sûr, si on veut faire quelques économies je recommande de carrément supprimer la version papier et de ne plus proposer que la version pdf que tout le monde pourra mettre dans son téléphone. Cela va sans dire mais ça va toujours mieux en le disant : la version pdf en question est une version dans laquelle on peut effectuer des recherches, dans laquelle il y a des hyperliens pour aller d'une page à une autre facilement et qui s'imprime facilement au format A4. La base quoi...
 
 
 <!-- ###################################################################### -->
 ### Notes
 {: .no_toc }
 
-* Je suis d'autant plus remonté que le "use+maintenance book" au format pdf existe et est gratuit. Cela dit, il n'est disponible au téléchargement qu'une fois qu'on a [rempli le formulaire](http://manuals.aprilia.com/){:target="_blank"} avec le numéro du cadre de sa moto. Autrement dit, les "bouffeurs de doc" comme moi qui n'ont pas encore réceptionné leur belle n'ont rien à se mettre sous la dent. C'est idiot.
-* En ce qui concerne le "Service Station Manual" (manuel d'atelier) là, il n'y a pas d'autre choix que d'aller sur le site d'un revendeur et de payer. Cela se passe sur le site de [AF1 Racing](https://www.af1racing.com/oem-aprilia-service-manual-for-21-rsv4-1100-2q000479){:target="_blank"}. Idem pour le schéma électrique. Il faut passer une seconde commande. Il n'y a pas de petits profits...
+* Je suis d'autant plus remonté que le "use+maintenance book" au format pdf existe et est gratuit. Cela dit, il n'est disponible au téléchargement qu'une fois qu'on a [rempli le formulaire](https://manuals.aprilia.com/){:target="_blank"} avec le numéro du cadre de sa moto. Autrement dit, les "bouffeurs de doc" comme moi qui n'ont pas encore réceptionné leur belle n'ont rien à se mettre sous la dent. C'est idiot.
+* En ce qui concerne le "Service Station Manual" (manuel d'atelier) là, il n'y a pas d'autre choix que d'aller sur le site d'un revendeur et de payer. Cela se passe sur le site d'[AF1 Racing](https://www.af1racing.com/oem-aprilia-service-manual-for-21-rsv4-1100-2q000479){:target="_blank"}. Idem pour le schéma électrique. Il faut passer une seconde commande. Il n'y a pas de petits profits...
 
 Si un jour le salon de la moto revient à Paris j'irai peut-être dire 2 mots sur le stand Aprilia. Ça ne servira à rien mais au moins ça me soulagera...
 
@@ -89,7 +89,7 @@ Bon allez, raconte la suite... Mon interlocutrice me recommande d'être très pr
 
 Prudent, Philippe, prudent... Va pas te gaufrer en descendant du trottoir. Prudent Philippe, prudent... Ne va pas te louper au freinage du premier feu rouge... Prudent Philippe, prudent, va pas te mettre au tas en faisant le tour du rond-point... Bon j'abrège, il n'y a que 5 litres d'essence, j'arrive tant bien que mal à une pompe à essence.
 
-Là, un mot de contexte s'impose car tout le monde n'a pas l'honneur ni le plaisir de vivre en région parisienne... On est au Blanc-Mesnil, en face de la cité des Quatre Tours... Pensez au film [Bac Nord](https://www.allocine.fr/film/fichefilm_gen_cfilm=274530.html){:target="_blank"} et/ou à l'image d'Épinal que vous pouvez avoir des quartiers Nord de Marseille... Moi, de mon côté, j'ai toujours la banane, j'ai 14 ans d'âge mental et je suis aussi heureux que le jour où j'ai mis mes fesses sur mon premier [Yamaha TY 50](https://www.yamahaty.com/ty50/ty50.html){:target="_blank"}.
+Là, un mot de contexte s'impose car tout le monde n'a pas l'honneur ni le plaisir de vivre en région parisienne... On est au Blanc-Mesnil, en face de la cité des Quatre Tours... Pense au film [Bac Nord](https://www.allocine.fr/film/fichefilm_gen_cfilm=274530.html){:target="_blank"} et/ou à l'image d'Épinal que tu peux avoir des quartiers Nord de Marseille... Moi, de mon côté, j'ai toujours la banane, j'ai 14 ans d'âge mental et je suis aussi heureux que le jour où j'ai mis mes fesses sur mon premier [Yamaha TY 50](https://www.yamahaty.com/ty50/ty50.html){:target="_blank"}.
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
@@ -152,7 +152,7 @@ L'après-midi je suis parti rouler. En mode télégraphique voici mes notes. Si 
 * Je n'ai aucun souci pour trouver le point mort. J'ai lu des trucs là-dessus mais franchement je n'ai rien remarqué...
 * Pour soulager les bras faut vraiment se pencher (buste posé sur le réservoir) mais du coup, sur route, à 80 km/h ça le fait moyen...
 * Je trouve que les leviers d'embrayage et de frein sont beaucoup trop hauts. En fait, j'ai mal aux poignets car sur route, les mains ne sont pas dans l'alignement des avant-bras. Les poignets sont cassés. Faudra voir sur circuit mais, au freinage, on a le buste relevé, les bras tendus, le regard sur le point de mise sur l'angle et si les doigts doivent chercher le levier de frein, ça ne va pas le faire.
-  Plus embêtant, il n'y a pas de place pour abaisser les leviers. Ils touchent tout de suite le carénage et/ou on ne peut pas tourner le guidon. Ça va être embêtant cette histoire... Mr l'ingénieur de chez Aprilia, tu peux aller faire un tour chez Dave Moss s'il te plait ? Merci tu es gentil 😊
+  Plus embêtant, il n'y a pas de place pour abaisser les leviers. Ils touchent tout de suite le carénage et/ou on ne peut pas tourner le guidon. Ça va être embêtant cette histoire... Mr l'ingénieur de chez Aprilia, tu peux aller faire un tour chez Dave Moss s'il te plaît ? Merci tu es gentil 😊
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -270,10 +270,10 @@ Tiens, à propos de la documentation... Je parle du "use + maintenance book", se
 
 * p 37 - Point 11. Vas-y, explique-moi en français ce que la phrase est censée vouloir dire. C'est du Google Trad ou du DeepL ? Ça ne veut rien dire cette phrase. Je crois comprendre que ça veut parler de cartographie mais franchement... Y a un mec qui a relu ce truc ou pas ?
 * p 51 - La doc mentionne un mode COMMUTE dont il n'est fait référence nulle part ailleurs. Bref, c'est l'effet [Zone 51](https://fr.wikipedia.org/wiki/Zone_51){:target="_blank"} de la page 51... Faudrait corriger. À mon avis ça vient d'une autre moto ou d'une autre langue (sans doute US).
-* p 51 - Il est dit que le mode SPORT est personnalisable. À mon avis c'est faux c'est le mode USER qui est personnalisable. Voir la fig 2.03 p 54 ainsi que la colonne "Chaussée" du tableau p 153.
+* p 51 - Il est dit que le mode SPORT est personnalisable. À mon avis c'est faux, c'est le mode USER qui est personnalisable. Voir la fig 2.03 p 54 ainsi que la colonne "Chaussée" du tableau p 153.
 * p 103 "Insert Key 1". Ce n'est pas clair. On parle d'une clé physique ou d'un premier code à saisir. Je n'ai pas bien compris.
 
-Attention, je ne jette pas la pierre. Concevoir, écrire et maintenir une documentation c'est compliqué. Cela dit, les rédacteurs techniques d'Aprilia pourraient peut-être noter que si le manuel en question était disponible en ligne (format HTML) il pourrait être beaucoup plus facilement maintenu. On détecte une erreur, une coquille... Pas de problème, on corrige la page HTML et zou on passe à autre chose. Une page de la documentation ayant été modifiée, cela déclenche automatiquement tout un ensemble d'actions (relecture, approval de mise en ligne etc.) et, entre autres, la génération d'une nouvelle version de la doc au format pdf. On peut même imaginer que ceux qui auront donné leur adresse mail pour télécharger gratuitement le manuel reçoivent un mail leur indiquant qu'une mise à jour de la doc est disponible. De plus, si une personne souhaite télécharger la version pdf gratuite de la documentation, il obtient toujours la version corrigée, à jour. Le bonheur quoi !
+Attention, je ne jette pas la pierre. Concevoir, écrire et maintenir une documentation c'est compliqué. Cela dit, les rédacteurs techniques d'Aprilia pourraient peut-être noter que si le manuel en question était disponible en ligne (format HTML) il pourrait être beaucoup plus facilement maintenu. On détecte une erreur, une coquille... Pas de problème, on corrige la page HTML et zou on passe à autre chose. Une page de la documentation ayant été modifiée, cela déclenche automatiquement tout un ensemble d'actions (relecture, approval de mise en ligne etc.) et, entre autres, la génération d'une nouvelle version de la doc au format pdf. On peut même imaginer que ceux qui auront donné leur adresse mail pour télécharger gratuitement le manuel reçoivent un mail leur indiquant qu'une mise à jour de la doc est disponible. De plus, si une personne souhaite télécharger la version pdf gratuite de la documentation, elle obtient toujours la version corrigée, à jour. Le bonheur quoi !
 
 Ci-dessous, dans le bas de l'image, il faut remarquer le trou dans la patte en alu. C'est là-dedans que s'insère l'axe du capot de selle qu'il faut sortir en premier.
 
@@ -359,4 +359,4 @@ J'atteins enfin la batterie Lithium qui était l'objectif de cette escapade sous
 </figure>
 
 
-Hou là... Mais c'est l'heure de dîner... Bon allez la suite au prochain numéro et d'ici là relisez les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} ou faites des squats afin de préparer le ski et/ou les roulages du printemps.
+Hou là... Mais c'est l'heure de dîner... Bon allez la suite au prochain numéro et d'ici là relis les [notes de pilotage]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} ou fais des squats afin de préparer le ski et/ou les roulages du printemps.
