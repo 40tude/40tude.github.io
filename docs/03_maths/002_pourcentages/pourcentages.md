@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Pourcentages, croissance, gestion des ressources - 00"
 description: "Mamie, Marty et 1 000 € placés à 5% pendant 35 ans : ce que veut vraiment dire un pourcentage, les intérêts composés et la règle du 70."
-image: docs/03_maths/002_pourcentages/assets/image-50.webp
+image: docs/03_maths/002_pourcentages/assets/image-45.webp
 twitter:
   card: summary_large_image
 parent: "Maths"

@@ -12,7 +12,7 @@ parent: "Simple OS"
 nav_order: 2.2
 #math: mathjax
 date:               2025-02-12 00:24:00
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 # {{ page.title }}
@@ -36,12 +36,12 @@ last_modified_date: 2026-12-14 10:17:04
 > La série continue ensuite avec l'[Episode 1]({%link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md%}).
 
 
-<figure style="max-width: 225px; margin: auto; text-align: center;">
-<img src="./assets/image-2.webp"
-    alt="Logo de SOS Fantômes 2 : le fantôme barré fait un V avec deux doigts, clin d'oeil au 2 de SOS2"
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/image-26.webp"
+    alt="Fenêtre QEMU lancée avec 512 Mo : SOS2 affiche le magic number, le chargeur GRUB 2.06-13+deb12u1, mem_lower 639 KB et mem_upper 523136 KB"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>SOS2, clin d'œil au 2 de SOS Fantômes</figcaption>
+<figcaption>SOS2 affiche aussi le nom du chargeur de démarrage</figcaption>
 </figure>
 
 

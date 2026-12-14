@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:03:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -55,11 +55,11 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img00.webp"
-    alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
+<img src="./assets/img18.webp"
+    alt="Gain de 5 500 € placés à 10% sur 52 ans, avec et sans 0.2% de frais annuels"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
+<figcaption>5 500 € pendant 52 ans à 10 % : environ 700 k€ de gain, frais déduits</figcaption>
 </figure>
 
 

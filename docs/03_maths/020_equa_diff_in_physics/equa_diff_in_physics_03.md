@@ -12,7 +12,7 @@ parent: "Maths"
 # nav_order: 36
 math: mathjax
 date:               2026-03-20 08:03:00
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -56,13 +56,13 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 
-<figure style="max-width: 900px; margin: auto; text-align: center;">
+<figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
-    src="./assets/img00.webp"
-    alt="A spaceship flies along a glowing golden trajectory through deep space, among many faint curved paths swirling around it."
+    src="./assets/img01.webp"
+    alt="An astronaut on a rocky alien ridge looks at many glowing paths winding through a canyon toward a lit doorway, one of them brighter than the others."
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Among infinitely many possible trajectories, nature selects the one that extremizes the action.</figcaption>
+<figcaption>Different paths to get back to base, but only one is the most efficient.</figcaption>
 </figure>
 
 

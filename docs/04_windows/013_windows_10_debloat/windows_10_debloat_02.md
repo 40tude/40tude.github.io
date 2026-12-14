@@ -11,7 +11,7 @@ twitter:
 parent: "Windows"
 #math: mathjax
 date: 2022-11-28 19:18:38
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 # {{ page.title }}
@@ -36,11 +36,11 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/image-75_1.webp"
-    alt="Boîte de dialogue Exécuter ouverte avec WIN + R, champ Ouvrir vide, au-dessus de la barre des tâches"
+<img src="./assets/image-129.webp"
+    alt="Autoruns, onglet Drivers : la ligne dg_ssudbus en jaune, fichier introuvable, au milieu des pilotes"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>WIN + R ouvre la boîte Exécuter</figcaption>
+<figcaption>En jaune, un pilote dont le fichier est introuvable</figcaption>
 </figure>
 
 

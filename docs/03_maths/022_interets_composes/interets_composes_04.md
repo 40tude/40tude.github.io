@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-11-10 11:04:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -56,11 +56,11 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img00.webp"
-    alt="Une surface de gain en 3D projetée en hologramme, avec ses dérivées partielles"
+<img src="./assets/img21.webp"
+    alt="Simulation du PEA de Marty de 18 à 100 ans : capital en euros courants et constants, puis complément de retraite mensuel net"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Le gain, une surface à plusieurs paramètres</figcaption>
+<figcaption>Le PEA de Marty de 18 à 100 ans : capital et complément de retraite</figcaption>
 </figure>
 
 

@@ -12,7 +12,7 @@ twitter:
 parent: "Divers"
 #math: mathjax
 date               : 2025-08-31 07:01:00
-last_modified_date : 2026-12-14 10:17:04
+last_modified_date : 2026-12-14 10:28:02
 ---
 
 # {{ page.title }}
@@ -52,12 +52,12 @@ last_modified_date : 2026-12-14 10:17:04
 - Exemple frappant : le régime des fonctionnaires d'État verse environ 60 Mds€ de pensions pour 19 Mds€ de cotisations des agents.
 
 
-<figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/img_00.webp"
-    alt="Affiche Le déficit de la République, un homme en costume bras croisés sous une pluie de billets, 1000 milliards, 3 coupables, 80/20"
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img_04.webp"
+    alt="Graphique des effectifs de la fonction publique en France de 1914 à 2022, de moins de 1 million à environ 6 millions"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Trois postes pour 1000 milliards : l'analyse 80/20 de cette série.</figcaption>
+<figcaption>Le point 2022 sort nettement de la tendance des décennies précédentes.</figcaption>
 </figure>
 
 

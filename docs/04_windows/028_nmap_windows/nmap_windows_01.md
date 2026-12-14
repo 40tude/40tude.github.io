@@ -12,7 +12,7 @@ parent: "Windows"
 # nav_order: 36
 date:               2026-11-16 12:01:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -61,11 +61,11 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img00.webp"
-    alt="Une box internet vue comme une forteresse, avec un radar qui balaye le réseau local"
+<img src="./assets/img08a.webp"
+    alt="nmap -Pn -T4 -p- sur l'IP publique : ports 80 et 443 open, 5 ports closed, tout le reste filtered"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Ma box est-elle vraiment une forteresse ?</figcaption>
+<figcaption>Scan complet des 65 535 ports TCP depuis l'extérieur</figcaption>
 </figure>
 
 

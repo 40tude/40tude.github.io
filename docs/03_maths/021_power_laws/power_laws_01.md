@@ -13,7 +13,7 @@ parent: "Maths"
 math: mathjax
 date:               2026-04-10 15:01:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -67,11 +67,12 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
-<img src="./assets/img00.webp"
-    alt="A bald villain in a grey suit strokes a hairless cat in a pink lair, flanked by armed women in pink dresses and henchmen in sunglasses"
+<img
+    src="./assets/img08.webp"
+    alt="Two panels comparing 2x to the 1.5 and 2e to the 0.15x: straight power law on the log-log plot, straight exponential on the log-linear plot"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Muahaha… I don’t rule the world. I just control the tail.</figcaption>
+<figcaption>The log-log trick: each family becomes a straight line on its own axes</figcaption>
 </figure>
 
 

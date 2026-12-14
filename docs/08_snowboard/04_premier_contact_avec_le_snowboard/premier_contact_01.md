@@ -16,7 +16,7 @@ nav_order: 4.1
 date:               2015-01-11 23:15:28
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-14 10:08:37
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 
@@ -39,13 +39,13 @@ last_modified_date: 2026-12-14 10:08:37
 
 
 
-<figure style="max-width: 600px; margin: auto; text-align: center;">
+<figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
-    src="./assets/img00.webp"
-    alt="Snowboardeuse de profil, la planche en bois sous le bras, sur fond de ciel bleu"
+    src="./assets/deraper.webp"
+    alt="Snowboarder de dos face à la montagne, la planche en travers de la pente, qui dérape"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>Premier contact avec la board</figcaption>
+<figcaption>Dérapage face à la montagne, sur la carre côté orteils.</figcaption>
 </figure>
 
 

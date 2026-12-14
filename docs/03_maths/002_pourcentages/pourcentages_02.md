@@ -5,7 +5,7 @@ lang: fr
 layout: default
 title: "Pourcentages, croissance, gestion des ressources - 02"
 description: "Pétrole, cuivre et 1% de croissance par an : combien de temps durent vraiment les ressources non renouvelables quand la consommation augmente ?"
-image: docs/03_maths/002_pourcentages/assets/image-50.webp
+image: docs/03_maths/002_pourcentages/assets/image-45.webp
 twitter:
   card: summary_large_image
 parent: "Maths"

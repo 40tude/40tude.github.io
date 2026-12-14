@@ -12,7 +12,7 @@ parent: "Divers"
 nav_order: 2.1
 #math: mathjax
 date: 2019-04-19 19:39:53
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 # {{ page.title }}
@@ -36,11 +36,11 @@ last_modified_date: 2026-12-14 10:17:04
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
-<img src="./assets/img1.webp"
-    alt="Coureur athlétique en maillot jaune fluo qui court dans les herbes en montagne"
+<img src="./assets/img26.webp"
+    alt="Rocky en survêtement gris qui court, le poing levé, dans le film Rocky"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>On part de zéro : pas besoin de ressembler à ce coureur pour s'y mettre</figcaption>
+<figcaption>Le survêtement façon Rocky fera très bien l'affaire le premier mois</figcaption>
 </figure>
 
 

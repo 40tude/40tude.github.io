@@ -12,7 +12,7 @@ parent: "Simple OS"
 nav_order: 2.1
 #math: mathjax
 date:               2025-02-12 00:23:00
-last_modified_date: 2026-12-14 10:17:04
+last_modified_date: 2026-12-14 10:28:02
 ---
 
 # {{ page.title }}
@@ -36,12 +36,12 @@ last_modified_date: 2026-12-14 10:17:04
 > La série continue ensuite avec l'[Episode 1]({%link docs/02_simple_os/001_sos_2_le_retour_20_ans_apres_episode_1/sos_2_le_retour_20_ans_apres_episode_1.md%}).
 
 
-<figure style="max-width: 225px; margin: auto; text-align: center;">
-<img src="./assets/image-2.webp"
-    alt="Logo de SOS Fantômes 2 : le fantôme barré fait un V avec deux doigts, clin d'oeil au 2 de SOS2"
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/image-13.webp"
+    alt="Explorateur VSCode : le dossier bootstrap contient multiboot_header.asm, multiboot.asm et les anciens fichiers renommés en .bak"
     style="max-width: 100%; height: auto;"
 />
-<figcaption>SOS2, clin d'œil au 2 de SOS Fantômes</figcaption>
+<figcaption>Les anciens fichiers de bootstrap mis de côté, les deux nouveaux fichiers NASM créés</figcaption>
 </figure>
 
 
