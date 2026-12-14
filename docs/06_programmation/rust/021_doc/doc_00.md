@@ -8,7 +8,7 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 16:39:14
+last_modified_date: 2026-12-14 16:50:00
 ---
 
 
@@ -145,7 +145,7 @@ Like on ski slopes, colors tell the difficulty. The series has **3 parts**, spre
 | 🔴 Part 3: Advanced Patterns | Difficult | [05]({%link docs/06_programmation/rust/021_doc/doc_05.md%}), [06]({%link docs/06_programmation/rust/021_doc/doc_06.md%}) | Associated types, lifetimes, `?Sized`, marker traits | Those who dig into the docs of crates like `serde` or `tokio` |
 
 {: .important }
-> Just starting with Rust? Read Part 1 (Episodes 00 to 03), then stop. Write code, hit your first walls, and come back for Parts 2 and 3 a few weeks later: the same lines will make much more sense. No shame in that, Rust is a big language and nobody learns it in one go.
+> Just starting with Rust? Read Part 1 (Episodes [00]({%link docs/06_programmation/rust/021_doc/doc_00.md%}) to [03]({%link docs/06_programmation/rust/021_doc/doc_03.md%})), then stop. Write code, hit your first walls, and come back for Parts 2 and 3 a few weeks later: the same lines will make much more sense. No shame in that, Rust is a big language and nobody learns it in one go.
 
 Each part ends with **exercises**, in [Episode 03]({%link docs/06_programmation/rust/021_doc/doc_03.md%}), [Episode 04]({%link docs/06_programmation/rust/021_doc/doc_04.md%}) and [Episode 06]({%link docs/06_programmation/rust/021_doc/doc_06.md%}). Each exercise comes with its **solution**, folded below it so that we are not tempted to peek too early (you never saw my wife doing a crossword puzzle). Try first, then check. The solutions are also in the Cargo project of the series, presented in the setup below.
 
