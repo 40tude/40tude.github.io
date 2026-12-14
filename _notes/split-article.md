@@ -49,3 +49,4 @@ Détail complet : `.claude/skills/split-article/checklist.md`.
 | 2026-12-13 | course-a-pied | 2 (3719, 1852) | `d9a8d0ed` | Refresh avant (`eba0cd6f`, #101). Déséquilibré : "Courir en 5/5" est un seul `##` de ~3 350 mots. Ép. 00 sans copie de héros, img1 rendue eager (`0d00b821`). |
 | 2026-12-14 | 50-percent-dev | 2 (1448, 2994) | `b217de2c` | Refresh avant (`06478023`, #102). Coupe données / conséquences, ép. 00 < 2 000 mots. Conclusion en double retirée ensuite (`66b2a5ee`). Ép. 01 sans copie de héros, img05 eager. |
 | 2026-12-14 | power-laws | 2 (2080, 2850) | `5dde4817` | Refresh avant (`50c02d30`, #103). Coupe exemples / théorie après « The General Recipe ». Héros ép. 01 = img08. TL;DR ép. 01 garde les 7 puces d'origine. |
+| 2026-12-14 | ms-rust | 2 (2155, 2573) | `4f3aca1a` | Refresh avant (`1ceeec54`, #104). Coupe utilisateur / mainteneur avant `## 6`. Ép. 01 sans figure : image et héros reprennent img36_02. Ancre de `ms_rust_history.md` corrigée. |
