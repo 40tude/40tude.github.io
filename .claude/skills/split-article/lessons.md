@@ -10,6 +10,16 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 errors: displayed reading time of a code-heavy series. Jekyll's
+  `number_of_words` counts the rendered HTML, highlighted code included (its `<span class>`
+  attributes too): 1.4 to 1.7 times the Markdown words. To plan on the displayed time,
+  build locally, split each built page on `<h2 ` and count whitespace tokens per section
+  (minutes = (words - 180 + 225) / 225, floored); it matched the displayed times within
+  1 min. Markdown counts underestimate.
+* 2026-12-14 errors: after the split, check the anchors on the built HTML with a script:
+  every `href="#..."` must have its `id` in the same page, every `errors_NN#...` its `id` in
+  the target page. A same-page link (`[Solution to Exercice #2](#solution-to-exercice-2)`)
+  whose section moved to the next episode was only caught that way, not by grep.
 * 2026-12-14 doc (author): re-split of a series already in episodes (5 -> 7). Treat the
   whole series as one long article: renumber the files (`doc_00` to `doc_06`), keep the
   existing `date` values (new files only get +N min), renumber the side files that carry
