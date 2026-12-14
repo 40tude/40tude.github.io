@@ -11,7 +11,7 @@ twitter:
 parent: "RSV4 sur circuit"
 nav_order: 1.1
 date:               2021-12-30 22:22:34
-last_modified_date: 2026-12-14 23:30:14
+last_modified_date: 2026-12-15 00:02:10
 ---
 
 # {{ page.title }}
@@ -54,7 +54,7 @@ Dans l'[épisode précédent]({%link docs/07_moto/rsv4_sur_circuit/001_tout_prem
 
 Je suis de retour à la maison en fin d'après-midi et j'attaque un premier nettoyage de la moto. En fait, c'est un bon prétexte pour faire le tour de la miss.
 
-Une jauge... Sans rire... À mon avis c'est une obligation corporate pour coller à l'image de marque Piaggio. Je rigole... Le prenez pas mal mais bon, je n'en avais pas vu sur une moto depuis un bail.
+Une jauge... Sans rire... À mon avis c'est une obligation corporate pour coller à l'image de marque Piaggio. Je rigole... Le prenez pas mal mais bon, j'en avais pas vu sur une moto depuis un bail.
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img05.webp"
