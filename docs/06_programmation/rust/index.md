@@ -5,7 +5,7 @@ title: "Rust"
 parent: "Programmation"
 # math: mathjax
 date:               2025-03-27 13:00:00 +0000
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-14 01:25:42
 #last_modified_date: 2025-01-05 14:00:00 +0000
 nav_order: 0
 permalink: /rust/
@@ -97,7 +97,7 @@ How to structure an application so that it stays easy to change. Read these in o
 
 Working with AI coding assistants on Rust projects.
 
-* [Microsoft Pragmatic Rust Guidelines with Claude]({%link docs/06_programmation/rust/019_ms_rust/ms_rust.md%}): install the ms-rust plugin so that Claude Code follows the guidelines, and keep it up to date. The [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}) tells how it started.
+* [Claude Code Rust Skills: Microsoft Pragmatic Rust Guidelines]({%link docs/06_programmation/rust/019_ms_rust/ms_rust.md%}): install the ms-rust plugin so that Claude Code follows the guidelines, and keep it up to date. The [History page]({%link docs/06_programmation/rust/019_ms_rust/ms_rust_history.md%}) tells how it started.
 * [Spec-Driven Development with Rust and GitHub Spec Kit]({%link docs/06_programmation/rust/027_speckit/speckit.md%}): build and evolve a small Axum web app from specs.
 
 ## Practice
