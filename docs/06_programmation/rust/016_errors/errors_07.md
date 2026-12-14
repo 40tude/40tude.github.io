@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 327
 date               : 2025-09-20 18:07:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:29:27
 ---
 
 
@@ -153,7 +153,7 @@ Caused by:
 
 **Alice:** OK... But could you show me how we should modify one of the previous code, you know, the one where we were reading JSON config file.
 
-**Bob:** Ah, yes, you're right. Let's rework `ex17.rs` to see the impact and benefices. Tadaa!:
+**Bob:** Ah, yes, you're right. Let's rework `ex17.rs` to see the impact and benefits. Tadaa!:
 
 ```rust
 // ex21.rs
@@ -230,7 +230,7 @@ In VSCode, open `ex21.rs` and `ex17.rs` side by side and compare both contents. 
 </div>
 
 * `ex21.rs` is shorter but this is not the point.
-* `ConfigError` and its implementations has disappear because it is no longer needed.
+* `ConfigError` and its implementations have disappeared because they are no longer needed.
 * Pay attention to `.with_context()` in `load_or_init()`.
     * It is similar to `.context()` and the string [literals]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals).
     * It takes a closure that returns a String.
@@ -240,7 +240,7 @@ In VSCode, open `ex21.rs` and `ex17.rs` side by side and compare both contents. 
 This is typically what we need in binaries. Ok, let's read the code:
 
 * In the initial version `ex17.rs` we had `fn load_config(path: &str) -> Result<Config, ConfigError> {...}`
-* Now we have `fn load_or_init(path: &str) -> Result<Config> {...}` where `Result` is a type alias so that the signature should be read as `fn load_config(path: &str) -> std::result::Result<Config, anyhow::Error>`
+* Now we have `fn load_config(path: &str) -> Result<Config> {...}` where `Result` is a type alias so that the signature should be read as `fn load_config(path: &str) -> std::result::Result<Config, anyhow::Error>`
 * `anyhow` implement `From<E>` for all `E` that implement `std::error::Error + Send + Sync + 'static`
 * If any error happen during `read_to_string()` then the `?` operator converts the error from `std::io::Error` to `anyhow::Error` (idem for `serde_json::Error` from `serde_json::from_str`)
 
@@ -249,10 +249,10 @@ This is typically what we need in binaries. Ok, let's read the code:
 
 Now the tricky part is in `load_or_init()`:
 
-* Its signature should be read as `fn load_or_init(path: &str) -> Result<Config, , anyhow::Error>`
+* Its signature should be read as `fn load_or_init(path: &str) -> Result<Config, anyhow::Error>`
 * On error, we must downcast the `anyhow::Error` and check if it is an `io::Error`. If it is the case we check if it is an `ErrorKind::NotFound`...
 * This is not really fun, I agree.
-* In fact I wanted to keep the logic of `load_or_init()` the same. Since it now receives  `Result<Config, , anyhow::Error>` and not a `Result<Config, ConfigError>` we have some work to do to retrieve the 3 kinds of error (not found, access, invalid json).
+* In fact I wanted to keep the logic of `load_or_init()` the same. Since it now receives  `Result<Config, anyhow::Error>` and not a `Result<Config, ConfigError>` we have some work to do to retrieve the 3 kinds of error (not found, access, invalid json).
 * Concerning `main()` except the signature there is no change.
 
 
@@ -574,7 +574,7 @@ fn main() -> Result<()> {
 ```
 
 * The code of the client (`main()`) remains unchanged.
-* Changes occurs in the API and the biggest one is in `ConfigError` `enum` definition.
+* Changes occur in the API and the biggest one is in `ConfigError` `enum` definition.
 
 ```rust
     #[derive(Debug, Error)]
@@ -587,12 +587,12 @@ fn main() -> Result<()> {
     }
 ```
 
-* The directive `#[error...` and `#[from...` make the macro generates concrete implementations at compile time, and then the `?` in `load_config()` uses those implementations via static conversions.
+* The directive `#[error...` and `#[from...` make the macro generate concrete implementations at compile time, and then the `?` in `load_config()` uses those implementations via static conversions.
 * This is why we no longer need the `impl fmt::Display for ConfigError{...}` nor the `impl Error for ConfigError {}`.
 * The signature of `load_config()` can be simplified
 * Idem for the signature of `load_or_init()`. In addition the `map_err()` can be removed.
 
-At the end we have an API and a consumer. In the API, we delegate to `thiserror` the writing of the implementations. I hope your understand the refactoring process that bring us from `ex17.rs` to `ex24.rs` one step after the other. I hope you enjoyed to read complete code at each step.
+At the end we have an API and a consumer. In the API, we delegate to `thiserror` the writing of the implementations. I hope you understand the refactoring process that bring us from `ex17.rs` to `ex24.rs` one step after the other. I hope you enjoyed to read complete code at each step.
 
 
 

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 331
 date               : 2025-09-20 18:11:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:29:27
 ---
 
 
@@ -121,7 +121,7 @@ pub use self::error::{Error, Result};
 
 * Since I want to call `list_files()` from `main()` I "put" the `files` module in the `lib`
 * `main()` returns a `Result<()>` so I "put" the error module in the `lib` as well
-* So far there is no need to copy/paste the code from `files/listings.rs` into `lib.rs`. Indeed if tomorrow the app grows, I will write more code in more modules and I will simply list the modules in `lib.rs`.
+* So far there is no need to copy/paste the code from `files/listing.rs` into `lib.rs`. Indeed if tomorrow the app grows, I will write more code in more modules and I will simply list the modules in `lib.rs`.
 
 * At this point, if I compare V2 on the left versus V1 of the file `main.rs` here is what I can see:
 
@@ -130,10 +130,10 @@ pub use self::error::{Error, Result};
 <!-- <span>Optional comment</span> -->
 </div>
 
-* The lines `mod error;` and `mode files;` have been moved to `lib.rs`. The modules `error` and `files` are now in the lib namespace.
+* The lines `mod error;` and `mod files;` have been moved to `lib.rs`. The modules `error` and `files` are now in the lib namespace.
 * One **point of attention:** In previous versions, the code was monolithic, all the modules were children of the same root, all symbols were accessible within the same namespace. This is why, in `main.rs`, a line like `use crate::files::listing;` allowed us to call `listing::list_files()`. `crate` was pointing to the crate being built, the binary crate.
 * But this is no longer the case. Indeed `list_files()` is now in the library namespace.
-* This is why, since the library is linked to the binary I need to write `use step_02::files::listing;` where `step_02` is the name of the library (which is the same as the name of the binary. I know, this does'nt help much...)
+* This is why, since the library is linked to the binary I need to write `use step_02::files::listing;` where `step_02` is the name of the library (which is the same as the name of the binary. I know, this doesn't help much...)
 
 And that's it. It builds and run like a charm...
 
@@ -199,7 +199,7 @@ What is your second question?
 pub use self::error::{Error, Result};
 ```
 
-You did'nt say a word about it while in the last screenshot above I see the following comment:
+You didn't say a word about it while in the last screenshot above I see the following comment:
 
 ```rust
 use step_02::Result; // uses the re-export from the lib.rs
@@ -239,11 +239,11 @@ Would you be so kind as to explain to an 800-year-old Jedi why you wrote these l
         ```
         * With this, 2 things happens
             1. With `use self::error::{Error, Result};` all child modules of the library crate can use `Result` as if it was declared at the top of the module tree (I can write `crate::Result` instead of `crate::error::Result`). This is what is done in `listing.rs`
-            1. With the `pub` access specifier, `Result` and `Error` are accessible from code linked with the library. The binary crate of the package for example. This is why in `main.rs` I first create a shorcut to Result in the library (see `use step_02::Result;`)  and then use it locally (see `write fn main() -> Result<()> {...}`).
+            1. With the `pub` access specifier, `Result` and `Error` are accessible from code linked with the library. The binary crate of the package for example. This is why in `main.rs` I first create a shortcut to Result in the library (see `use step_02::Result;`)  and then use it locally (see `write fn main() -> Result<()> {...}`).
 
 **Bob:** Not to split hairs here, but if the shortcut lives in `lib.rs`, why duplicate it in `main.rs`?
 
-**Alice:** This is exactly what I did but it does'nt work. Indeed without the shortcut `use step_02::Result;` in `main.rs`, this is the `Result<T,E>` from the std lib which is used and the compiler is not happy. See by yourself:
+**Alice:** This is exactly what I did but it doesn't work. Indeed without the shortcut `use step_02::Result;` in `main.rs`, this is the `Result<T,E>` from the std lib which is used and the compiler is not happy. See by yourself:
 
 ```
 fn main() -> Result<()> {
@@ -277,7 +277,7 @@ So in `main.rs` the shortcut "overwrite" the `default Result<T, E>`
 
 
 
-**Bob:** Splendid! Did you notice we did'nt yet talk about error handling? First, let's set the problem then we will work on one possible option.
+**Bob:** Splendid! Did you notice we didn't yet talk about error handling? First, let's set the problem then we will work on one possible option.
 
 * I let you copy/paste/rename of the previous directory (`03_project`)
 * Think to update the package name in `Cargo.toml` (`name = "step_03"`)
@@ -344,7 +344,7 @@ fn main() -> Result<()> {
 
 We will keep our methodology and make one step at a time. Based on our experience in `list_files()`, in a first step we will make sure the app can report all kind of I/O errors as well as custom error messages based on strings of chars (String or string [literal]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#literals)). Let me show you how...
 
-So far `errors.rs` look like this:
+So far `error.rs` looks like this:
 
 ```rust
 // error.rs

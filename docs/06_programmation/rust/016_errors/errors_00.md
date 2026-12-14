@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:29:27
 ---
 
 <!--
@@ -193,7 +193,7 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
 
 
 
-**Alice:** Um... This is may be a silly question but, if I know my function can succeed or fail, can it returns `Result<T, E>`.
+**Alice:** Um... This may be a silly question but, if I know my function can succeed or fail, can it return `Result<T, E>`?
 
 **Bob:** Yes, absolutely! Returning a `Result<T, E>` is not limited to functions of the std library. Oh, by the way, do you know how to read the [documentation of the std lib?]({%link docs/06_programmation/rust/021_doc/doc_00.md%}){:target="_blank"}. Anyway... All your functions, even `main()` can return `Result<T, E>` and it is a very good practice. Before writing any function code, ask yourselves "can this function fail? Should it return `Result<T, E>` (or `Option<T>`)?". Then work on the rest of the function's signature.
 
@@ -224,9 +224,9 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
 
 
 
-**Alice:** This is may be too early but how can I opt to abort immediately?
+**Alice:** This may be too early but how can I opt to abort immediately?
 
-**Bob:** Your're right, it's too early but your wishes are my commands. In `Cargo.toml` add the following section:
+**Bob:** You're right, it's too early but your wishes are my commands. In `Cargo.toml` add the following section:
 
 ```toml
 [profile.release]
@@ -325,7 +325,7 @@ At the time of writing here is what I see:
 <span>Click on the image to zoom in</span>
 </div>
 
-* Just for testing purpose, delete the `target/` directory if it exists (at this point it should'nt exist yet since you just got the workspace from GitHub)
+* Just for testing purpose, delete the `target/` directory if it exists (at this point it shouldn't exist yet since you just got the workspace from GitHub)
 
 * Press `CTRL+SHIFT+B`. This should build a debug version of the code
     * Check `target/debug/examples/`. It should contains `ex00.exe`
@@ -355,7 +355,7 @@ At the time of writing here is what I see:
 </div>
 
 
-* Open de `Run & Debug` tab on the side (`CTRL+SHIFT+D`)
+* Open the `Run & Debug` tab on the side (`CTRL+SHIFT+D`)
 * In the list box, select the option corresponding to your configuration (LLDB or MSVC). See below:
 
 <div align="center">
@@ -386,7 +386,7 @@ At the time of writing here is what I see:
 Let's make a last test. Just to make sure...
 * Delete the `target/` directory
     * Select it then press `DELETE`
-* `exe00.rs` should still be open in the editor with a breakpoint set on line 5
+* `ex00.rs` should still be open in the editor with a breakpoint set on line 5
 * Press `F5`
     * The `ex00.exe` is built
     * The debug session starts
@@ -405,7 +405,7 @@ Let's make a last test. Just to make sure...
 
 If you read this post for the first time, **skip this section** and come back to it later when you really need to understand how compilation and debugging tasks work.
 
-The secret ingredient lies in `./vscode/task.json` and `./vscode/launch.json`
+The secret ingredient lies in `.vscode/tasks.json` and `.vscode/launch.json`
 
 
 
