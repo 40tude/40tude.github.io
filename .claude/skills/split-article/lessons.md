@@ -12,8 +12,11 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 * 2026-12-14 premier-contact (author): `image:` was a per-episode figure (deraper.webp),
   overriding the image the author chose; the home page shows one card per series, often
-  episode 01. Now `image:` stays the original's in every episode, and the hero of episodes
-  01+ copies the original's hero (checklist sections 3 and 4). Earlier splits not updated.
+  episode 01. Now `image:` stays the original's in every episode (checklist section 3).
+  First applied too broadly: the heroes of episodes 01+ were also replaced by the
+  original's hero, in 23 episodes, then restored. The author asked for the front matter
+  line only: when a request names one field, change that field and nothing else. Earlier
+  splits aligned (`image:` only), crible-eratosthene kept as an exception.
 * 2026-12-14 ms-rust: the refresh follow-up issue was drafted, then its OK asked together
   with the split report instead of pausing mid-run. Author agreed: one pause per run is
   enough, the issue does not block the split.
