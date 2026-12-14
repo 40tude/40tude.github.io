@@ -13,7 +13,7 @@ parent: "ML & AI"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-11 08:12:33
+last_modified_date: 2026-12-14 12:19:15
 ---
 
 
@@ -25,13 +25,6 @@ last_modified_date: 2026-12-11 08:12:33
 
 {{ page.description }}
 {: .lead }
-
-
-
-
-
-
-
 
 
 
@@ -51,17 +44,11 @@ last_modified_date: 2026-12-11 08:12:33
 
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
-    alt="Under Windows 11, use Ollama to install and run LLM locally"
-    style="width: 100%; height: auto;"
+    alt="Poster titled Local Intelligence: a developer at a Windows 11 PC running Gemma 4 through Ollama, with a cut network cable meaning offline"
+    style="max-width: 100%; height: auto;"
 />
-<figcaption>Under Windows 11, use Ollama to install and run LLM locally</figcaption>
+<figcaption>Under Windows 11, use Ollama to install and run LLMs locally</figcaption>
 </figure>
-
-
-
-
-
-
 
 
 
@@ -71,10 +58,9 @@ last_modified_date: 2026-12-11 08:12:33
 <!-- ###################################################################### -->
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
-
-
 
 
 
@@ -105,10 +91,6 @@ The goal isn’t just to “run a model locally,” but to better understand wha
 
 
 
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -119,11 +101,11 @@ Visit [ollama.com](https://ollama.com/){:target="_blank"}.
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/img06.webp"
-    alt="Visit ollama.com"
-    style="width: 100%; height: auto;"
+    alt="The ollama.com home page with the llama mascot and the PowerShell install command irm https://ollama.com/install.ps1 | iex"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Visit ollama.com</figcaption>
+<figcaption>The install command is on the ollama.com home page</figcaption>
 </figure>
 
 
@@ -132,6 +114,8 @@ Open a terminal and copy the line below (no need to be admin):
 ```powershell
 irm https://ollama.com/install.ps1 | iex
 ```
+
+
 
 
 <!-- ###################################################################### -->
@@ -149,14 +133,16 @@ ollama run qwen2.5:3b
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img01.webp"
-    alt="Install and Run Qwen in Ollama"
-    style="width: 100%; height: auto;"
+    alt="PowerShell running ollama run qwen2.5:3b: Ollama pulls the 1.9 GB model, verifies it and opens the interactive prompt"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Install and Run Qwen in Ollama</figcaption>
+<figcaption>One command downloads Qwen 2.5 3B and starts a chat</figcaption>
 </figure>
 
 Ollama downloads and runs the model in an interactive session.
+
+
 
 
 <!-- ###################################################################### -->
@@ -181,13 +167,12 @@ Here is the answer:
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img02.webp"
-    alt="First prompt within Ollama"
-    style="width: 100%; height: auto;"
+    alt="Qwen 2.5 3B answers with a Rust function reverse_safely based on chars().rev(), an explanation and the expected output"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>First prompt within Ollama</figcaption>
 </figure>
-
 
 
 
@@ -202,8 +187,8 @@ Like Claude Code, Ollama has a set of slash commands, but the list is much short
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img16.webp"
-    alt="List of Ollama's slash commands"
-    style="width: 100%; height: auto;"
+    alt="Output of /? in an Ollama session: /set, /show, /load, /save, /clear, /bye and the help commands"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>List of Ollama's slash commands</figcaption>
@@ -223,8 +208,8 @@ ollama --help
 <figure style="max-width: 600px; margin: auto; text-align: center;">
 <img
     src="./assets/img03.webp"
-    alt="Getting Help from Ollama"
-    style="width: 100%; height: auto;"
+    alt="Output of ollama --help: commands serve, create, show, run, stop, pull, list, ps, rm, launch and flags such as --verbose"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Getting Help from Ollama</figcaption>
@@ -242,8 +227,8 @@ ollama show qwen2.5:3b
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img04.webp"
-    alt="Getting information about Qwen"
-    style="width: 100%; height: auto;"
+    alt="ollama list shows qwen2.5:3b (1.9 GB), then ollama show gives 3.1B parameters, a context length of 32768 and Q4_K_M quantization"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Getting information about Qwen</figcaption>
@@ -268,8 +253,8 @@ Get-ChildItem $env:USERPROFILE/.ollama/models -Recurse
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img05.webp"
-    alt="Ollama: checking where the models are stored locally"
-    style="width: 100%; height: auto;"
+    alt="Get-ChildItem listing of the .ollama/models folder: a blobs folder of sha256 files, the largest 1.9 GB, and a manifests folder"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Ollama: checking where the models are stored locally</figcaption>
@@ -280,12 +265,14 @@ Models are stored in the `blobs` subfolder.
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
     src="./assets/img20.webp"
-    alt="With Ollama, the models are stored in the blobs/ folder"
-    style="width: 100%; height: auto;"
+    alt="DVD cover of the 1958 movie The Blob with Steve McQueen, a red mass swallowing a fleeing crowd"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>With Ollama, the models are stored in the blobs/ folder</figcaption>
 </figure>
+
+
 
 
 <!-- ###################################################################### -->
@@ -307,7 +294,7 @@ Get-CimInstance Win32_PhysicalMemory | Select-Object Manufacturer, Capacity, Spe
 <img
     src="./assets/img07.webp"
     alt="PowerShell output of dxdiag and Get-CimInstance: Intel Iris Xe and NVIDIA RTX 3070 Ti Laptop GPU, i7-12700H with 14 cores, 2 x 16 GB of RAM"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Hardware configuration reported by dxdiag and Get-CimInstance</figcaption>
@@ -328,7 +315,7 @@ nvidia-smi
 <img
     src="./assets/img07a.webp"
     alt="nvidia-smi output: NVIDIA GeForce RTX 3070 Ti Laptop GPU with 8192 MiB of dedicated memory, no running process"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>nvidia-smi shows the dedicated VRAM: 8 GB</figcaption>
@@ -355,8 +342,8 @@ Given the hardware configuration described above, which gemma4 model would you r
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img08.webp"
-    alt="Claude recommends 26B A4B (MoE, Mixture of Experts)"
-    style="width: 100%; height: auto;"
+    alt="Claude's table of Gemma 4 models against 8 GB of VRAM: E2B, E4B, 26B A4B MoE recommended with a GPU/CPU split, 31B Dense too large"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Claude recommends 26B A4B (MoE, Mixture of Experts)</figcaption>
@@ -386,8 +373,8 @@ ollama run gemma4:e4b
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img09.webp"
-    alt="Ollama downloads gemma4:e4b"
-    style="width: 100%; height: auto;"
+    alt="Ollama pulling gemma4:e4b in PowerShell: 1.1 GB of 9.6 GB downloaded at 118 MB/s"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Ollama downloads gemma4:e4b</figcaption>
@@ -399,8 +386,8 @@ Once the model is successfully downloaded, let's try a prompt:
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img10.webp"
-    alt="Second prompt with gemma4:e4b"
-    style="width: 100%; height: auto;"
+    alt="gemma4:e4b finishes downloading, then displays its thinking while answering Explain what Rust ownership is in simple terms"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Second prompt with gemma4:e4b</figcaption>
@@ -418,8 +405,8 @@ Below we can see that `ollama.exe` uses the GPU. Then the monitoring shows what 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img11.webp"
-    alt="The GPU is working"
-    style="width: 100%; height: auto;"
+    alt="nvidia-smi lists ollama.exe on the RTX 3070 Ti, then GPU utilization sampled every second jumps from 0% to 90% and stays near 40%"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The GPU is working</figcaption>
@@ -443,12 +430,13 @@ Launch the Ollama app and select the `gemma4:e4b` model in the drop-down list (b
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img12.webp"
-    alt="Using the gemma4:e4b model in the Ollama Windows app"
-    style="width: 100%; height: auto;"
+    alt="The Ollama Windows app with gemma4:e4b selected, answering a request about Syracuse (Collatz) values in Python with a formula and code"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Using the gemma4:e4b model in the Ollama Windows app</figcaption>
 </figure>
+
 
 
 
@@ -479,11 +467,11 @@ ollama launch
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img13.webp"
-    alt="ollama launch"
-    style="width: 100%; height: auto;"
+    alt="ollama launch menu in the VS Code terminal: chat with a model, launch OpenClaw, Claude Code or OpenCode, more integrations"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>ollama launch</figcaption>
+<figcaption>The ollama launch menu</figcaption>
 </figure>
 
 
@@ -493,8 +481,8 @@ Select `Claude Code`, then press the ➡️ (**right arrow**) key to open the li
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img14.webp"
-    alt="Selecting the gemma4:e4b model for Claude Code in ollama launch"
-    style="width: 100%; height: auto;"
+    alt="Model list for Claude Code in ollama launch: recommended gemma4, qwen3.5 and cloud models, then the local gemma4:e4b and qwen2.5:3b"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Selecting the gemma4:e4b model for Claude Code</figcaption>
@@ -506,8 +494,8 @@ Once in Claude Code, my status line shows the model, the directory... We are all
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img15.webp"
-    alt="gemma4:e4b used by Claude Code in VSCode"
-    style="width: 100%; height: auto;"
+    alt="Claude Code v2.1.104 welcome screen in the VS Code terminal, running gemma4:e4b, status line at 0 in / 0 out"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>gemma4:e4b used by Claude Code in VSCode</figcaption>
@@ -525,11 +513,11 @@ I get this answer:
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img17.webp"
-    alt="Answer from the model"
-    style="width: 100%; height: auto;"
+    alt="gemma4:e4b answer in Claude Code: explanation of odd numbers and a Python list comprehension, after 1 min 6 s of thinking"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Answer from the model</figcaption>
+<figcaption>The answer of gemma4:e4b, after more than a minute</figcaption>
 </figure>
 
 
@@ -564,9 +552,6 @@ I can’t do this kind of experiment with my “limited” Claude Pro subscripti
 
 
 
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -575,8 +560,8 @@ I can’t do this kind of experiment with my “limited” Claude Pro subscripti
 <figure style="max-width: 225px; margin: auto; text-align: center;">
 <img
     src="./assets/img21.webp"
-    alt="Let's use a smaller model with an extended context"
-    style="width: 100%; height: auto;"
+    alt="Star Wars: A New Hope poster, Luke Skywalker raising a lightsaber under the helmet of Darth Vader"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Let's use a smaller model with an extended context</figcaption>
@@ -664,6 +649,8 @@ Note the cost of the extra context: the model goes from 8.9 GB to 12 GB, and the
 > I chose the Modelfile because it creates a model with its own name. This is convenient with `ollama launch`: we just select `qwen3.5-9b-64k` and the 64k context comes with it, without changing anything for the other models.
 
 
+
+
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -682,8 +669,8 @@ ollama launch claude --model qwen3.5-9b-64k
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img18.webp"
-    alt="Claude Code with Qwen 3.5 9B and a 64k context"
-    style="width: 100%; height: auto;"
+    alt="ollama launch claude --model qwen3.5-9b-64k starts Claude Code, prompted to create odd.py printing the first 10 odd numbers"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Claude Code with Qwen 3.5 9B and a 64k context</figcaption>
@@ -698,8 +685,8 @@ Once this is done, since I want to see if the model follows the instructions of 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img19.webp"
-    alt="The model runs the Python script using uv"
-    style="width: 100%; height: auto;"
+    alt="Claude Code with qwen3.5-9b-64k writes odd.py, then runs it with uv run python odd.py and prints the odd numbers from 1 to 19"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The model runs the Python script using uv</figcaption>
@@ -732,8 +719,8 @@ ollama launch claude --model gemma4-e4b-64k
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img24.webp"
-    alt="Claude Code started with the gemma4-e4b-64k model"
-    style="width: 100%; height: auto;"
+    alt="Claude Code v2.1.330 welcome screen running the gemma4-e4b-64k model, status line at 0 in / 0 out"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Claude Code started with the gemma4-e4b-64k model</figcaption>
@@ -748,8 +735,8 @@ Write a Python function that returns the first 10 odd numbers. Answer with the c
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img25.webp"
-    alt="First prompt sent to gemma4-e4b-64k in Claude Code"
-    style="width: 100%; height: auto;"
+    alt="The prompt Write a Python function that returns the first 10 odd numbers, sent to gemma4-e4b-64k, the model at work"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>First prompt sent to gemma4-e4b-64k in Claude Code</figcaption>
@@ -761,7 +748,7 @@ After about 30 seconds, here is the answer:
 <img
     src="./assets/img26.webp"
     alt="gemma4-e4b-64k answers with a Python function, the status line shows 26.6k input tokens"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The answer, and 26.6k tokens already consumed</figcaption>
@@ -779,7 +766,7 @@ Can you run it?
 <img
     src="./assets/img27.webp"
     alt="gemma4-e4b-64k saves the function in a temp directory before running it"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The model saves the function in a file before running it</figcaption>
@@ -789,7 +776,7 @@ Can you run it?
 <img
     src="./assets/img28.webp"
     alt="gemma4-e4b-64k runs the script with uv and displays the first 10 odd numbers"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The script runs with uv and displays the first 10 odd numbers</figcaption>
@@ -803,7 +790,7 @@ Even better, it follows the instructions of my global `CLAUDE.md`. At that time,
 <img
     src="./assets/img29.webp"
     alt="The temp folder created by the model at the root of the repository"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The temp/ folder created by the model, as instructed by my CLAUDE.md</figcaption>
@@ -823,6 +810,8 @@ One last thing. Look at the bottom right of the previous screenshots: "11% until
 
 So far, we have tried the models one prompt at a time. To compare Qwen 3.5 and Gemma 4 on the same basis, let's send them the same prompt, with the default context (4k) and with a 64k context, and measure what happens.
 
+
+<!-- ###################################################################### -->
 ### By hand
 {: .no_toc }
 
@@ -841,6 +830,8 @@ nvidia-smi --query-gpu=memory.used --format=csv
 
 This works, but it is tedious. Four models, and for each one: unload the previous model so that each test starts with an empty GPU, run the prompt, wait (minutes for Qwen), copy the numbers, start again. And if we want to replay the test tomorrow, on another PC, or with another prompt, we have to do it all over again. Time to automate.
 
+
+<!-- ###################################################################### -->
 ### Automating the benchmark
 {: .no_toc }
 
@@ -855,8 +846,8 @@ I wrote a PowerShell 7 script, `Install-OllamaLab.ps1`, which does everything fr
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img
     src="./assets/img30.webp"
-    alt="Install-OllamaLab.ps1 checks the PC, installs Ollama and downloads the models"
-    style="width: 100%; height: auto;"
+    alt="Output of Install-OllamaLab.ps1: RTX 3070 Ti with 8192 MiB found, 728 GB free, Ollama 0.40.21 installed, models downloading at 118 MB/s"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Install-OllamaLab.ps1 checks the PC, installs Ollama and downloads the models</figcaption>
@@ -890,6 +881,8 @@ The API has three advantages over the command line: the numbers are exact (no te
 {: .note }
 > Notice the `127.0.0.1` rather than `localhost`. Under Windows, `localhost` is first resolved as `::1` (IPv6), but Ollama only listens on IPv4. Each request then loses 2 seconds before falling back to IPv4. I learned it the hard way: the first version of the script waited for the server with a 2-second timeout... and never saw it.
 
+
+<!-- ###################################################################### -->
 ### Results
 {: .no_toc }
 
@@ -899,7 +892,7 @@ At the end, the script displays a summary:
 <img
     src="./assets/img31.webp"
     alt="Summary displayed by Install-OllamaLab.ps1: context, CPU/GPU split, VRAM, speed and tokens generated by the four models"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The summary displayed by the script</figcaption>
@@ -918,12 +911,14 @@ I ran the benchmark twice, the first time by hand on December 9, the second time
 <img
     src="./assets/img22.webp"
     alt="Task manager showing the RTX 3070 Ti Laptop GPU at 42% with 6.4 GB of dedicated memory used during the benchmark"
-    style="width: 100%; height: auto;"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>The GPU during the benchmark</figcaption>
 </figure>
 
+
+<!-- ###################################################################### -->
 ### What do we learn?
 {: .no_toc }
 
@@ -936,6 +931,8 @@ I ran the benchmark twice, the first time by hand on December 9, the second time
 {: .warning }
 > For `gemma4:e4b`, the `SIZE` column of `ollama ps` (and the `size` field of the API) displays about 400 MB, which is obviously wrong. Trust `nvidia-smi` instead. This is why the VRAM column of the table above comes from `nvidia-smi`.
 
+
+<!-- ###################################################################### -->
 ### Reproduce the benchmark on your PC
 {: .no_toc }
 
@@ -945,15 +942,6 @@ The scripts are available on [GitHub](https://github.com/40tude/40tude.github.io
 * `Remove-OllamaLab.ps1` removes what the first script added, and only that. Indeed, `Install-OllamaLab.ps1` records in a small JSON file whether it installed Ollama and which models it downloaded or created. If Ollama and some models were already on your PC, they are kept.
 
 The README of the folder is a step-by-step checklist: download the scripts, run them, play with the models, clean up. You do not even need to have read this article to follow it. If you do try it, I would be glad to see your numbers, especially on another GPU.
-
-
-
-
-
-
-
-
-
 
 
 
@@ -981,7 +969,8 @@ With `gemma4:e4b` and a 64k context, the first three items work, and the model i
 * Write the loop itself.
 
 {: .new }
-> The loop is written, and it ran all night. See [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%}) (the loop, the test runs and a step-by-step checklist) and [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}) (the long run, version 2 of the loop and the night).
+> The loop is written, and it ran all night. See [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%}){:target="_blank"} (the loop, the test runs and a step-by-step checklist) and [Episode 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}){:target="_blank"} (the long run, version 2 of the loop and the night).
+
 
 
 
@@ -990,8 +979,8 @@ With `gemma4:e4b` and a 64k context, the first three items work, and the model i
 <!-- ###################################################################### -->
 ## Webliography
 
-* [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%})
-* [An Overnight Loop with Gemma 4 - 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%})
+* [An Overnight Loop with Gemma 4 - 00]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_00.md%}){:target="_blank"}
+* [An Overnight Loop with Gemma 4 - 01]({%link docs/09_ml_ai/010_ollama_overnight_tsp/ollama_overnight_tsp_01.md%}){:target="_blank"}
 * [Unsloth: gemma4](https://unsloth.ai/docs/models/gemma-4){:target="_blank"}
 * [Ollama: Claude Code integration](https://docs.ollama.com/integrations/claude-code){:target="_blank"}
 * [Ollama: gemma4 models](https://ollama.com/library/gemma4){:target="_blank"}
