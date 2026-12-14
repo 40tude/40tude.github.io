@@ -11,7 +11,7 @@ twitter:
 parent: "ZX6R sur circuit"
 nav_order: 0
 date: 2018-11-01 17:02:55
-last_modified_date: 2026-12-12 11:28:02
+last_modified_date: 2026-12-14 23:01:21
 ---
 
 # {{ page.title }}
@@ -28,6 +28,12 @@ last_modified_date: 2026-12-12 11:28:02
 <figcaption>Ma première moto de piste arrive à la maison.</figcaption>
 </figure>
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Introduction
 
 J'imagine ici qu'après un ou deux roulages avec ta moto "civile", tu as décidé d'investir dans une moto qui sera dédiée à la piste... Bienvenue au club !
@@ -39,6 +45,9 @@ Ceci dit... Ceci dit, pas facile cette histoire de choix de la moto pour aller s
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Partir d'une base route ou piste ?
 
 À la suite de nombreuses discussions et conseils avisés, il semble que la bonne méthode lors du choix de la moto pour aller sur piste soit d'acheter une moto déjà prête pour la piste. L'idée qui consisterait à acheter une moto de route pour la transformer ensuite en moto de piste n'est pas une bonne idée. Le problème est surtout financier car même si on pense pouvoir se refaire en revendant les pièces d'origine pour alimenter l'équipement de piste... Finalement ça coûte quand même une blinde cette histoire.
@@ -49,7 +58,9 @@ Comme il est impossible dorénavant de rouler en France (l'état des routes est 
 
 Pour cela j'envisage d'acheter un 600 GSXR de route. L'idée est de me faire la main dessus sur route entre novembre et février puis de le transformer définitivement pour la piste en mars afin d'être prêt pour les premiers roulages d'avril.
 
-### Merci Mr l'assureur...
+
+<!-- ###################################################################### -->
+### Merci M. l'assureur...
 {: .no_toc }
 
 Ça semblait être une idée raisonnable. C'était sans compter sur mon assureur qui a refusé de m'assurer. Moto "où vous êtes penché en avant, trop sportive, trop dangereuse pour vous...". J'ai vécu ce refus comme une attaque personnelle. Sérieux, je l'ai très mal pris et je suis toujours très en colère après eux. En effet, le seul accident que j'ai eu avec un Bandit 1200 c'est un père de famille qui ne m'avait pas vu, qui a déboîté sous mon nez et qui a pris 100 % des torts...
@@ -63,12 +74,16 @@ Finalement je me dis que c'était peut-être un bien pour un mal. Je suis toujou
 * Durites aviation = 100 €
 * Tampon de protection = 250 €
 
-Après la liste des équipements à ajouter peut-être sans fin... Échappement, indicateur de rapport, Power Commander, commandes reculées... Là, on en est déjà à 1 500 €. Moi je préfère ne pas me faire d'illusion, je compte 3 000 €.
+Après la liste des équipements à ajouter peut être sans fin... Échappement, indicateur de rapport, Power Commander, commandes reculées... Là, on en est déjà à 1 500 €. Moi je préfère ne pas me faire d'illusion, je compte 3 000 €.
 
 Conclusion : à l'heure du choix de la moto pour aller sur piste il faut choisir une moto de piste.
 
 
 
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Quelle moto ?
 
 On va faire simple... On est fin 2018, c'est mon avis à date, il n'engage que moi et je comprends très bien qu'on puisse ne pas être d'accord. Non, non je ne veux pas déclencher de guerre de religion, pas la peine de m'agonir dans les [commentaires](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"}.
@@ -88,8 +103,9 @@ Ensuite, comme je ne veux pas être embêté par la fiabilité, j'élimine tout 
 
 
 
-
-
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Quel millésime ?
 
 * Yamaha R6 : après 2006
@@ -99,6 +115,8 @@ Ensuite, comme je ne veux pas être embêté par la fiabilité, j'élimine tout 
 
 Bon, cela dit on va se calmer... Oui elles sont indestructibles, oui elles sont encore dix fois plus fortes que moi mais... En 2019, 2004 ça va faire 15 ans... Donc on va regarder les anciens millésimes mais faudra être prudent et/ou être sûr à 100 % du gars qui va nous vendre la moto.
 
+
+<!-- ###################################################################### -->
 ### Mon avis en 2 minutes
 {: .no_toc }
 
@@ -112,6 +130,8 @@ Bon, cela dit on va se calmer... Oui elles sont indestructibles, oui elles sont 
 
 Ce que je remarque c'est qu'à un moment les motos de piste qui sont vieilles, sous prétexte qu'elles ont un Alfano ou une béquille de stand... ne voient plus vraiment leur prix baisser. Il n'y a plus de corrélation entre le millésime et le prix. C'est ridicule. Dans le cas des motos de route c'est plus linéaire. Le prix baisse naturellement avec les années.
 
+
+<!-- ###################################################################### -->
 ### On fait comment alors ?
 {: .no_toc }
 
@@ -122,6 +142,9 @@ Quoi qu'il en soit, à ce stade, ne me croyez surtout pas. Allez vérifier par v
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Le Bon Coin (LBC) et la recherche
 
 Pour faire simple, j'ai essayé [Le Parking Motos](https://www.leparking-moto.fr/){:target="_blank"} et [Le Bon Coin](https://www.leboncoin.fr/){:target="_blank"}. Pour finir je suis resté sur LBC où j'avais un certain nombre d'alertes qui me prévenaient par mail quand tel ou tel type de véhicule était disponible.
@@ -135,12 +158,16 @@ J'ai essayé pas mal de trucs. À un moment j'avais des alertes par marque. Ça 
 * Montant entre 3 k€ et 10 k€
 * Cylindrée entre 600 et 750
 
-Dans les résultats je vire les "pros", je crée une alarme et j'affiche en fonction des prix, de l'ancienneté des annonces etc. Quand je vois une annonce qui me plait, je clique sur le cœur et l'annonce se retrouve dans mes recherches sauvegardées. Note bien qu'à ce stade je n'ai toujours pas lu les détails de l'annonce. J'ai juste éliminé ou sélectionné en fonction des 2 ou 3 paramètres visibles sur l'annonce.
+Dans les résultats je vire les "pros", je crée une alarme et j'affiche en fonction des prix, de l'ancienneté des annonces etc. Quand je vois une annonce qui me plaît, je clique sur le cœur et l'annonce se retrouve dans mes recherches sauvegardées. Note bien qu'à ce stade je n'ai toujours pas lu les détails de l'annonce. J'ai juste éliminé ou sélectionné en fonction des 2 ou 3 paramètres visibles sur l'annonce.
 
 Ensuite, à chaque fois que j'ai une mise à jour, j'ajoute (ou pas) une ou plusieurs annonces à mes annonces sauvegardées.
 
 
 
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Gestion des annonces sauvegardées
 
 Bon là faut être clair... Faut être dur. Une fois qu'une annonce est sauvegardée, alors faut aller lire les détails, ensuite :
@@ -154,12 +181,15 @@ Bon là faut être clair... Faut être dur. Une fois qu'une annonce est sauvegar
 
 
 
-
-
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## La prise de contact
 
 Si l'annonce a passé le premier filtre on peut passer à la suite et tu rentres en contact avec le vendeur via la messagerie de LBC.
 
+
+<!-- ###################################################################### -->
 ### Message type
 {: .no_toc }
 
@@ -167,7 +197,7 @@ Si l'annonce a passé le premier filtre on peut passer à la suite et tu rentres
 Bonjour,
 J'ai quelques questions par rapport à l'annonce
 De quand datent les photos qui illustrent l'annonce ?
-Avez-vous la carte grise Française à votre nom ?
+Avez-vous la carte grise française à votre nom ?
 Est-ce une première main ?
 Elle a XX 000 km. Savez-vous combien sur route et combien sur piste ?
 Est-ce que la moto fait un bruit inférieur à 95 dB ?
@@ -182,12 +212,14 @@ Cordialement, Philippe
 ```
 Bien sûr, le message est à adapter en fonction du contexte mais en gros ça donne une trame... Par exemple, s'il y a peu de photos il ne faut pas hésiter à en demander d'autres par exemple.
 
+
+<!-- ###################################################################### -->
 ### Et ensuite ?
 {: .no_toc }
 
 Si le vendeur ne répond pas tout de suite faut lui accorder un ou deux jours. Ensuite je lui envoie un SMS lui demandant de lire le message sur LBC à propos de l'annonce.
 
-En fonction des réponses (ou des non-réponses) le coup de cœur peut passer à la trappe. En revanche, si les réponses sont satisfaisantes, tu imprimes l'annonce en mode recto verso. Bien souvent tu peux n'imprimer que la première page.
+En fonction des réponses (ou des non-réponses) le coup de cœur peut passer à la trappe. En revanche, si les réponses sont satisfaisantes, tu imprimes l'annonce en mode recto verso. Bien souvent tu peux n'imprimer que la première page.
 
 Le but d'avoir une version imprimée, c'est de pouvoir comparer rapidement et d'ordonner les annonces par ordre de préférence. C'est vraiment un truc qui manque dans LBC. Je ne comprends pas que cela n'existe pas.
 
@@ -196,18 +228,25 @@ Quand l'annonce est imprimée, tu recopies sur la feuille les réponses aux ques
 
 
 
-
-
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## La gestion des annonces
 
 On est entre nous... On ne va pas se raconter d'histoires... Dès qu'on a une annonce qui nous plaît, on devient intenable, on imagine des trucs et des machins... Bref, il nous la faut, là, tout de suite, maintenant ou je fais un malheur...
 
-Moi je dis... Tant que tu n'as pas 5 feuilles imprimées tu ne bouges pas. T'as compris ? Repeat after me : "Tant que je n'ai pas 5 feuilles imprimées je ne bouge pas". J'ai déjà fait la bêtise de m'enthousiasmer en avance de phase. Croyez-moi sur ce coup-là...
+Moi je dis... Tant que tu n'as pas 5 feuilles imprimées tu ne bouges pas. T'as compris ? Repeat after me : "Tant que je n'ai pas 5 feuilles imprimées je ne bouge pas". J'ai déjà fait la bêtise de m'enthousiasmer en avance de phase. Croyez-moi sur ce coup-là...
 
 "Oui mais elle va me passer sous le nez !" Pas grave... Dans la vente comme dans l'achat il ne faut pas être pressé... Heu... Oui je sais, je suis passé par là. C'est beaucoup plus facile à écrire après coup qu'à vivre. Cela dit, l'enjeu est trop important et c'est donc là qu'il ne faut pas craquer. Il faut être persuadé que des bonnes occasions y en a eu, y en a et y en aura encore. Pas de panique Monique.
 
-Un autre moyen de survivre... Partager son stress avec un pote, un collègue ou une épouse. Le truc c'est de prendre le temps de passer en revue les feuilles imprimées, d'expliquer le classement... De réaliser que finalement celle-ci n'est plus si attractive que ça et de la virer de la short list... De répondre à leurs questions... "Heu, dis-moi Chéri, orange fluo et vert Kermit tu le sens bien ? Non, je dis ça car sauf erreur de ma part tu n'as pas les moyens de la repeindre... Alors avec tes bottes blanches, ta combine bleue et ton casque rouge ça va peut-être, être carnaval de Rio. Je dis ça mais c'est toi qui vois mon amour."
+Un autre moyen de survivre... Partager son stress avec un pote, un collègue ou une épouse. Le truc c'est de prendre le temps de passer en revue les feuilles imprimées, d'expliquer le classement... De réaliser que finalement celle-ci n'est plus si attractive que ça et de la virer de la short list... De répondre à leurs questions... "Heu, dis-moi Chéri, orange fluo et vert Kermit tu le sens bien ? Non, je dis ça car sauf erreur de ma part tu n'as pas les moyens de la repeindre... Alors avec tes bottes blanches, ta combine bleue et ton casque rouge ça va peut-être être carnaval de Rio. Je dis ça mais c'est toi qui vois mon amour."
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## L'appel
 
 Avant d'appeler c'est peut-être le moment d'aller sur le Parking Moto. Sauf erreur de ma part on va retrouver la moto. En plus, on retrouvera le prix de mise en vente initial. Ça permet de voir combien le vendeur en voulait au départ et de retrouver la date de première mise en vente.
@@ -216,6 +255,8 @@ Avant d'appeler c'est peut-être le moment d'aller sur le Parking Moto. Sauf err
 
 Toujours sur le Parking Motos on sera capable de voir combien elle est vendue en France et en Belgique par exemple. J'ai eu un cas où la moto était à 6 000 € en France et 5 000 € en Belgique... Une bonne occasion de discuter.
 
+
+<!-- ###################################################################### -->
 ### Silence les gosses, j'appelle le monsieur !
 {: .no_toc }
 
@@ -223,24 +264,26 @@ Bon... On a fait le tour, on a comparé... Le budget semble correct, elle n'est 
 
 C'est triste à dire mais si le mec semble "chelou" à l'autre bout de la ligne je reste poli et je m'enfuis. Pareil s'il parle trop. Idem si je ne comprends rien à ce qu'il me dit. Tout pareil si pour aller voir la moto finalement ce n'est pas si simple que ça blablabla...
 
-Quand le RdV est pris pour la première visite et que l'adresse est connue la première chose à faire c'est de vérifier ce que dit Google. Oui, je sais, je suis parano... Cela dit, j'ai connu un vendeur "privé" qui vendait sa moto dans un local qui en fait était plus ou moins une boîte d'auto-entrepreneur de restauration mécanique. Tiens, c'est bizarre c'est au nom d'un gars qui a le même patronyme mais pas le même prénom etc... Quand, en plus, le gars t'appelle la veille du rendez-vous pour te dire que la moto est tombée et qu'elle ne démarre plus... J'ai donné... En plus, j'étais à 2 doigts de louer un camion pour faire 400 km aller et 400 km retour... Quel idiot candide j'étais...
+Quand le RdV est pris pour la première visite et que l'adresse est connue la première chose à faire c'est de vérifier ce que dit Google. Oui, je sais, je suis parano... Cela dit, j'ai connu un vendeur "privé" qui vendait sa moto dans un local qui en fait était plus ou moins une boîte d'auto-entrepreneur de restauration mécanique. Tiens, c'est bizarre c'est au nom d'un gars qui a le même patronyme mais pas le même prénom etc... Quand, en plus, le gars t'appelle la veille du rendez-vous pour te dire que la moto est tombée et qu'elle ne démarre plus... J'ai donné... En plus, j'étais à 2 doigts de louer un camion pour faire 400 km aller et 400 km retour... Quel idiot candide j'étais...
 
 Bref, on prend son temps et on vérifie où on met les pieds.
 
 
 
 
-
-
-
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## La première visite
 
-Première visite... Ça, ça veut dire qu'il y en aura *peut-être* une seconde... Ensuite tu y vas seul ou à deux mais tu y vas avec l'intention de revenir avec rien. Mets ta main sur ton cœur et repeat after me : "À l'issue de la première visite je ne ramène rien". Donc tu ne loues pas de camionnette et tu ne prends pas ta remorque. En revanche tu emmènes un carnet et un crayon.
+Première visite... Ça, ça veut dire qu'il y en aura *peut-être* une seconde... Ensuite tu y vas seul ou à deux mais tu y vas avec l'intention de revenir sans rien. Mets ta main sur ton cœur et repeat after me : "À l'issue de la première visite je ne ramène rien". Donc tu ne loues pas de camionnette et tu ne prends pas ta remorque. En revanche tu emmènes un carnet et un crayon.
 
 Au fait, c'est un détail mais par téléphone tu auras demandé au gars de démonter le bas de carénage pour le jour de la visite.
 
 La veille de la visite tu te tapes toutes les vidéos de vérification de véhicules d'occasion sur YouTube. Oui, oui tu sais tout sur tout et tu es un dieu de la mécanique. N'empêche, les pilotes de ligne connaissent par cœur leur avion mais cela ne les empêche pas de lire une checklist pour faire la mise en route... À toi de voir comment tu veux te comporter.
 
+
+<!-- ###################################################################### -->
 ### Une fois sur place
 {: .no_toc }
 
@@ -257,6 +300,8 @@ Ensuite, tu détournes ton regard de la moto (oui, je sais, c'est dur) et tu vé
 * Le carnet d'entretien
 * Les factures des révisions et/ou des pièces qui ont été achetées
 
+
+<!-- ###################################################################### -->
 ### Inspecteur Columbo
 {: .no_toc }
 
@@ -271,12 +316,14 @@ Pour le reste, tu sors ton carnet et ton crayon. Voilà ce que l'on peut faire l
 * Soudures sur le cadre ? Ça pue encore plus
 * Enfoncements sur le cadre ? Je m'enfuis
 * Avant la mise en route de la moto, faut vérifier les niveaux (huile, liquide de refroidissement). Ils ont pu être faits la veille mais s'ils ne l'ont pas été ça craint sérieusement.
-* Aucune rouille sur le pot ! Si rouille à l'extérieur alors y a rouille à l'intérieur
+* Aucune rouille sur le pot ! Si rouille à l'extérieur alors y a rouille à l'intérieur
 
 Dès qu'il y a un truc tu le notes dans ton carnet car dans 30 min je ne suis pas sûr que tu te souviendras de tout. Lors de la négociation tu seras bien content de pouvoir argumenter et d'utiliser tel ou tel fait.
 
 Avant d'aller plus loin on va se calmer. Le truc c'est qu'on peut très bien acheter une moto qui n'a plus de batterie et dont la fourche est à reconditionner. L'idée c'est que le prix demandé s'entend pour une moto en état de marche. Si la fourche est à refaire faut négocier (400 € plus les frais d'expédition en l'occurrence). Bon allez, on continue...
 
+
+<!-- ###################################################################### -->
 ### Moteur
 {: .no_toc }
 
@@ -284,34 +331,40 @@ Prendre le temps de vérifier que le n° sur la carte grise se retrouve bien sur
 
 Ensuite, je mets la moto en marche **moi-même**. Tout doit s'allumer franchement sur le tableau de bord. Si la bécane est froide, un peu de starter ou alors on laisse le calculateur faire son boulot... Coup de pouce sur le démarreur. Un moteur en bon état démarre tout de suite. Le voyant d'huile (pression et/ou niveau) doit s'éteindre tout de suite aussi.
 
-Un coup de gaz léger (on n'est pas des bourrins, la moto est froide) : le moteur ne doit pas hésiter. Je me barre au moindre claquement ou cliquetis pas catholique. Idem si ça fume noir ou brun (à froid, une fumée blanche est acceptable). Je bouche la sortie d'échappement avec un chiffon et je colle mon oreille vers le bas moteur puis le haut moteur. Boucher l'échappement permet de mieux entendre. Ne laissez pas votre main ou un chiffon 3 h non plus.
+Un coup de gaz léger (on n'est pas des bourrins, la moto est froide) : le moteur ne doit pas hésiter. Je me barre au moindre claquement ou cliquetis pas catholique. Idem si ça fume noir ou brun (à froid, une fumée blanche est acceptable). Je bouche la sortie d'échappement avec un chiffon et je colle mon oreille vers le bas moteur puis le haut moteur. Boucher l'échappement permet de mieux entendre. Ne laissez pas votre main ou un chiffon 3 h non plus.
 
 Alors que la moto chauffe gentiment, mettre la main sur les 4 sorties d'échappement et vérifier qu'il n'y en a pas une plus froide que les autres. Si c'est le cas ça pue car y a un cylindre qui ne s'allume pas.
 
-Elle chauffe toujours gentiment... On écoute que son ralenti est bien régulier (synchro admission). Je tourne le guidon pour vérifier qu'il n'y a pas de changement de régime (câbles mal passés). Je remets un coup d'accélérateur pour vérifier qu'elle retombe bien au ralenti précédent.
+Elle chauffe toujours gentiment... On écoute si son ralenti est bien régulier (synchro admission). Je tourne le guidon pour vérifier qu'il n'y a pas de changement de régime (câbles mal passés). Je remets un coup d'accélérateur pour vérifier qu'elle retombe bien au ralenti précédent.
 
 Prendre le temps de vérifier l'état dans lequel se trouve le radiateur. A-t-il été réparé ? Y a des traces de chocs ou pas ? C'est plus de 400 € le radiateur ou 250 € sur AliExpress.
 
+
+<!-- ###################################################################### -->
 ### Batterie
 {: .no_toc }
 
 Pas facile à tester car normalement y a plus de phare. Je vérifie qu'il n'y a aucun dépôt blanchâtre sur les cosses, ni de dépôts dans les recoins du bac à batterie. Oui, oui, on l'a dit, faut enlever la selle.
 
-Les calculateurs gèrent l'alimentation électrique par priorité, pour permettre à la moto de démarrer. Si certaines fonctions du tableau de bord ne sont plus alimentées, c'est soit que la batterie est faible ou que le calculateur part en sucette.
+Les calculateurs gèrent l'alimentation électrique par priorité, pour permettre à la moto de démarrer. Si certaines fonctions du tableau de bord ne sont plus alimentées, c'est soit que la batterie est faible, soit que le calculateur part en sucette.
 
 Demander si y a un chargeur de batterie automatique avec maintien de charge. "Non, il n'y en a pas ? OK... En hiver vous faisiez comment pendant l'intersaison ?"
 
 Attendez-vous à la changer (moins de 100 €) et à acheter un moniteur de charge (50 €).
 
+
+<!-- ###################################################################### -->
 ### Embrayage
 {: .no_toc }
 
 Si y a un câble, la garde doit être de 10 mm. Faut vérifier côté moteur que le tendeur de câble n'est pas arrivé au max.
 
-Si l'embrayage est commandé hydrauliquement on est mort car on ne peut pas faire d'essais sur route. Sinon, voir en première comment cela se passe sur un parking. C'est un peu nul comme test mais c'est moins pire que rien.
+Si l'embrayage est commandé hydrauliquement on est mort car on ne peut pas faire d'essais sur route. Sinon, voir en première comment cela se passe sur un parking. C'est un peu nul comme test mais c'est moins pire que rien.
 
 Si on peut rouler alors on se met en 6e à 5 000 tr/min et on accélère à fond. Si l'aiguille du compte-tours grimpe d'un coup sans que la moto accélère franchement, l'embrayage est mort.
 
+
+<!-- ###################################################################### -->
 ### Passage des vitesses
 {: .no_toc }
 
@@ -319,6 +372,8 @@ Faire au moins un essai en statique.
 
 Si on peut rouler, monter et descendre plusieurs fois toutes les vitesses. Aucun à-coup lors des manœuvres, pas de vitesses qui "décrochent", ou de faux points morts, ne sont acceptables. Ne surtout pas faire ça sur la béquille de stand !
 
+
+<!-- ###################################################################### -->
 ### Fourche
 {: .no_toc }
 
@@ -338,6 +393,8 @@ Vérifier que les réglages de la fourche ne sont pas en bout de course, que les
 
 Faut évaluer la qualité de l'amortissement, par des séries de pompages, à l'affût des bruits et des fuites qu'on va retrouver sur la tige plongeante.
 
+
+<!-- ###################################################################### -->
 ### Freinage
 {: .no_toc }
 
@@ -353,19 +410,23 @@ Vérifier le voile des disques en faisant tourner la roue et en apposant un poin
 
 Vérifier le jeu sur les œillets des disques de frein. Il peut y avoir du jeu mais il ne doit pas être trop important. Vérifier le jeu latéral et le jeu axial. C'est lui qui est le plus problématique. 450 € la paire de disques.
 
+
+<!-- ###################################################################### -->
 ### Bras oscillant
 {: .no_toc }
 
-Faut enlever la béquille de stand et soulever l'arrière de la moto avec le cric par exemple. Roue arrière soulevée du sol. Faire bouger le bras oscillant de droite à gauche pour détecter si les roulements et/ou les bagues ont du jeu. Attention à ne pas faire tomber la moto.
+Faut enlever la béquille de stand et soulever l'arrière de la moto avec le cric par exemple. Roue arrière soulevée du sol. Faire bouger le bras oscillant de droite à gauche pour détecter si les roulements et/ou les bagues ont du jeu. Attention à ne pas faire tomber la moto.
 
 Vérifier que la chaîne secondaire ne touche pas le bras oscillant.
 
 Le pneu arrière est usé plus à droite qu'à gauche ou inversement ? Le bras oscillant est tordu !
 
+
+<!-- ###################################################################### -->
 ### Les roues
 {: .no_toc }
 
-Emmener un crayon à papier, un comparateur avec support aimanté, une longue règle pour l'alignement des roues, un laser pour alignement des roues.
+Emmener un crayon à papier, un comparateur avec support aimanté, une longue règle pour l'alignement des roues, un laser pour alignement des roues.
 
 Faites tourner les roues à vide près d'un repère fixe, pour juger de leur faux rond latéral, qui ne doit pas excéder un millimètre. 500 € la jante.
 
@@ -373,23 +434,21 @@ Ne tolérer aucune trace de choc sur les jantes. Les roues en alliage qui ont é
 
 Vérifier l'alignement des roues avec un laser ou une grande règle de maçon en tenant compte du fait que les pneus avant et arrière n'ont pas la même largeur.
 
+
+<!-- ###################################################################### -->
 ### Amortisseur
 {: .no_toc }
 
-Réglage au plus dur ? C'est louche. L'amortisseur est sans doute mort.
+Réglage au plus dur ? C'est louche. L'amortisseur est sans doute mort.
 
 Évaluer la qualité de l'amortissement, par des séries de pompages. Écouter les bruits et chercher les traces grasses sur la tige plongeante.
 
 
 
 
-
-
-
-
-
-
-
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## À la fin des vérifications
 
 Le moteur est coupé. Tu te mets à 4 pattes et tu vérifies les fuites sous la moto.
