@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 328
 date               : 2025-09-20 18:08:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -109,7 +109,7 @@ There is, may be, one last thing I would like to discuss with you. I know, I'm s
 **Bob:** *Help you in this quest, I can.* And since you already know almost everything you need to know, I propose we follow this path:
 
 1. First, we’ll recap what we’d like to see — and actually live with — when it comes to error management. Kind of like a wish list, if you will. I don’t have much to add here, since you already have the answers.
-2. Then we will put ourself in a situation were you start few experimental projects. It will be a good opportunity to write some code, check our knowledge and put in place good practices.
+2. Then we will put ourselves in a situation where you start a few experimental projects. It will be a good opportunity to write some code, check our knowledge and put in place good practices.
 3. Finally you will transition your projects in production ready state. At least we will put in place what we need from the error management point of view.
 
 Do you agree?
@@ -172,7 +172,7 @@ Now, I have a question for you. Without entering in the technical details, what 
 > In the [workspace](https://github.com/40tude/err_for_blog_post){:target="_blank"}, the source code discussed below are in the `01_experimentation/examples/` directory.
 
 
-**Bob:** It is Saturday night. The house is silent, your young sister is out (you don't want to kow where nor with who). This is the best time to play with Rust. No?
+**Bob:** It is Saturday night. The house is silent, your young sister is out (you don't want to know where nor with who). This is the best time to play with Rust. No?
 
 <div align="center">
 <img src="./assets/img26.webp" alt="A couple dancing under a disco ball, the man in a white suit, from the film Saturday Night Fever" width="450" loading="lazy"/><br/>
@@ -299,7 +299,7 @@ I lost some time because initially I wanted to write
 return Err("Height cannot be 0.0");
 ```
 
-But this does'nt work. Indeed `bmi()` returns a `Result<f64>`, this means a `Result<f64, Box<dyn Error>>`. So I have to convert the `&'static str` into a `Box<dyn std::error::Error>` first. I hope that now on, I will remember the `.into()`.
+But this doesn't work. Indeed `bmi()` returns a `Result<f64>`, this means a `Result<f64, Box<dyn Error>>`. So I have to convert the `&'static str` into a `Box<dyn std::error::Error>` first. I hope that now on, I will remember the `.into()`.
 
 
 

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 332
 date               : 2025-09-20 18:12:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -292,7 +292,7 @@ The last implementation is here to help us to write `return Err("something went 
 
 ## Path to Production - Step_05
 
-**Bob:** You know... We could go one step further... Indeed if we want to be more strick we should remove the `Custom` variant of the `Error` enum and only list the errors we deal with.
+**Bob:** You know... We could go one step further... Indeed if we want to be more strict we should remove the `Custom` variant of the `Error` enum and only list the errors we deal with.
 
 I let you copy/paste/rename the directory as `05_project` and rename the package in `Cargo.toml` as `step_05`.
 
@@ -535,7 +535,7 @@ Here is what you should see after: `cargo test -p step_06`
 * Create an independent `error.rs`
 * The re-export "trick" in `lib.rs` to share `Result` and `Error` from the lib crate to the binary crate
 * `thiserror` and the re-write of `error.rs` to provide a custom error type to the lib.
-* Move from custom error messages to strick custom error codes
+* Move from custom error messages to strict custom error codes
 * Testing with our library error codes
 
 
@@ -607,7 +607,7 @@ You know what? Don't touch your PC for, at least, one day. And if you want to wa
 <!-- <span>Optional comment</span> -->
 </div>
 
-Then come back to theses posts, one at a time and try to make the exercices. You can also take one of your previous code, copy/paste/rename the directory and add some error management. If the code is a "toy" stick to what we saw in Experimentation section. Once this is done, play the game and use what we learnt about errors management in the Production section, split one of your package in multiple files and add your own custom error type to it.
+Then come back to these posts, one at a time and try to make the exercises. You can also take one of your previous code, copy/paste/rename the directory and add some error management. If the code is a "toy" stick to what we saw in Experimentation section. Once this is done, play the game and use what we learnt about errors management in the Production section, split one of your package in multiple files and add your own custom error type to it.
 
 Enjoy!
 

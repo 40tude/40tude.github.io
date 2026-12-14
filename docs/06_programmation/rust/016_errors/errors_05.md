@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 325
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -136,7 +136,7 @@ There’s also the consideration of library vs binary (application) code.
 
 **Alice:** What about using a lot of `.unwrap()` in my code? Is that considered bad?
 
-**Bob:** Frequent use of `.unwrap()` is usually a code smell (except in code examples or tests). Each `.unwrap()` is a potential `panic!()` point. It’s fine if we are 100% sure it can’t fail (like we just checked a condition that guarantees it, or it’s in a context where a crash is acceptable). But if an error is possible and we `.unwrap()`, we are basically ignoring the error and we crash instead of handling it. Often it’s better to handle the error or to propagate it. If we find ourself writing many `.unwrap()`s, we should think about using `?` to propagate or handle errors more gracefully.
+**Bob:** Frequent use of `.unwrap()` is usually a code smell (except in code examples or tests). Each `.unwrap()` is a potential `panic!()` point. It’s fine if we are 100% sure it can’t fail (like we just checked a condition that guarantees it, or it’s in a context where a crash is acceptable). But if an error is possible and we `.unwrap()`, we are basically ignoring the error and we crash instead of handling it. Often it’s better to handle the error or to propagate it. If we find ourselves writing many `.unwrap()`s, we should think about using `?` to propagate or handle errors more gracefully.
 
 
 

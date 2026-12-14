@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 330
 date               : 2025-09-20 18:10:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -266,7 +266,7 @@ pub fn list_files(path: &str) -> Result<Vec<String>> {
 
 * At the top of the file the line `use crate::Result;` is a shortcut. I can write `Result<T>` rather than `crate::Result<T>`.
     * We know that the module `listing` is a grand-child of the crate root (check the module tree).
-    * This said, if we recall that the **visibility rule** says that a private item is visible in the curent module and in all its children modules
+    * This said, if we recall that the **visibility rule** says that a private item is visible in the current module and in all its children modules
     * This explains why `crate::Result` is accessible in the module `listing`
 
 
@@ -313,7 +313,7 @@ pub fn list_files(path: &str) -> crate::Result<Vec<String>> {...}
 **🦀 Test 2:**
 * In `main.rs`, in front of the `Result` and `Error` type alias declarations I remove the `pub` access specifier
 * I can build the project.
-* Why? Because we are building a binary crate, nothing is accessed from the outside and so, in this context, `pub` does'nt hurt but is useless.
+* Why? Because we are building a binary crate, nothing is accessed from the outside and so, in this context, `pub` doesn't hurt but is useless.
 * Then I put the `pub` back in place because they seem important to you.
 
 

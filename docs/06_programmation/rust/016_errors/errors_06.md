@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 326
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -157,7 +157,7 @@ impl std::error::Error for ConfigError {}
 * It is an enum (a sum type). A value of this type is exactly one of its variants at a time. Here it has two possible variants:
     * `Io(...)` — a variant that carries one payload of type `std::io::Error`
     * `Parse(...)` — a variant that carries one payload of type `serde_json::Error`
-* Keep in mind that [each enum variant is also a constructor of an instance of the enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html#:~:text=each%20enum%20variant%20that%20we%20define%20also%20becomes%20a%20function%20that%20constructs%20an%20instance%20of%20the%20enum){:target="_blank"}.
+* Keep in mind that [each enum variant is also a constructor of an instance of the enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html){:target="_blank"}.
     * Think about: `fn Io(e: std::io::Error) -> ConfigError{...}`
 
 {: .warning-title}

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 323
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -110,7 +110,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_02
 
 **Bob:** The `?` operator is essentially a shortcut for the kind of match-and-return-on-Err logic we’ve been writing. When we append `?` to a `Result<T, E>` (or an `Option<T>`), it will check the result:
 * If it’s Ok , it *unwraps* the value inside and lets our code continue
-* If it’s an Err, it **returns that error from the current function** immediately, *bubbling* it up to the caller. This means we don’t have to write the `match` ourself, `?` does it for us.
+* If it’s an Err, it **returns that error from the current function** immediately, *bubbling* it up to the caller. This means we don’t have to write the `match` ourselves, `?` does it for us.
 
 
 

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:29:27
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 <!--
@@ -275,7 +275,7 @@ The default is `unwind`. With `abort` opted in:
 
     For each scenario, explain whether we would use Rust’s `Result<T, E>` or a `panic!()`, and why.
 
-2. **Compile-time Check:** Write a Rust code that attempts to open a non-existent file with `std::fs::File::open(foo.txt)` without handling the returned `Result<T, E>`. Observe the compiler error or warning. Then, fix it by handling the `Result<T, E>` (for now, we can just use a simple `panic!()` or print an error message in case of `Err`). One can read [this page](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#:~:text=fn%20main%28%29%20,hello.txt){:target="_blank"}
+2. **Compile-time Check:** Write a Rust code that attempts to open a non-existent file with `std::fs::File::open(foo.txt)` without handling the returned `Result<T, E>`. Observe the compiler error or warning. Then, fix it by handling the `Result<T, E>` (for now, we can just use a simple `panic!()` or print an error message in case of `Err`). One can read [this page](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html){:target="_blank"}
 
 
 
@@ -288,7 +288,7 @@ The default is `unwind`. With `abort` opted in:
 
 ## Setting Up our Development Environment
 
-Let's make sure we can Debug our code. If your IDE is already set up and you know how to execute your code step by step, jump over this section and check your [Solution to Exercice #2]({%link docs/06_programmation/rust/016_errors/errors_01.md%}#solution-to-exercice-2)
+Let's make sure we can Debug our code. If your IDE is already set up and you know how to execute your code step by step, jump over this section and check your [Solution to Exercise #2]({%link docs/06_programmation/rust/016_errors/errors_01.md%}#solution-to-exercise-2)
 
 
 

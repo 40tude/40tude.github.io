@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 321
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:25:09
+last_modified_date : 2026-12-14 18:31:10
 ---
 
 
@@ -95,9 +95,9 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_00
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 
-## Solution to Exercice #2
+## Solution to Exercise #2
 
-Let's take some time and see how one could work on the second exercice. If I search "Rust open txt file" on Google, one of the links drive me to the excellent [Rust By Example](https://doc.rust-lang.org/rust-by-example/std_misc/file/open.html){:target="_blank"}. See below:
+Let's take some time and see how one could work on the second exercise. If I search "Rust open txt file" on Google, one of the links drive me to the excellent [Rust By Example](https://doc.rust-lang.org/rust-by-example/std_misc/file/open.html){:target="_blank"}. See below:
 
 <div align="center">
 <img src="./assets/img09.webp" alt="Rust By Example page on std::fs::File::open with its read-only open and read_to_string example" width="450" loading="lazy"/><br/>
@@ -410,7 +410,7 @@ Now rename the file `foo.txt.bak` at the root of the directory (`00_u_are_errors
 
 I know what you think. But we need to **invest** time in learning [how to navigate and read the documentation]({%link docs/06_programmation/rust/021_doc/doc_00.md%}){:target="_blank"}. No one can do it for us.
 
-For example instead of asking Google or ChatGPT, I may want to spend time and loose myself in the documentation of std looking for functions to read a `.txt` file. Or I can look for a sample code in [Rust By Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} then search for the function signature in the std documentation... Read and navigate the documentation the ROI is high.
+For example instead of asking Google or ChatGPT, I may want to spend time and lose myself in the documentation of std looking for functions to read a `.txt` file. Or I can look for a sample code in [Rust By Example](https://doc.rust-lang.org/rust-by-example/){:target="_blank"} then search for the function signature in the std documentation... Read and navigate the documentation the ROI is high.
 
 <!-- <div align="center">
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ODk38qJ1A3U?si=tQ9bd1UiqDBiWW-c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
