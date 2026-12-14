@@ -9,15 +9,15 @@ parent: Rust
 #math: mathjax
 nav_order: 423
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-12 22:24:27
+last_modified_date : 2026-12-14 02:16:16
 ---
 
 
 
-# Building Conway’s Game of Life in Rust with Pixels and Winit
+# {{ page.title }}
 {: .no_toc }
 
-Conway's Game of Life in Rust, episode 03: logging to files, more tests, invariants and error management, performance measurements, and a window icon.
+{{ page.description }}
 {: .lead }
 
 

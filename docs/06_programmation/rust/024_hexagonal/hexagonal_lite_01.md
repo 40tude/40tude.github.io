@@ -8,14 +8,14 @@ image: docs/06_programmation/rust/024_hexagonal/assets/img00.webp
 parent: "Rust"
 nav_order: 521
 date:               2026-01-24 15:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-14 02:16:16
 ---
 
 
-# Hexagonal Architecture in Rust: A Beginner’s Guide
+# {{ page.title }}
 {: .no_toc }
 
-Hexagonal architecture in Rust, episode 01: application borrows adapters, several adapters on one port, then multiple ports and multiple adapters.
+{{ page.description }}
 {: .lead }
 
 

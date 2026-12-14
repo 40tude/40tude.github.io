@@ -8,14 +8,14 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 114
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-14 02:16:16
 ---
 
 
-# How to Actually Read Rust's Standard Library Documentation
+# {{ page.title }}
 {: .no_toc }
 
-How to read the Rust std documentation, episode 04: associated types, lifetimes, the ?Sized bound, marker traits, and a doc-reading cheat sheet.
+{{ page.description }}
 {: .lead }
 
 

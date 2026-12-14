@@ -8,14 +8,14 @@ image: docs/06_programmation/rust/024_hexagonal/assets/img00.webp
 parent: "Rust"
 nav_order: 520
 date:               2026-01-24 15:00:00
-last_modified_date: 2026-12-14 01:51:58
+last_modified_date: 2026-12-14 02:16:16
 ---
 
 
-# Hexagonal Architecture in Rust: A Beginner’s Guide
+# {{ page.title }}
 {: .no_toc }
 
-Learn how to structure your Rust code with ports, adapters, and clean separation of concerns using practical examples.
+{{ page.description }}
 {: .lead }
 
 

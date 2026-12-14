@@ -9,15 +9,15 @@ parent: Rust
 #math: mathjax
 nav_order: 420
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-14 01:51:58
+last_modified_date : 2026-12-14 02:16:16
 ---
 
 
 
-# Building Conway’s Game of Life in Rust with Pixels and Winit
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly guide to using the Pixels and Winit crates to create a graphical version of Conway’s Game of Life in Rust.
+{{ page.description }}
 {: .lead }
 
 

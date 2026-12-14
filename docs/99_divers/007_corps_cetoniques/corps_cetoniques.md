@@ -7,11 +7,16 @@ image: docs/99_divers/007_corps_cetoniques/assets/corps_cetoniques.webp
 parent : "Divers"
 #math: mathjax
 date:               2024-11-15 18:00:00
-last_modified_date: 2026-12-14 01:51:58
+last_modified_date: 2026-12-14 02:16:16
 ---
 
-# Corps cétoniques
+# {{ page.title }}
 {: .no_toc }
+
+{{ page.description }}
+{: .lead }
+
+
 
 ## Table of Contents
 {: .no_toc .text-delta}
@@ -39,7 +44,7 @@ On a dit plus haut que **le corps utilise les graisses comme source principale d
 
 En gros... Le foie génère des corps cétoniques à partir des acides gras lorsque les réserves de glucose sont basses. Ces corps cétoniques servent alors de carburant alternatif pour les organes qui dépendent normalement du glucose, comme le cerveau. Ce mécanisme permet au corps de maintenir ses fonctions vitales en période de faible apport en glucides.
 
-En détails... 
+En détails...
 ### 1. Utilisation des glucides vs. graisses pour l'énergie
 {: .no_toc }
 - **Glucides** : Normalement, le corps préfère utiliser les glucides (glucose) comme source principale d'énergie. Le glucose est facilement disponible et est rapidement métabolisé pour produire de l'ATP, la molécule d'énergie.
@@ -64,7 +69,7 @@ En détails...
 
 
 ## Question de proportions
-On a dit que **les graisses (ou triglycérides) sont décomposées en acides gras et en glycérol**. Ok mais en quelles proportions? 
+On a dit que **les graisses (ou triglycérides) sont décomposées en acides gras et en glycérol**. Ok mais en quelles proportions?
 
 Les triglycérides, forme principale de stockage des graisses dans le corps, sont composés d'une molécule de glycérol et de trois acides gras. Lors de la décomposition des triglycérides (un processus appelé **lipolyse**), ils sont donc scindés en :
 - **1 molécule de glycérol**
@@ -72,7 +77,7 @@ Les triglycérides, forme principale de stockage des graisses dans le corps, son
 
 Donc pour chaque triglycéride décomposé, on obtient **1/4 de glycérol** et **3/4 d'acides gras** en termes de nombre de molécules produites.
 
-### Rôles 
+### Rôles
 {: .no_toc }
 - **Glycérol** : Le glycérol peut être converti en glucose via la néoglucogenèse dans le foie, mais la quantité de glucose produite à partir du glycérol est relativement faible.
 - **Acides gras** : **Les acides gras sont transportés vers les cellules** pour être utilisés dans la production d'énergie (par β-oxydation), ou vers le foie pour être transformés en corps cétoniques en cas de besoin.
@@ -100,7 +105,7 @@ Il faut sans doute rentrer dans les détails...Les deux phrases décrivent les �
   1. **Cycle de Krebs** : Pour produire de l'énergie (ATP) en conditions normales, lorsque le glucose est disponible.
   2. **Production de corps cétoniques** : Lorsque le glucose est en faible quantité, l'acétyl-CoA est utilisé pour produire des corps cétoniques, qui serviront de carburant alternatif pour le corps.
 
-### Synthèse 
+### Synthèse
 {: .no_toc }
 - **β-oxydation et Acétyl-CoA** : Que ce soit dans les cellules ou au foie, les acides gras sont d'abord décomposés en acétyl-CoA par la β-oxydation.
 - **Destination de l'acétyl-CoA** : Selon l'état énergétique du corps et la disponibilité du glucose, l'acétyl-CoA peut soit entrer dans le cycle de Krebs pour produire de l'ATP, soit être transformé en corps cétoniques au niveau du foie.
@@ -129,13 +134,13 @@ Le passage du corps à l'utilisation des corps cétoniques comme principale sour
 * l'état métabolique de la personne
 * son niveau d'activité physique.
 
-### En gros 
+### En gros
 {: .no_toc }
 - **Les premières 24 heures de jeûne** : Le corps utilise principalement le glucose stocké sous forme de glycogène dans le foie et les muscles. Le glycogène est rapidement dégradé en glucose pour maintenir les niveaux d'énergie.
 - **Après environ 24 à 48 heures de jeûne** : Les réserves de glycogène commencent à s'épuiser. Le corps augmente alors la production de glucose à partir du glycérol (issu de la décomposition des triglycérides) et d'acides aminés (provenant de la dégradation des protéines musculaires) via la néoglucogenèse. Cependant, cette production de glucose est limitée.
 - **À partir de 2 à 4 jours de jeûne** : Le corps entre en cétose. Le foie commence à produire des corps cétoniques à partir des acides gras pour répondre aux besoins énergétiques, notamment ceux du cerveau, qui ne peut pas utiliser directement les acides gras pour produire de l'énergie. Les corps cétoniques deviennent alors une source majeure d'énergie.
 
-### Facteurs qui influencent l'entrée en cétose 
+### Facteurs qui influencent l'entrée en cétose
 {: .no_toc }
 - **Alimentation préalable** : Les personnes ayant une alimentation riche en glucides peuvent mettre un peu plus de temps à entrer en cétose par rapport à celles qui suivent déjà une alimentation pauvre en glucides ou cétogène.
 - **Activité physique** : L'exercice physique peut accélérer l'épuisement des réserves de glycogène et donc accélérer l'entrée en cétose.

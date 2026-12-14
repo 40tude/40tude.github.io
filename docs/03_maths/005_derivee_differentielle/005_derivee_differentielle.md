@@ -8,14 +8,19 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2014-05-08 19:06:36
-last_modified_date: 2026-12-14 01:51:58
+last_modified_date: 2026-12-14 02:16:16
 ---
 
-# Dérivée et différentielle
+# {{ page.title }}
+{: .no_toc }
 
-## Introduction 
+{{ page.description }}
+{: .lead }
 
-Je vais essayer de mettre noir sur blanc ce que je crois avoir compris à propos de ces histoires de dérivées et de différentielles. Si vous êtes prof de maths... Eh bien, comme le dirait Gand Alf dans le Seigneur des Anneaux : "Fuyez pauvres fous !". En effet, je n'ai pas du tout l'intention d'être rigoureux. 
+
+## Introduction
+
+Je vais essayer de mettre noir sur blanc ce que je crois avoir compris à propos de ces histoires de dérivées et de différentielles. Si vous êtes prof de maths... Eh bien, comme le dirait Gand Alf dans le Seigneur des Anneaux : "Fuyez pauvres fous !". En effet, je n'ai pas du tout l'intention d'être rigoureux.
 
 En fait, je voudrais juste m'assurer d'être suffisamment clair pour qu'après avoir lu cet article on puisse "sentir" les choses, faire un ou deux exercices de base puis relire un cours plus formel avec beaucoup plus d'intérêt.
 
@@ -27,9 +32,9 @@ Bon, allez, c'est parti... On imagine qu'on a une courbe sympa (continue, dériv
 </div>
 
 
-Premier point : Heu... C'est quoi l'intérêt des différentielles, du calcul différentiel etc. ? Regardons la courbe ci-dessus. L'idée sous-jacente à ces histoires de calcul différentiel c'est tout simple. Ça consiste à dire que même si la courbe (la fonction) est très compliquée, localement, pour peu qu'on s'intéresse à des tout petits bouts de courbe alors **on peut assimiler le morceau de courbe MoM à la droite MoM**. 
+Premier point : Heu... C'est quoi l'intérêt des différentielles, du calcul différentiel etc. ? Regardons la courbe ci-dessus. L'idée sous-jacente à ces histoires de calcul différentiel c'est tout simple. Ça consiste à dire que même si la courbe (la fonction) est très compliquée, localement, pour peu qu'on s'intéresse à des tout petits bouts de courbe alors **on peut assimiler le morceau de courbe MoM à la droite MoM**.
 
-Bon, là, dans le graphe d'avant ça ne marche pas trop car on "voit" bien qu'au niveau de M, il y a une différence, un espace, entre la droite tangente et la courbe. Cela dit... Cela dit, sur la courbe, faites glisser gentiment le point M vers le point Mo et? Et à ce moment-là on sent bien qu'on pourra utiliser la droite tangente comme une "bonne" approximation de la courbe. 
+Bon, là, dans le graphe d'avant ça ne marche pas trop car on "voit" bien qu'au niveau de M, il y a une différence, un espace, entre la droite tangente et la courbe. Cela dit... Cela dit, sur la courbe, faites glisser gentiment le point M vers le point Mo et? Et à ce moment-là on sent bien qu'on pourra utiliser la droite tangente comme une "bonne" approximation de la courbe.
 
 {: .important }
 Relisez les 2 dernières phrases. Elles sont importantes.
@@ -38,7 +43,7 @@ Relisez les 2 dernières phrases. Elles sont importantes.
 
 Déterminons l'équation de la droite tangente qui passe par Mo. Honnêtement, je ne connais pas la formule par cœur (et en plus il est hors de question que je l'apprenne). On va voir 2 méthodes pour retrouver nos petits.
 
-Sinon, il y a cette [vidéo](https://youtu.be/GVWad0mqKtQ) 
+Sinon, il y a cette [vidéo](https://youtu.be/GVWad0mqKtQ)
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
@@ -67,7 +72,7 @@ Eh oh... Arrêtez de râler... Ce n'est pas très dur. C'est juste l'équation d
 $$y = f'(xo)x + b$$
 
 {: .warning }
-J'écris bien $$f'(xo)$$ et pas $$f'(x)$$. Je suis sans doute un peu lourd mais il faut bien se mettre dans la tête que la pente de la droite tangente au point Mo c'est la valeur de la dérivée de la fonction au point Mo. 
+J'écris bien $$f'(xo)$$ et pas $$f'(x)$$. Je suis sans doute un peu lourd mais il faut bien se mettre dans la tête que la pente de la droite tangente au point Mo c'est la valeur de la dérivée de la fonction au point Mo.
 
 J'insiste... Si la fonction était $$f(x)=x^2$$ et si le point était le point d'abscisse $$xo=3$$ alors la pente vaudrait $$2x3=6$$ (la dérivée de $$x^2$$ c'est $$2x$$. Quand $$x$$ vaut 3 la dérivée vaut 6). Bon allez, ce n'est pas tout ça mais il faut qu'on avance...
 
@@ -101,7 +106,7 @@ $$f'(xo) = \frac{y - f(xo)}{x-xo}$$
 
 C'est bien le résultat qu'on a trouvé précédemment avec la Méthode 1.
 
-Maintenant, plaçons sur la courbe le point M dont l'abscisse est xo+h. De manière pratique, je retrouve xo sur l'axe des x (l'abscisse de Mo, 0.75 ici), je rajoute h (0.25 ici pour arriver en x=1, le point noté I). Ensuite je monte verticalement et quand j'intercepte la courbe, ayé, c'est gagné, je peux placer mon point M dont les coordonnées sont donc (xo+h, f(xo+h)). 
+Maintenant, plaçons sur la courbe le point M dont l'abscisse est xo+h. De manière pratique, je retrouve xo sur l'axe des x (l'abscisse de Mo, 0.75 ici), je rajoute h (0.25 ici pour arriver en x=1, le point noté I). Ensuite je monte verticalement et quand j'intercepte la courbe, ayé, c'est gagné, je peux placer mon point M dont les coordonnées sont donc (xo+h, f(xo+h)).
 
 C'est clair ? Il n'y a pas d'embrouille ? Allez, on continue...
 
@@ -157,7 +162,7 @@ P est une "bonne" approximation de M
 
 $$\mathrm{d}y = f'(x)\mathrm{d}x$$
 
-**La différentielle d'une fonction f se calcule en multipliant la dérivée de la fonction (f'(x)) par la différentielle de la variable (dx).** 
+**La différentielle d'une fonction f se calcule en multipliant la dérivée de la fonction (f'(x)) par la différentielle de la variable (dx).**
 
 * Merci de lire la phrase précédente 3 ou 4 fois jusqu'à ce les mots aient vraiment un sens pour vous.
 

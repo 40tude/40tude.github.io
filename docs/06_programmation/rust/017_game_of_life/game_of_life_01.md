@@ -9,15 +9,15 @@ parent: Rust
 #math: mathjax
 nav_order: 421
 date               : 2025-10-29 07:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 02:16:16
 ---
 
 
 
-# Building Conway’s Game of Life in Rust with Pixels and Winit
+# {{ page.title }}
 {: .no_toc }
 
-Conway's Game of Life in Rust, episode 01: event loop with winit 0.29 and 0.30, keystrokes, window resize, fewer redraws, and a first living pattern.
+{{ page.description }}
 {: .lead }
 
 

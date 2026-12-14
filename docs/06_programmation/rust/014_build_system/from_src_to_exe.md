@@ -9,11 +9,14 @@ parent: "Rust"
 #math: mathjax
 nav_order: 220
 date               : 2025-08-25 14:45:00
-last_modified_date : 2026-12-14 01:51:58
+last_modified_date : 2026-12-14 02:16:16
 ---
 
-# From Source File to Executable: A Gentle Walk Through the Rust Build System
+# {{ page.title }}
 {: .no_toc }
+
+{{ page.description }}
+{: .lead }
 
 ## This is Episode 00
 {: .no_toc .fs-5 }

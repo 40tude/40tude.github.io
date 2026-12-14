@@ -8,14 +8,14 @@ image: docs/06_programmation/rust/021_doc/assets/img00.webp
 parent: "Rust"
 nav_order: 110
 date:               2025-11-05 17:00:00
-last_modified_date: 2026-12-14 01:51:58
+last_modified_date: 2026-12-14 02:16:16
 ---
 
 
-# How to Actually Read Rust's Standard Library Documentation
+# {{ page.title }}
 {: .no_toc }
 
-A survival guide for developers who stare at type signatures and feel lost
+{{ page.description }}
 {: .lead }
 
 

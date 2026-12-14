@@ -9,15 +9,15 @@ parent: Rust
 #math: mathjax
 nav_order: 425
 date               : 2025-11-02 07:00:00
-last_modified_date : 2026-12-14 01:51:58
+last_modified_date : 2026-12-14 02:16:16
 ---
 
 
 
-# Rust, Winit & Pixels: Understanding GPU Selection and Performance
+# {{ page.title }}
 {: .no_toc }
 
-A beginner-friendly guide to exploring GPU backends in Rust using Pixels, Winit, and wgpu.
+{{ page.description }}
 {: .lead }
 
 

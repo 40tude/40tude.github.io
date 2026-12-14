@@ -9,15 +9,15 @@ parent: Rust
 #math: mathjax
 nav_order: 426
 date               : 2025-11-02 07:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-14 02:16:16
 ---
 
 
 
-# Rust, Winit & Pixels: Understanding GPU Selection and Performance
+# {{ page.title }}
 {: .no_toc }
 
-Rust, Winit and Pixels, episode 01: forcing the wgpu backend with PixelsBuilder, the resize problem, backend benchmarks, and which method to use.
+{{ page.description }}
 {: .lead }
 
 

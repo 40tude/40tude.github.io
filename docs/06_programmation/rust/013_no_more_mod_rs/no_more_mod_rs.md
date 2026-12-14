@@ -9,10 +9,20 @@ parent: "Rust"
 #math: mathjax
 nav_order: 200
 date               : 2025-08-22 17:45:00
-last_modified_date : 2026-12-14 01:51:58
+last_modified_date : 2026-12-14 02:16:16
 ---
 
-# From Folders to Crates: A Practical Guide to Modern Rust Module Trees (No mod.rs, No Tears)
+
+
+# {{ page.title }}
+{: .no_toc }
+
+{{ page.description }}
+{: .lead }
+
+
+
+
 
 ## TL;DR
 * For beginners, tinkerers, hobbyists, amateurs, and early-career developers...
