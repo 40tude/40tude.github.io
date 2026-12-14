@@ -12,7 +12,7 @@ parent: "Simple OS"
 nav_order: 3.1
 #math: mathjax
 date:               2023-11-30 16:20:19
-last_modified_date: 2026-12-14 11:53:37
+last_modified_date: 2026-12-14 12:15:07
 ---
 
 # {{ page.title }}
@@ -316,7 +316,7 @@ Dans `/boot/grub` je vois que la taille de stage2 est dorénavant 101 978.
 On reboote
 
 ```bash
-sudo reboot -h now
+sudo reboot
 ```
 
 
