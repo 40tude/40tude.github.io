@@ -50,11 +50,10 @@ label is given in brackets. The article language is its `lang` front matter.
     title otherwise.
   * `description`: one per episode, about that episode, 70 to 160 characters, one line, no
     `<...>`. Episode 00 gets a new one too.
-  * `image`: a different image per episode, taken from the episode's own figures (a figure
-    from mid-episode or later, the most representative one; see section 4). Episode 00 keeps its image.
-    The path must exist. An episode with no figure of its own reuses a figure from an
-    earlier episode (for `image:` and the hero); say so in the report and suggest a new
-    figure in the follow-up issue.
+  * `image`: same value as the original in every episode. The author chose it for the Open
+    Graph card and the home page thumbnail; the home page shows one card per series, often
+    the newest episode, so a per-episode figure would replace that choice. Never pick
+    another figure, even if it seems more representative.
   * `nav_order`: original value + `.1`, `.2`... (`2` -> `2.1`, `2.2`). Sub-episodes: append
     one more digit (`2.1` -> `2.11`, `2.12`). No `nav_order` in the original: none in the
     episodes.
@@ -91,11 +90,14 @@ Order, matching `pourcentages.md`:
    `{:target="_blank"}` on series links (same tab when moving through the series).
 4. TL;DR: only if the original had one. Each episode gets its own TL;DR (3 to 5 bullets) about
    that episode only. Episode 00 keeps the original bullets that concern its content.
-5. Hero figure (episode's `image:`), without `loading="lazy"`; all other figures keep
-   `loading="lazy"`. The hero is a copy: the figure also stays in the body. Pick, for
-   `image:`, a figure from mid-episode or later so the two copies are far apart.
-   Episode with no hero copy (its first figure is too close to the top, as in episode 00 of
-   course-a-pied): that first figure has no `loading="lazy"` instead.
+5. Hero figure, without `loading="lazy"`; all other figures keep `loading="lazy"`.
+   * Episode 00 keeps the original's hero where it is.
+   * Episodes 01 and later: a copy of the original's figure that shows the `image:` file
+     (same alt and caption), so the whole series opens on the same picture. That figure
+     usually sits in episode 00 only, so it is not duplicated inside the episode. If
+     the original shows the `image:` file in no figure, no hero copy.
+   * Episode with no hero (no figure for `image:`, or its first figure too close to the top,
+     as in episode 00 of course-a-pied): its first figure has no `loading="lazy"` instead.
 6. TOC block, copied from the original (same heading, `- TOC` + `{:toc}`), only if the
    original had one.
 7. Episodes 01 and later: an opening paragraph of 2 to 4 sentences recalling the previous

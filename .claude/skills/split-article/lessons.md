@@ -10,6 +10,10 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-14 premier-contact (author): `image:` was a per-episode figure (deraper.webp),
+  overriding the image the author chose; the home page shows one card per series, often
+  episode 01. Now `image:` stays the original's in every episode, and the hero of episodes
+  01+ copies the original's hero (checklist sections 3 and 4). Earlier splits not updated.
 * 2026-12-14 ms-rust: the refresh follow-up issue was drafted, then its OK asked together
   with the split report instead of pausing mid-run. Author agreed: one pause per run is
   enough, the issue does not block the split.
