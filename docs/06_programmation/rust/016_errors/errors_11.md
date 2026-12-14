@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 331
 date               : 2025-09-20 18:11:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -432,7 +432,7 @@ Now, run the application (`cargo run -p step_03`) and "tell me why" you get this
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Bronski Beat - Why? (Official Video)</figcaption>
 </figure>
 
 **Alice:** Good news, it works. Bad news, I don't see big difference in the output. With `step_02` I had:

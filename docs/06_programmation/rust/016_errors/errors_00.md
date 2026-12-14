@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 320
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 <!--
@@ -213,7 +213,7 @@ By making error handling explicit with `Result`, Rust ensures we don’t just ig
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Correct by Construction: APIs That Are Easy to Use and Hard to Misuse - Matt Godbolt [ C++ on Sea ]</figcaption>
 </figure>
 
 

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 328
 date               : 2025-09-20 18:08:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -372,7 +372,7 @@ The code work, but to tell the truth, I'm not really proud of the `.unwrap()` an
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">GoingNative 2013 C++ Seasoning</figcaption>
 </figure>
 
 

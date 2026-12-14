@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 321
 date               : 2025-09-20 18:00:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -425,7 +425,7 @@ For example instead of asking Google or ChatGPT, I may want to spend time and lo
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">The Rust Standard Library is SO Confusing...Until Now!</figcaption>
 </figure>
 
 It took us some time to reach that point but from now on I consider we know:

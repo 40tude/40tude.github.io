@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 330
 date               : 2025-09-20 18:10:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -109,7 +109,7 @@ In the [previous episode]({%link docs/06_programmation/rust/016_errors/errors_09
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">IT&#x27;S SHOWTIME!</figcaption>
 </figure>
 
 **Bob:** You know what? We will use the last experiment code as a starting point. Again the objective is to transition to a production ready code (at least from the error management standpoint). As it is, the code is monolithic and it looks like this:

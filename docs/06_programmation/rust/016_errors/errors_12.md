@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 332
 date               : 2025-09-20 18:12:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -143,7 +143,7 @@ The `non_existent_folder` is "back in town"
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Boys Are Back In Town Thin Lizzy</figcaption>
 </figure>
 
 In addition, the `?` operator has disappeared. We use `match` after each call instead. Don't, but if you run the code at this point you should not see big changes.
@@ -595,7 +595,7 @@ Here is what you should see after: `cargo test -p step_06`
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">Donna Summer - Last Dance (from VH1 Presents Live &amp; More Encore!)</figcaption>
 </figure>
 
 It's 6AM. Your sister is coming back home. You are "dead" but happy because you learnt a lot even if you are not sure you will keep everything in your mind. It is also time for you to go to bed...
@@ -631,12 +631,12 @@ Enjoy!
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/k10xtq02nqY"
-        title="You're probably misusing unwrap in Rust"
+        title="You&#x27;re probably misusing unwrap in Rust...let&#x27;s fix that"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
     </div>
-    <figcaption style="text-align: center;"></figcaption>
+    <figcaption style="text-align: center;">You&#x27;re probably misusing unwrap in Rust...let&#x27;s fix that</figcaption>
     </figure>
 
 
@@ -647,12 +647,12 @@ Enjoy!
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/KrZ0nmpNVOw"
-        title="Custom Errors"
+        title="Make your custom errors fly! | Advanced Rust Part 6"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
     </div>
-    <figcaption style="text-align: center;"></figcaption>
+    <figcaption style="text-align: center;">Make your custom errors fly! | Advanced Rust Part 6</figcaption>
     </figure>
 
 
@@ -662,12 +662,12 @@ Enjoy!
     <div style="position: relative; padding-bottom: 56.25%; height: 0;">
         <iframe loading="lazy"
         src="https://www.youtube.com/embed/j-VQCYP7wyw"
-        title="Error Best Practices"
+        title="Rust Error Handling - Best Practices"
         style="position: absolute; inset: 0; width: 100%; height: 100%;"
         allowfullscreen>
         </iframe>
     </div>
-    <figcaption style="text-align: center;"></figcaption>
+    <figcaption style="text-align: center;">Rust Error Handling - Best Practices</figcaption>
     </figure>
 
 

@@ -9,7 +9,7 @@ parent: Rust
 #math: mathjax
 nav_order: 327
 date               : 2025-09-20 18:07:00
-last_modified_date : 2026-12-14 18:19:40
+last_modified_date : 2026-12-14 18:25:09
 ---
 
 
@@ -388,7 +388,7 @@ As you say, it is a standalone, all-included, kind of binary. So, as a first ste
     allowfullscreen>
     </iframe>
 </div>
-<figcaption style="text-align: center;"></figcaption>
+<figcaption style="text-align: center;">September - Leonid &amp; Friends (Earth, Wind &amp; Fire cover)</figcaption>
 </figure>
 
 
