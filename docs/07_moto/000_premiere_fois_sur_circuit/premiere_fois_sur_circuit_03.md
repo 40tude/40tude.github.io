@@ -8,10 +8,10 @@ description: "Le freinage en détail : construire un freinage en 3 temps, trouve
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
   card: summary_large_image
-parent: "Motos"
+parent: "Première journée sur circuit"
 nav_order: 0.3
 date:               2023-05-23 18:43:48
-last_modified_date: 2026-12-15 10:11:45
+last_modified_date: 2026-12-15 10:25:47
 ---
 
 

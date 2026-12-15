@@ -3,15 +3,16 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Première journée sur circuit : le planning à imprimer (version condensée)"
+title: "Première journée sur circuit"
 description: "Six sessions, un objectif par session, une feuille A4. Tout pour tirer le meilleur de ta première journée de roulage sans se noyer dans la théorie."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
   card: summary_large_image
 parent: "Motos"
 nav_order: 0
+has_toc: false
 date:               2023-05-23 18:40:48
-last_modified_date: 2026-12-15 10:11:45
+last_modified_date: 2026-12-15 10:25:47
 ---
 
 
