@@ -132,7 +132,7 @@ Prendre ensuite le temps de lire cette [page](http://rogerdudler.github.io/git-g
 * J'ai un projet Rust de démonstration, un truc simple, qui comporte peut être un ou deux fichiers source et qui est synchronisé sur GitHub
 * Je fais pas de branche (bien sûr...)
 * Je fait des bidouilles et je commit plusieurs fois
-* Je veux juste revenir au projet dans l'état il était en version V2 (129eca1)
+* Je veux juste revenir au projet dans l'état où il était en version V2 (129eca1)
 
 Je fais quoi ?
 
