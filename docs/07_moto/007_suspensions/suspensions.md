@@ -14,7 +14,7 @@ parent: "Motos"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-15 09:02:01
+last_modified_date: 2026-12-15 09:09:22
 ---
 
 
@@ -49,7 +49,7 @@ last_modified_date: 2026-12-15 09:02:01
 
 
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img src="./assets/img00.webp"
     alt="Fourche RS660 Factory 2025"
     style="width: 100%; height: auto;"
@@ -107,7 +107,7 @@ last_modified_date: 2026-12-15 09:02:01
 
 4- Mesurer la hauteur du joint spi de fourche. **Exemple:** $$\text{SPI} = 7 \text{ mm}$$ pour un RS 660 Factory
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img02.webp"
     alt="Mesure de la hauteur du joint spi de fourche"
@@ -121,7 +121,7 @@ last_modified_date: 2026-12-15 09:02:01
 
 5- Mesurer la largeur du zip. **Exemple:** $$\text{ZIP} = 2.5 \text{ mm}$$
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img03.webp"
     alt="Mesure de la largeur du zip. On va dire 2.5 mm"
@@ -136,7 +136,7 @@ last_modified_date: 2026-12-15 09:02:01
 
 Pas la peine de serrer comme un sourd. Faut juste qu'il puisse coulisser sur le tube lorsque le joint spi va le pousser.
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img01.webp"
     alt="Poser un zip sur un des tubes de fourche"
@@ -164,7 +164,7 @@ $$
 
 
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img05.webp"
     alt=""
@@ -189,7 +189,7 @@ $$
 - Rebond rapide
 - Compression rapide
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img04.webp"
     alt="Doc Aprilia. 1=précharge 2=compression (tube de droite) 3=détente (tube de droite)"
@@ -208,7 +208,7 @@ En fonction des motos rebond, compression, rebond rapide et compression rapide p
 
 
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img09.webp"
     alt="Doc Aprilia. 2&3=précharge 4=compression 1=détente"
@@ -231,7 +231,7 @@ En fonction des motos rebond, compression, rebond rapide et compression rapide p
 - ...
 
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img10.webp"
     alt="Clé pour régler la précontraint de l’amortisseur"
@@ -301,7 +301,7 @@ Pour vérifier car on sait jamais. Pour pouvoir y revenir le cas échéant.
 * Il vaut mieux être 2.
 * Faire basculer la moto sur sa béquille latérale jusqu'à ce que le pneu AV ne touche plus terre. Ou alors... Utiliser une béquille de stand qui soulève la moto par le té inférieur de la colonne de direction.
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img
     src="./assets/img12.webp"
     alt="Béquille de stand AV"
@@ -600,9 +600,10 @@ $$
 
 3- Il ne faut pas que le bas du zip descende sous les 27 mm
 
-4- Sur le tube, poser un sticker à 27 mm du pied de fourche ou noter la valeur sur [la feuille de session](docs/07_moto/002_feuille_sessions/assets/sessions.pdf)
+4- Sur le tube, poser un sticker à 27 mm du pied de fourche ou noter la valeur sur [la feuille de session]({%link docs/07_moto/002_feuille_sessions/assets/sessions.pdf%})
 
 Ajustements:
+
 * Si le bas du zip dépasse la limite (mesure inf à 27 mm) il faut fermer la précharge et/ou vérifier les mesures
 * Si le bas du zip reste loin de la limite on peut freiner plus fort et/ou vérifier les mesures
 
@@ -704,7 +705,7 @@ Lors du track day on pourra utiliser [la lecture des pneus]({%link docs/07_moto/
 
 Faudra refaire les réglages si le centre de gravité moto+pilote varie. Par exemple le pilote perd 5 kg et devient beau comme un Dieu, on change l'assiette de la moto, on monte des commande reculées, on change les bracelets pour les faire passer sous le té de fourche.
 
-<figure style="max-width: 650px; margin: auto; text-align: center;">
+<figure style="max-width: 325px; margin: auto; text-align: center;">
 <img src="./assets/img11.webp"
     alt="RS 660 avec des bracelets montés bas"
     style="width: 100%; height: auto;"
