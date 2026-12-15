@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: en-US
 layout: default
-title: "First track day: the session-by-session schedule to print and keep in your pocket - 01"
+title: "First track day - 01: The morning in detail"
 description: "The morning in detail: learning the track, rolling the throttle to the stop, getting down on the bike, and answers to all the \"yeah but...\" questions."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 1.1
 date:               2023-04-17 11:46:00
-last_modified_date: 2026-12-15 09:57:03
+last_modified_date: 2026-12-15 10:11:47
 ---
 
 
@@ -37,6 +37,9 @@ last_modified_date: 2026-12-15 09:57:03
 > * [Episode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_02.md%}): the most important session in detail. Apex and racing line.
 > * [Episode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_03.md%}): braking in detail, to stop braking "by feel".
 > * [Episode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_04.md%}): driving the corner in detail, the seventh session and what to do next.
+
+
+[Version FR disponible ici]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}){:target="_blank"}.
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">

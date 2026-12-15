@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: en-US
 layout: default
-title: "First track day: the session-by-session schedule to print and keep in your pocket - 03"
+title: "First track day - 03: Braking"
 description: "Braking in detail: building your braking in 3 phases, finding your braking point and downshifting at the right time."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 1.3
 date:               2023-04-17 11:48:00
-last_modified_date: 2026-12-15 09:57:03
+last_modified_date: 2026-12-15 10:11:47
 ---
 
 
@@ -37,6 +37,9 @@ last_modified_date: 2026-12-15 09:57:03
 > * [Episode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_02.md%}): the most important session in detail. Apex and racing line.
 > * [Episode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_03.md%}) **(you are here)**: braking in detail, to stop braking "by feel".
 > * [Episode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_04.md%}): driving the corner in detail, the seventh session and what to do next.
+
+
+[Version FR disponible ici]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}){:target="_blank"}.
 
 
 In [episode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_02.md%}), we connected the points of the corner: TIP, PP, AP and EP. To do it on every lap, you need to show up at the TIP at the same speed every time. That's what this session is all about.
