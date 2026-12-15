@@ -12,7 +12,7 @@ parent: "Maths"
 #nav_order: 2
 math: mathjax
 date: 2017-05-05 01:24:37
-last_modified_date: 2026-12-15 00:10:21
+last_modified_date: 2026-12-15 01:18:35
 ---
 
 # {{ page.title }}
@@ -42,9 +42,9 @@ last_modified_date: 2026-12-15 00:10:21
 <!-- ###################################################################### -->
 ## Introduction
 
-Forme intégrale et différentielle de la loi de Gauss... Pour être honnête à propos des [équations de Maxwell](https://fr.wikipedia.org/wiki/%C3%89quations_de_Maxwell){:target="_blank"}, quand j'étais étudiant, je ne suis pas sûr d'avoir compris de quoi il s'agissait vraiment. Je voyais bien des signes au tableau, dans les livres et sur mes feuilles, j'arrivais à calculer des trucs mais bon, franchement, je ne crois pas que j'avais saisi de quoi on parlait. 
+Forme intégrale et différentielle de la loi de Gauss... Pour être honnête à propos des [équations de Maxwell](https://fr.wikipedia.org/wiki/%C3%89quations_de_Maxwell){:target="_blank"}, quand j'étais étudiant, je ne suis pas sûr d'avoir compris de quoi il s'agissait vraiment. Je voyais bien des signes au tableau, dans les livres et sur mes feuilles, j'arrivais à calculer des trucs mais bon, franchement, je ne crois pas que j'avais saisi de quoi on parlait.
 
-Je ne me rappelle plus très bien mais je suis presque certain qu'à l'époque je ne savais pas quand utiliser l'une ou l'autre. Quant à passer d'une forme à l'autre... 
+Je ne me rappelle plus très bien mais je suis presque certain qu'à l'époque je ne savais pas quand utiliser l'une ou l'autre. Quant à passer d'une forme à l'autre...
 
 Bref, je vais essayer de remédier à cela et expliquer les choses de la façon dont j'aurais voulu qu'on me les explique à l'époque. C'est parti.
 
@@ -252,7 +252,15 @@ Dans le cas qui nous intéresse, première ligne de la table ci-dessous, le prod
 
 Non, non, je n'ai pas l'intention d'expliquer les lignes 2 et 3 du tableau. Elles sont là pour illustrer le fait que l'opérateur nabla s'applique de 3 façons différentes (divergence, rotationnel, gradient).
 
-Pour essayer de saisir à quoi correspond la divergence (1re ligne), raisonnons à une dimension. On considère dans l'exemple qui suit que les composantes $$ E_y$$ et $$ E_z$$ sont nulles. Je m'impose en plus que $$ E_x$$ varie en $$ x^2$$. Alors si je calcule la divergence, seule la composante en x va rentrer en jeu. Cette dernière vaut $$ 2x$$. Ci-dessous on a tracé 3 instances du champ électrique aux abscisses 1, 2 et 3. On affiche aussi les valeurs des divergences associées.
+Pour essayer de saisir à quoi correspond la divergence (1re ligne), raisonnons à une dimension. On considère dans l'exemple qui suit que les composantes $$E_y$$ et $$E_z$$ sont nulles. Je m'impose en plus que $$E_x$$ varie en $$x^2$$. Alors si je calcule la divergence, seule la composante en $$x$$ va rentrer en jeu. Cette dernière vaut $$2x$$.
+
+Ci-dessous, on a tracé le champ électrique aux abscisses 1, 2 et 3, ainsi que la divergence en ces points :
+
+| $$x$$ | $$E_x = x^2$$ (longueur de la flèche) | $$\vec{\nabla} \cdot \vec{E} = 2x$$ |
+|:---:|:---:|:---:|
+| 1 | 1 | 2 |
+| 2 | 4 | 4 |
+| 3 | 9 | 6 |
 
 <figure style="max-width: 900px; margin: auto; text-align: center;">
 <img src="./assets/Div.webp"
