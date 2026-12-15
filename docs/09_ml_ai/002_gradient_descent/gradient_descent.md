@@ -11,7 +11,7 @@ twitter:
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-20 15:00:00 +0000
-last_modified_date: 2026-12-15 11:15:26
+last_modified_date: 2026-12-15 11:32:41
 # nav_order: 9
 ---
 
@@ -42,7 +42,7 @@ An introduction with a 1D model.
 {: .no_toc }
 
 * a variable $$y$$
-* error between $$y$$ and $$y_{true}$$
+* error between $$y$$ and $$y\_target$$
 * the cost function is NOT the error (it is a function of the error: $$cost(error)$$)
 * slope, gradient, derivative of the cost function with respect to the variable $$y$$
 * learning rate ($$\alpha$$, it sets the size of the step we take along the x-axis)
@@ -644,7 +644,7 @@ print(f"Number of steps to converge: {steps}")
 
 * **Laser Dot Position** ($$y\_laser\_new$$) is the **parameter** the model is trying to optimize => 1D
 * **Your Friend's Shout** is the **gradient** of the cost function
-* **The "3 cm" part of the shout** is the **magnitude** of the gradient
+* **The "3 cm" part of the shout** gives the **magnitude** of the gradient ($$2 \cdot 3 = 6$$)
 * **How much you move your wrist** is the **learning rate** ($$\alpha$$)
 * **The process of adjusting your aim** is the **gradient descent algorithm**
 
@@ -657,11 +657,71 @@ print(f"Number of steps to converge: {steps}")
 ## Q&A - Checking for understanding
 
 * Why doesn't the cost function raise the error to the power of 3?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  Because a cube keeps the sign of the error: $$3^3 = 27$$ but $$(-5)^3 = -125$$. The cost would be negative when the laser is below the target, and the lower the laser, the lower the cost. There is no bottom of the half-pipe anymore: the algorithm would send the laser down forever, without stopping at the target. With an even power (2, 4, 6...), the cost is never negative and its minimum, 0, is right on the target.
+
+  </details>
+
 * Why is a cost function that raises the error to the power of 2 said to punish large errors more than a cost function that uses the absolute value of the error?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  Compare an error of 1 cm and an error of 10 cm:
+  * With the absolute value, the cost goes from 1 to 10. It is 10 times larger.
+  * With the square, the cost goes from 1 to 100. It is 100 times larger.
+
+  The slope tells the same story. With the absolute value, it is always $$+1$$ or $$-1$$, however far we are from the target. With the square, it is $$2 \cdot \text{error}$$: the larger the error, the stronger the correction.
+
+  </details>
+
 * What happens if the learning rate is 10 times smaller?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  With $$\alpha = 0.01$$ we still converge, but much more slowly. Each step removes 2% of the error instead of 20%. The first step takes us from 103 cm to 102.94 cm (instead of 102.4 cm). After 15 steps we are at about 102.22 cm (instead of 100.11 cm), and we need about 165 steps to do as well as the 15 steps of the simulation.
+
+  </details>
+
 * If you start with y_laser = 97 cm (below the target at 100 cm), will the gradient be positive or negative? In which direction will the laser move after the update?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  The gradient is negative: $$2 \cdot (97 - 100) = -6$$. The minus sign of the update rule turns it into a move upward. With $$\alpha = 0.1$$: $$y\_laser\_new = 97 - 0.1 \cdot (-6) = 97.6$$ cm. The laser goes up, toward the target.
+
+  </details>
+
 * What happens if the learning rate $$\alpha$$ is too large (for example $$\alpha$$ = 1.5)? Will the system still converge to the target?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  No, it diverges. Let's put the gradient in the update rule and look at the error:
+
+  $$\text{new error} = \text{error} - \alpha \cdot 2 \cdot \text{error} = (1 - 2 \cdot \alpha) \cdot \text{error}$$
+
+  With $$\alpha = 1.5$$, the error is multiplied by $$-2$$ at each step. The laser jumps to the other side of the target and lands twice as far: 103, 94, 112, 76, 148...
+
+  In our game, the laser converges when $$\alpha$$ is between 0 and 1 (both excluded). With $$\alpha = 1$$ exactly, it bounces between 103 and 97 forever.
+
+  </details>
+
 * Why is the gradient multiplied by 2 in the derivative formula (gradient = 2 × error)? Does this factor of 2 fundamentally change the behavior of the algorithm?
+
+  <details markdown="1">
+  <summary>Answer</summary>
+
+  The 2 comes from the derivative of the square: the derivative of $$x^2$$ is $$2 \cdot x$$.
+
+  And no, it does not fundamentally change the behavior of the algorithm. It is a positive constant, so the direction stays the same. Only the size of the step changes, and the learning rate can absorb it: $$\alpha = 0.1$$ with the factor 2 gives exactly the same steps as $$\alpha = 0.2$$ without it. This is why you will often see a cost function written $$\frac{1}{2} \cdot \text{error}^2$$: the $$\frac{1}{2}$$ cancels the 2, and the gradient is simply the error.
+
+  </details>
+
 
 
 
