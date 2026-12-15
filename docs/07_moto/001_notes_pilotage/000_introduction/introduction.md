@@ -11,7 +11,7 @@ twitter:
 parent: "Notes de pilotage moto sur circuit"
 nav_order: 2
 date:               2025-01-16 16:00:00 +0000
-last_modified_date: 2026-06-12 08:07:56
+last_modified_date: 2026-12-15 10:11:50
 ---
 
 # {{ page.title }}
@@ -35,13 +35,13 @@ last_modified_date: 2026-06-12 08:07:56
 <!-- ###################################################################### -->
 ## Première fois sur circuit
 Les choses ont évolué depuis la première mise en ligne de mes notes de pilotage moto (fin 2019). Dorénavant, je vous propose de commencer par lire l'article [Première fois sur circuit]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%})
-* Il n'y a qu'une seule page à lire
+* Il n'y a qu'une seule page à lire, la version condensée. Si besoin, 4 autres épisodes reprennent chaque session en détail
 * L'article vous guide tout au long de la journée, session par session.
 * Il y a un agenda au format `.pdf` à imprimer
 * Le billet a été écrit après ces notes de pilotage moto
-* Il est moins complet, moins exhaustif, moins technique. Cependant, il y a déjà beaucoup de choses (encore un peu trop à mon goût) et il est donc très **laaaaargement** suffisant.
+* Il est moins complet, moins exhaustif, moins technique. Cependant, il y a déjà beaucoup de choses et il est donc très **laaaaargement** suffisant.
 
-Une fois que votre première journée c'est bien déroulé et si vous avez trouvé utile les conseils, le ton et l'approche de l'article, alors, et uniquement alors je vous propose de revenir ici afin de rentrer dans les détails et de revoir certains points.
+Une fois que votre première journée s'est bien déroulée et si vous avez trouvé utiles les conseils, le ton et l'approche de l'article, alors, et uniquement alors je vous propose de revenir ici afin de rentrer dans les détails et de revoir certains points.
 
 
 
