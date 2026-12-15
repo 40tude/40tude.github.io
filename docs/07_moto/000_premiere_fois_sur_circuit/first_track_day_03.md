@@ -8,10 +8,10 @@ description: "Braking in detail: building your braking in 3 phases, finding your
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
   card: summary_large_image
-parent: "Motos"
+parent: "First track day"
 nav_order: 1.3
 date:               2023-04-17 11:48:00
-last_modified_date: 2026-12-15 10:11:47
+last_modified_date: 2026-12-15 10:25:49
 ---
 
 
