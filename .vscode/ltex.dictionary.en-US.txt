@@ -2,3 +2,4 @@ VSCode
 Ollama
 Qwen
 Xe
+CodinGame

@@ -5,11 +5,10 @@ title: "Happy Numbers: Python, C++, and Rust Performance Comparison"
 description: "Happy Numbers in Python, C++ and Rust with real benchmarks: the optimization techniques, and how Rust ends up 80x faster than Python."
 image: docs/06_programmation/python/003_happy_numbers/assets/img_01.webp
 keywords: "happy numbers, python optimization, rust performance, c++ benchmarks, algorithm comparison"
-canonical_url: "https://www.40tude.fr/docs/06_programmation/python/happy_numbers/"
 parent: "Python"
 #math: mathjax
 date:               2025-01-31 01:00:00
-last_modified_date: 2026-12-12 22:16:39
+last_modified_date: 2026-12-15 08:32:23
 ---
 
 # Happy Numbers: Python, C++, and Rust Performance Comparison
@@ -116,10 +115,10 @@ This version avoids `pow()` and `**` and directly multiplies `digit * digit`, wh
 ## A More Compact Python Version
 
 Here I try to simplify ``sum_of_squared_digits()``
-* The one liner goes like this :
+* The one-liner goes like this :
     * Convert ``n`` in a string
     * Then read each "char" (digit) of the string
-    * Convert each char as an ``int``
+    * Convert each char as a ``int``
     * Elevate the ``int`` to power of 2
 
 
@@ -357,7 +356,7 @@ int main() {
 ```
 The timing is similar.
 
-I suspect the optimizer is doing a great job. I did'nt look at assembly language but you can use [Compiler Explorer](https://godbolt.org/) to do so. It is **always** very interesting. Read this [article]({%link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md%}) to see a real case where looking to assembly language was **THE** solution.
+I suspect the optimizer is doing a great job. I didn't look at assembly language, but you can use [Compiler Explorer](https://godbolt.org/) to do so. It is **always** very interesting. Read this [article]({%link docs/02_simple_os/002_sos_2_le_retour_20_ans_apres_episode_2/sos_2_le_retour_20_ans_apres_episode_2.md%}) to see a real case where looking to assembly language was **THE** solution.
 
 Again, even on [Compiler Explorer](https://godbolt.org/), make sure to select C++ 20 or later otherwise the ``n_set.contains(n_current)`` [function]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#function-method-procedure) [call]({%link docs/06_programmation/001_computer_science_vocabulary/computer_science_vocabulary.md%}#call-vs-invoke) is not be available.
 
