@@ -9,6 +9,12 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-15 gradient-descent: the values of a simulation given without the calculation
+  ("Step 10 is about 100.07") were wrong, and the output printed in a figure of the same
+  article (img06) contradicted them. Recompute the skipped steps and compare with the figures.
+* 2026-12-15 gradient-descent: a proof based on a figure used `y` for the cost (vertical axis
+  of the curve) and for the position (in the formula). When a proof relies on a figure, check
+  what each axis carries before reading the algebra.
 * 2026-12-15 gauss: a figure with computed values (`Div.webp`) showed a divergence of 1 at
   x = 1 where the text's 2x gives 2. Recompute the values printed on figures from the
   formula in the text; a wrong figure is reported in the issue, not edited.
