@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 0.1
 date:               2023-05-23 18:41:48
-last_modified_date: 2026-12-15 09:47:22
+last_modified_date: 2026-12-15 09:53:50
 ---
 
 
@@ -32,7 +32,7 @@ last_modified_date: 2026-12-15 09:47:22
 {: .note }
 > Ce billet est une série en **5 épisodes**. L'épisode 00 se suffit à lui-même. Les quatre autres reprennent chaque session en détail.
 >
-> * [Épisode 00]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}) : l'essentiel de la journée, session par session, à lire avant de venir.
+> * [Épisode 00]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}) : la version condensée. L'essentiel de la journée, session par session, à lire avant de venir.
 > * [Épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}) **(tu es ici)** : le matin en détail. Reconnaissance de la piste, accélération, se coucher sur la moto.
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) : le freinage en détail, pour arrêter de freiner "au talent".
@@ -55,6 +55,8 @@ Dans l'[épisode 00]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 1. Reconnaissance de la piste
+
+[Version condensée de cette session]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}#1-reconnaissance-de-la-piste)
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/image-21-1.webp"
@@ -129,6 +131,8 @@ Peux-tu mettre des +1 et des -1 sur le plan ? Si tu ne sais pas ce n'est pas gra
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 2. Accélération dans les lignes droites
+
+[Version condensée de cette session]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}#2-accélération-dans-les-lignes-droites)
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
@@ -215,6 +219,8 @@ Ajoute des +1 et des -1 sur ton plan du circuit.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 3. Se coucher sur la moto
+
+[Version condensée de cette session]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}#3-se-coucher-sur-la-moto)
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/image-21.webp"

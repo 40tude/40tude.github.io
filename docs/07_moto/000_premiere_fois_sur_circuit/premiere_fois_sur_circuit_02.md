@@ -12,7 +12,7 @@ parent: "Motos"
 nav_order: 0.2
 math: mathjax
 date:               2023-05-23 18:42:48
-last_modified_date: 2026-12-15 09:47:22
+last_modified_date: 2026-12-15 09:53:50
 ---
 
 
@@ -33,7 +33,7 @@ last_modified_date: 2026-12-15 09:47:22
 {: .note }
 > Ce billet est une série en **5 épisodes**. L'épisode 00 se suffit à lui-même. Les quatre autres reprennent chaque session en détail.
 >
-> * [Épisode 00]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}) : l'essentiel de la journée, session par session, à lire avant de venir.
+> * [Épisode 00]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}) : la version condensée. L'essentiel de la journée, session par session, à lire avant de venir.
 > * [Épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}) : le matin en détail. Reconnaissance de la piste, accélération, se coucher sur la moto.
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) **(tu es ici)** : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) : le freinage en détail, pour arrêter de freiner "au talent".
@@ -48,6 +48,8 @@ Dans l'[épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 ## 4. Point de corde et trajectoire
+
+[Version condensée de cette session]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}#4-point-de-corde-et-trajectoire)
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/img02.webp"
