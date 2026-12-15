@@ -11,7 +11,7 @@ twitter:
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-23 12:00:00 +0000
-last_modified_date: 2026-12-15 11:46:35
+last_modified_date: 2026-12-15 11:51:15
 # nav_order: 9
 ---
 
@@ -112,7 +112,7 @@ Why? In fact, when we think about the situation, we can imagine that a laser dot
 <figcaption>The cost C depends on both errors, err_x and err_y.</figcaption>
 </figure>
 
-Based on what we learned in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}, the cost function uses squares so that errors always add up. Here it also uses a square root so I'm not sure large errors yield larger penalties but this is what we have so far.
+Based on what we learned in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}, the cost function uses squares so that errors always add up. Here it also uses a square root, so the cost is simply the distance between the laser dot and the target. Large errors still yield larger penalties, but the penalty grows linearly, no longer quadratically. This is what we have so far.
 
 As we will see later this cost function is way too complicated, but let's start with what we have...
 
@@ -154,7 +154,7 @@ Now we can draw/specify an infinite number of costs in the plane using the two i
 
 Furthermore, we can change the intensity of one of the two variables independently of the other and see the effect on the cost. In the "figure" above, imagine $$err\_x$$ remains constant while $$err\_y$$ increases. The red vector would be horizontal at the beginning when $$err\_y$$ equals 0 and at 45°, at the end, when the magnitude of $$err\_y$$ is equal to the magnitude of $$err\_x$$. This is exactly what happens when you mix more and more red in a fixed quantity of blue.
 
-Why is it so important? Simply because we can then divide and conquer. We can say that the variation of the cost function $$C$$ is equal to the variation of the cost function when $$error\_x$$ varies while $$error\_y$$ remains constant, plus the variation of the cost function when $$error\_y$$ varies and $$error\_x$$ remains constant.
+Why is it so important? Simply because we can then divide and conquer. We can say that, for small variations, the variation of the cost function $$C$$ is equal to the variation of the cost function when $$error\_x$$ varies while $$error\_y$$ remains constant, plus the variation of the cost function when $$error\_y$$ varies and $$error\_x$$ remains constant.
 
 This is similar to saying that, to go from A to D, I can go from A to B then from B to D, or from A to C then from C to D.
 
@@ -335,8 +335,11 @@ for iteration in range(n_iterations):
     x_laser = x_laser_new
     y_laser = y_laser_new
 
+# Cost at the final position (cost_history stops before the last update)
+final_cost = 0.5 * ((x_laser - x_target)**2 + (y_laser - y_target)**2)
+
 print(f"Final position: ({x_laser:.4f}, {y_laser:.4f})")
-print(f"Final cost: {cost_history[-1]:.6f}")
+print(f"Final cost: {final_cost:.6f}")
 
 # Visualization
 fig, axes = plt.subplots(1, 3, figsize=(18, 5))
@@ -434,8 +437,8 @@ print(f"Number of iterations: {n_iterations}")
 print(f"Learning rate (α): {alpha}")
 print(f"Initial distance from target: {np.sqrt((x_history[0]-x_target)**2 + (y_history[0]-y_target)**2):.4f} cm")
 print(f"Final distance from target: {np.sqrt((x_history[-1]-x_target)**2 + (y_history[-1]-y_target)**2):.4f} cm")
-print(f"Cost reduction: {cost_history[0]:.4f} → {cost_history[-1]:.6f}")
-print(f"Cost reduction percentage: {(1 - cost_history[-1]/cost_history[0])*100:.2f}%")
+print(f"Cost reduction: {cost_history[0]:.4f} → {final_cost:.6f}")
+print(f"Cost reduction percentage: {(1 - final_cost/cost_history[0])*100:.2f}%")
 ```
 
 When looking at the first plot on the left-hand side below, keep in mind that on the x-axis we move from 95 to 100 in 50 steps while on the y-axis we are moving from 103 to 100 in 50 steps as well. This explains the "slope" of the blue line.
@@ -478,7 +481,7 @@ The 3D map is very symmetric. Indeed, if we only speak about the initial altitud
 
 * **Simplified cost function**: Instead of using $$C = \sqrt{error\_x^2 + error\_y^2}$$, we choose $$C = \frac{1}{2} \cdot ({error\_x}^2 + {error\_y}^2)$$ because it yields much simpler derivatives: $$\frac{\partial C}{\partial error\_x} = error\_x$$ and $$\frac{\partial C}{\partial error\_y} = error\_y$$.
 
-* **Simultaneous convergence**: Both dimensions converge toward the target simultaneously but at their own pace, with each step moving the laser pointer closer to the target in a diagonal trajectory through the 2D space.
+* **Simultaneous convergence**: Both dimensions converge toward the target simultaneously and at the same rate (with $$\alpha = 0.1$$, each error shrinks by 10% at every step). This is why the laser pointer follows a straight diagonal line through the 2D space.
 
 
 
@@ -496,7 +499,7 @@ The 3D map is very symmetric. Indeed, if we only speak about the initial altitud
 
 * Explain in your own words what a partial derivative ($$\frac{\partial C}{\partial error\_x}$$) represents. How is it different from a regular derivative?
 
-* Imagine the learning rate $$\alpha$$ is too large (e.g., $$\alpha = 2.0$$). What problem might occur during the gradient descent process in 2D? Describe what the trajectory of the laser pointer might look like.
+* Imagine the learning rate $$\alpha$$ is too large (e.g., $$\alpha = 2.5$$). What problem might occur during the gradient descent process in 2D? Describe what the trajectory of the laser pointer might look like.
 
 
 
