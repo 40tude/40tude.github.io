@@ -10,6 +10,11 @@ date. Promote a lesson to `checklist.md` once it proves general, then strike it 
 
 ## Lessons
 
+* 2026-12-15 premiere-fois-circuit (author): the article promised a short, printable guide and
+  ran to ~13,900 words. When an article is too long for its own promise, propose a condensed
+  episode 00 (~2,500 words, one link per section to the detail), drafted and reread by the
+  author before the split; the detailed text moves verbatim to episodes 01 and later, where
+  each section starts with a link back to its condensed version.
 * 2026-12-15 gauss: under ~4,500 words (N = 2 forced), two cuts were possible: balanced
   (1,675 / 2,334) or by subject (2,456 / 1,553). Show both with their word counts in the
   plan and keep the one that follows the subject.
