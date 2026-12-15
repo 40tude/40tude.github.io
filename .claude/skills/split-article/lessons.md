@@ -4,11 +4,6 @@ What past runs taught and `checklist.md` does not say yet. Each entry is an acti
 the article(s) it comes from. Keep it short: merge a new case into an existing entry when one
 fits, and delete an entry once it is in `checklist.md`.
 
-## Open questions
-
-* 2026-12-13 equa-diff (author): the "To be continued" paragraphs all open with "In
-  [Episode 0N]...". Same message, more varied openings? No proposal yet.
-
 ## Planning the cut
 
 * **Count after the refresh**: the figcaptions it adds are real words. (windows-10-debloat)

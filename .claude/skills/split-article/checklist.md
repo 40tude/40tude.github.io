@@ -121,7 +121,10 @@ Order, matching `pourcentages.md`:
 ## 6. Bottom of each episode
 
 1. All episodes but the last: a `## À suivre` (`## To be continued`) section, 2 or 3 sentences
-   that make the reader want the next episode, with a link to it.
+   that make the reader want the next episode, with a link to it. Vary the openings across the
+   series: never start them all with "In [Episode 0N]..." / "Dans l'[épisode 0N]...". Start
+   from a question left open, a result to challenge, what the reader can now do... and place
+   the link where it falls naturally.
 2. Navigation table, after a `----` line:
 
 ```markdown
