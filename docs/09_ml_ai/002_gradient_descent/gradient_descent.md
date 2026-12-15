@@ -8,7 +8,7 @@ image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-20 15:00:00 +0000
-last_modified_date: 2026-12-01 12:11:35
+last_modified_date: 2026-12-15 11:14:09
 # nav_order: 9
 ---
 
@@ -37,10 +37,10 @@ An introduction with a 1D model
 
 * a variable $$y$$
 * error between $$y$$ and $$y_{true}$$
-* cost function in NOT error (it is a function of the error $$cost(error)$$)
+* the cost function is NOT the error (it is a function of the error: $$cost(error)$$)
 * slope, gradient, derivative of the cost function with respect to the variable $$y$$
-* learning rate ($$\alpha$$, the step by which we progress along the x-axis)
-* error ➡️ cost(error) ➡️ derivative ➡️ $$y_2 = y_1 - \alpha \cdot \text{grad}$$
+* learning rate ($$\alpha$$, it sets the size of the step we take along the x-axis)
+* error ➡️ cost(error) ➡️ derivative ➡️ $$y\_new = y\_old - \alpha \cdot \text{grad}$$
 * Gradient descent = Taking a step towards the target (where the cost=0)
 
 
@@ -71,7 +71,7 @@ An introduction with a 1D model
 
 ## Introduction
 
-I just finish [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640):
+I just finished [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640):
 
 <div align="center">
 <img src="./assets/img02.webp" alt="Cover of If Anyone Builds It, Everyone Dies by Eliezer Yudkowsky and Nate Soares" width="225" loading="lazy"/><br/>
@@ -80,9 +80,9 @@ I just finish [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Supe
 
 And I realized that the authors were using the term “gradient descent” as if it were self-explanatory. There is a brief explanation at one point, but still... From their perspective, the term is as commonplace as "hot", "high", or "low". And they're right. In the age of AI, the term gradient descent is ubiquitous, and we'd rather have strong foundations and a deep understanding of what it means.
 
-Therefore I think it is important to clarify our ideas on the subject so that we know exactly what we are talking about.
+Therefore, I think it is important to clarify our ideas on the subject so that we know exactly what we are talking about.
 
-Don't panic, as usual I will start very slowly, assuming little or nothing about your level of mathematics.
+Don't panic: as usual, I will start very slowly, assuming little or nothing about your level of mathematics.
 
 I'll also take the time to review key terms, make summaries, etc. You'll see, it'll be fine...
 
@@ -106,7 +106,7 @@ I'll also take the time to review key terms, make summaries, etc. You'll see, it
 
 Imagine that you are holding a laser pointer, pointed at a white sheet hanging in front of you. Behind that sheet, there's a target at a specific height - but you can't see it.
 
-Your friend standing behind the sheet can see both your laser dot and the target, and they shout feedback: "3 centimeters too high!" or "5 centimeters below!". Hum... Just to make sure...You confirm that you use the metric system, like 95% of humanity, and NOT... *That Which Must Not Be Named*. Right?
+Your friend standing behind the sheet can see both your laser dot and the target, and they shout feedback: "3 centimeters too high!" or "5 centimeters below!". Hmm... Just to make sure... You confirm that you use the metric system, like 95% of humanity, and NOT... *That Which Must Not Be Named*. Right?
 
 Your goal? Adjust the angle of your laser until it hits the target perfectly. No, you can’t change anything else yet—only the height of the dot.
 
@@ -117,7 +117,7 @@ Your goal? Adjust the angle of your laser until it hits the target perfectly. No
 
 
 
-Let's translate this with equations. Say you're standing few meters away from the wall, and your laser starts at chest height (let's call that 0 centimeters for simplicity).
+Let's translate this with equations. Say you're standing a few meters away from the wall, and your laser starts at chest height (let's call that 0 centimeters for simplicity).
 
 The laser beam follows a straight line that we can describe mathematically as:
 
@@ -138,7 +138,7 @@ $$y = a × x$$
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
-The **key point** here is : you **don't know the distance** between you and the target. Otherwise the "problem" is solved in one step once your friend tells you the error.
+The **key point** here is: you **don't know the distance** between you and the target. Otherwise the "problem" is solved in one step once your friend tells you the error.
 
 <!-- $$\alpha = arctan(frac{}{distance})$$ -->
 
@@ -160,9 +160,9 @@ $$J = (y\_laser - y\_target)^2$$
 
 Now, our goal is no longer just to minimize the **error**, but to minimize this **cost**. The point where the cost is zero is the bullseye!
 
-***Yes, but no...I understand "error" but I do not understand why you introduce the "cost" and in addition, I do not understand why you decided to square the error. Can you come back on this point?***
+***Yes, but no... I understand "error" but I do not understand why you introduce the "cost" and, in addition, I do not understand why you decided to square the error. Can you come back to this point?***
 
-That's a totally fair question. Let me explain why we do this and trust me, it's **NOT** just to make math more complicated, it is to solve two specific problems.
+That's a totally fair question. Let me explain why we do this and, trust me, it's **NOT** just to make math more complicated. It is to solve two specific problems.
 
 **Problem #1:** The "Which Way is Up?" problem
 
@@ -204,9 +204,9 @@ So, by squaring the error:
 
 **The Car Analogy:**
 
-Think of it like driving. Here I imagine that like [2/3 of the planet](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) you drive in a right-hand-traffic. The raw error is your distance from the center of your lane. The cost is like your stress level.
+Think of it like driving. Here I imagine that, like [2/3 of the planet](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic), you drive in right-hand traffic. The raw error is your distance from the center of your lane. The cost is like your stress level.
 *   If you're 1 cm out of your lane, you're a little stressed (`cost = 1`).
-*   If you're 100 cm on the left from the center of your lane and heading into oncoming traffic, you're *panicked* (`cost = 100`).
+*   If you're 100 cm to the left of the center of your lane and heading into oncoming traffic, you're *panicked* (`cost = 100`).
 
 You don't just correct your steering proportionally to the distance; you correct it more aggressively when you're in real danger. The squared cost makes our laser pointer algorithm do the same thing.
 
@@ -249,7 +249,7 @@ Ok, you're right... Let's talk about the slope, our mathematical "Tilt-O-Meter".
 <span>Tilt-O-Meter</span>
 </div>
 
-So, we have our cost function, $$J = (y\_laser - y\_target)^2$$. Imagine we graph this. Since the only thing changing is `y_laser`, we get a simple U-shaped curve because $$J = (y\_laser - y\_target)^2 \approx (x - k)^2 \approx x^2$$. This is nothing else than a parabola where the bottom of the "U" is right where `y_laser` equals `y_target`— that's our bullseye, where the cost is zero.
+So, we have our cost function, $$J = (y\_laser - y\_target)^2$$. Imagine we graph this. Since the only thing changing is `y_laser`, we get a simple U-shaped curve because $$J = (y\_laser - y\_target)^2 \approx (x - k)^2 \approx x^2$$. This is nothing other than a parabola where the bottom of the "U" is right where `y_laser` equals `y_target` — that's our bullseye, where the cost is zero.
 
 
 
@@ -274,7 +274,7 @@ plt.rcParams['figure.figsize'] = (10, 6)
 # Define the target
 y_target = 100
 
-# Create an array of value for y_laser
+# Create an array of values for y_laser
 y_laser = np.linspace(70, 130, 100)  # from 70cm to 130cm
 
 # Calculate the cost function J = (y_laser - y_target)²
@@ -289,14 +289,14 @@ plt.axvline(x=y_target, color='red', linestyle='--', alpha=0.7, label=f'Target (
 min_index = np.argmin(J)
 plt.plot(y_laser[min_index], J[min_index], 'ro', markersize=8, label='Minimum (cost = 0)')
 
-# Personnalisation du graphique
+# Customize the graph
 plt.xlabel('Laser Position $y_{laser}$ (cm)', fontsize=12)
 plt.ylabel('Cost $J$', fontsize=12)
 plt.title('Cost Function: Squared Error', fontsize=14)
 plt.grid(True, alpha=0.3)
 plt.legend(fontsize=11)
 
-# Ajouter quelques annotations pour illustrer
+# Add a few annotations
 plt.annotate('High cost = large value', xy=(115, 200), xytext=(110, 400),
             arrowprops=dict(arrowstyle='->', color='gray'), fontsize=10)
 
@@ -314,11 +314,11 @@ plt.show()
 <span>Drawing the cost function.</span>
 </div>
 
-Now, put one of your fingers on the horizontal axis (`Laser position ylaser`) and move it slowly from left to right. Reach the point $$y\_laser=80$$ go up, vertically and when your finger meet the curve, say it loud : "when `y_laser` is 80 centimeters, the cost is 400". Continue and reach the point where $$y\_laser=100$$ on the x-axis and say it loud : "when `y_laser` is 100 centimeters, the cost is 0". One more time, just to make sure... Put your finger on point $$y\_laser=110$$ and say it loud : "when `y_laser` is 110 centimeters, the cost is 100".
+Now, put one of your fingers on the horizontal axis (`Laser position ylaser`) and move it slowly from left to right. Reach the point $$y\_laser=80$$, go up vertically and, when your finger meets the curve, say it out loud: "when `y_laser` is 80 centimeters, the cost is 400". Continue and reach the point where $$y\_laser=100$$ on the x-axis and say it out loud: "when `y_laser` is 100 centimeters, the cost is 0". One more time, just to make sure... Put your finger on point $$y\_laser=110$$ and say it out loud: "when `y_laser` is 110 centimeters, the cost is 100".
 
 It is important to realize and understand that positioning the laser at 80 cm is just as wrong as positioning it at 120 cm. In both cases, the cost is the same (400).
 
-This said, picture yourself standing on the left hand side of this curve, like you're on a snowboard in a half-pipe. Your position on the x-axis is your current `y_laser` guess, and the height of the curve beneath you is your current cost $$J$$.
+That said, picture yourself standing on the left-hand side of this curve, like you're on a snowboard in a half-pipe. Your position on the x-axis is your current `y_laser` guess, and the height of the curve beneath you is your current cost $$J$$.
 
 Your goal is to get to the bottom of the half-pipe.
 
@@ -347,7 +347,7 @@ The derivative, $$\frac{\mathrm{d}J}{\mathrm{d}y\_laser}$$, tells us the slope o
 $$\frac{\mathrm{d}J}{\mathrm{d}y\_laser} = 2 \cdot (y\_laser - y\_target)$$
 
 
-**Side Note:** If you get lost, rewrite $$J$$ this way
+**Side Note:** If you get lost, rewrite $$J$$ this way:
 
 $$\begin{aligned}
 J & = (y\_laser - y\_target)^2 \\
@@ -393,9 +393,9 @@ Let's break this down:
 *   $$y\_laser\_new$$: Your new, improved aim position.
 
 
-***Where does the previous formula comes from?***
+***Where does the previous formula come from?***
 
-You talk about this one: $$y\_laser\_new = y\_laser\_old - \alpha \cdot \text{gradient}$$. Right?
+You're talking about this one, right? $$y\_laser\_new = y\_laser\_old - \alpha \cdot \text{gradient}$$
 
 OK, let me simplify the notation and "redraw" the previous parabola. You were snowboarding on the left part of the curve so let me sketch the situation as below:
 
@@ -404,37 +404,58 @@ OK, let me simplify the notation and "redraw" the previous parabola. You were sn
 <!-- <span>Drawing the cost function.</span> -->
 </div>
 
-You are on the upper point and you want to reach the second, lower point. One "good" approximation (and trust me the closer the 2 points the better the approximation) is to use the yellow line. The yellow line is the tangente at the first point.
+You are on the upper point and you want to reach the second, lower point. One "good" approximation (and trust me the closer the 2 points the better the approximation) is to use the yellow line. The yellow line is the tangent at the first point.
 
-Let's zoon in and it comes:
+Let's zoom in:
 
 
 <div align="center">
-<img src="./assets/img08.webp" alt="Hand drawing of a right triangle from y1 to y2 along the tangent, the step alpha between x1 and x2" width="450" loading="lazy"/><br/>
+<img src="./assets/img08a.webp" alt="Hand drawing of a right triangle from y1 to y2 along the tangent, the step between x1 and x2 labeled alpha times the absolute value of the gradient" width="450" loading="lazy"/><br/>
 <!-- <span>Drawing the cost function.</span> -->
 </div>
 
-$$x_1$$ and $$y_1$$ are the coordinates of the first point (where you are) and ($$x_2$$, $$y_2$$) are the coordinates where you want to go. With the information available on the "fantastic" figure above, how would you do? What do you know? Do not overthink. Make it simple...
+Before going any further, let's be clear about what the axes are. Horizontally, we have the **position** of the laser. Vertically, we have the **cost**. So:
+* $$x_1$$ is $$y\_laser\_old$$ (where you are) and $$y_1$$ is the cost you pay there
+* $$x_2$$ is $$y\_laser\_new$$ (where you want to go) and $$y_2$$ is the cost you will pay there
 
-Yes! From the kinder garden you remember that: $$tan(angle) = \frac{\Delta{y}}{\Delta{x}}$$.
+What you control is the position of the laser, not the cost. So the question is: how do we choose $$x_2$$ so that $$y_2$$ is smaller than $$y_1$$? With the information available on the "fantastic" figure above, what would you do? What do you know? Do not overthink. Make it simple...
 
-Now, let's keep in mind that the tangent is the slope, the gradient. Finally we also know that $$x_2 = x_1 + \alpha$$ where $$\alpha$$ is the learning rate (the step by which we want to progress along the x-axis).
+Yes! From kindergarten, you remember that the slope of a line is: $$\frac{\Delta{y}}{\Delta{x}}$$.
 
-At the end of the day it comes:
+Now, let's keep in mind that the slope of the tangent is the gradient. Since the tangent stays close to the curve, as long as the 2 points are close to each other, we can write:
 
 $$\begin{aligned}
-tan(angle) & = \frac{\Delta{y}}{\Delta{x}} \\
-\text{gradient} & = \frac{\Delta{y}}{\Delta{x}} \\
-\text{gradient} & = \frac{y_1 -y_2}{x_2 - x_1} \\
-\text{gradient} &= \frac{y_1 - y_2}{\alpha} \\
-\alpha \cdot \text{gradient} & = y_1 - y_2 \\
--\alpha \cdot \text{gradient} - y_1 & =  - y_2 \\
--\alpha \cdot \text{gradient} + y_1 & =  y_2 \\
-y_2 & =  y_1 -\alpha \cdot \text{gradient}  \\
+\text{gradient} & \approx \frac{\Delta{y}}{\Delta{x}} \\
+\text{gradient} & \approx \frac{y_2 - y_1}{x_2 - x_1} \\
+y_2 - y_1 & \approx \text{gradient} \cdot (x_2 - x_1)
 \end{aligned}
 $$
 
-Note that above, since you are going downhill while sliding to the right, $$y$$ is decreasing while $$x$$ is increasing. This explains why we have $$y_1-y_2$$ on the numerator and $$x_2-x_1$$ on the denominator.
+Read the last line again. On the left, we have the change in cost, and we want it to be **negative**. On the right, we have the gradient, which we know, and the step $$x_2 - x_1$$, which we are free to choose. To get a negative product, the step and the gradient must have **opposite signs**. The simplest choice is a step proportional to the gradient, with a minus sign in front of it:
+
+$$x_2 - x_1 = - \alpha \cdot \text{gradient}$$
+
+Here, $$\alpha$$ is the learning rate, a small positive number. On the sketch, the blue arrow is the length of the step: $$\alpha$$ times the absolute value of the gradient. Let's check what happens to the cost:
+
+$$\begin{aligned}
+y_2 - y_1 & \approx \text{gradient} \cdot (- \alpha \cdot \text{gradient}) \\
+y_2 - y_1 & \approx - \alpha \cdot \text{gradient}^2
+\end{aligned}
+$$
+
+A square is never negative and $$\alpha$$ is positive, so the cost goes down, whichever side of the parabola you are on. All that remains is to move $$x_1$$ to the other side:
+
+$$\begin{aligned}
+x_2 & = x_1 - \alpha \cdot \text{gradient} \\
+y\_laser\_new & = y\_laser\_old - \alpha \cdot \text{gradient}
+\end{aligned}
+$$
+
+And this is our formula.
+
+Let's check with the snowboarder on the left part of the curve. With $$y\_laser\_old = 80$$ and $$\alpha = 0.1$$, the gradient is $$2 \cdot (80 - 100) = -40$$. It is negative, so the minus sign turns it into a step to the right: $$y\_laser\_new = 80 - 0.1 \cdot (-40) = 84$$. And the cost drops from 400 to $$(84 - 100)^2 = 256$$.
+
+Note that all this only works if $$\alpha$$ is small enough. If the step is too long, the tangent is no longer a good approximation of the curve, and you may land on the other side of the parabola, higher than where you started.
 
 
 
@@ -469,9 +490,9 @@ Let's say:
 
 If we continue this process:
 *   **Step 4:** $$y\_laser\_new \approx 101.23$$ cm
-*   **Step 10:** $$y\_laser\_new \approx 100.07$$ cm
+*   **Step 10:** $$y\_laser\_new \approx 100.32$$ cm
 *   ...
-*   **Step 15:** $$y\_laser\_new \approx 100.003$$ cm
+*   **Step 15:** $$y\_laser\_new \approx 100.11$$ cm
 
 You can see how each step gets you closer and closer to the target of 100 cm. The adjustments become smaller as the error gets smaller, allowing you to smoothly converge on the bullseye without overshooting.
 
@@ -579,7 +600,7 @@ plt.legend()
 plt.subplot(1, 3, 3)
 errors = [y - y_target for y in history_y]
 plt.semilogy(steps_range, np.abs(errors), 'mo-', linewidth=2, markersize=4, label='Absolute Error')
-plt.axhline(y=0.01, color='red', linestyle=':', alpha=0.5, label='1mm error threshold')
+plt.axhline(y=0.01, color='red', linestyle=':', alpha=0.5, label='0.1 mm error threshold')
 
 plt.xlabel('Iteration Step')
 plt.ylabel('Absolute Error |y - target| (cm)')
@@ -633,7 +654,7 @@ print(f"Number of steps to converge: {steps}")
 
 ## Q&A - Checking for understanding
 
-* Why the cost function does not raise the error to the power of 3?
+* Why doesn't the cost function raise the error to the power of 3?
 * Why is a cost function that raises the error to the power of 2 said to punish large errors more than a cost function that uses the absolute value of the error?
 * What happens if the learning rate is 10 times smaller?
 * If you start with y_laser = 97 cm (below the target at 100 cm), will the gradient be positive or negative? In which direction will the laser move after the update?
@@ -662,7 +683,7 @@ print(f"Number of steps to converge: {steps}")
 * [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}): where we generalize the gradient descent to N dimensions
 
 
-In the mean time you can read [this book](https://www.amazon.fr/dp/1786494337). It mentions "stochastic gradient descent" in chapter one if I remember well.
+In the meantime, you can read [this book](https://www.amazon.fr/dp/1786494337). It mentions "stochastic gradient descent" in chapter one, if I remember correctly.
 
 <div align="center">
 <img src="./assets/img09.webp" alt="Cover of The Alignment Problem by Brian Christian, a woman and a robot sitting side by side at a table" width="225" loading="lazy"/><br/>
@@ -679,7 +700,7 @@ In the mean time you can read [this book](https://www.amazon.fr/dp/1786494337). 
 <!-- ###################################################################### -->
 
 ## Webliography
-* [JupyterLab](https://jupyter.org/try-jupyter/lab/). Where you can past the scripts above.
+* [JupyterLab](https://jupyter.org/try-jupyter/lab/). Where you can paste the scripts above.
 * [Yet Another Intro to Linear Regression and R²]({%link docs/09_ml_ai/000_r_squared/000_r_sqared.md%}) where squaring the errors is used, again.
 * [If Anyone Builds It, Everyone Dies.](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640)
 * [The Alignment Problem](https://www.amazon.fr/dp/1786494337)
