@@ -8,7 +8,7 @@ image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-23 12:00:00 +0000
-last_modified_date: 2026-12-01 12:11:35
+last_modified_date: 2026-12-15 11:14:11
 # nav_order: 9
 ---
 
@@ -98,12 +98,12 @@ Why? In fact, when one think about the situation he could imagine that a laser d
 <!-- <span>Gradient Descent in 2D.</span> -->
 </div>
 
-Based on what we learnt in [Epsiode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}), the lost function uses square so that errors are always cumulated. Here it also uses a square root so I'm not sure large errors yield larger penalties but this is what we have so far.
+Based on what we learnt in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}), the lost function uses square so that errors are always cumulated. Here it also uses a square root so I'm not sure large errors yield larger penalties but this is what we have so far.
 
 As we will see later this cost function is way much too complicated but let's start with what we have...
 
 Do you remember the song?
- * error ➡️ cost(error) ➡️ derivative ➡️ $$y_2 = y_1 - \alpha \cdot \text{grad}$$
+ * error ➡️ cost(error) ➡️ derivative ➡️ $$y\_new = y\_old - \alpha \cdot \text{grad}$$
 
 We have a cost function so, now, we need the expression of the derivative...
 
