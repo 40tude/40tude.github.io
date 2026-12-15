@@ -9,7 +9,7 @@ parent: "Rust"
 #math: mathjax
 nav_order: 102
 date               : 2025-05-15 11:00:00
-last_modified_date : 2026-12-12 22:16:39
+last_modified_date : 2026-12-15 23:08:11
 ---
 
 # Bindings in Rust: Much More Than Just Variables
@@ -325,7 +325,7 @@ fn fill_vec(mut vec: Vec<i32>) -> Vec<i32>
 ```
 
 
-*** Wait... There's something I don't understand... We had an immutable vector at the beginning. We pass it to a function. And hey presto, it can become mutable... That's not very secure. Is it?***
+***Wait... There's something I don't understand... We had an immutable vector at the beginning. We pass it to a function. And hey presto, it can become mutable... That's not very secure. Is it?***
 
 Let's go back to the time of the call. What exactly is happening... Remember the rule of ownership: **Each value has a single owner at any given time and is automatically dropped when that owner goes out of scope**. (Each concrete instance has a single owner at any given time and is automatically dropped when that owner goes out of scope.)
 
