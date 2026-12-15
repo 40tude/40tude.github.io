@@ -7,6 +7,7 @@ Aide-mémoire pour écrire les articles : Markdown, kramdown, Liquid, équations
 - [Édition](#édition-1)
   - [Nouvel article (new-post)](#nouvel-article-new-post)
   - [Longueur des posts](#longueur-des-posts)
+  - [Séries d'articles](#séries-darticles)
   - [Liens et ancres](#liens-et-ancres)
   - [Callouts](#callouts)
   - [VSCode Snippets](#vscode-snippets)
@@ -79,6 +80,23 @@ Words to read : 6087
 Excerpt after 3000 words:
 offers three options....
 ```
+
+
+### Séries d'articles
+
+Le découpage se fait avec le skill `/split-article <chemin>`.
+
+* Fichiers dans le même dossier : `slug.md` (épisode 00, garde son URL), `slug_01.md`, `slug_02.md`...
+* Article vraiment trop long : l'épisode 00 devient une **version condensée**, le texte détaillé part dans les épisodes 01 et suivants. Exemple : `docs/07_moto/000_premiere_fois_sur_circuit/`
+* Titres : 86 caractères max, courts et distincts. Sinon on ne les distingue plus dans le menu
+
+**Regrouper la série dans un dossier du menu** (pas besoin d'`index.md`, l'épisode 00 sert de page du dossier) :
+
+* Épisode 00 : `parent: "Motos"` et `has_toc: false` (supprime la liste automatique des épisodes en bas de page)
+* Épisodes suivants : `parent:` = `title:` exact de l'épisode 00
+* Les URL ne changent pas
+
+**Attention** : si on change le `title:` de l'épisode 00, il faut changer le `parent:` de tous les épisodes, sinon ils disparaissent du menu.
 
 
 ### VSCode Snippets
