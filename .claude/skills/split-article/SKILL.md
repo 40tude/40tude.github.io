@@ -30,7 +30,8 @@ continued", TL;DRs, navigation).
      long as nothing is added with `-A`.
 2. **Refresh first.** If the article is not in the history table of `_notes/refresh-article.md`,
    invoke the `refresh-article` skill on it (Skill tool) and let it run to its end (its own
-   commit; its follow-up issue waits for the user's OK, the only expected pause). Re-read the
+   commit; do not pause for its follow-up
+   issue: ask for the OK together with the split report). Re-read the
    article afterward: it changed.
 3. **Special cases** (see checklist section 1): bilingual pair, article already an episode of
    a series. Decide the file names before going further.
@@ -56,8 +57,12 @@ continued", TL;DRs, navigation).
    `- [ ]` -> `- [x]` on the line holding the path (two for a bilingual pair); otherwise stop
    and report. A silent no-op once left SOS2 Episode 0 unticked.
 9. **Report** in the chat (French), see below.
-10. **Improve the skill.** Propose at most two lessons from this run. Write them to
-    `lessons.md` or `checklist.md` only after the user agrees.
+10. **Improve the skill, only if there is something to learn.** Most runs should add nothing:
+    no lesson is the normal outcome, never look for one to fill the section. Propose a lesson
+    (two at most) only if it would change what the skill does next time: a rule missed, a rule
+    that was wrong, a new case. First check that `checklist.md` and `lessons.md` do not already
+    cover it, even in other words; an error found by applying an existing rule is not a lesson.
+    Write it to `lessons.md` or `checklist.md` only after the user agrees.
 11. **Log the run** in the history table of `_notes/split-article.md` (date, scope, episodes,
     commit, one-line remark), commit it (`notes: log <scope> refresh and split`), and the
     skill files changed at step 10 in a separate `chore:` commit.
@@ -73,5 +78,5 @@ Short, telegraphic, in French:
 * The episode table (file, words, subject).
 * What was repaired (anchors in other articles, footnotes, heroes).
 * What the author should reread first: the glue prose (callout summaries, recaps, TL;DRs).
-* **Leçons proposées** : the step 10 proposals.
+* **Leçons proposées** : the step 10 proposals. Nothing to propose: leave this line out.
 * Commit hashes (refresh, split) and branch. End by asking whether to merge and push (step 12).

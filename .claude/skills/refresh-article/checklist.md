@@ -187,6 +187,10 @@ Canonical block (VS Code snippet `vid`):
   them): keep them, and keep them in replacement text too.
 * Check the math as you read: the three first runs each found a real error (wrong `dy`, wrong
   variable, wrong side of an equation).
+* **Recompute every number** with `uv run` (`--with numpy` for matrices): tables, derivations,
+  worked examples, and the steps given without their calculation ("Step 10 is about 100.07").
+  Compare them with the values printed in the figures. Propagate a fix to every later step that
+  uses the value. A wrong figure is reported in the issue, not edited.
 * Check that percentages presented as a whole add up (sums in the text, totals of tables).
   A wrong sum is reported, not fixed, when it is unclear which figure is wrong.
 * No en dash or em dash added by the skill.

@@ -50,9 +50,13 @@ form is aligned on the current template, and its language errors are fixed.
 7. **Follow-up issue.** Draft the GitHub issue (see "Follow-up issue" below), show it in the
    chat, and create it only after the user says OK. No follow-up to record: no issue.
 8. **Report** in the chat (French), see "Report" below.
-9. **Improve the skill.** Propose at most two lessons from this run (a rule missed, a rule that
-   was wrong, a new case). Write them to `lessons.md` or `checklist.md` only after the user
-   agrees. A lesson that keeps coming back becomes a checklist rule.
+9. **Improve the skill, only if there is something to learn.** Most runs should add nothing:
+   no lesson is the normal outcome, never look for one to fill the section. Propose a lesson
+   (two at most) only if it would change what the skill does next time: a rule missed, a rule
+   that was wrong, a new case. First check that `checklist.md` and `lessons.md` do not already
+   cover it, even in other words; an error found by applying an existing rule is not a lesson.
+   Write it to `lessons.md` or `checklist.md` only after the user agrees. A lesson that keeps
+   coming back becomes a checklist rule.
 10. **Log the run** in the history table of `_notes/refresh-article.md` (date, scope, commit,
     issue, one-line remark).
 
@@ -94,5 +98,5 @@ Short, telegraphic, in French, in the chat:
 
 * Three lines: what was done, the content errors fixed, the main follow-up.
 * Link to the issue (or the draft if not yet created).
-* **Leçons proposées** : the step 9 proposals.
+* **Leçons proposées** : the step 9 proposals. Nothing to propose: leave this line out.
 * Commit hash.

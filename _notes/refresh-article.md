@@ -53,7 +53,7 @@ Les suites à donner sont dans les issues : `gh issue list --label refresh`. Un 
 .claude/skills/refresh-article/
     SKILL.md            déroulé d'un passage (lire, éditer, vérifier, commiter, avis)
     checklist.md        toutes les règles appliquées, avec les blocs de référence
-    lessons.md          erreurs des passages précédents + questions ouvertes
+    lessons.md          leçons des passages précédents, pas encore dans checklist.md
     scripts/
         separators.py   pose les séparateurs et les {: .no_toc } (idempotent)
 ```
@@ -65,10 +65,9 @@ Les snippets VS Code de référence sont `fig` et `vid` (`%APPDATA%\Code\User\sn
 
 ## Améliorer le skill
 
-* À la fin de chaque passage, Claude propose au plus deux leçons. Je dis oui ou non.
-* Une leçon acceptée va dans `lessons.md`. Si elle revient, elle devient une règle dans `checklist.md`.
+* À la fin d'un passage, Claude propose une leçon (deux au plus) seulement s'il y a vraiment quelque chose à apprendre. Je dis oui ou non.
+* Une leçon acceptée va dans `lessons.md`. Si elle revient, elle devient une règle dans `checklist.md` et quitte `lessons.md`.
 * Une nouvelle règle de mise en forme (nouveau snippet, nouveau choix de style) : la mettre d'abord dans le template ou dans `edition.md`, puis dans `checklist.md`.
-* Les questions ouvertes en haut de `lessons.md` attendent ma réponse.
 
 
 ## Pourquoi un skill et pas un agent
