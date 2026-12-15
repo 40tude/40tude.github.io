@@ -10,11 +10,11 @@ image: docs/07_moto/007_suspensions/assets/img00.webp
 twitter:
   card: summary_large_image
 parent: "Motos"
-# nav_order: 36
+nav_order: 4
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-15 10:18:58
+last_modified_date: 2026-12-15 10:44:02
 ---
 
 

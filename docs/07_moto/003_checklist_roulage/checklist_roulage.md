@@ -9,12 +9,12 @@ image: "docs/07_moto/003_checklist_roulage/assets/img00.webp"
 twitter:
   card: summary_large_image
 parent: "Motos"
-nav_order: 6
+nav_order: 1
 # math: mathjax
 date: 2022-03-26 12:00:00
 # last_modified_date is updated by tools/hooks/pre-commit
 # last_modified_at (Google "dateModified") is copied from it at build time by _plugins/last_modified_at.rb: do not add it here
-last_modified_date: 2026-12-03 16:29:48
+last_modified_date: 2026-12-15 10:44:02
 ---
 
 # Checklist pour les roulages

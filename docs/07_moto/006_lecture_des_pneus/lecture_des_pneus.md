@@ -10,10 +10,10 @@ image: docs/07_moto/006_lecture_des_pneus/assets/image-6-8.webp
 twitter:
   card: summary_large_image
 parent: "Motos"
-nav_order: 4
+nav_order: 3
 math: mathjax
 date:               2022-10-29 13:04:06
-last_modified_date: 2026-12-15 10:25:58
+last_modified_date: 2026-12-15 10:44:02
 ---
 
 
