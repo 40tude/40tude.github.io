@@ -8,10 +8,10 @@ description: "Apprendre le freinage moto sur piste : montée rapide en pression,
 image: docs/07_moto/001_notes_pilotage/004_freinage/assets/img02.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 6
 date: 2019-09-08 15:51:36
-last_modified_date: 2026-06-11 11:00:15
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 # {{ page.title }}

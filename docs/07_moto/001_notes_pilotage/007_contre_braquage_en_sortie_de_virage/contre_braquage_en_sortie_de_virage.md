@@ -8,11 +8,11 @@ description: "Comprendre et travailler le contre-braquage pour accélérer la mi
 image: docs/07_moto/001_notes_pilotage/007_contre_braquage_en_sortie_de_virage/assets/image-41.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 9
 #math: mathjax
 date: 2019-09-22 15:51:16
-last_modified_date: 2026-06-11 14:49:45
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 

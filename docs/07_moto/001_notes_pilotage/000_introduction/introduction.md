@@ -8,10 +8,10 @@ description: "Introduction aux notes de pilotage moto sur piste : trajectoires, 
 image: docs/07_moto/001_notes_pilotage/000_introduction/assets/img01.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 2
 date:               2025-01-16 16:00:00 +0000
-last_modified_date: 2026-12-15 10:11:50
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 # {{ page.title }}

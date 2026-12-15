@@ -8,10 +8,10 @@ description: "Améliorer sa vitesse en virage grâce au pivot, au point de corde
 image: docs/07_moto/001_notes_pilotage/005_conduite_du_virage/assets/image-6.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 7
 date: 2019-09-08 18:33:15
-last_modified_date: 2026-12-02 22:40:56
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 # {{ page.title }}

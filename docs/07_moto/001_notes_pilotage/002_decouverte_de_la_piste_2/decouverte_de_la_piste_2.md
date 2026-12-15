@@ -8,10 +8,10 @@ description: "Apprendre à ouvrir les gaz en sortie de virage, gérer la poigné
 image: docs/07_moto/001_notes_pilotage/002_decouverte_de_la_piste_2/assets/LFG2.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 4
 date:               2020-02-02 17:35:30
-last_modified_date: 2026-12-12 09:31:30
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 # {{ page.title }}

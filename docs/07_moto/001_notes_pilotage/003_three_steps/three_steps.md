@@ -8,10 +8,10 @@ description: "Comment découper un virage en trois étapes, placer son regard et
 image: docs/07_moto/001_notes_pilotage/003_three_steps/assets/img_04.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 5
 date:               2019-09-08 00:47:37
-last_modified_date: 2026-06-11 11:00:15
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 # {{ page.title }}

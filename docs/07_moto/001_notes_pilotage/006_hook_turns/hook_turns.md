@@ -8,11 +8,11 @@ description: "Technique du Hook Turn en pilotage moto : comment resserrer un vir
 image: docs/07_moto/001_notes_pilotage/006_hook_turns/assets/img09.webp
 twitter:
   card: summary_large_image
-parent: "Notes de pilotage moto sur circuit"
+parent: "Notes de pilotage moto : la version complète"
 nav_order: 8
 #math: mathjax
 date: 2019-09-21 12:55:23
-last_modified_date: 2026-04-25 09:17:00
+last_modified_date: 2026-12-15 10:25:52
 ---
 
 

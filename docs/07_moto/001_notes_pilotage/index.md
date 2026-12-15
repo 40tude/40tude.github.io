@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Notes de pilotage moto sur circuit"
+title: "Notes de pilotage moto : la version complète"
 description: "Introduction et présentation des chapitres des notes de pilotage moto sur piste."
 # image: docs/07_moto/001_notes_pilotage/000_introduction/assets/img01.webp
 # twitter:
@@ -11,7 +11,7 @@ description: "Introduction et présentation des chapitres des notes de pilotage 
 parent: "Motos"
 nav_order: 2
 date:               2025-01-16 16:00:00 +0000
-last_modified_date: 2026-12-01 12:11:32
+last_modified_date: 2026-12-15 10:25:52
 #last_modified_date: 2025-01-16 16:00:00 +0000
 permalink: /pilotage_moto/
 ---
