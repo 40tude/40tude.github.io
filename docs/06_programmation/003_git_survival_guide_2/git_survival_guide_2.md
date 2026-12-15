@@ -1053,7 +1053,7 @@ Ensuite...
 * Il l’acceptent ou demandent des changements (via des commentaires sur GitHub).
 * Je fais les changements dans la branche `b1` sur mon PC puis je commite sur mon repo GitHub
 * Les modifs seront automatiquement ajoutées à la PR
-* Je n'essaie pas de faire avance la branche. Je la laisse là où elle est. Si le PR est acceptée, la branche sera fusionnée avec son point d'anbranchement.
+* Je n'essaie pas de faire avancer la branche. Je la laisse là où elle est. Si le PR est accepté, la branche sera fusionnée avec son point d'embranchement.
 
 
 ### 5. Se maintenir à jour
