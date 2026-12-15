@@ -6,11 +6,13 @@ layout: default
 title: "First track day: the session-by-session schedule to print and keep in your pocket"
 description: "Six sessions, one goal per session, one sheet of paper. Everything you need to get the most out of your first track day without drowning in theory."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
+twitter:
+  card: summary_large_image
 parent: "Motos"
 nav_order: 1
 math: mathjax
 date:               2023-04-17 11:45:00
-last_modified_date: 2026-12-12 14:57:41
+last_modified_date: 2026-12-15 09:56:15
 ---
 
 
@@ -29,39 +31,49 @@ last_modified_date: 2026-12-12 14:57:41
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/image-25.webp"
-    alt="My first track day with the MT07"
-    style="width: 100%; height: auto;"
+    alt="A black and blue MT07 on its sidestand in the paddock, other bikes lined up behind it"
+    style="max-width: 100%; height: auto;"
 />
 <figcaption>My first track day with the MT07</figcaption>
 </figure>
 
-[Version FR disponible ici]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}).
+[Version FR disponible ici]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit.md%}){:target="_blank"}.
 
 
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## Introduction
 
-The other day I had a conversation with a female rider who had never set foot on a track and was dying to give it a try. Sure, there are the [Motorcycle Riding Notes]({%link docs/07_moto/001_notes_pilotage/index.md%}), but ideally she wanted something shorter, less comprehensive, something actionable for a complete beginner that would help her get the most out of her first time on track. Basically, a schedule she could print on a single sheet of paper and keep within reach during the track day.
+The other day I had a conversation with a female rider who had never set foot on a track and was dying to give it a try. Sure, there are the [Motorcycle Riding Notes]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} (in French), but ideally she wanted something shorter, less comprehensive, something actionable for a complete beginner that would help her get the most out of her first time on track. Basically, a schedule she could print on a single sheet of paper and keep within reach during the track day.
 
-<div align="center">
-<img src="./assets/image-24.webp" alt="Track day paddock: naked bikes parked in front of a white tent where riders in leathers get ready" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-24.webp"
+    alt="Track day paddock: naked bikes parked in front of a white tent where riders in leathers get ready"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The paddock, your headquarters for the day.</figcaption>
+</figure>
 
-I'm not going to talk about logistics or mechanics here. I'll assume the rider arrives at the track on their own bike, riding in from the road. I'm going to focus solely on riding technique and try not to say too many dumb things. On that note, if you disagree with something I say or have additional information to share, please do so via the [comments](https://github.com/40tude/40tude.github.io/discussions). They're most welcome. Same goes if you have questions I don't answer. Just one thing: be courteous and constructive.
+I'm not going to talk about logistics or mechanics here. I'll assume the rider arrives at the track on their own bike, riding in from the road. I'm going to focus solely on riding technique and try not to say too many dumb things. On that note, if you disagree with something I say or have additional information to share, please do so via the [comments](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"}. They're most welcome. Same goes if you have questions I don't answer. Just one thing: be courteous and constructive.
 
-As for the rest, there will be a safety briefing in the morning, but if you really think a dedicated post on logistics and organization would be useful, let me know in the [comments](https://github.com/40tude/40tude.github.io/discussions). Otherwise, you can watch this series of videos (FR):
+As for the rest, there will be a safety briefing in the morning, but if you really think a dedicated post on logistics and organization would be useful, let me know in the [comments](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"}. Otherwise, you can watch this video:
 
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
     <iframe loading="lazy"
     src="https://www.youtube.com/embed/sGD8_uOHpKw"
-    title="First time on track"
+    title="Guide to doing your first motorcycle track day | KNOX"
     style="position: absolute; inset: 0; width: 100%; height: 100%;"
     allowfullscreen>
     </iframe>
 </div>
 <figcaption style="text-align: center;">
-    First time on track
+    Knox's guide to your first track day.
 </figcaption>
 </figure>
 
@@ -75,6 +87,10 @@ In this post you'll find:
 
 
 
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## The schedule in summary mode
 
 During our discussion, we (my new friend and I) decided to base things on a typical track day schedule split into 6 sessions of 20 minutes each. If the day happens to include a seventh session, we're not going to complain, that's just a bonus. We also agreed that she would come to the track with:
@@ -94,36 +110,63 @@ As for the day itself, in order to discover as many things as possible, we also 
 1. [Driving the corner](#6-driving-the-corner)
 1. [The seventh session](#7-the-seventh-session)
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## The schedule in action mode
 
 Just grab the `.pdf` below and print it. It's written in shorthand. To understand it, you'll need to read the next section.
 
-[Agenda of the track day](assets/agenda_trackday.pdf)
+[Agenda of the track day](assets/agenda_trackday.pdf){:target="_blank"}
 
 
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## The schedule in detailed mode
 
-### 1. Track reconnaissance
-
-<div align="center">
-<img src="./assets/image-21-1.webp" alt="Map of the La Ferté-Gaucher circuit with its named corners and the racing line drawn in red" width="450" loading="lazy"/>
-</div>
 
 
-In this session,like in all the others, zero pressure. You ride at 75% of your ability. You're comfortable and relaxed on the bike. Don't worry about your body position or anything else. For 20 minutes you ride at a sustained pace (we're not exactly out for a Sunday stroll) and you learn the track. At no point do you push into the red zone or go into panic mode. For example, after a few laps you'll certainly be braking harder than on the road, but you'll make the effort to stay well within your limits. In this session, you need to keep all your focus for memorizing the track layout. And if someone passes you... Couldn't care less, let them go, we'll revisit this at the end of the day... 😏
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 1. Track reconnaissance
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-21-1.webp"
+    alt="Map of the La Ferté-Gaucher circuit with its named corners and the racing line drawn in red"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>La Ferté-Gaucher: the kind of map to print and write on.</figcaption>
+</figure>
+
+
+In this session, like in all the others, zero pressure. You ride at 75% of your ability. You're comfortable and relaxed on the bike. Don't worry about your body position or anything else. For 20 minutes you ride at a sustained pace (we're not exactly out for a Sunday stroll) and you learn the track. At no point do you push into the red zone or go into panic mode. For example, after a few laps you'll certainly be braking harder than on the road, but you'll make the effort to stay well within your limits. In this session, you need to keep all your focus for memorizing the track layout. And if someone passes you... Couldn't care less, let them go, we'll revisit this at the end of the day... 😏
 
 Two things to keep in mind, though:
 
 1. From now on you ride with the balls of your feet on the pegs. That's the widest part, just behind the toes. You're not on your tiptoes and you're not jamming your heel against the peg either. You can get used to this foot position on the road in the weeks before the track day.
-2. You arrive on the right side of the track if the next turn goes left, and on the left side if the next turn goes right. That's it, and it's already a lot, because when I say "right," for example, I mean your wheels are 1 cm from the white line. Not 1 meter, not 9 inch, no, no, no, you need to hug the line. Sure, if you're 2 inch off I'm not going to take you to court. Seriously though, you need to learn this now while you don't have much speed. You need to get used to seeing the white line very close to your tires (and no, you're not going to crash).
+2. You arrive on the right side of the track if the next turn goes left, and on the left side if the next turn goes right. That's it, and it's already a lot, because when I say "right," for example, I mean your wheels are 1/3 inch (1 cm) from the white line. Not 3 feet, not 10 inches, no, no, no, you need to hug the line. Sure, if you're 2 inches off I'm not going to take you to court. Seriously though, you need to learn this now while you don't have much speed. You need to get used to seeing the white line very close to your tires (and no, you're not going to crash).
 
 
-<div align="center">
-<img src="./assets/Screenshot_20230622_182719_Instagram.webp" alt="Instagram reel of a racer leaning into a corner at the Spa 24 hours, the balls of the feet on the pegs" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/Screenshot_20230622_182719_Instagram.webp"
+    alt="Instagram reel of a racer leaning into a corner at the Spa 24 hours, the balls of the feet on the pegs"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Look at where the feet sit on the pegs.</figcaption>
+</figure>
 
 
-During the session, take the time to go through pit lane. Spot the exit during one lap. On the next lap, a bit before the exit, raise one hand to signal, avoid riding at a snail's pace, and exit without looking behind you. There, you'll have the choice to go back to the paddock or back on track. Of course, you go back on track when the guy watching pit lane gives you the go-ahead.
+During the session, take the time to go through pit lane. Spot the exit during one lap. On the next lap, well before the exit, clearly raise one hand to signal, avoid riding at a snail's pace, and exit without looking behind you. On track, it's up to the riders following you to watch out for you, not the other way around. There, you'll have the choice to go back to the paddock or back on track. Of course, you go back on track when the guy watching pit lane gives you the go-ahead.
 
 **Watch out**, and this is exactly why we do this exercise. When you merge back onto the track, the others are already at speed. So, throw a glance (turn your head fully and/or lift your butt off the seat and look back) and if it's clear, accelerate hard. Then, hug the line on the outside of the next turn. Be careful, stay wide in the first corner. After that you're good, you're back in the flow. The riders behind you have to watch out for you (it's like skiing, actually).
 
@@ -137,7 +180,7 @@ Going through the pits can be very useful if you find yourself in a pack and you
 **Notes**
 
 * Are you sure you lowered your tire pressures?
-If you don't know what pressures to use, set 27.0 PSI at the rear and 29.9 PSI at the front. I'm not supposed to talk about anything other than riding technique, but this one can affect your riding. If there's a mechanic and/or a sign listing tires and pressures, go check it out. You can read [this page](https://twotyres.co.uk/).
+If you don't know what pressures to use, set 27.0 PSI at the rear and 29.9 PSI at the front. I'm not supposed to talk about anything other than riding technique, but this one can affect your riding. If there's a mechanic and/or a sign listing tires and pressures, go check it out. You can read [this page](https://twotyres.co.uk/motorcycle-trackday-tyre-pressures/){:target="_blank"}.
 
 * If a marshal escorts you on this first session, make sure you're the first one behind them.
 It's a bit like ski school. The last kid in line following the instructor doesn't get the instructor's line at all and doesn't learn much.
@@ -151,7 +194,7 @@ If so, it means you're beyond your 75%. You're not in panic mode but you're not 
 If you're not sure, during the next session make the effort to exhale into your helmet on the straights (and in the sweeping turns). With your pencil, mark a circle on the map where you'll exhale during the next session.
 
 * Do you know what gear you're in on different sections of the track?
-Can you write +1 and -1 on the map? If you don't know, it's fine. During the next session try to note 2 or 3, then another 2 or 3 the session after. The idea is to free up mental bandwidth and for example, remembering that at the end of the main straight you downshift 2 gears (-2). That's easier to manage than checking that you're in 2nd in the corner after the straight (while you're at it, put some blue painter's tape over everything on your dashboard except the tachometer. It keeps you from being distracted by useless information).
+Can you write +1 and -1 on the map? If you don't know, it's fine. During the next session try to note 2 or 3, then another 2 or 3 the session after. The idea is to free up mental bandwidth and, for example, to remember that at the end of the main straight you downshift 2 gears (-2). That's easier to manage than checking that you're in 2nd in the corner after the straight (while you're at it, put some blue painter's tape over everything on your dashboard except the tachometer. It keeps you from being distracted by useless information).
 
 * If a marshal organizes classroom sessions specifically for Beginners, you attend.
 This is not negotiable.
@@ -160,24 +203,29 @@ There's always something to learn and hear again. This goes for the rest of your
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 2. Accelerating on the straights
 
 
-
-### 2. Accelerating on the straights
-
-
-<div align="center">
-<img src="./assets/image-21-2.webp" alt="A rider lying on a long homemade drag bike doing a burnout in a cloud of tire smoke" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-21-2.webp"
+    alt="A rider lying on a long homemade drag bike doing a burnout in a cloud of tire smoke"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The gas, just the gas, all the gas.</figcaption>
+</figure>
 
 
 You devote the 20 minutes of this session to making sure you're at full throttle on the straights. No messing around, focus on that and nothing else. Don't start trying to outbrake someone, don't start contorting yourself trying to get a knee down. No, no, no my friend. For now, trust the process, play the game, and focus on getting on the gas, just the gas, all the gas.
 
 This is the foundation, and before doing anything else, you need to get used to rolling the throttle to the **stop** (yes, the **stop**). We never do this on the road and we rarely hear the engine screaming in the upper rev range. So it's something new that you need to learn. For example, it might be coming out of a corner, on the following straight. You're in 2nd gear and the throttle is at the **stop** as you shift into 3rd. The goal is NOT to be in 6th, wide open, and end up calling the local paramedics. The goal is NOT to be at 100% throttle in the middle of a corner either. No, at this stage, you're rolling on the throttle, getting used to the noise, the acceleration, the speed, and the **stop** ✊. So in 2nd, in 3rd, 100% throttle with the bike upright, on a straight, that's perfect.
 
-You need to learn this because your lap time mainly depends on your speed at the end of the straights, not really on your speed through the slow sections. Plus, we need to accustom our brain to speed — after riding at 55 mph every day, we're a bit overwhelmed at first when we hit the track.
+You need to learn this because your lap time mainly depends on your speed at the end of the straights, not really on your speed through the slow sections. Plus, we need to accustom our brain to speed: after riding at 55 mph every day, we're a bit overwhelmed at first when we hit the track.
 
-**Watch out** — you stay at 75% of your ability. That means on a given straight, you go 100% throttle but you may brake earlier than you did during the first session. Don't put yourself in panic mode under braking when what we're working on here is acceleration.
+**Watch out**, you stay at 75% of your ability. That means on a given straight, you go 100% throttle but you may brake earlier than you did during the first session. Don't put yourself in panic mode under braking when what we're working on here is acceleration.
 
 Once that's validated on one or two straights, you need to do the same exercise in the sweeping turns, because fundamentally these are fast sections of the track. Go ahead, push 2nd, push 3rd while slightly leaned over in a big sweeper.
 
@@ -224,11 +272,11 @@ Add +1 and -1 on your track map.
 >
 > So if you can't do this exercise, ask yourself **THE** question. What's the problem? The bike? The rider? The match between the two?
 >
-> Imagine I cut your bike's power by 4. Do you think you'd be able to go full throttle? Yes? No? Why?
+> Imagine I divide your bike's power by 4. Do you think you'd be able to go full throttle? Yes? No? Why?
 >
 > What if I cut it in half? On the longest straight of the track, where would you find yourself at 100% throttle? By the end of the first quarter? At the exit point? At the apex of the previous corner?
 >
-> Sure, it's your first trackday, we're not in MotoGP. But the whole point is to make progress and give yourself the means to get past the "100% throttle" milestone. So what do we do? **Think about it.** Be honest with yourself. Do you have too much power for what you can actually handle today?
+> Sure, it's your first track day, we're not in MotoGP. But the whole point is to make progress and give yourself the means to get past the "100% throttle" milestone. So what do we do? **Think about it.** Be honest with yourself. Do you have too much power for what you can actually handle today?
 >
 > I'm not judging. I've been there too. It's one thing to pull away at a traffic light, it's another to pin the throttle at the apex. Without control, power is nothing.
 >
@@ -237,18 +285,19 @@ Add +1 and -1 on your track map.
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 3. Getting down on the bike
 
-
-
-
-
-
-
-### 3. Getting down on the bike
-
-<div align="center">
-<img src="./assets/image-21.webp" alt="A rider lying flat on a red moped to go faster, legs stretched out behind" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-21.webp"
+    alt="A rider lying flat on a red moped to go faster, legs stretched out behind"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>That's the general idea. Now adapt it to your bike.</figcaption>
+</figure>
 
 
 It's 11:40 AM, this is the last session of the morning, after that, we eat! Yes, yes, but first we're going to learn one more new thing.
@@ -257,14 +306,19 @@ During this session you're going to make the effort to get down on the tank on t
 
 Typically, during the first 2 sessions you had a motor officer riding position (no offense guys, please don't send me to Guantanamo for that). Arms straight, torso upright, head tilted in the opposite direction, Sunday cruise style. You won't be able to keep that position in the coming sessions. So you need to practice being dynamic and mobile on the bike, lowering your head, and seeing the track from that angle. You need to tell yourself that you're no longer just riding, you're starting to race. That's a completely different thing.
 
-<div align="center">
-<img src="./assets/img01.webp" alt="Two gendarmerie motorcycle officers leaning into a bend, sitting upright on their bikes" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Two gendarmerie motorcycle officers leaning into a bend, sitting upright on their bikes"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The motor officer position, the one we're leaving behind.</figcaption>
+</figure>
 
 
 You'll start with the longest straight because that's where you have the most time. Plus, you know it already, you're already hitting the throttle **stop** in 2nd before shifting into 3rd. OK, well now, while the bike is upright, you're going to **use your thighs** to lighten and slide your butt back on the seat. Once that's done, drop your arms (and let go of those grips, there's no point squeezing them like that). Lay your chest on the tank (take the opportunity to exhale through your mouth as your chest makes contact). Tuck your elbows in along the tank. At that point, place the front of your helmet on the tank. Lift your eyes, you can barely see anything, your neck hurts (welcome to the club) and ride to the point where, in the previous session, you started braking. There, you pop up like a jack-in-the-box, arms straight, look far ahead, and brake like before.
 
-Oh... This might sound like a small thing—but it actually makes a big difference. When you lower your upper body, you don't hang on to the handlebars. Ideally, you should be able to lower your torso without using your hands (that's actually a good exercise to do in the paddock or the night before in your garage). The thing is, the less you touch the bike the better and ideally, if there were no rider, the bike would behave much better most of the time. So, basically, you barely hold the grips and you do everything with **your abs**. Yes, I confirm, this is a sport and you're going to sleep well tonight. And no, you don't need to squeeze the throttle the way you do. You can hold it open at 100% with 3 fingers. Try that in the parking lot or during your rides in the week before track day.
+Oh... This might sound like a small thing, but it actually makes a big difference. When you lower your upper body, you don't hang on to the handlebars. Ideally, you should be able to lower your torso without using your hands (that's actually a good exercise to do in the paddock or the night before in your garage). The thing is, the less you touch the bike the better and ideally, if there were no rider, the bike would behave much better most of the time. So, basically, you barely hold the grips and you do everything with **your abs**. Yes, I confirm, this is a sport and you're going to sleep well tonight. And no, you don't need to squeeze the throttle the way you do. You can hold it open at 100% with 3 fingers. Try that in the parking lot or during your rides in the week before track day.
 
 
 <figure style="max-width: 560px; margin: auto;">
@@ -309,11 +363,22 @@ Obviously, with a naked bike it's not ideal. No big deal, you adapt. You lean do
 * *My helmet is bothering me. It slides down on my nose and I can't see anything.*
 For the next session, once you've strapped your helmet on, put a hand under the front of the helmet and push it up. You should have the unpleasant feeling that people can see your chin. If it slides down during the session, you can either change the inner liner (later, once you're back home), or stuff a folded piece of fabric above your forehead (or better, between the inner liner and the helmet shell itself).
 
-### 4. Apex and racing line
 
-<div align="center">
-<img src="./assets/img02.webp" alt="A rider tucked behind the fairing in a corner at the edge of a red and white curb, the circuit map in the corner" width="450" loading="lazy"/>
-</div>
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 4. Apex and racing line
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img02.webp"
+    alt="A rider tucked behind the fairing in a corner at the edge of a red and white curb, the circuit map in the corner"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>It all happens right next to the curb.</figcaption>
+</figure>
 
 
 I don't want to put pressure on you, but of all the sessions, this is, in my opinion, the most important one. There, I said it, that sets the tone for the rest of the afternoon.
@@ -337,7 +402,7 @@ Your mission, should you choose to accept it, is to connect these points by runn
 
 1. When your wheels, which are parallel **and** 1/3 inch from the outside white line, reach the **TIP**, you tip the bike into the turn.
 1. You then pass your wheels 1/3 inch from the white line at the **AP**. Since the bike is more or less leaned over, that means your head is above the grass or the curb. The tighter the turn, the further around the **AP** sits. Very often the **AP** is at the 3/4 mark of the inside curb.
-1. You finish in style by passing 1/3 inch from the white line at the **EP**. Typically, this point is at the end of the outside curb, at the corner exit (hence the name — clever, right?)
+1. You finish in style by passing 1/3 inch from the white line at the **EP**. Typically, this point is at the end of the outside curb, at the corner exit (hence the name, clever, right?)
 
 Once you've done it once, you do it again but trying to exit the corner a bit faster and you can spend a lifetime doing that...
 
@@ -345,9 +410,14 @@ Once you've done it once, you do it again but trying to exit the corner a bit fa
 
 We'll use the magnificent diagram below:
 
-<div align="center">
-<img src="./assets/image-20_us.webp" alt="Hand drawing of a turn with its key points TIP, PP, AP and EP and the racing line in blue" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-20_us.webp"
+    alt="Hand drawing of a turn with its key points TIP, PP, AP and EP and the racing line in blue"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The key points of the corner: TIP, PP, AP and EP.</figcaption>
+</figure>
 
 
 You're arriving from the left side of the diagram, throttle closed, braking completed. You've taken your fingers off the brake lever. The bike is 1/3 inch from the white line, upright **and** parallel to it.
@@ -373,10 +443,10 @@ However, once you've started rolling on the throttle, you don't stop. **No stead
 {: .note-title }
 > **Suggestion:**
 >
-> From now on, here’s what I propose:
+> From now on, here's what I propose:
 >
 > * When you hear an instructor or a rider say "steady-state throttle"
-> * You should interpret it as: "I’m starting to roll on the throttle to the **stop**".
+> * You should interpret it as: "I'm starting to roll on the throttle to the **stop**".
 
 
 Don't forget, you should only "touch" the curb once, at the AP.
@@ -418,20 +488,25 @@ That speed depends solely on your ability to be 100% throttle as early as possib
 Both conditions need to be met, and that's why it's easier to miss an AP than to nail one.
 
 * Of all the reference points we've discussed, the AP is the most important.
-At our level we can say it's the same for all riders regardless of their level. It will never change, it depends on the corner, not on the rider. The others, TIP, PP, and EP will evolve with your level. For example, the faster you enter a corner, the earlier your TIP will be. That said, for today, make the effort to use the full width of the track and respect the cones. Really go get the TIP on the outside at the entry and really go get the EP on the outside at the exit. This will "open up" the corner for you and, more importantly, allow your brain to grasp the full width of the track. Later you'll learn that in such-and-such a corner you need to enter at 3/4 track width, or that in another one you need to exit at mid-track. But we're not there yet. For now we're in "textbook" mode we'll fine-tune later.
+At our level we can say it's the same for all riders regardless of their level. It will never change, it depends on the corner, not on the rider. The others, TIP, PP, and EP will evolve with your level. For example, the faster you enter a corner, the earlier your TIP will be. That said, for today, make the effort to use the full width of the track and respect the cones. Really go get the TIP on the outside at the entry and really go get the EP on the outside at the exit. This will "open up" the corner for you and, more importantly, allow your brain to grasp the full width of the track. Later you'll learn that in such-and-such a corner you need to enter at 3/4 track width, or that in another one you need to exit at mid-track. But we're not there yet. For now we're in "textbook" mode, we'll fine-tune later.
 
-* Respect the neutral phase. That is difficult. What will probably happen at first is that you'll brake too much and, by the time you reach PMSA, you won't have enough speed left to reach PV and rotate the bike there. In reality, we all tend to want to reach our minimum speed at PMSA. It feels reassuring, but it's actually a mistake. The lowest speed of the corner should be reached at PV.
-Depending on the corner, there is still some distance to cover between PMSA and PV. Therefore, your speed at PMSA must be high enough to allow you to safely reach PV with the throttle closed and without using the brakes.
-Once you arrive at PV, at the speed at which you feel comfortable rotating the bike, you initiate the turn and rotate the motorcycle until its wheels are aligned with the line connecting PC and PS. Then, and only then, can you begin to apply the throttle.
-The trap is arriving at PMSA at a speed that already feels slow enough to rotate the bike. The problem is that you still have the PMSA-to-PV distance to cover using only engine braking, since the throttle remains closed. If your speed is already too low at PMSA, the bike will no longer carry enough momentum to reach PV correctly.
-Put another way, it helps—although it is not easy—to think of the braking phase as consisting of two distinct parts. The first part uses both the brakes and engine braking to bring you to PMSA. The second part uses only engine braking and carries you from PMSA to PV.
+* Respect the neutral phase. That is difficult. What will probably happen at first is that you'll brake too much and, by the time you reach the TIP, you won't have enough speed left to reach the PP and rotate the bike there. In reality, we all tend to want to reach our minimum speed at the TIP. It feels reassuring, but it's actually a mistake. The lowest speed of the corner should be reached at the PP.
+Depending on the corner, there is still some distance to cover between the TIP and the PP. Therefore, your speed at the TIP must be high enough to allow you to safely reach the PP with the throttle closed and without using the brakes.
+Once you arrive at the PP, at the speed at which you feel comfortable rotating the bike, you initiate the turn and rotate the motorcycle until its wheels are aligned with the line connecting the AP and the EP. Then, and only then, can you begin to apply the throttle.
+The trap is arriving at the TIP at a speed that already feels slow enough to rotate the bike. The problem is that you still have the TIP-to-PP distance to cover using only engine braking, since the throttle remains closed. If your speed is already too low at the TIP, the bike will no longer carry enough momentum to reach the PP correctly.
+Put another way, it helps, although it is not easy, to think of the braking phase as consisting of two distinct parts. The first part uses both the brakes and engine braking to bring you to the TIP. The second part uses only engine braking and carries you from the TIP to the PP.
 
 * *Why do you insist so much on arriving at the TIP while hugging the white line?*
 Let's use the figure below, in which you're arriving from the bottom. You've exited a right-hand turn that was followed by a short straight. So at the exit of the first corner you were on the far left of the track, and now you need to negotiate the next corner, which turns left.
 
-<div align="center">
-<img src="./assets/img04_us.webp" alt="Hand drawing of the entry of a turn: arriving at the TIP along the edge gives a wider angle alpha toward the AP than beta" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img04_us.webp"
+    alt="Hand drawing of the entry of a turn: arriving at the TIP along the edge gives a smaller angle alpha toward the AP than beta"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Hugging the white line (in green), the bike has a smaller angle to turn through.</figcaption>
+</figure>
 
 OK, is it clearer with this beautiful figure? Good... Actually, it's an efficiency problem. We are slow, very slow, when tipping the bike in. So we want to make things as easy on ourselves as possible.
 
@@ -450,7 +525,7 @@ Actually, the TIP corresponds to the moment you start leaning the bike, while th
 Welcome to the club! The thing is, we're not suicidal, so we brake, we brake too much, and after tipping the bike in, we don't have enough momentum to get past the PP. On the next lap, change only one thing at a time (this is important if you want to be able to figure out what works, or doesn't, for you). For example, you could try this:
     * Make sure you do **NOT** cut to the apex too early. If the corner has a large radius, it can be very tempting. You need to pass the TIP, lean the bike, but then "take your time" sinking into the corner before pivoting the bike "when you feel it." Seen from above, your line should look like a "V" (especially if you have a big-bore bike).
     * If you have a 1000, try downshifting one fewer gear when you brake. You'll have less engine braking and a higher entry speed. You'll exit the corner on the engine's torque.
-    * What we're trying to do is increase our entry speed so that we can reach PP and rotate the bike there. So, **think about it**... My suggestion is not to change anything. Keep your BP (break point), because you know it well and you know that "it works." On the other hand, finish your braking a little earlier and lean the bike in a little earlier while carrying a bit more speed. Be careful: be committed, not reckless. Make the change gradually. Move the **TIP** by one or two bike lengths and increase your speed by 1 mph (yeah, yeah, I know there's painter's tape over the speedometer and you can't really see anything, but you get the idea). That way, you'll be able to reach **PP** carrying enough speed to make the bike rotate properly.
+    * What we're trying to do is increase our entry speed so that we can reach PP and rotate the bike there. So, **think about it**... My suggestion is not to change anything. Keep your BP (braking point), because you know it well and you know that "it works." On the other hand, finish your braking a little earlier and lean the bike in a little earlier while carrying a bit more speed. Be careful: be committed, not reckless. Make the change gradually. Move the **TIP** by one or two bike lengths and increase your speed by 1 mph (yeah, yeah, I know there's painter's tape over the speedometer and you can't really see anything, but you get the idea). That way, you'll be able to reach **PP** carrying enough speed to make the bike rotate properly.
 
 
 * *It's weird, I'm not scared, everything feels fine, but I always pass 1 meter from the AP.*
@@ -492,17 +567,24 @@ That's because you're not accelerating hard enough. It's the acceleration that p
 
 
 
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 5. Braking
 
-### 5. Braking
-
-<div align="center">
-<img src="./assets/image-22.webp" alt="A stunt rider doing a stoppie, the bike balanced on its front wheel on a track" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-22.webp"
+    alt="A stunt rider doing a stoppie, the bike balanced on its front wheel on a track"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>No, this is not the goal of the session.</figcaption>
+</figure>
 
 
 During the previous session, lap after lap, you can't do the same thing in the same corner. It's frustrating. You lack consistency.
 
-What's happening is that the braking isn't the same on each lap. One time you brake too much, the next lap you don't brake enough... So the speed at the TIP is never the same, the speed entering the neutral zone is never the same, and since the point where you start rolling on is now more or less fixed, you never arrive at the same spot on the curb: one lap before the AP, the next lap you're 1 meter from the AP... Yes, I confirm, it's maddening because it strongly impacts your top speed at the end of the straight (even though we're not talking about lap times yet).
+What's happening is that the braking isn't the same on each lap. One time you brake too much, the next lap you don't brake enough... So the speed at the TIP is never the same, the speed entering the neutral phase is never the same, and since the point where you start rolling on is now more or less fixed, you never arrive at the same spot on the curb: one lap before the AP, the next lap you're 1 meter from the AP... Yes, I confirm, it's maddening because it strongly impacts your top speed at the end of the straight (even though we're not talking about lap times yet).
 
 What we're going to focus on in this session is "building" the braking phase to stop braking "by feel."
 
@@ -539,16 +621,16 @@ Well, all that's left is to do the same with every other corner on the track... 
 You need to find the most important corner. For that, look at the map, identify the longest straight, and refine the braking for the corner that precedes it. Same as always... By nailing your braking, you give yourself the means to exit faster, and therefore have a higher speed at the end of the following straight.
 
 * *That's odd what you're saying, because I usually downshift at the very end of the braking zone.*
-Yes, but no. It's fine when you're stopping at a red light, but on track you need to use everything at your disposal to slow the beast down. By downshifting very early you benefit from engine braking, and it's really important. Oh... no funny business, if you don't have a quickshifter on your bike, you give it a blip of throttle yourself every time you downshift.
+Yes, but no. It's fine when you're stopping at a red light, but on track you need to use everything at your disposal to slow the beast down. By downshifting very early you benefit from engine braking, and it's really important. Oh... no funny business, if you don't have an auto-blipper on your bike, you give it a blip of throttle yourself every time you downshift.
 
 * *I can't do it all, it's too complicated!*
 OK, no problem, we adapt... Pick a corner where there's no downshifting needed. At the end of a short straight, for example. That way you can focus **only** on the brake lever and 3-phase braking.
-1. You chop the throttle **and**, at the same time, you start front breaking
+1. You chop the throttle **and**, at the same time, you start braking with the front
 1. The pads kiss the discs and the weight transfer happens.
 1. Once that's in place, you squeeze the brake lever very hard and smoothly (think of the sponge).
 1. At the end, you release the brake lever **gen-tly** to precisely adjust the speed at which you pass through the TIP
 1. You quickly tip the bike in.
-1. At that point you have no brakes and no throttle, you're in the neutral zone.
+1. At that point you have no brakes and no throttle, you're in the neutral phase.
 
 * Once that's in place, take a corner where you need to downshift 1 gear (not 2, just 1). That should be fine because you'll downshift right away. Don't be afraid of downshifting too early. It's really "I chop the throttle, I downshift."
 When that's sorted, you need to tackle a corner where you have to downshift multiple gears. At first, give yourself margin, move your BP back and be careful not to forget to brake just because you're concentrating on the gear changes. If things go sideways, don't pull the clutch in, brake and at the very end, pull the clutch lever to avoid stalling, then try again next lap.
@@ -559,7 +641,7 @@ Note that you can practice downshifting multiple gears right at the start of you
 That would be surprising. What's more likely is that you'll feel the rear wheel bouncing, doing its own thing, living its rebellious teenage life, etc. In that case, decouple the engine from the rear wheel by pulling the clutch lever 1 mm (no more). There won't be any engine braking anymore, the bike will feel like it's lunging forward but... the rear wheel will snap back in line instantly. I don't have a precise number in mind but we're talking about a tenth of a second. So, very quickly, you'll release the clutch and get engine braking back.
 By the way, in your opinion, why does this happen?
 Bingo! Because you released the clutch too quickly after downshifting.
-Regarding the rear wheel lifting, if it does happen, slightly ease off the brake lever (easier to write than to live through, I know). Most importantly, ask yourself whether you didn't jerk the brake lever and whether you're not too far forward, pubic bone glued to the tank (by the way — can you confirm you're clamping the tank with your knees? That should prevent you from ending up pressed against the tank).
+Regarding the rear wheel lifting, if it does happen, slightly ease off the brake lever (easier to write than to live through, I know). Most importantly, ask yourself whether you didn't jerk the brake lever and whether you're not too far forward, pubic bone glued to the tank (by the way, can you confirm you're clamping the tank with your knees? That should prevent you from ending up pressed against the tank).
 
 * *And what if I mess up and arrive way too fast into the corner? What do I do?*
 OK, you're going to have to take my word for it. Trust in me, just in me... 🎶 Release the brakes, turn your chin and shoulders hard toward the AP and lean everything. It'll work.
@@ -574,11 +656,21 @@ Once again, if there were no rider on the bike, the bike would behave much more 
 You need to be **pro-gres-sive** and go easy so you don't upset the bike. You release the clutch gently. You respect the first 2 phases of braking, let the front end dive, then squeeze the brakes **pro-gres-sive-ly**. You roll the throttle cable on **continuously** and faster and faster. The examples are endless...
 
 
-### 6. Driving the corner
 
-<div align="center">
-<img src="./assets/img03.webp" alt="A young man lying back relaxed on a black cafe racer motorcycle in front of a brick building" width="450" loading="lazy"/>
-</div>
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 6. Driving the corner
+
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img03.webp"
+    alt="A young man lying back relaxed on a black cafe racer motorcycle in front of a brick building"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Relaxed is good. This may be a bit too much.</figcaption>
+</figure>
 
 
 Showtime! By this point, you've put a lot of things in place:
@@ -587,7 +679,7 @@ Showtime! By this point, you've put a lot of things in place:
 * You accelerate at full throttle.
 * You tuck on the tank and you're getting used to having your head in a low position.
 * Your braking gives you the same speed at the TIP every time.
-* You know what you're trying to accomplish in the corner: exit as fast as possible by running your wheels over the TIP, AP, and EP. Coming from the PP, at the AP you're trying to pass your wheels at 1/3 inch cm **and** in the right direction.
+* You know what you're trying to accomplish in the corner: exit as fast as possible by running your wheels over the TIP, AP, and EP. Coming from the PP, at the AP you're trying to pass your wheels at 1/3 inch **and** in the right direction.
 
 That said, there are still a few "details" to sort out:
 
@@ -607,7 +699,7 @@ This might be a bit frustrating, but due to time constraints, we're only going t
 Here's what I suggest you do in a corner where you feel comfortable:
 
 * *Same as before:* You finish your braking at the TIP while clamping the tank with your knees and staying seated toward the back. Your wheels are 1/3 inch from and parallel to the white line as you arrive at the TIP. When you release the brake lever, grip shift around the throttle.
-* *Same as before:* You tip the bike in quickly by pushing the inside handlebar. You're in the neutral zone: no brakes, no throttle.
+* *Same as before:* You tip the bike in quickly by pushing the inside handlebar. You're in the neutral phase: no brakes, no throttle.
 * *Same as before:* Your chin points at the AP and your shoulders rotate toward the inside of the turn.
 * **New:** Instead of staying with arms straight, torso upright and in line with the bike, you're going to lower your torso toward the **inside of the turn** while **exhaling** hard into your helmet.
 No, you're not going toward the tank, you're going to the side of the tank, toward the AP that your chin, head, and shoulders are pointing at. Your inside arm bends (it's totally "limp," relaxed, loose) while your outside arm extends and **rests** on the tank (on a naked bike the arm is extended but hovers 2 inches above the tank). Your shoulders open toward the inside of the turn. When you lower your torso, remember to exhale to become "all limp." You need to "deflate."
@@ -619,15 +711,15 @@ No, you're not going toward the tank, you're going to the side of the tank, towa
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
     src="./assets/20230625_001949-1-scaled.webp"
-    alt="Chin at the handlebar"
-    style="width: 100%; height: auto;"
+    alt="Onboard camera on a red bike: the rider's helmet drops level with the handlebar, on the inside of the turn"
+    style="max-width: 100%; height: auto;"
     loading="lazy"
 />
 <figcaption>Chin at the handlebar</figcaption>
 </figure>
 
 
-The important thing while driving the corner is to put as much as possible of the rider's weight on the **inside of the turn**, on the **front of the bike**  and to **push away** the later to keep it upright. Yes, of course it'll lean, but you get the idea.
+The important thing while driving the corner is to put as much as possible of the rider's weight on the **inside of the turn**, on the **front of the bike** and to **push away** the latter to keep it upright. Yes, of course it'll lean, but you get the idea.
 
 Note that I didn't say to put the rider "down". I said "to the inside," meaning as far away from the bike as possible. That's why we say "chin at the handlebar" and "helmet in the mirror."
 
@@ -642,7 +734,7 @@ From now on, at the same speed, the bike leans less. You're safer. You can affor
   + You brake while aiming at the TIP, wheels parallel and 1/3 inch from the line.
   + At the TIP, you snap the bike onto its lean quickly, pushing the inside handlebar while looking at the AP.
   + Neutral phase. No brakes, no throttle. Good entry speed. Be patient, be patient, be patient.
-  + No steady-state throttle. After the PP and before the AP you start rolling on the throttle cable. Imperceptible at first. You roll on faster and faster. Ideally you're 100% throttle at the AP, you pull the inside handlebar, and you point your chin at the EP.
+  + No steady-state throttle. After the PP and before the AP you start rolling on the throttle cable. Imperceptible at first. You roll on faster and faster, you pull the inside handlebar, and you point your chin at the EP.
   + Summary of the summary: brake, snap, wait, gas. Too easy, I say... ✊
 * When you think your body position looks completely ridiculous, that's when you're starting to look like a real rider.
 
@@ -660,7 +752,7 @@ You can try the following:
   + In a left-hand turn, by the end you should feel like you could scratch your right ear with your left hand (and vice versa in a right-hander). Basically, exaggerate the position like crazy.
 
 * *Ugh... I really don't like this feeling of having my head hanging in the void, or this point of view.*
-Sorry... You're going to have to get used to having your head over the grass and the curbs. You need to eat some miles, but it comes fast... Your brain just needs to adjust. Important: Lift your eyes, point at your next target — it really helps.
+Sorry... You're going to have to get used to having your head over the grass and the curbs. You need to put in some miles, but it comes fast... Your brain just needs to adjust. Important: Lift your eyes, point at your next target, it really helps.
 
 * Do you remember session 3 this morning? [Getting down on the bike](#3-getting-down-on-the-bike). At one point I said "If you're tired of lowering your torso... then don't raise it anymore..." Well, now you can actually do that. For example, exiting a corner at the EP, you're still head to the side, one arm bent, one arm extended. When you get back in line, keep your head low with the front of the helmet touching the tank. In fact, from now on you only need to raise your head DURING braking. There you go, you've become a rider!
 
@@ -674,15 +766,20 @@ I think you should, in order, increase the speed of your tip-in **then** increas
   On a track day you need to pick 2 corners on opposite sides of the circuit and feel yourself pushing the inside handlebar. That's what lets you "snap" the bike onto its lean. Sure, you can press on the pegs, but the tip-in will be slow. To tip in quickly, you need to countersteer and push the inside handlebar.
   Do the test on the road, on a straight, at 55 mph, let go of the bars and push the left grip with your index finger. What happens? Now imagine a corner where you push with the palm of your left hand. As long as you push, the bike leans. The harder you push, the faster it leans. You need to experiment, you need to accumulate reps... A lifetime, I'm telling you...
   + Once your tip-in is faster, you can gradually increase your corner entry speed. Progressive. Here again, the brain and body need to adjust. In riding courses there's an exercise called "no brakes, no gearbox" where you do laps without being allowed to shift gears or touch the brakes. You modulate speed only with the throttle and you manage however you want, but you enter the corner at whatever speed you've got at that moment... Join up, they said, join up.
-  On a track day there aren't 36 solutions. Change only one thing at a time. For example, keep your BPs and TIPs but brake less hard. Or move your BP up by 1 or 2 bike lengths and keep your TIP and your braking style. At our level, make absolutely sure your fingers are off the brake lever when you tip in.
+  On a track day there aren't a million solutions. Change only one thing at a time. For example, keep your BPs and TIPs but brake less hard. Or move your BP up by 1 or 2 bike lengths and keep your TIP and your braking style. At our level, make absolutely sure your fingers are off the brake lever when you tip in.
 
 * *You said we've only done half the exercise. What do I do now if I want to go further?*
 If you're asking, it means you're snapping the bike onto its lean and you have a good corner entry speed. We agree? OK, well if that's indeed the case, to go even faster through the corner you need to **add more weight to the inside of the turn**. The idea now is to slide the entire rider on the seat toward the **inside of the turn**. Everything we said before still applies, but now the rider is trying to park their butt crack in the corner of the seat. Then they'll add even more mass by placing their inside foot at the tip of the peg. They'll use it as a ball joint when they open their knee. Here, it's not "we need more teeth", it's "we need more weight on the inside."
 
-But hey, "before you can run, you have to walk." Putting all of this together in a single session, when it also affects braking, seemed a bit "touchy" to us. Since the rider is a beginner, we chose to focus on the upper body first. Once that's in place, once they're snapping the bike over and have sufficient entry speed, later they can "easily" add the lower body. You adapt your position to go faster — not the other way around.
+But hey, "before you can run, you have to walk." Putting all of this together in a single session, when it also affects braking, seemed a bit "touchy" to us. Since the rider is a beginner, we chose to focus on the upper body first. Once that's in place, once they're snapping the bike over and have sufficient entry speed, later they can "easily" add the lower body. You adapt your position to go faster, not the other way around.
 
 
-### 7. The seventh session
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+## 7. The seventh session
 
 It's the session nobody expected. So it's pure bonus, pure happiness.
 
@@ -702,33 +799,44 @@ That said, **think about it**. Are you really dead tired, or are you just too la
 * If your buddies suggest riding together "for the last one," say no.
 Let them go ahead. You don't know what kind of "freshness" they're in. As the old saying goes: "If it smells like the last race, it smells like trouble."
 
+
+
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## And now, what should I do?
 
 **Warning.** Because we don't mess around with safety, as soon as you come out of the last session you go straight to re-inflate your tires to their "road" pressure.
 
 Now there are two possible scenarios:
 
-1. Either you didn't enjoy the day, you scared yourself, you're not comfortable with people passing you, you're not having fun... That's OK. There are plenty of ways to enjoy motorcycling. However, you might want to try an on-road driving course and if possible do a 2-day course. Yes, it's not free and you might have to sell one of your children, but these courses should be reimbursed by insurance companies (I'm dead serious about this one).
+1. Either you didn't enjoy the day, you scared yourself, you're not comfortable with people passing you, you're not having fun... That's OK. There are plenty of ways to enjoy motorcycling. However, you might want to try an on-road riding course and if possible do a 2-day course. Yes, it's not free and you might have to sell one of your children, but these courses should be reimbursed by insurance companies (I'm dead serious about this one).
 It's nothing like the track, but you and the bike are going to do things you didn't think possible, you'll understand a lot, and above all, you'll gain confidence, a lot of confidence.
 
-<div align="center">
-<img src="./assets/image-23.webp" alt="Group photo of a dozen smiling riders around a motorcycle on a training track" width="450" loading="lazy"/>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/image-23.webp"
+    alt="Group photo of a dozen smiling riders around a motorcycle on a training track"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>A day of riding course usually ends with a smile.</figcaption>
+</figure>
 
 Once that's done, give the track another chance and/or do a day course dedicated to Novices (that's the level before Beginner). The La Ferté Gaucher circuit organizes these kinds of days, but I'm sure they exist elsewhere too. It's great because there are even fewer riders per session (half as many as a typical track day where you have one bike per 100 meters of circuit), everyone is at the same level, it's supervised, there are classroom sessions, debriefs, etc.
 
 
 
 2. In the second case, if you're grinning ear to ear even though you're exhausted and you know you still have 12,000 things to learn... Welcome. I just have 3 recommendations:
-    * Your bike is way better than you are. So, for now, keep riding it as-is. Don't spend any money. Maintain it properly (tires, front brake pads, brake fluid, fork oil change, fork seals, standard engine maintenance...) and don't go dropping 1,500 $ on an exhaust. That's dumb.
+    * Your bike is way better than you are. So, for now, keep riding it as-is. Don't spend any money. Maintain it properly (tires, front brake pads, brake fluid, fork oil change, fork seals, standard engine maintenance...) and don't go dropping $1,500 on an exhaust. That's dumb.
     * On the other hand, if you truly intend to do more track days, buy a GPS lap timer (don't use your phone or at least stash it under the seat). Say what you will, "the stopwatch doesn't lie." You can tell yourself whatever story you want, make whatever excuses you want... Either you're going faster, or you're less efficient. Period. Plus, the lap timer can be used on other bikes later on.
-    * Sign up for a 1- or 2-day riding course soon. It's a serious investment (around 600 $ just for the 2-day course), but it's structured, professional, etc. It's a budget, but it'll gain you way more seconds per lap than any carbon accessory, rearset, or Mithril exhaust pipe. It's like learning snowboarding on your own versus going through ski school. There's no comparison. **Watch out**, you'll need to show up at the course in shape (abs, thighs) and well-rested, because the pace is intense. It's not a Marine boot camp, but you have to commit, not waste time between sessions, and hold on to the end (physically and mentally). See, for example, [my very first DRRS course in 2019]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"} (in French).
+    * Sign up for a 1- or 2-day riding course soon. It's a serious investment (around $600 just for the 2-day course), but it's structured, professional, etc. It's a budget, but it'll gain you way more seconds per lap than any carbon accessory, rearset, or Mithril exhaust pipe. It's like learning snowboarding on your own versus going through ski school. There's no comparison. **Watch out**, you'll need to show up at the course in shape (abs, thighs) and well-rested, because the pace is intense. It's not a Marine boot camp, but you have to commit, not waste time between sessions, and hold on to the end (physically and mentally). See, for example, [my very first DRRS course in 2019]({%link docs/07_moto/zx6r_sur_circuit/036_stage_de_radigues_rider_school_drrs/stage_de_radigues_rider_school_drrs.md%}){:target="_blank"} (in French).
 
 Remember to check out the photos from the day. Either they're already viewable at the track, or you'll get them online next week. Buy the least awful one and set it aside. We'll talk about it again next year or in 2 years 😊.
 
-Back home, pull out the track map and the day's schedule. Take 15 to 20 minutes to add your notes. Go ahead, let it all out — write everything down. Your feelings, your impressions, the things you don't understand yet, the gear ratios, the questions you want to ask, this or that difficulty... You'll use it as a cheat sheet or a TO DO list the next time you come to this track. Make sure you'll be able to read and understand your notes a year from now or at the next track day. Don't write a novel, but be clear — and don't lose the note sheet in the meantime.
+Back home, pull out the track map and the day's schedule. Take 15 to 20 minutes to add your notes. Go ahead, let it all out, write everything down. Your feelings, your impressions, the things you don't understand yet, the gears you used, the questions you want to ask, this or that difficulty... You'll use it as a cheat sheet or a TO DO list the next time you come to this track. Make sure you'll be able to read and understand your notes a year from now or at the next track day. Don't write a novel, but be clear, and don't lose the note sheet in the meantime.
 
-Alright, to be continued in the next installment, and in the meantime re-read the [Motorcycle Riding Notes]({%link docs/07_moto/001_notes_pilotage/index.md%}) or do some squats to prepare for future track days.
+Alright, to be continued in the next installment, and in the meantime re-read the [Motorcycle Riding Notes]({%link docs/07_moto/001_notes_pilotage/index.md%}){:target="_blank"} (in French) or do some squats to prepare for future track days.
 
 <figure style="max-width: 560px; margin: auto;">
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
