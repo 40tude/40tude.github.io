@@ -1,22 +1,27 @@
 ---
 published: true
+author: 40tude
 lang: en-US
 layout: default
-title: Understanding Gradient Descent in 2D
+title: "Understanding Gradient Descent in 2D"
 description: "Gradient descent in 2D: a second version of the laser pointer game, the cost function, and a simpler cost function that still works."
 image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
+twitter:
+  card: summary_large_image
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-23 12:00:00 +0000
-last_modified_date: 2026-12-15 11:14:11
+last_modified_date: 2026-12-15 11:46:35
 # nav_order: 9
 ---
 
-# Understanding Gradient Descent in 2D
+# {{ page.title }}
 {: .no_toc }
 
-We continue our introduction to the gradient descent but with a 2D model.
+{{ page.description }}
 {: .lead }
+
+We continue our introduction to gradient descent, but with a 2D model.
 
 
 
@@ -26,29 +31,37 @@ We continue our introduction to the gradient descent but with a 2D model.
 
 
 
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## TL;DR
 {: .no_toc }
 
 * The cost function is now a function of 2 independent variables: $$C= f(error\_x, error\_y)$$
 * Independence of the variables is crucial
-* This is what allow us to evaluate the total variation of the cost function as the sum of each variation of the cost function along each dimension
-* Along each dimension we apply what we learnt in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}): where we discuss the gradient descent in 1D
+* This is what allows us to evaluate the total variation of the cost function as the sum of each variation of the cost function along each dimension
+* Along each dimension we apply what we learned in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}: where we discuss the gradient descent in 1D
 
 
 
-<div align="center">
-<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
-<span>Gradient Descent in 2D.</span>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Gradient Descent in 2D.</figcaption>
+</figure>
+
+
 
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
-
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
 
@@ -58,21 +71,20 @@ We continue our introduction to the gradient descent but with a 2D model.
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
-
 ## Second version of our Laser Pointer Game
 
-This Episode follows [this one]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}) and I strongly recommend you read it before to read this one.
+This Episode follows [this one]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"} and I strongly recommend you read it before reading this one.
 
-The setup is similar to the previous one. Again, you do not know where is the target on the screen and you do not know the distance between you and the target. This time you can modify the $$y$$ and the $$x$$ of the laser point on the screen. Finally your friend tells you the two errors : "x centimeters too high and y centimeters on the left"
+The setup is similar to the previous one. Again, you do not know where the target is on the screen and you do not know the distance between you and the target. This time you can modify the $$y$$ and the $$x$$ of the laser point on the screen. Finally, your friend tells you the two errors: "y centimeters too high and x centimeters on the left"
 
-<div align="center">
-<img src="./assets/img20.webp" alt="Diagram of the 2D laser setup: error_x and error_y between the laser dot and the target, the friend says 3 cm too high, 5 cm on the left" width="900" loading="lazy"/><br/>
-<span>Gradient Descent in 2D.</span>
-</div>
-
-
-
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img20.webp"
+    alt="Diagram of the 2D laser setup: error_x and error_y between the laser dot and the target, the friend says 3 cm too high, 5 cm on the left"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Same setup as in Episode 1, but now there are two errors.</figcaption>
+</figure>
 
 
 
@@ -80,8 +92,6 @@ The setup is similar to the previous one. Again, you do not know where is the ta
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
-
 ## The Cost Function
 
 In this context, one way to evaluate the cost function could be: $$C = \sqrt{error\_x^2 + error\_y^2}$$
@@ -91,16 +101,20 @@ Where:
 - On the y-axis we have $$error\_y = y\_laser - y\_target$$
 - And on the x-axis we have $$error\_x = x\_laser - x\_target$$
 
-Why? In fact, when one think about the situation he could imagine that a laser dot is a dot in a Cartesian coordinates system:
+Why? In fact, when we think about the situation, we can imagine that a laser dot is a dot in a Cartesian coordinate system:
 
-<div align="center">
-<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img21.webp"
+    alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The cost C depends on both errors, err_x and err_y.</figcaption>
+</figure>
 
-Based on what we learnt in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}), the lost function uses square so that errors are always cumulated. Here it also uses a square root so I'm not sure large errors yield larger penalties but this is what we have so far.
+Based on what we learned in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}, the cost function uses squares so that errors always add up. Here it also uses a square root so I'm not sure large errors yield larger penalties but this is what we have so far.
 
-As we will see later this cost function is way much too complicated but let's start with what we have...
+As we will see later this cost function is way too complicated, but let's start with what we have...
 
 Do you remember the song?
  * error ➡️ cost(error) ➡️ derivative ➡️ $$y\_new = y\_old - \alpha \cdot \text{grad}$$
@@ -118,33 +132,45 @@ Now think about truly independent variables, like colors. You can’t describe a
 
 But if you *do* have both variables — blue and red — you can create an infinite number of purples by mixing $$x$$ amount of blue with $$y$$ amount of red. Just take a look below:
 
-<div align="center">
-<img src="./assets/img22.webp" alt="Hand drawing of four color dots at 60 and 120 on two independent axes, red and blue" width="450" loading="lazy"/><br/>
-<span>Above the scales in blue and red go from 0 to 255.</span>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img22.webp"
+    alt="Hand drawing of four color dots at 60 and 120 on two independent axes, red and blue"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Above, the scales in blue and red go from 0 to 255.</figcaption>
+</figure>
 
-Now we can draw/specify an infinite number of cost in the plan using the two independent variables: $$err\_x$$ and $$err\_y$$
+Now we can draw/specify an infinite number of costs in the plane using the two independent variables: $$err\_x$$ and $$err\_y$$
 
-<div align="center">
-<img src="./assets/img21.webp" alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y" width="450" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img21.webp"
+    alt="Hand drawing of the cost C as a vector in the plane of err_x and err_y"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Each error can change while the other one stays constant.</figcaption>
+</figure>
 
-Furthermore, we can change the intensity of one of the two variables independently of the other and see the effect on the cost error. In the "figure" above, imagine $$err\_x$$ remains constant while $$err\_y$$ increase. The red vector would be horizontal at the beginning when $$err\_y$$ equal 0 and at 45°, at the end, when the magnitude or $$err\_y$$ is equal to the magnitude of $$err\_x$$. This is exactly what happens when you mixt more and more red in a fixed quantity of blue.
+Furthermore, we can change the intensity of one of the two variables independently of the other and see the effect on the cost. In the "figure" above, imagine $$err\_x$$ remains constant while $$err\_y$$ increases. The red vector would be horizontal at the beginning when $$err\_y$$ equals 0 and at 45°, at the end, when the magnitude of $$err\_y$$ is equal to the magnitude of $$err\_x$$. This is exactly what happens when you mix more and more red in a fixed quantity of blue.
 
-Why is it so important? Simply because we can then divide and conquer. We can say that the variation of the cost function $$C$$ is equal to the sum of cost function when $$error\_x$$ vary while $$error\_y$$ remains constant, plus the variation of the cost function when $$error\_y$$ vary and $$error\_x$$ remains constant.
+Why is it so important? Simply because we can then divide and conquer. We can say that the variation of the cost function $$C$$ is equal to the variation of the cost function when $$error\_x$$ varies while $$error\_y$$ remains constant, plus the variation of the cost function when $$error\_y$$ varies and $$error\_x$$ remains constant.
 
-This is similar to say to go from from A to D I can go from A to B then from B to D or from A to C then from C to D.
+This is similar to saying that, to go from A to D, I can go from A to B then from B to D, or from A to C then from C to D.
 
-<div align="center">
-<img src="./assets/img26.webp" alt="Hand drawing of points A, B, C, D: moving along x then y, or y then x, reaches the same point" width="450" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img26.webp"
+    alt="Hand drawing of points A, B, C, D: moving along x then y, or y then x, reaches the same point"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Two routes from A to D, one direction at a time.</figcaption>
+</figure>
 
 
-We had : $$C = \sqrt{error\_x^2 + error\_y^2}$$
+We had: $$C = \sqrt{error\_x^2 + error\_y^2}$$
 
-**Case 1:** $$error\_x$$ vary and $$error\_y$$ remains constant
+**Case 1:** $$error\_x$$ varies and $$error\_y$$ remains constant
 
 $$\begin{aligned}
 C & = \sqrt{error\_x^2 + error\_y^2} \\
@@ -157,12 +183,13 @@ C & = \sqrt{error\_x^2 + k} \\
 
 
 * Line 2: if $$error\_y$$ is constant, then $${error\_y}^2$$ is constant and I call it $$k$$.
-* Line 3: when a variable function ($$C$$, the cost function here) is made of more thant one variable, mathematicians prefer to use the partial derivative notation $$\frac{\partial f}{\partial x}$$ to express the fact that we look at the variation of $$f$$ when $$x$$ is the sole variable that change and all the others variables remains constant. This is the rate of change of $$f$$ when only $$x$$ vary.
+* Line 3: when a function ($$C$$, the cost function here) is made of more than one variable, mathematicians prefer to use the partial derivative notation $$\frac{\partial f}{\partial x}$$ to express the fact that we look at the variation of $$f$$ when $$x$$ is the sole variable that changes and all the other variables remain constant. This is the rate of change of $$f$$ when only $$x$$ varies.
 * Line 6: remember that $$C = \sqrt{error\_x^2 + error\_y^2}$$
 
 
-**Case 2:** $$error\_y$$ vary and $$error\_x$$ remains constant
-Due to the symmetry of $$C$$ expression it comes
+**Case 2:** $$error\_y$$ varies and $$error\_x$$ remains constant
+
+Due to the symmetry of the expression of $$C$$, we get:
 
 $$
 \frac{\partial C}{\partial error\_y} = \frac{error\_y}{C}
@@ -171,20 +198,15 @@ $$
 
 
 
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Simpler Cost Function
 
 
 ***Could we simplify the previous calculations?***
 
-Yes we can. Remember, what we said in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}): *The cost function is NOT just a fancy name for error. It's our carefully designed measure of "wrongness" that is perfectly tailored for an algorithm to efficiently minimize it.* So here, instead of:
+Yes we can. Remember what we said in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}: *The cost function is NOT just a fancy name for error. It's our carefully designed measure of "wrongness" that is perfectly tailored for an algorithm to efficiently minimize it.* So here, instead of:
 
 $$C = \sqrt{error\_x^2 + error\_y^2}$$
 
@@ -192,7 +214,7 @@ We can decide that:
 
 $$C = \frac{1}{2} \cdot ({error\_x}^2 + {error\_y}^2)$$
 
-Because then, calculate the derivative of the cost function $$C$$ with respect to one of its component ($$error\_x$$ for example) is much faster and easier. It comes:
+Because then, calculating the derivative of the cost function $$C$$ with respect to one of its components ($$error\_x$$ for example) is much faster and easier. We get:
 
 $$\begin{aligned}
 \frac{\partial C}{\partial error\_x} = {error\_x} \\
@@ -200,27 +222,15 @@ $$\begin{aligned}
 \end{aligned}$$
 
 
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
-
 ### Let's Run the Simulation by hand
 {: .no_toc }
 
-As you will see, the process is similar to what we did in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}) but here we run the calculation for each independent dimension.
+As you will see, the process is similar to what we did in [Episode 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"} but here we run the calculation for each independent dimension.
 
 Let's say:
 * The target is at $$x\_target = 100$$ cm and $$y\_target = 100$$ cm
-* Your first guess is $$x\_target = 95$$ cm and $$y\_laser = 103$$ cm
+* Your first guess is $$x\_laser = 95$$ cm and $$y\_laser = 103$$ cm
 * We choose a learning rate $$\alpha = 0.1$$
 
 **Step 1:**
@@ -242,38 +252,25 @@ Let's say:
 * Update: $$y\_laser\_new = y\_laser\_old - \alpha \cdot gradient\_y = 102.7 - 0.1 \cdot (2.7) = 102.7 - 0.27 = 102.43$$ cm
 
 
-
-
-
-
 <!-- ###################################################################### -->
-
 ### Let's Play with Excel
 {: .no_toc }
 
 
-<div align="center">
-<img src="./assets/img25.webp" alt="Excel table of 2D gradient descent iterations: x and y go from 95 and 103 toward 100 with alpha 0.1" width="900" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img25.webp"
+    alt="Excel table of 2D gradient descent iterations: x and y go from 95 and 103 toward 100 with alpha 0.1"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The first 20 steps in Excel, one row per step.</figcaption>
+</figure>
 
 
-The Excel sheet is [here]({%link docs/09_ml_ai/002_gradient_descent/assets/gradient_descent.xlsx%})
-
-
-
-
-
-
-
-
-
-
-
+The Excel sheet is [here]({%link docs/09_ml_ai/002_gradient_descent/assets/gradient_descent.xlsx%}){:target="_blank"}
 
 
 <!-- ###################################################################### -->
-
 ### Let's Play with Python
 {: .no_toc }
 
@@ -441,27 +438,36 @@ print(f"Cost reduction: {cost_history[0]:.4f} → {cost_history[-1]:.6f}")
 print(f"Cost reduction percentage: {(1 - cost_history[-1]/cost_history[0])*100:.2f}%")
 ```
 
-When looking at the first plot on the left hand side below, keep in mind that on the x-axis we move from 95 to 100 in 50 steps while on the y-axis we are moving from 103 to 100 is 50 step as well. This explain the "slope" of the blue line.
+When looking at the first plot on the left-hand side below, keep in mind that on the x-axis we move from 95 to 100 in 50 steps while on the y-axis we are moving from 103 to 100 in 50 steps as well. This explains the "slope" of the blue line.
 
-<div align="center">
-<img src="./assets/img23.webp" alt="Three plots: the straight 2D descent path to the target, the cost decreasing on a log scale, x and y converging to 100" width="900" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img23.webp"
+    alt="Three plots: the straight 2D descent path to the target, the cost decreasing on a log scale, x and y converging to 100"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The path, the cost, and both coordinates over 50 steps.</figcaption>
+</figure>
 
-In the figure below, when we are at error_x=95 and error_y=103 our "altitude" (cost function) is $$17 = \frac{1}{2} ((95-100)^2 + (103-100)^2)$$. Then we go downhill to the valley at the spot (100, 100) where our final altitude (cost) is 0.
+In the figure below, when we are at x=95 and y=103 our "altitude" (cost function) is $$17 = \frac{1}{2} ((95-100)^2 + (103-100)^2)$$. Then we go downhill to the valley at the spot (100, 100) where our final altitude (cost) is 0.
 
-The 3D map is very symmetric. Indeed, if we only speak about the initial altitude, there are 4 ways to get there : (95, 103), (105, 103), (95, 106) and (105, 106).
+The 3D map is very symmetric. Indeed, if we only speak about the initial altitude, there are at least 4 spots with the same altitude: (95, 103), (105, 103), (95, 97) and (105, 97).
 
-<div align="center">
-<img src="./assets/img24.webp" alt="3D bowl-shaped cost surface with the gradient descent path from start to the minimum" width="450" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img24.webp"
+    alt="3D bowl-shaped cost surface with the gradient descent path from start to the minimum"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Going downhill on the cost surface.</figcaption>
+</figure>
+
+
 
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Summary
 
 * **Independent variables**: In 2D gradient descent, we work with two independent variables ($$error\_x$$ and $$error\_y$$) that can be adjusted separately, similar to mixing red and blue to create different shades of purple.
@@ -477,11 +483,9 @@ The 3D map is very symmetric. Indeed, if we only speak about the initial altitud
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Q&A - Checking for understanding
 
 * Why do we say that $$error\_x$$ and $$error\_y$$ are independent variables? Give an example from everyday life of two variables that are NOT independent.
@@ -497,68 +501,28 @@ The 3D map is very symmetric. Indeed, if we only speak about the initial altitud
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## What is Next?
 
-* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}): where we discuss the gradient descent in 1D
-* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}): where we discuss the gradient descent in 2D
-* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}): where we generalize the gradient descent to N dimensions
+* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}: where we discuss the gradient descent in 1D
+* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}){:target="_blank"}: where we discuss the gradient descent in 2D
+* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}){:target="_blank"}: where we generalize the gradient descent to N dimensions
 
 
 
 
-In the mean time you can read [this book](https://www.amazon.fr/Coming-Wave-Technology-Twenty-first-Centurys/dp/0593728173).
+In the meantime, you can read [this book](https://www.amazon.fr/Coming-Wave-Technology-Twenty-first-Centurys/dp/0593728173){:target="_blank"}.
 
-<div align="center">
-<img src="./assets/img29.webp" alt="Cover of The Coming Wave by Mustafa Suleyman with Michael Bhaskar" width="225" loading="lazy"/><br/>
-<span>The Coming Wave</span>
-</div>
-
-
-
-
-
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img29.webp"
+    alt="Cover of The Coming Wave by Mustafa Suleyman with Michael Bhaskar"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The Coming Wave</figcaption>
+</figure>
 
 
 
@@ -566,8 +530,8 @@ In the mean time you can read [this book](https://www.amazon.fr/Coming-Wave-Tech
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Webliography
-* [JupyterLab](https://jupyter.org/try-jupyter/lab/). Where you can past the scripts above.
-* [The Coming Wave](https://www.amazon.fr/Coming-Wave-Technology-Twenty-first-Centurys/dp/0593728173).
-* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+
+* [JupyterLab](https://jupyter.org/try-jupyter/lab/){:target="_blank"}. Where you can paste the scripts above.
+* [The Coming Wave](https://www.amazon.fr/Coming-Wave-Technology-Twenty-first-Centurys/dp/0593728173){:target="_blank"}.
+* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
