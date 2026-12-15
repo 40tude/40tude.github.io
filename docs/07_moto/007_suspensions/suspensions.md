@@ -4,7 +4,7 @@ author: 40tude
 # lang: en-US
 lang: fr
 layout: default
-title: "Réglage des suspensions moto sur circuit : guide pas à pas pour mesurer et ajuster les réglages essentiels."
+title: "Réglage des suspensions moto sur circuit"
 description: "Une méthode structurée pour mesurer et régler ses suspensions avant un track day, avec identification du paramètre clé à surveiller en roulage."
 image: docs/07_moto/007_suspensions/assets/img00.webp
 twitter:
@@ -14,7 +14,7 @@ parent: "Motos"
 math: mathjax
 date:               2026-04-10 15:00:00
 # last_modified_date is updated by .git/hooks/pre-commit
-last_modified_date: 2026-12-15 09:09:22
+last_modified_date: 2026-12-15 10:18:58
 ---
 
 
