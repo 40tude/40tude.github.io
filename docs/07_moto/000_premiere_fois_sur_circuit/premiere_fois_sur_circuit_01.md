@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Première journée sur circuit : le planning session par session à imprimer - 01"
+title: "Première journée sur circuit - 01 : Le matin en détail"
 description: "Le matin en détail : reconnaître la piste, mettre les gaz en butée, se coucher sur la moto, et les réponses à tous les \"oui mais moi...\"."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 0.1
 date:               2023-05-23 18:41:48
-last_modified_date: 2026-12-15 09:53:50
+last_modified_date: 2026-12-15 10:11:45
 ---
 
 
@@ -37,6 +37,9 @@ last_modified_date: 2026-12-15 09:53:50
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) : le freinage en détail, pour arrêter de freiner "au talent".
 > * [Épisode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_04.md%}) : la conduite du virage en détail, la septième session et la suite à donner à la journée.
+
+
+[US version available here]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_01.md%}){:target="_blank"}.
 
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
@@ -126,6 +129,9 @@ Peux-tu mettre des +1 et des -1 sur le plan ? Si tu ne sais pas ce n'est pas gra
 1. Conduire avec la partie la plus large de tes pieds sur les repose-pieds
 
 
+[Pour creuser encore : la note de pilotage "Découverte de la piste 1/2"]({%link docs/07_moto/001_notes_pilotage/001_decouverte_de_la_piste_1/decouverte_de_la_piste_1.md%}){:target="_blank"}
+
+
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
@@ -212,6 +218,9 @@ Ajoute des +1 et des -1 sur ton plan du circuit.
 **Idée d'entraînement sur la route avant de venir**
 1. Dans le garage, sur la béquille latérale, entraîne-toi à tourner la poignée en butée. Faut tourner beaucoup ou pas ? Comment est ton poignet ? As-tu besoin de serrer la poignée ? Peux-tu faire l'exercice avec 3 doigts ? Peux-tu le faire sans serrer la poignée de gaz ?
 1. En respectant les limitations de vitesse, en 2 avec la moto verticale, amène **progressivement** la poignée de gaz en **butée** et passe un rapport avant la zone rouge. Ne fais pas du 0-100%. Si ta moto est trop puissante, attends d'être sur circuit. L'idée c'est de s'accoutumer et de réaliser comment ça fait "vraiment" quand on est en **butée** (le bruit, la vitesse, le poignet) et de réaliser que "Nom de Zeus, Marty, y a des chevaux..."
+
+
+[Pour creuser encore : la note de pilotage "Découverte de la piste 2/2"]({%link docs/07_moto/001_notes_pilotage/002_decouverte_de_la_piste_2/decouverte_de_la_piste_2.md%}){:target="_blank"}
 
 
 
@@ -304,6 +313,9 @@ Lors de la prochaine session, quand tu auras sanglé ton casque, mets une main s
 **Idée d'entraînement sur la route avant de venir**
 1. Dans ton garage, la moto sur sa béquille latérale. Bras écartés, utilise tes cuisses et entraîne-toi à alléger et à reculer tes fesses. Quand c'est fait, garde les bras écartés et avec les abdos amène ta poitrine sur le réservoir. Fais-le plusieurs jours de suite. Faut que ton corps et ta vision s'habituent.
 1. N'aie pas peur du ridicule, c'est pour la cause... À 80, 110 ou 130, avec les abdos, abaisse ton torse, touche le réservoir, souffle fort, lève les yeux, serre les bras, serre les cuisses. Tu arrives à tenir la position ? Tu serais pas mieux en reculant tes fesses ?
+
+
+[Pour creuser encore : la note de pilotage "Découverte de la piste 1/2"]({%link docs/07_moto/001_notes_pilotage/001_decouverte_de_la_piste_1/decouverte_de_la_piste_1.md%}){:target="_blank"}
 
 
 

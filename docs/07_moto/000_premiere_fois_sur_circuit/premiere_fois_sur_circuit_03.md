@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Première journée sur circuit : le planning session par session à imprimer - 03"
+title: "Première journée sur circuit - 03 : Freinage"
 description: "Le freinage en détail : construire un freinage en 3 temps, trouver son point de freinage et rentrer les rapports au bon moment."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 0.3
 date:               2023-05-23 18:43:48
-last_modified_date: 2026-12-15 09:53:50
+last_modified_date: 2026-12-15 10:11:45
 ---
 
 
@@ -37,6 +37,9 @@ last_modified_date: 2026-12-15 09:53:50
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) **(tu es ici)** : le freinage en détail, pour arrêter de freiner "au talent".
 > * [Épisode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_04.md%}) : la conduite du virage en détail, la septième session et la suite à donner à la journée.
+
+
+[US version available here]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_03.md%}){:target="_blank"}.
 
 
 Dans l'[épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}), on a relié les points du virage : PMSA, PV, PC et PS. Pour y arriver à chaque tour, il faut se présenter au PMSA toujours à la même vitesse. C'est tout l'objet de cette session.
@@ -139,6 +142,9 @@ Il faut être **pro-gre-ssif** et y aller doucement pour ne pas brusquer la moto
 1. Rentre un rapport dès que tu coupes les gaz
 1. Si tu ne le fais pas déjà, mets un coup d'accélérateur avant de rentrer un rapport
 1. Tu arrives à rentrer tous tes rapports en arrivant à un stop ou un feu rouge ?
+
+
+[Pour creuser encore : la note de pilotage "Freinage"]({%link docs/07_moto/001_notes_pilotage/004_freinage/freinage.md%}){:target="_blank"}
 
 
 

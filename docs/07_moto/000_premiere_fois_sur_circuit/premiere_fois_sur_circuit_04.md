@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Première journée sur circuit : le planning session par session à imprimer - 04"
+title: "Première journée sur circuit - 04 : Conduite du virage"
 description: "La conduite du virage en détail : mettre le buste à l'intérieur, repousser la moto, puis la septième session et la suite à donner à la journée."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 0.4
 date:               2023-05-23 18:44:48
-last_modified_date: 2026-12-15 09:53:50
+last_modified_date: 2026-12-15 10:11:45
 ---
 
 
@@ -37,6 +37,9 @@ last_modified_date: 2026-12-15 09:53:50
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) : le freinage en détail, pour arrêter de freiner "au talent".
 > * [Épisode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_04.md%}) **(tu es ici)** : la conduite du virage en détail, la septième session et la suite à donner à la journée.
+
+
+[US version available here]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_04.md%}){:target="_blank"}.
 
 
 Dans l'[épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}), on a construit un freinage régulier. Toutes les briques sont là, on peut maintenant s'occuper de ta position dans le virage. Ensuite, on parlera de la septième session et de ce que tu fais une fois rentré à la maison.
@@ -157,6 +160,9 @@ Je pense qu'il faut, dans l'ordre, augmenter la vitesse de mise sur l'angle **pu
 Si tu poses la question c'est que tu as une belle vitesse d'entrée en virage, que tu claques ta moto au PV et que tes roues passent à 1 cm de PC alors que tu as du gaz. On est d'accord ? Bon, ben si c'est effectivement le cas, pour passer encore plus vite dans le virage, il faut **rajouter du poids supplémentaire à l'intérieur du virage**. L'idée consiste alors à décaler tout le pilote sur la selle vers **l'intérieur du virage**. Tout ce que l'on a dit précédemment reste valable mais typiquement, avant de freiner, il cherche à caler sa raie des fesses dans le coin de la selle. Ensuite, il va rajouter encore de la masse en posant le pied intérieur au bout du cale-pied. Il va s'en servir comme d'une rotule lorsqu'il va ouvrir son genou. Ici, ce n'est pas "il nous faut plus de dents" mais c'est "il nous faut plus de poids à l'intérieur".
 
 Mais bon, "avant de savoir courir il faut savoir marcher". Mettre tout ça en place sur une seule session, alors que cela impacte fortement le freinage, nous paraissait un peu "touchy". Comme le pilote débute, on a fait le choix de se concentrer sur le haut du corps dans un premier temps. Une fois que ça c'est en place et qu'il a la vitesse d'entrée suffisante, plus tard, il pourra "facilement" y rajouter le bas du corps. On adapte sa position pour passer plus vite, pas le contraire.
+
+
+[Pour creuser encore : la note de pilotage "Conduite du virage"]({%link docs/07_moto/001_notes_pilotage/005_conduite_du_virage/conduite_du_virage.md%}){:target="_blank"}
 
 
 

@@ -3,7 +3,7 @@ published: true
 author: 40tude
 lang: fr
 layout: default
-title: "Première journée sur circuit : le planning session par session à imprimer - 02"
+title: "Première journée sur circuit - 02 : Point de corde et trajectoire"
 description: "Point de corde et trajectoire en détail : PMSA, point de pivot, phase neutre, remise des gaz, et quoi changer quand ça ne passe pas."
 image: docs/07_moto/000_premiere_fois_sur_circuit/assets/image-25.webp
 twitter:
@@ -12,7 +12,7 @@ parent: "Motos"
 nav_order: 0.2
 math: mathjax
 date:               2023-05-23 18:42:48
-last_modified_date: 2026-12-15 09:53:50
+last_modified_date: 2026-12-15 10:11:45
 ---
 
 
@@ -38,6 +38,9 @@ last_modified_date: 2026-12-15 09:53:50
 > * [Épisode 02]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_02.md%}) **(tu es ici)** : la session la plus importante en détail. Point de corde et trajectoire.
 > * [Épisode 03]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_03.md%}) : le freinage en détail, pour arrêter de freiner "au talent".
 > * [Épisode 04]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_04.md%}) : la conduite du virage en détail, la septième session et la suite à donner à la journée.
+
+
+[US version available here]({%link docs/07_moto/000_premiere_fois_sur_circuit/first_track_day_02.md%}){:target="_blank"}.
 
 
 Dans l'[épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}), tu as appris le circuit, trouvé la butée de la poignée de gaz et posé le casque sur le réservoir. Tu es donc rapide en ligne droite. Reste à s'occuper de ce qu'il y a entre deux lignes droites : les virages.
@@ -238,6 +241,9 @@ C'est parce que tu n'accélères pas assez fort. C'est l'accélération qui dép
 >Sur une grosse cylindrée, le couple disponible est tel qu'à un certain moment le pneu arrière va dépasser sa capacité d'adhérence et commencer à déraper. Sans Traction Control, le moteur monte alors très vite dans les tours puisque la roue arrière n'est plus correctement chargée. Le pilote est surpris et il coupe, le pneu AR raccroche et le pilote est satellisé.
 >
 > Ce risque diminue avec la cylindrée (quasi inexistant sur un 300 cc par exemple). Cela explique aussi pourquoi il faut suffisamment rétrograder avant le virage, éviter les sous-régimes et garder la moto dans les tours.
+
+
+[Pour creuser encore : la note de pilotage "Three steps"]({%link docs/07_moto/001_notes_pilotage/003_three_steps/three_steps.md%}){:target="_blank"}
 
 
 
