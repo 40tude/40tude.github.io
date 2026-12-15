@@ -1011,9 +1011,9 @@ Write-Host "`nCleanup completed successfully!" -ForegroundColor Green
 <!-- <span>Optional comment</span> -->
 </div>
 
-* On va récupérer une copie du projet dans notre repo GitHub
+* On va récupérer une copie du projet dans **notre** repo GitHub
 * Sur notre PC, ouvrir un terminal dans un répertoire où on veut créer le clone
-* Cloner le projet à partir de notre repo Github
+* Cloner le projet à partir de **notre** repo Github
     * ``git clone https://github.com/40tude/first-contributions.git``
     * `git remote -v`
 * Si dans la liste affichée on ne voit pas le repo du projet initial
