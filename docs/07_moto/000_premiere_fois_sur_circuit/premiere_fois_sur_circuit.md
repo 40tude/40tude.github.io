@@ -12,7 +12,7 @@ parent: "Motos"
 nav_order: 0
 has_toc: false
 date:               2023-05-23 18:40:48
-last_modified_date: 2026-12-15 10:25:47
+last_modified_date: 2026-12-15 19:31:10
 ---
 
 
@@ -89,8 +89,8 @@ Le matin, on pose les fondations. L'après-midi, on construit dessus.
 
 Trois règles valent pour **toute** la journée :
 
-* **Tu roules à 75% de tes capacités.** Tu gardes ainsi assez de cerveau disponible pour apprendre. Si tu as mal aux mains, au cou ou aux épaules en fin de session, c'est que tu es au-delà.
-* **Un seul truc à la fois.** Tu commences l'exercice à un endroit du circuit, puis à un deuxième à l'opposé du premier. Entre les deux, tu respires. Quand c'est acquis, tu en ajoutes un troisième, etc.
+* **Tu roules à 75% de tes capacités.** Tu gardes ainsi assez de bande passante dans ton cerveau pour apprendre. Si tu as mal aux mains, au cou ou aux épaules en fin de session, c'est que tu es au-delà.
+* **Un seul truc à la fois.** Tu commences l'exercice à un endroit du circuit, puis à un deuxième à l'opposé du premier. Entre les deux, tu respires. Quand c'est acquis, tu ajoutes un troisième spot, etc.
 * **On avance même si tout n'est pas parfait.** La session est finie et l'exercice ne passe pas partout ? Pas grave, on enchaîne. Tu continueras à le travailler dans les sessions suivantes.
 
 
@@ -102,22 +102,22 @@ Trois règles valent pour **toute** la journée :
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/image-21-1.webp"
-    alt="Plan du circuit de La Ferté-Gaucher avec ses virages nommés et la trajectoire tracée en rouge"
+    alt="Plan du circuit du Mans avec ses virages nommés et la trajectoire tracée en rouge"
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>La Ferté-Gaucher : le genre de plan à imprimer et à annoter.</figcaption>
+<figcaption>Le genre de plan à imprimer et à annoter.</figcaption>
 </figure>
 
-**Pourquoi ?** Tant que tu découvres ce qui se cache derrière chaque virage, tu ne peux rien travailler d'autre. Aucune pression donc : tu roules à un bon rythme (on ne va pas chercher le pain quand même) et tu mémorises. On te double ? Laisse-les partir.
+**Pourquoi ?** Tant que tu découvres ce qui se cache derrière chaque virage, tu ne peux rien travailler d'autre. Aucune pression donc : tu roules à un bon rythme (on va pas chercher le pain quand même) et tu mémorises. On te double ? Laisse-les partir.
 
 **Ce que tu fais**
 
-* Avant de partir, tu vérifies la **pression de tes pneus**. Va voir le mécanicien ou le panneau des pressions s'il y en a un. À défaut, mets 2.1 à l'avant et 1.9 à l'arrière.
+* Avant de partir, tu vérifies la **pression de tes pneus**. Va voir le mécanicien ou le panneau des pressions s'il y en a un. À défaut, mets 2.1 à l'AV et 1.9 à l'AR.
 * Si un marshal accompagne le groupe, débrouille-toi pour être juste derrière lui. Le dernier de la file n'apprend pas grand-chose.
 * Tu poses la partie la plus **large** de tes pieds sur les repose-pieds, celle sur laquelle tu atterris quand tu sautes à la corde.
 * Tu roules tout à droite si le prochain virage tourne à gauche, tout à gauche s'il tourne à droite. Quand je dis "tout à", c'est **1 cm de la bande blanche**. Pas 1 m, pas 25 cm.
-* Une fois dans la session, tu sors par la voie des stands puis tu reviens en piste. Tu préviens **longtemps à l'avance**, d'un geste franc de la main, et tu sors sans te traîner et **sans regarder derrière toi**.
+* Lors de cette session, tu fais l'exercice de sortir, de passer par la voie des stands puis de revenir en piste. Tu préviens **longtemps à l'avance**, d'un geste franc de la main, et tu sors sans te traîner et **sans regarder derrière toi**.
 
 {: .important }
 > **Sur circuit, on ne s'occupe pas de ce qui se passe derrière.** C'est comme au ski : c'est à celui qui est derrière de prendre soin de toi. Ton job, c'est d'être prévisible et de prévenir clairement. La seule exception, c'est quand tu rentres en piste.
@@ -125,9 +125,9 @@ Trois règles valent pour **toute** la journée :
 {: .warning }
 > Quand tu t'insères sur le circuit, les autres sont déjà lancés. Tourne franchement la tête pour regarder ce qui arrive, accélère franchement et **ne va pas à la corde du premier virage** : reste large, à l'extérieur.
 
-**Le piège :** l'apnée. Souffle dans ton casque dans les lignes droites. Et si tu te retrouves dans un paquet, si tu satures ou si tu fatigues, passe par les stands. Il n'y a aucune honte à sortir avant la fin.
+**Le piège :** l'apnée. Souffle dans ton casque dans les lignes droites. Et si tu te retrouves dans un paquet, si tu satures ou si tu fatigues, passe par les stands. Il n'y a aucune honte à sortir un peu avant la fin.
 
-**Sur ton plan :** des ronds "O" là où tu vas souffler, des "+1" et des "-2" là où tu passes ou rentres des rapports. Deux ou trois virages suffisent, tu compléteras au fil de la journée.
+**Sur ton plan :** poses des ronds "O" là où tu vas souffler, des "+1" et des "-2" là où tu passes ou rentres des rapports. Deux ou trois virages suffisent, tu compléteras au fil de la journée.
 
 **Non négociable :** si un marshal organise un débriefing pour les Débutants, tu y vas.
 
@@ -154,14 +154,16 @@ Trois règles valent pour **toute** la journée :
 **Ce que tu fais**
 
 * Tu choisis la plus longue ligne droite. Moto **verticale**, en 2 ou en 3, tu enroules progressivement le câble jusqu'à sentir la **butée**. Tu passes le rapport supérieur un peu avant la zone rouge.
-* Tu ajoutes ensuite une autre ligne droite, puis les grandes courbes. Dans les petits bouts de ligne droite, pas besoin d'arriver en butée, mais il faut sentir le coup de pied aux fesses.
-* Ton poignet est cassé et tu ne peux pas aller plus loin ? C'est le moment du **grip shift** : gaz coupés, tu desserres un peu les doigts, tu fais rouler ta main vers l'avant puis tu resserres. Tu as maintenant toute la course de la poignée.
+* Ensuite tu fais l'exercie dans une autre ligne droite, puis les grandes courbes. Dans les petits bouts de ligne droite, c'est pas toujours facile de se mettre en **butée**, mais il faut sentir le coup de pied aux fesses.
+* Ton poignet est cassé et tu ne peux pas aller plus loin ? C'est le moment du **grip shift** : quand les gaz sont coupés, desserres un peu les doigts, fais rouler ta main vers l'avant puis tu resserres. Tu as maintenant toute la course de la poignée.
 
 **Pourquoi j'insiste avec la "butée" ?** Sans elle, tu as le *sentiment* d'être à fond. Avec elle, tu en as la *certitude*.
 
-**Le piège :** confondre "100% gaz" et "tout ou rien". On ne passe pas de 0 à 100% en un dixième de seconde, et on ne met pas 100% gaz plein angle. Tu restes aussi à 75% de tes capacités : tu accélères plus fort, donc tu freines **plus tôt**.
+**Les pièges :**
+* Confondre "100 % gaz" et "tout ou rien". Tu ne passes pas de 0 à 100 % en un dixième de seconde mais tu enroules.
+* Restes à 75 % de tes capacités : tu accélères plus fort, donc pour éviter la panique au prochain freinage, tu freines **plus tôt**.
 
-**Sur ton plan :** un "G" partout où tu es en butée, et un autre là où tu vas t'y mettre à la prochaine session.
+**Sur ton plan :** un "G" partout où tu es en **butée**, et un autre là où tu vas t'y mettre à la prochaine session.
 
 Si tu n'y arrives nulle part, pose-toi honnêtement la question : est-ce que tu n'as pas trop de puissance par rapport à ce que tu sais faire aujourd'hui ? On est tous passés par là. Louer un 400 pour la prochaine journée, ça peut tout changer.
 
@@ -183,11 +185,11 @@ Si tu n'y arrives nulle part, pose-toi honnêtement la question : est-ce que tu 
 <figcaption>L'idée générale est là. Reste à l'adapter à ta moto.</figcaption>
 </figure>
 
-**Pourquoi ?** Jusqu'ici, tu avais la position Gendarmerie Nationale : bras tendus, torse droit, nez au vent. Se coucher ne va pas te faire gagner de temps ce matin. En revanche, tu apprends à bouger sur la moto et à voir le circuit la tête en bas. Cet après-midi, dans les virages, tu en auras besoin.
+**Pourquoi ?** Jusqu'ici, tu avais une position type Gendarmerie Nationale : bras tendus, torse droit, nez au vent. Se coucher ne va pas te faire gagner de temps ce matin. En revanche, tu apprends à bouger sur la moto et à voir le circuit la tête en bas. Cet après-midi, dans les virages, tu en auras besoin.
 
 **Ce que tu fais**
 
-1. Dans la plus longue ligne droite, gaz en butée et moto verticale, tu pousses sur tes **cuisses** pour reculer tes fesses sur la selle.
+1. Dans la plus longue ligne droite, gaz en **butée** et moto verticale, tu pousses sur tes **cuisses** pour reculer tes fesses sur la selle.
 1. Tu baisses le torse avec les **abdos** jusqu'à toucher le réservoir, et tu souffles au moment du contact.
 1. Tu serres les coudes et tu poses l'avant du casque sur le réservoir. Tu ne vois rien ? Touche d'abord, **puis** relève-toi juste assez pour voir par-dessus le compteur.
 1. Au moment de freiner, tu te redresses comme un diable qui sort de sa boîte et tu freines comme avant.
@@ -214,12 +216,12 @@ De toutes les sessions, c'est de mon point de vue **la plus importante**.
 
 **Pourquoi ?** Pour aller vite au bout de la ligne droite, il faut accélérer tôt en sortie de virage. Et pour accélérer tôt en sécurité, il faut que la moto pointe dans la bonne direction.
 
-Dans la plupart des virages, il y a 3 cônes. Ta mission consiste à les relier en y faisant passer tes pneus. Le quatrième point, le PV, n'a pas de cône : c'est toi qui le choisis.
+Dans la plupart des virages, il y a 3 cônes. Ta mission consiste à les relier en y faisant passer **tes pneus**. Le quatrième point, le PV, n'a pas de cône : c'est toi qui le choisis.
 
 * **PMSA**, le **P**oint de **M**ise **S**ur l'**A**ngle : à l'entrée, à l'extérieur
 * **PV**, le **P**oint de pi**V**ot : là où tu fais tourner la moto
 * **PC**, le **P**oint de **C**orde : à l'intérieur, souvent aux 3/4 du vibreur
-* **PS**, le **P**oint de **S**ortie : à la sortie, à l'extérieur
+* **PS**, le **P**oint de **S**ortie : à la sortie, à l'extérieur, au bout du vibreur
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img src="./assets/image-20.webp"
@@ -232,20 +234,20 @@ Dans la plupart des virages, il y a 3 cônes. Ta mission consiste à les relier 
 
 **Ce que tu fais**
 
-1. **Avant le PMSA**, tu longes la ligne blanche à 1 cm. Ton freinage est terminé, tu es gaz coupés et tu regardes **déjà** le PC.
-1. **Au PMSA**, tu inclines la moto. Tu ne touches plus ni aux freins, ni aux gaz : c'est la **phase neutre**. Tu restes large et tu patientes.
-1. **Au PV**, tu fais pivoter la moto en poussant sur la poignée intérieure, jusqu'à ce que tes roues soient alignées sur la direction PC-PS.
+1. **Avant le PMSA**, tu longes la ligne blanche à 1 cm et tu regardes le PMSA.
+1. **Au PMSA**, ton freinage est terminé, tu es gaz coupés et tu regardes **déjà** le PC. Tu inclines la moto. Tu ne touches pas ni aux freins, ni aux gaz : c'est la **phase neutre**. Tu restes large et tu patientes (ça c'est dur).
+1. **Au PV**, tu fais pivoter la moto en poussant consciemment sur la poignée intérieure, jusqu'à ce que tes roues soient alignées sur la direction PC-PS.
 1. **Dès que c'est aligné**, avant même le PC, tu regardes le PS et tu commences à enrouler les gaz. C'est imperceptible au début, puis de plus en plus franc à mesure que la moto se redresse.
-1. **Au PC**, tes roues passent à 1 cm de la bande blanche. Une seule fois, une fraction de seconde.
-1. **Au PS**, tu es à 1 cm de la ligne extérieure, gaz en grand.
+1. **Au PC**, tes roues passent à 1 cm de la bande blanche. Tu as déjà pas mal de gaz.
+1. **Au PS**, tu es à 1 cm de la ligne extérieure, gaz en grand, l'avant du casque sur le réservoir.
 
 {: .important }
-> **L'image à garder en tête.** Tu es au point de corde et on arrête le temps. On remet la moto verticale et on met 100% gaz. Si elle file vers le PS, c'est gagné. Si elle file vers le bac à gravier, c'est qu'elle n'avait pas fini de pivoter.
+> **L'image à garder en tête.** Tu es un peu après PV mais avant PC et on arrête le temps. On remet la moto verticale et on met 100 % gaz. Si ses roues sont dans la direction de PS, c'est gagné. Si elles pointent vers le bac à gravier, c'est que la moto n'avait pas fini de pivoter.
 
 **Les pièges**
 
 * **Plonger trop tôt à la corde.** C'est rassurant d'aller se coller à l'intérieur, mais **c'est une bêtise** qu'on fait tous au début.
-* **Le filet de gaz.** Soit la poignée est fermée, soit tu l'enroules, et tu ne t'arrêtes plus avant la butée.
+* **Le filet de gaz.** Soit la poignée est fermée, soit tu l'enroules, et tu ne t'arrêtes plus avant la **butée**. PAS de filet de gaz.
 * **Vouloir entrer vite.** Ce qui compte, c'est ta vitesse de **sortie**. Mieux vaut entrer doucement et sortir fort que se faire peur et louper le PC.
 
 Commence par deux virages où tu es à l'aise, idéalement un droit et un gauche.
@@ -265,23 +267,23 @@ Commence par deux virages où tu es à l'aise, idéalement un droit et un gauche
     style="max-width: 100%; height: auto;"
     loading="lazy"
 />
-<figcaption>Non, ce n'est pas l'objectif de la session.</figcaption>
+<figcaption>Non, non, c'est pas l'objectif de la session.</figcaption>
 </figure>
 
-**Pourquoi ?** À la session précédente, tu passais une fois sur le PC et à 1 m le tour d'après. C'est frustrant, et c'est normal : ton freinage change à chaque tour, donc ta vitesse au PMSA aussi. On arrête de freiner "au talent" et on construit.
+**Pourquoi ?** À la session précédente, tu passais une fois sur le PC et à 1 m le tour d'après. C'est frustrant, et c'est normal : ton freinage change à chaque tour, donc ta vitesse au PMSA aussi. Allez, on arrête de freiner "au talent" et on construit.
 
 **Ce que tu fais**, au bout de la plus longue ligne droite et **beaucoup plus tôt** que d'habitude (200 m avant le PMSA par exemple) :
 
-1. **Tout en même temps :** tu te redresses, tu serres le réservoir avec les genoux, tu coupes les gaz, tu rentres un premier rapport et tu approches le levier pour que les plaquettes commencent à mordre.
+1. **Tout en même temps :** tu te redresses, tu serres le réservoir avec les genoux, tu coupes les gaz, tu rentres un premier rapport et tu approches le levier de frein pour que les plaquettes commencent à mordre.
 1. **L'avant s'enfonce :** tu laisses la fourche se comprimer et le pneu avant s'écraser. C'est une fraction de seconde.
 1. **Tu serres fort, sans à-coup :** de plus en plus fort, comme une éponge que tu essores.
 1. **Tu relâches doucement**, jusqu'à la vitesse à laquelle tu te sens capable d'incliner la moto au PMSA.
 
-La première fois, tu seras sans doute beaucoup trop lent, bien avant le PMSA. C'est parfait. Trouve un repère **fixe** au bord de la piste (une tache de peinture, un arbre, pas une ombre ni un commissaire) : c'est ton **P**oint de **F**reinage, le **PF**. Ensuite, tour après tour, tu l'ajustes.
+La première fois, tu seras complètement à l'arrêt bien avant le PMSA. C'est parfait. Trouve un repère **fixe** au bord de la piste (une tache de peinture, un arbre, pas une ombre ni un commissaire de piste) : c'est ton **P**oint de **F**reinage, le **PF**. Ensuite, tour après tour, tu l'ajustes.
 
-**Le piège :** attendre la fin du freinage pour rentrer les rapports, comme au feu rouge. Rentre-les dès que tu coupes les gaz pour profiter du frein moteur, et relâche l'embrayage **dou-ce-ment**. Si ça fait trop de choses d'un coup, commence par un virage où il n'y a pas de rapport à rentrer.
+**Le piège :** attendre la fin du freinage pour rentrer les rapports, comme à un feu rouge. Non! Rentre-les dès que tu coupes les gaz pour profiter du frein moteur, et relâche l'embrayage **dou-ce-ment**. Si ça fait trop de choses d'un coup, commence par un virage où il n'y a pas de rapport à rentrer.
 
-**Et si j'arrive trop vite ?** Ne te jette pas sur les freins alors que tu es sur l'angle. Relâche-les, tourne le menton et les épaules vers le PC, et penche. Plus facile à écrire qu'à vivre, je sais. C'est aussi pour ça qu'on reste à 75%.
+**Et si j'arrive trop vite ?** Ne te jette pas sur les freins alors que tu es sur l'angle. Relâche-les, tourne le menton et les épaules vers le PC, et penche tout. Plus facile à écrire qu'à vivre, je sais. C'est aussi pour ça qu'on reste à 75%.
 
 **Sur ton plan :** tes PF.
 
@@ -309,10 +311,10 @@ On ne s'occupe ici **que du haut du corps**. Donc non, ce n'est pas maintenant q
 
 **Ce que tu fais**, dans un virage où tu es à l'aise :
 
-1. *Comme avant :* fin du freinage au PMSA, mise sur l'angle en poussant sur la poignée intérieure, phase neutre, menton vers le PC.
+1. *Comme avant :* fin du freinage au PMSA, mise sur l'angle en poussant sur la poignée intérieure, phase neutre, menton qui désigne le PC.
 1. **Nouveau :** tu baisses le torse vers **l'intérieur du virage**, à côté du réservoir et pas dessus, en soufflant fort. Ton bras intérieur se plie, tout mou. Ton bras extérieur se tend et se pose sur le réservoir.
 1. **Nouveau :** tu **repousses** la moto avec les bras pour la garder la plus droite possible. Tu finis "menton au guidon", le casque au niveau du rétro.
-1. *Comme avant :* tu enroules les gaz, imperceptiblement puis de plus en plus vite.
+1. *Comme avant :* aprsè PV, tu enroules les gaz, imperceptiblement au début puis de plus en plus vite.
 
 <figure style="max-width: 450px; margin: auto; text-align: center;">
 <img
@@ -362,7 +364,7 @@ De retour à la maison, prends 15 minutes pour compléter ton plan et ton planni
 
 Ensuite, il y a deux cas de figure.
 
-**Tu n'as pas aimé.** Ce n'est pas grave, il y a plein de façons de faire de la moto. Essaie peut-être un [stage de l'AFDM](https://afdm.org/le-stage-perf-2-jours/){:target="_blank"}, si possible sur 2 jours. Cela n'a rien à voir avec le circuit mais tu vas prendre beaucoup de confiance. Après ça, redonne-toi une chance lors d'une journée dédiée aux Novices : c'est encadré et il y a moins de monde en piste.
+**Tu n'as pas aimé.** Ce n'est pas grave, il y a plein de façons de faire de la moto. Essaie peut-être un [stage de l'AFDM](https://afdm.org/le-stage-perf-2-jours/){:target="_blank"}, si possible sur 2 jours. Cela n'a rien à voir avec le circuit mais tu vas prendre beaucoup de confiance. Après ça, redonne-toi une chance lors d'une journée dédiée aux Novices : c'est encadré et il y a moitié moins de monde en piste.
 
 **Tu as la banane.** Welcome ! J'ai juste 3 recommandations :
 
@@ -380,7 +382,7 @@ Bon, allez, la suite au prochain numéro. D'ici-là, tu peux attaquer les [Notes
 <!-- ###################################################################### -->
 ## À suivre
 
-Tu as maintenant le plan de la journée. Si tu veux comprendre le pourquoi du comment, ou si tu as déjà un "oui mais moi..." au bord des lèvres, l'[épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}) reprend le matin en détail : la reconnaissance, les gaz en butée et l'art de se coucher sur une moto sans avoir l'air bête (non, là, je mens).
+Tu as maintenant le plan de la journée. Si tu veux comprendre le pourquoi du comment, ou si tu as déjà un "oui mais moi..." au bord des lèvres, l'[épisode 01]({%link docs/07_moto/000_premiere_fois_sur_circuit/premiere_fois_sur_circuit_01.md%}) reprend le matin en détail : la reconnaissance, les gaz en **butée** et l'art de se coucher sur une moto sans avoir l'air bête (non, là, je mens).
 
 ----
 
