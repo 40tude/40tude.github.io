@@ -26,7 +26,9 @@
 
 {%- comment -%}
   Breadcrumb: follow `parent` (a category title) up to the top level. Each
-  category is the index.md whose title matches. 4 levels max as a safety net.
+  category is the index.md whose title matches, or else any page with that title
+  (an article can be the folder page of its own series, e.g. "First track day").
+  4 levels max as a safety net.
 {%- endcomment -%}
 {%- assign ai_crumbs = '' | split: '' -%}
 {%- assign ai_crumb_urls = '' | split: '' -%}
@@ -34,6 +36,7 @@
 {%- for ai_i in (1..4) -%}
   {%- if ai_parent == '' -%}{%- break -%}{%- endif -%}
   {%- assign ai_cat = ai_cats | where: "title", ai_parent | first -%}
+  {%- unless ai_cat -%}{%- assign ai_cat = site.html_pages | where: "title", ai_parent | first -%}{%- endunless -%}
   {%- unless ai_cat -%}{%- break -%}{%- endunless -%}
   {%- assign ai_crumbs = ai_crumbs | unshift: ai_cat.title -%}
   {%- assign ai_crumb_urls = ai_crumb_urls | unshift: ai_cat.url -%}
