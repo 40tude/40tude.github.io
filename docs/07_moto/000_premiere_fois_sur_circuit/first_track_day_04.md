@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 1.4
 date:               2023-04-17 11:49:00
-last_modified_date: 2026-12-15 09:57:03
+last_modified_date: 2026-12-15 10:06:09
 ---
 
 
@@ -152,7 +152,7 @@ I think you should, in order, increase the speed of your tip-in **then** increas
   On a track day you need to pick 2 corners on opposite sides of the circuit and feel yourself pushing the inside handlebar. That's what lets you "snap" the bike onto its lean. Sure, you can press on the pegs, but the tip-in will be slow. To tip in quickly, you need to countersteer and push the inside handlebar.
   Do the test on the road, on a straight, at 55 mph, let go of the bars and push the left grip with your index finger. What happens? Now imagine a corner where you push with the palm of your left hand. As long as you push, the bike leans. The harder you push, the faster it leans. You need to experiment, you need to accumulate reps... A lifetime, I'm telling you...
   + Once your tip-in is faster, you can gradually increase your corner entry speed. Progressive. Here again, the brain and body need to adjust. In riding courses there's an exercise called "no brakes, no gearbox" where you do laps without being allowed to shift gears or touch the brakes. You modulate speed only with the throttle and you manage however you want, but you enter the corner at whatever speed you've got at that moment... Join up, they said, join up.
-  On a track day there aren't a million solutions. Change only one thing at a time. For example, keep your BPs and TIPs but brake less hard. Or move your BP up by 1 or 2 bike lengths and keep your TIP and your braking style. At our level, make absolutely sure your fingers are off the brake lever when you tip in.
+  On a track day there aren't a million solutions. Change only one thing at a time. For example, keep your BP but fully release the brake lever a little earlier (the TIP moves back by 1 or 2 bike lengths, for example). Adjust lap after lap. Note that braking later while keeping the TIP in place doesn't work. What will actually happen is that, since we're bad at braking, we have margin: you'll brake harder and reach the TIP at the same speed as before. So there's no other choice than to gradually practice consciously releasing the brakes earlier. At our level, make absolutely sure your fingers are off the brake lever when you tip in.
 
 * *You said we've only done half the exercise. What do I do now if I want to go further?*
 If you're asking, it means you're snapping the bike onto its lean and you have a good corner entry speed. We agree? OK, well if that's indeed the case, to go even faster through the corner you need to **add more weight to the inside of the turn**. The idea now is to slide the entire rider on the seat toward the **inside of the turn**. Everything we said before still applies, but now the rider is trying to park their butt crack in the corner of the seat. Then they'll add even more mass by placing their inside foot at the tip of the peg. They'll use it as a ball joint when they open their knee. Here, it's not "we need more teeth", it's "we need more weight on the inside."

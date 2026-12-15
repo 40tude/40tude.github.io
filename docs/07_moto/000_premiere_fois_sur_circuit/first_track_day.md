@@ -11,7 +11,7 @@ twitter:
 parent: "Motos"
 nav_order: 1
 date:               2023-04-17 11:45:00
-last_modified_date: 2026-12-15 09:57:03
+last_modified_date: 2026-12-15 10:06:09
 ---
 
 
@@ -216,7 +216,7 @@ Of all the sessions, this is, in my opinion, **the most important one**.
 In most corners, there are 3 cones. Your mission is to connect them by running your tires past them. The fourth point, the PP, has no cone: you're the one who picks it.
 
 * **TIP**, the **T**urn-**I**n **P**oint: at the entry, on the outside
-* **PP**, the **P**ivot **P**oint: where you make the bike turn (it's called TP on the printed schedule)
+* **PP**, the **P**ivot **P**oint: where you make the bike turn
 * **AP**, the **A**pex **P**oint: on the inside, often at the 3/4 mark of the curb
 * **EP**, the **E**xit **P**oint: at the exit, on the outside
 
