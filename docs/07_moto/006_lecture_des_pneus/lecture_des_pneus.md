@@ -4,7 +4,7 @@ lang: fr
 author: 40tude
 # lang: en-US
 layout: default
-title: "Lecture des pneus moto sur circuit : guide complet pour régler pression et suspensions"
+title: "Lecture des pneus moto sur circuit"
 description: "Guide pratique de lecture des pneus moto sur piste : pression idéale, température, rebond, compression, état de la gomme et diagnostic des défauts d’usure."
 image: docs/07_moto/006_lecture_des_pneus/assets/image-6-8.webp
 twitter:
@@ -13,7 +13,7 @@ parent: "Motos"
 nav_order: 4
 math: mathjax
 date:               2022-10-29 13:04:06
-last_modified_date: 2026-05-25 12:04:17
+last_modified_date: 2026-12-15 10:25:58
 ---
 
 
