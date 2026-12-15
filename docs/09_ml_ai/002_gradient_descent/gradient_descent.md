@@ -1,25 +1,30 @@
 ---
 published: true
+author: 40tude
 lang: en-US
 layout: default
-title: Understanding Gradient Descent
+title: "Understanding Gradient Descent"
 description: "Understanding gradient descent with a 1D model: a laser pointer game, learning from the slope, and stepping toward the target."
 image: docs/09_ml_ai/002_gradient_descent/assets/img00.webp
+twitter:
+  card: summary_large_image
 parent: "ML & AI"
 math: mathjax
 date:               2025-11-20 15:00:00 +0000
-last_modified_date: 2026-12-15 11:14:09
+last_modified_date: 2026-12-15 11:15:26
 # nav_order: 9
 ---
 
 
 
 
-# Understanding Gradient Descent
+# {{ page.title }}
 {: .no_toc }
 
-An introduction with a 1D model
+{{ page.description }}
 {: .lead }
+
+An introduction with a 1D model.
 
 
 
@@ -28,10 +33,11 @@ An introduction with a 1D model
 </h2> -->
 
 
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
-<!-- ###################################################################### -->
 
+
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
+<!-- ###################################################################### -->
 ## TL;DR
 {: .no_toc }
 
@@ -45,38 +51,44 @@ An introduction with a 1D model
 
 
 
-<div align="center">
-<img src="./assets/img00.webp" alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope" width="225" loading="lazy"/><br/>
-<span>Gradient Descent in 1D.</span>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img00.webp"
+    alt="Retro poster titled Gradient Descent, a skier in red racing down a steep slope"
+    style="max-width: 100%; height: auto;"
+/>
+<figcaption>Gradient Descent in 1D.</figcaption>
+</figure>
+
 
 
 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Table of Contents
 {: .no_toc .text-delta}
+
 - TOC
 {:toc}
 
 
 
 
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Introduction
 
-I just finished [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640):
+I just finished [this book](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640){:target="_blank"}:
 
-<div align="center">
-<img src="./assets/img02.webp" alt="Cover of If Anyone Builds It, Everyone Dies by Eliezer Yudkowsky and Nate Soares" width="225" loading="lazy"/><br/>
-<span>If Anyone Builds It, Everyone Dies.</span>
-</div>
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img02.webp"
+    alt="Cover of If Anyone Builds It, Everyone Dies by Eliezer Yudkowsky and Nate Soares"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>If Anyone Builds It, Everyone Dies.</figcaption>
+</figure>
 
 And I realized that the authors were using the term “gradient descent” as if it were self-explanatory. There is a brief explanation at one point, but still... From their perspective, the term is as commonplace as "hot", "high", or "low". And they're right. In the age of AI, the term gradient descent is ubiquitous, and we'd rather have strong foundations and a deep understanding of what it means.
 
@@ -89,19 +101,9 @@ I'll also take the time to review key terms, make summaries, etc. You'll see, it
 
 
 
-
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Configure a Laser Pointer Game
 
 Imagine that you are holding a laser pointer, pointed at a white sheet hanging in front of you. Behind that sheet, there's a target at a specific height - but you can't see it.
@@ -110,10 +112,14 @@ Your friend standing behind the sheet can see both your laser dot and the target
 
 Your goal? Adjust the angle of your laser until it hits the target perfectly. No, you can’t change anything else yet—only the height of the dot.
 
-<div align="center">
-<img src="./assets/img01.webp" alt="Two people in a dark room in front of a white sheet with a target, one aiming a laser and the other giving feedback" width="450" loading="lazy"/><br/>
-<!-- <span>Gradient Descent.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img01.webp"
+    alt="Two people in a dark room in front of a white sheet with a target, one aiming a laser and the other giving feedback"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>One aims the laser, the other sees the target and gives feedback.</figcaption>
+</figure>
 
 
 
@@ -133,10 +139,14 @@ Since you're holding the laser steady at chest height, $$b = 0$$, and you can on
 
 $$y = a × x$$
 
-<div align="center">
-<img src="./assets/img03.webp" alt="Diagram of the laser setup: the beam crosses the white sheet 3 cm above the target, the friend says 3cm too high" width="900" loading="lazy"/><br/>
-<!-- <span>Gradient Descent in 2D.</span> -->
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img03.webp"
+    alt="Diagram of the laser setup: the beam crosses the white sheet 3 cm above the target, the friend says 3cm too high"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The distance d is unknown, the only feedback is the error.</figcaption>
+</figure>
 
 The **key point** here is: you **don't know the distance** between you and the target. Otherwise the "problem" is solved in one step once your friend tells you the error.
 
@@ -204,7 +214,7 @@ So, by squaring the error:
 
 **The Car Analogy:**
 
-Think of it like driving. Here I imagine that, like [2/3 of the planet](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic), you drive in right-hand traffic. The raw error is your distance from the center of your lane. The cost is like your stress level.
+Think of it like driving. Here I imagine that, like [2/3 of the planet](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic){:target="_blank"}, you drive in right-hand traffic. The raw error is your distance from the center of your lane. The cost is like your stress level.
 *   If you're 1 cm out of your lane, you're a little stressed (`cost = 1`).
 *   If you're 100 cm to the left of the center of your lane and heading into oncoming traffic, you're *panicked* (`cost = 100`).
 
@@ -219,16 +229,9 @@ OK? Let's move on...
 
 
 
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## The Core Idea: Learning from the Slope
 
 You take your first shot. Your laser dot appears at some random height $$y$$. Your friend shouts: "error = 3 cm" (too high).
@@ -244,24 +247,23 @@ In this 1-dimensional case (only moving up and down), the gradient is just the d
 
 Ok, you're right... Let's talk about the slope, our mathematical "Tilt-O-Meter".
 
-<div align="center">
-<img src="./assets/img05.webp" alt="A Tilt-O-Meter inclinometer showing degrees and percent grade, a ball on its curved scale" width="450" loading="lazy"/><br/>
-<span>Tilt-O-Meter</span>
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img05.webp"
+    alt="A Tilt-O-Meter inclinometer showing degrees and percent grade, a ball on its curved scale"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Tilt-O-Meter</figcaption>
+</figure>
 
 So, we have our cost function, $$J = (y\_laser - y\_target)^2$$. Imagine we graph this. Since the only thing changing is `y_laser`, we get a simple U-shaped curve because $$J = (y\_laser - y\_target)^2 \approx (x - k)^2 \approx x^2$$. This is nothing other than a parabola where the bottom of the "U" is right where `y_laser` equals `y_target` — that's our bullseye, where the cost is zero.
 
 
-
-
-
-
 <!-- ###################################################################### -->
-
 ### Let's play with Python
 {: .no_toc }
 
-Paste the code below in [JupyterLab](https://jupyter.org/try-jupyter/lab/).
+Paste the code below in [JupyterLab](https://jupyter.org/try-jupyter/lab/){:target="_blank"}.
 
 ```python
 import numpy as np
@@ -309,10 +311,14 @@ plt.show()
 ```
 
 
-<div align="center">
-<img src="./assets/img04.webp" alt="Plot of the squared error cost function, a parabola with its minimum at the 100 cm target" width="900" loading="lazy"/><br/>
-<span>Drawing the cost function.</span>
-</div>
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img04.webp"
+    alt="Plot of the squared error cost function, a parabola with its minimum at the 100 cm target"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Drawing the cost function.</figcaption>
+</figure>
 
 Now, put one of your fingers on the horizontal axis (`Laser position ylaser`) and move it slowly from left to right. Reach the point $$y\_laser=80$$, go up vertically and, when your finger meets the curve, say it out loud: "when `y_laser` is 80 centimeters, the cost is 400". Continue and reach the point where $$y\_laser=100$$ on the x-axis and say it out loud: "when `y_laser` is 100 centimeters, the cost is 0". One more time, just to make sure... Put your finger on point $$y\_laser=110$$ and say it out loud: "when `y_laser` is 110 centimeters, the cost is 100".
 
@@ -360,7 +366,7 @@ y^{\prime} & = 2 \cdot (y\_laser - y\_target)
 $$
 
 
-Notice that $$(y\_laser - y\_target)$$ is just our original $$error$$. So here: $$\text{gradient} = 2 * \text{error}$$
+Notice that $$(y\_laser - y\_target)$$ is just our original $$error$$. So here: $$\text{gradient} = 2 \cdot \text{error}$$
 
 This gradient is our mathematical "friend's shout." It gives us both the **direction** and the **magnitude** of our error.
 *   **Sign:** A positive gradient (e.g., `+3`) means you're too high, so you need to aim lower (move *down* the slope).
@@ -369,13 +375,9 @@ This gradient is our mathematical "friend's shout." It gives us both the **direc
 
 
 
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## The Descent: Taking a Step Towards the Target
 
 Now, how much should you adjust your aim? If you move your wrist too much, you might overshoot the target and oscillate around it forever. If you move it too little, it will take forever to get there.
@@ -399,20 +401,28 @@ You're talking about this one, right? $$y\_laser\_new = y\_laser\_old - \alpha \
 
 OK, let me simplify the notation and "redraw" the previous parabola. You were snowboarding on the left part of the curve so let me sketch the situation as below:
 
-<div align="center">
-<img src="./assets/img07.webp" alt="Hand drawing of a descending curve with its tangent, moving from one point to a lower one" width="450" loading="lazy"/><br/>
-<!-- <span>Drawing the cost function.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img07.webp"
+    alt="Hand drawing of a descending curve with its tangent, moving from one point to a lower one"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Following the tangent to reach a lower point.</figcaption>
+</figure>
 
-You are on the upper point and you want to reach the second, lower point. One "good" approximation (and trust me the closer the 2 points the better the approximation) is to use the yellow line. The yellow line is the tangent at the first point.
+You are on the upper point and you want to reach the second, lower point. One "good" approximation (and trust me, the closer the 2 points, the better the approximation) is to use the yellow line. The yellow line is the tangent at the first point.
 
 Let's zoom in:
 
 
-<div align="center">
-<img src="./assets/img08a.webp" alt="Hand drawing of a right triangle from y1 to y2 along the tangent, the step between x1 and x2 labeled alpha times the absolute value of the gradient" width="450" loading="lazy"/><br/>
-<!-- <span>Drawing the cost function.</span> -->
-</div>
+<figure style="max-width: 450px; margin: auto; text-align: center;">
+<img src="./assets/img08a.webp"
+    alt="Hand drawing of a right triangle from y1 to y2 along the tangent, the step between x1 and x2 labeled alpha times the absolute value of the gradient"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Zoom on the step between the two points.</figcaption>
+</figure>
 
 Before going any further, let's be clear about what the axes are. Horizontally, we have the **position** of the laser. Vertically, we have the **cost**. So:
 * $$x_1$$ is $$y\_laser\_old$$ (where you are) and $$y_1$$ is the cost you pay there
@@ -458,11 +468,7 @@ Let's check with the snowboarder on the left part of the curve. With $$y\_laser\
 Note that all this only works if $$\alpha$$ is small enough. If the step is too long, the tangent is no longer a good approximation of the curve, and you may land on the other side of the parabola, higher than where you started.
 
 
-
-
-
 <!-- ###################################################################### -->
-
 ### Let's Run the Simulation by hand
 {: .no_toc }
 
@@ -497,9 +503,7 @@ If we continue this process:
 You can see how each step gets you closer and closer to the target of 100 cm. The adjustments become smaller as the error gets smaller, allowing you to smoothly converge on the bullseye without overshooting.
 
 
-
 <!-- ###################################################################### -->
-
 ### Let's play with Python
 {: .no_toc }
 
@@ -621,14 +625,14 @@ print(f"Number of steps to converge: {steps}")
 ```
 
 
-<div align="center">
-<img src="./assets/img06.webp" alt="Three plots: gradient descent path on the cost parabola, laser position converging from 103 to 100 cm, error decreasing on a log scale" width="900" loading="lazy"/><br/>
-<span>Drawing the gradient descent.</span>
-</div>
-
-
-
-
+<figure style="max-width: 900px; margin: auto; text-align: center;">
+<img src="./assets/img06.webp"
+    alt="Three plots: gradient descent path on the cost parabola, laser position converging from 103 to 100 cm, error decreasing on a log scale"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>Drawing the gradient descent.</figcaption>
+</figure>
 
 
 
@@ -636,7 +640,6 @@ print(f"Number of steps to converge: {steps}")
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Summary
 
 * **Laser Dot Position** ($$y\_laser\_new$$) is the **parameter** the model is trying to optimize => 1D
@@ -651,7 +654,6 @@ print(f"Number of steps to converge: {steps}")
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Q&A - Checking for understanding
 
 * Why doesn't the cost function raise the error to the power of 3?
@@ -664,33 +666,26 @@ print(f"Number of steps to converge: {steps}")
 
 
 
-
-
-
-
-
-
-
-
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## What is Next?
 
-* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}): where we discuss the gradient descent in 1D
-* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}): where we discuss the gradient descent in 2D
-* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}): where we generalize the gradient descent to N dimensions
+* [Part 1]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent.md%}){:target="_blank"}: where we discuss the gradient descent in 1D
+* [Part 2]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_2d.md%}){:target="_blank"}: where we discuss the gradient descent in 2D
+* [Part 3]({%link docs/09_ml_ai/002_gradient_descent/gradient_descent_nd.md%}){:target="_blank"}: where we generalize the gradient descent to N dimensions
 
 
-In the meantime, you can read [this book](https://www.amazon.fr/dp/1786494337). It mentions "stochastic gradient descent" in chapter one, if I remember correctly.
+In the meantime, you can read [this book](https://www.amazon.fr/dp/1786494337){:target="_blank"}. It mentions "stochastic gradient descent" in chapter one, if I remember correctly.
 
-<div align="center">
-<img src="./assets/img09.webp" alt="Cover of The Alignment Problem by Brian Christian, a woman and a robot sitting side by side at a table" width="225" loading="lazy"/><br/>
-<span>The Alignment Problem</span>
-</div>
-
-
+<figure style="max-width: 225px; margin: auto; text-align: center;">
+<img src="./assets/img09.webp"
+    alt="Cover of The Alignment Problem by Brian Christian, a woman and a robot sitting side by side at a table"
+    style="max-width: 100%; height: auto;"
+    loading="lazy"
+/>
+<figcaption>The Alignment Problem</figcaption>
+</figure>
 
 
 
@@ -698,10 +693,10 @@ In the meantime, you can read [this book](https://www.amazon.fr/dp/1786494337). 
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
 <!-- ###################################################################### -->
-
 ## Webliography
-* [JupyterLab](https://jupyter.org/try-jupyter/lab/). Where you can paste the scripts above.
-* [Yet Another Intro to Linear Regression and R²]({%link docs/09_ml_ai/000_r_squared/000_r_sqared.md%}) where squaring the errors is used, again.
-* [If Anyone Builds It, Everyone Dies.](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640)
-* [The Alignment Problem](https://www.amazon.fr/dp/1786494337)
-* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions) on GitHub to help improve this article.
+
+* [JupyterLab](https://jupyter.org/try-jupyter/lab/){:target="_blank"}. Where you can paste the scripts above.
+* [Yet Another Intro to Linear Regression and R²]({%link docs/09_ml_ai/000_r_squared/000_r_sqared.md%}){:target="_blank"} where squaring the errors is used, again.
+* [If Anyone Builds It, Everyone Dies.](https://www.amazon.fr/Anyone-Builds-Everyone-Dies-Superhuman/dp/0316595640){:target="_blank"}
+* [The Alignment Problem](https://www.amazon.fr/dp/1786494337){:target="_blank"}
+* You’re welcome to share [comments or suggestions](https://github.com/40tude/40tude.github.io/discussions){:target="_blank"} on GitHub to help improve this article.
